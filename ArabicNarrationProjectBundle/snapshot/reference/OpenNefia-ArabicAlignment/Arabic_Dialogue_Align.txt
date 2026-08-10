@@ -1,0 +1,1388 @@
+# Tri-column alignment markup. See Arabic_Dialogue_ALIGNMENT_SPEC.md
+# {n|text} = segment, n = group id local to the entry, 0 = unaligned.
+# Entry order matches Arabic_Dialogue_Review.txt.
+#1
+EN: {1|It seems} {2|your party} {3|is already} {4|full.} {5|Come see me again} {6|when} {7|you're} {8|ready.}
+AR: {1|شكله} {2|فريقك} {3|صار} {4|كامل.} {5|ارجعلي} {6|لما} {7|تكون} {8|جاهز}
+LA: {1|shaklo} {2|fareeqak} {3|saar} {4|kaamil.} {5|irja'li} {6|lamma} {7|tkoon} {8|jaahiz}
+---
+#2
+EN: {1|Interested in} {2|a little} {3|tail} {4|t'night?}
+AR: {1|حابب} {2|شوية} {3|دلع} {4|الليلة؟}
+LA: {1|haabib} {2|shwayyet} {3|dala'} {4|al-leele?}
+---
+#3
+EN: {1|Let's} {2|do it.}
+AR: {1|يلّا} {2|نعملها}
+LA: {1|yalla} {2|ni'malha}
+---
+#4
+EN: {1|W-wai.t..}
+AR: {1|ا-اس-تنى..}
+LA: {1|i-sta-nna..}
+---
+#5
+EN: {1|You are...} {2|quite} {3|attractive.} {4|I'll} {5|buy you.}
+AR: {1|إنت...} {2|كتير} {3|حلو.} {4|رح} {5|أشتريك}
+LA: {1|inta...} {2|kteer} {3|hilu.} {4|raH} {5|ashtreek}
+---
+#6
+EN: {1|Come on!}
+AR: {1|يلّا!}
+LA: {1|yalla!}
+---
+#7
+EN: {1|Okay,} {2|no} {3|turning back} {4|now!}
+AR: {1|طيب،} {2|ما في} {3|رجعة} {4|هلأ!}
+LA: {1|tayyib,} {2|ma fi} {3|raj'a} {4|halla'!}
+---
+#8
+EN: {1.1|Bye} {1.2|bye.}
+AR: {1.1|باي} {1.2|باي}
+LA: {1.1|bay} {1.2|bay}
+---
+#9
+EN: {1|(More)}
+AR: {1|(كمان)}
+LA: {1|(kamaan)}
+---
+#10
+EN: {1|Bye}
+AR: {1|باي}
+LA: {1|bay}
+---
+#11
+EN: {1|More}
+AR: {1|كمان}
+LA: {1|kamaan}
+---
+#12
+EN: {1|Yes}
+AR: {1|آه}
+LA: {1|aah}
+---
+#13
+EN: {1|No}
+AR: {1|لأ}
+LA: {1|la'}
+---
+#14
+EN: {1|Okay}
+AR: {1|طيب}
+LA: {1|tayyib}
+---
+#15
+EN: {1|Alright}
+AR: {1|ماشي}
+LA: {1|maashi}
+---
+#16
+EN: {1|Nothing}
+AR: {1|ولا إشي}
+LA: {1|wala ishi}
+---
+#17
+EN: {1.1|Never} {1.2|mind.}
+AR: {1.1|ولا} {1.2|يهمك}
+LA: {1.1|wala} {1.2|yhimmak}
+---
+#18
+EN: {1|Goodbye.}
+AR: {1|مع السلامة}
+LA: {1|ma' as-salaame}
+---
+#19
+EN: {1|Welcome.}
+AR: {1|أهلاً وسهلاً}
+LA: {1|ahla w sahla}
+---
+#20
+EN: {1|Bring me} {2|something} {3|to eat.}
+AR: {1|جيبلي} {2|إشي} {3|آكله}
+LA: {1|jeebli} {2|ishi} {3|aakloh}
+---
+#21
+EN: {1|Take me} {2.1|to} {2.2|the shelter.}
+AR: {1|خدني} {2.1|على} {2.2|المأوى}
+LA: {1|khudni} {2.1|'ala} {2.2|al-ma'wa}
+---
+#22
+EN: {1.1|You} {1.2|don't} {1.1|seem} {2|that} {3|hungry.}
+AR: {1.1|شكلك} {1.2|مش} {3|جوعان} {2|هالقد}
+LA: {1.1|shaklak} {1.2|mish} {3|joo'aan} {2|hal-qadd}
+---
+#23
+EN: {1|Here you are.}
+AR: {1|تفضّل}
+LA: {1|tafaddal}
+---
+#24
+EN: {0|It} {1|was} {2|tasty.}
+AR: {1|كان} {2|طيّب}
+LA: {1|kaan} {2|tayyib}
+---
+#25
+EN: {1|Not} {2|bad} {3|at all.}
+AR: {1|مش} {2|بطّال} {3|أبداً}
+LA: {1|mish} {2|battaal} {3|abadan}
+---
+#26
+EN: {1.1|You smack} {2|your lips.}
+AR: {1.0|عم} {1.1|تمصمص} {2|شفايفك}
+LA: {1.0|'am} {1.1|tmasmis} {2|shafaayfak}
+---
+#27
+EN: {1|The shelter} {0|is} {2|free} {3.1|to} {3.2|use} {4.1|for} {4.2|anyone.} {5|Here,} {6|come in.}
+AR: {1|المأوى} {2|مجاني} {4.1|لأي} {4.2|حدا} {3.1|بدو} {3.2|يستعمله.} {5|تفضّل} {6|فوت}
+LA: {1|al-ma'wa} {2|majjaani} {4.1|la-ayy} {4.2|hada} {3.1|biddo} {3.2|yista'mlo.} {5|tafaddal} {6|foot}
+---
+#28
+EN: {1|Train me.}
+AR: {1|دربني}
+LA: {1|darribni}
+---
+#29
+EN: {1|What} {2|skills} {3|can you} {4|teach me?}
+AR: {1|شو} {2|المهارات} {0|اللي} {3|بتقدر} {4.1|تعلّمني} {4.0|ياها؟}
+LA: {1|shu} {2|al-mahaaraat} {0|illi} {3|btiqdar} {4.1|t'allimni} {4.0|yaaha?}
+---
+#30
+EN: {1|Come see me again} {2|when} {3|you need} {4|more} {5|training.}
+AR: {1|ارجعلي} {2|لما} {3|تحتاج} {5|تدريب} {4|كمان}
+LA: {1|irja'li} {2|lamma} {3|tihtaaj} {5|tadreeb} {4|kamaan}
+---
+#31
+EN: {1|Teach me} {2|the skill.}
+AR: {1|علّمني} {2|المهارة}
+LA: {1|'allimni} {2|al-mahaara}
+---
+#32
+EN: {1.1|Well done.} {2|You've got} {3|more} {4|room} {5|to develop} {6|than} {7.1|anyone} {7.0|else} {8.1|I've} {8.2|ever} {8.1|drilled.} {9|Keep} {10|training.}
+AR: {1.1|برافو} {1.0|عليك.} {2|عندك} {4|مجال} {5|تتطوّر} {3|أكتر} {6|من} {7.1|أي} {7.1|حدا} {8.1|دربته} {8.2|بحياتي.} {9|ضلّك} {10|تتمرّن}
+LA: {1.1|braavo} {1.0|'aleek.} {2|'indak} {4|majaal} {5|titatawwar} {3|aktar} {6|min} {7.1|ayy} {7.1|hada} {8.1|darrabto} {8.2|bi-hayaati.} {9|dallak} {10|titmarran}
+---
+#33
+EN: {1|I've taught you} {2|all} {3|that} {4|I know} {5|of} {6|the skill.} {7|Now} {8|develop it} {9|by yourself.}
+AR: {1|علّمتك} {2|كل} {3|اللي} {4|بعرفه} {5|عن} {6|المهارة.} {7|هلأ} {8|طوّرها} {9|لحالك}
+LA: {1|'allamtak} {2|kull} {3|illi} {4|ba'rifo} {5|'an} {6|al-mahaara.} {7|halla'} {8|tawwerha} {9|la-haalak}
+---
+#34
+EN: {1|I need} {2|ammos} {3|for my weapon.}
+AR: {1|محتاج} {2|ذخيرة} {3|لسلاحي}
+LA: {1|mihtaaj} {2|dhakheera} {3|la-silaahi}
+---
+#35
+EN: {1|Prepare} {2|to die!}
+AR: {1|جهّز حالك} {2|تموت!}
+LA: {1|jahhez haalak} {2|tmoot!}
+---
+#36
+EN: {1|I want to} {2|buy} {3|something.}
+AR: {1|بدي} {2|أشتري} {3|إشي}
+LA: {1|biddi} {2|ashtari} {3|ishi}
+---
+#37
+EN: {1|Need} {2|someone} {3|to invest} {4|in your shop?}
+AR: {1|محتاج} {2|حدا} {3|يستثمر} {4|بمحلك؟}
+LA: {1|mihtaaj} {2|hada} {3|yistathmir} {4|bi-mahallak?}
+---
+#38
+EN: {1|I want to} {2|sell} {3|something.}
+AR: {1|بدي} {2|أبيع} {3|إشي}
+LA: {1|biddi} {2|abee'} {3|ishi}
+---
+#39
+EN: {1|Invest}
+AR: {1|استثمر}
+LA: {1|istathmir}
+---
+#40
+EN: {1|Reject}
+AR: {1|ارفض}
+LA: {1|irfud}
+---
+#41
+EN: {1|Another} {2|time.}
+AR: {2|مرة} {1|تانية}
+LA: {2|marra} {1|taanye}
+---
+#42
+EN: {1|Reload} {2|what?} {3.1|You} {3.2|don't} {3.1|have} {4|any} {5|ammo} {6|in your inventory.}
+AR: {1|تعبّي} {2|شو؟} {3.2|ما} {3.1|معك} {4|ولا} {5|ذخيرة} {6|بالحقيبة}
+LA: {1|t'abbi} {2|shu?} {3.2|ma} {3.1|ma'ak} {4|wala} {5|dhakheera} {6|bil-haqeebe}
+---
+#43
+EN: {1|Pray} {2|to your God.}
+AR: {1|صلّي} {2|لإلهك}
+LA: {1|salli} {2|la-ilaahak}
+---
+#44
+EN: {1|W-Wait!} {2|I was} {3|just} {4|kidding.}
+AR: {1|ا-استنى!} {2|كنت} {3|بس} {4|عم بمزح}
+LA: {1|i-stanna!} {2|kunt} {3|bass} {4|'am bamzah}
+---
+#45
+EN: {1.1|Oh} {1.2|crap.} {2|Another} {3|bandit} {4.1|trying to} {5|spoil} {6|my business!} {7|Form up,} {8|mercenaries.}
+AR: {1.1|يا} {1.2|زفت.} {3|حرامي} {2|تاني} {4.0|عم} {4.1|يحاول} {5|يخرّب} {6|شغلي!} {7|اصطفّوا} {8|يا مرتزقة}
+LA: {1.1|ya} {1.2|zift.} {3|haraami} {2|taani} {4.0|'am} {4.1|yhaawil} {5|ykharreb} {6|shughli!} {7|istaffu} {8|ya murtaziqa}
+---
+#46
+EN: {1.1|I} {1.2|don't} {1.1|have} {2|business} {3|with} {4|criminals.}
+AR: {1.2|ما} {1.1|عندي} {2|شغل} {3|مع} {4|مجرمين}
+LA: {1.2|ma} {1.1|'indi} {2|shughul} {3|ma'} {4|mujrimeen}
+---
+#47
+EN: {0|It's} {1|nothing.}
+AR: {1|ولا إشي}
+LA: {1|wala ishi}
+---
+#48
+EN: {1|Oops...!}
+AR: {1|أوبا...!}
+LA: {1|ooba...!}
+---
+#49
+EN: {1|I} {2|really} {3|found it} {4|on the street!}
+AR: {1|أنا} {2|فعلاً} {3|لقيته} {4|بالشارع!}
+LA: {1|ana} {2|fi'lan} {3|laqeeto} {4|bish-shaari'!}
+---
+#50
+EN: {1|How} {2|nice} {3|of you} {4.1|to take the trouble} {5|to bring it.} {6|You're} {7.0|a} {7.2|model} {7.1|citizen} {8|indeed!}
+AR: {1|شو} {2|منيح} {3|منك} {0|إنك} {4.1|تعّبت} {4.0|حالك} {5|وجبته.} {6|إنت} {8|فعلاً} {7.1|مواطن} {7.2|مثالي!}
+LA: {1|shu} {2|mneeh} {3|minnak} {0|innak} {4.1|ta''abt} {4.0|haalak} {5|w-jibto.} {6|inta} {8|fi'lan} {7.1|muwaatin} {7.2|mithaali!}
+---
+#51
+EN: {1|Oh} {2|forget} {3|it,} {4|dead} {5|for now.}
+AR: {1|آه} {2|انسى} {3|الموضوع،} {4|ميّت} {5|لهلأ}
+LA: {1|aah} {2|insa} {3|al-mawdoo',} {4|mayyit} {5|la-halla'}
+---
+#52
+EN: {1|Oh,} {0|it's} {2|you} {3|again?} {4|How come} {5|you find} {6|the wallets} {7|so often?}
+AR: {1|آه،} {2|إنت} {3|كمان مرة؟} {4|كيف} {5|بتلاقي} {6|المحافظ} {7|هالقد كتير؟}
+LA: {1|aah,} {2|inta} {3|kamaan marra?} {4|keef} {5|bitlaaqi} {6|al-mahaafiz} {7|hal-qadd kteer?}
+---
+#53
+EN: {1|(...suspicious)}
+AR: {1|(...مريب)}
+LA: {1|(...mureeb)}
+---
+#54
+EN: {1|I'm going to} {2|abandon} {3|you.}
+AR: {1|رح} {2|أتخلّى} {3|عنك}
+LA: {1|raH} {2|atkhalla} {3|'annak}
+---
+#55
+EN: {1|May I} {2|ask for} {3|your hand?}
+AR: {1|ممكن} {2|أطلب} {3|إيدك؟}
+LA: {1|mumkin} {2|atlub} {3|eedak?}
+---
+#56
+EN: {1|Let's} {2|make} {3|a gene.}
+AR: {1|يلّا} {2|نصنع} {3|جين}
+LA: {1|yalla} {2|nisna'} {3|jeen}
+---
+#57
+EN: {1|Shut up.}
+AR: {1|اسكت}
+LA: {1|uskut}
+---
+#58
+EN: {1|You can} {2|speak} {3|now.}
+AR: {3|هلأ} {1|فيك} {2|تحكي}
+LA: {3|halla'} {1|feek} {2|tihki}
+---
+#59
+EN: {1|Wait} {2|at the town.}
+AR: {1|استنى} {2|بالمدينة}
+LA: {1|istanna} {2|bil-madeene}
+---
+#60
+EN: {1|Yes.}
+AR: {1|آه}
+LA: {1|aah}
+---
+#61
+EN: {1|No.}
+AR: {1|لأ}
+LA: {1|la'}
+---
+#62
+EN: {1.1|With} {1.2|pleasure.}
+AR: {1.1|بكل} {1.2|سرور}
+LA: {1.1|bi-kull} {1.2|sroor}
+---
+#63
+EN: {1|Not} {2|here!}
+AR: {1|مش} {2|هون!}
+LA: {1|mish} {2|hoon!}
+---
+#64
+EN: {1|I'll} {2|buy you.}
+AR: {1|رح} {2|أشتريك}
+LA: {1|raH} {2|ashtreek}
+---
+#65
+EN: {1|Let's} {2|Talk.}
+AR: {1|يلّا} {2|نحكي}
+LA: {1|yalla} {2|nihki}
+---
+#66
+EN: {0|Are you} {1|interested} {2|in trade?}
+AR: {1|مهتم} {2|بالتجارة؟}
+LA: {1|mihtamm} {2|bit-tijaara?}
+---
+#67
+EN: {1.1|I've got} {1.2|nothing} {2|to do.}
+AR: {1.2|ما} {1.1|عندي} {1.2|إشي} {2|أعمله}
+LA: {1.2|ma} {1.1|'indi} {1.2|ishi} {2|a'mlo}
+---
+#68
+EN: {1.1|Some} {2|say} {3.0|the} {3.2|Vindale} {3.1|forest} {4|is} {5|the source} {6.0|of the} {6.1|etherwind.} {7|I guess} {0|it's} {8|not} {9|impossible} {10|but} {11|it seems} {12|a bit} {13|silly.}
+AR: {1.0|في} {1.1|ناس} {2|بيقولوا} {0|إنو} {3.1|غابة} {3.2|فيندال} {4|هي} {5|مصدر} {6.1|ريح الأثير.} {7|بظن} {0|إنو} {8|مش} {9|مستحيل،} {10|بس} {11|بتبيّن} {12|شوي} {13|سخيفة}
+LA: {1.0|fi} {1.1|naas} {2|biqoolu} {0|inno} {3.1|ghaabet} {3.2|Vindale} {4|hiyye} {5|masdar} {6.1|reeh al-atheer.} {7|bazunn} {0|inno} {8|mish} {9|mustaheel,} {10|bass} {11|bitbayyen} {12|shwayy} {13|sakheefa}
+---
+#69
+EN: {1|Our lives} {0|would be} {2|meaningless} {3|without} {4|the gods.}
+AR: {1|حياتنا} {2|ما إلها معنى} {3|بدون} {4|الآلهة}
+LA: {1|hayaatna} {2|ma ilha ma'na} {3|bidoon} {4|al-aaliha}
+---
+#70
+EN: {1|I'm} {2.1|so} {2.2|bored!}
+AR: {1|أنا} {2.1|ميّت} {2.0|من} {2.2|الملل!}
+LA: {1|ana} {2.1|mayyit} {2.0|min} {2.2|al-malal!}
+---
+#71
+EN: {1|Cats...} {2|why} {0|are they} {3|so} {4|cute?}
+AR: {1|القطط...} {2|ليش} {3|هيك} {4|حلوة؟}
+LA: {1|al-qitat...} {2|leesh} {3|heek} {4|hilwe?}
+---
+#72
+EN: {1|What} {2.1|are you looking} {3|at?}
+AR: {1|شو} {2.0|عم} {2.1|تتطلّع} {3|فيّي؟}
+LA: {1|shu} {2.0|'am} {2.1|tittalla'} {3|fiyyi?}
+---
+#73
+EN: {1|Ah,} {2|another} {3|adventurer} {4.1|looking} {4.2|for} {5|a fortune.}
+AR: {1|آه،} {3|مغامر} {2|تاني} {4.0|عم} {4.1|يدوّر} {4.2|على} {5|ثروة}
+LA: {1|aah,} {3|mghaamir} {2|taani} {4.0|'am} {4.1|ydawwer} {4.2|'ala} {5|tharwa}
+---
+#74
+EN: {1|Eh?} {2|What} {3|do you want?}
+AR: {1|إيه؟} {2|شو} {3|بدك؟}
+LA: {1|eeh?} {2|shu} {3|biddak?}
+---
+#75
+EN: {1|Did you need} {2|something?}
+AR: {1|محتاج} {2|إشي؟}
+LA: {1|mihtaaj} {2|ishi?}
+---
+#76
+EN: {1|What} {2|do you want?}
+AR: {1|شو} {2|بدك؟}
+LA: {1|shu} {2|biddak?}
+---
+#77
+EN: {1|What's} {2|up?}
+AR: {1|شو} {2|الأخبار؟}
+LA: {1|shu} {2|al-akhbaar?}
+---
+#78
+EN: {1|Is} {2|something wrong?}
+AR: {1|في} {2|مشكلة؟}
+LA: {1|fi} {2|mushkile?}
+---
+#79
+EN: {1|What} {2|is it?}
+AR: {1|شو} {2|صار؟}
+LA: {1|shu} {2|saar?}
+---
+#80
+EN: {1|Welcome} {2|to my shop!}
+AR: {1|أهلاً وسهلاً} {2|بمحلي!}
+LA: {1|ahla w sahla} {2|bi-mahalli!}
+---
+#81
+EN: {1|We have} {2|the best} {3|selection} {4|of goods!}
+AR: {1|عنّا} {2|أحسن} {3|تشكيلة} {4|بضاعة!}
+LA: {1|'inna} {2|ahsan} {3|tashkeele} {4|badaa'a!}
+---
+#82
+EN: {1|I hate} {2|thieves.} {3|No,} {4|not} {5|you,} {6|right?}
+AR: {1|بكره} {2|الحرامية.} {3|لأ،} {4|مش} {5|إنت،} {6|صح؟}
+LA: {1|bakrah} {2|al-haraamiyye.} {3|la',} {4|mish} {5|inta,} {6|sahh?}
+---
+#83
+EN: {0|It's} {1|difficult} {2.1|to maintain} {3|a shop.}
+AR: {1|صعب} {2.1|تحافظ} {2.0|على} {3|محل}
+LA: {1|sa'b} {2.1|thaafiz} {2.0|'ala} {3|mahall}
+---
+#84
+EN: {1|Come in.} {2|Take} {3.1|a closer look} {4|at my wares.}
+AR: {1|تفضّل.} {2|شوف} {4|بضاعتي} {3.0|من} {3.1|قريب}
+LA: {1|tafaddal.} {2|shoof} {4|badaa'ti} {3.0|min} {3.1|qareeb}
+---
+#85
+EN: {1|Look at} {2|our} {3|fine} {2|selection.}
+AR: {1|شوف} {2|تشكيلتنا} {3|الحلوة}
+LA: {1|shoof} {2|tashkeeletna} {3|al-hilwe}
+---
+#86
+EN: {1|I'm glad} {2|you got} {3|well again.} {4.1|I thought} {4.2|you were} {5|a goner} {6|until} {0|just} {7.1|a few} {7.2|minutes} {7.3|ago.}
+AR: {1|منيح} {0|إنك} {2|رجعت} {3|طيّب.} {6|لحد} {7.3|قبل} {7.1|كم} {7.2|دقيقة} {4.1|كنت} {4.2|فاكرك} {5|رايح}
+LA: {1|mneeh} {0|innak} {2|rji't} {3|tayyib.} {6|la-hadd} {7.3|qabl} {7.1|kam} {7.2|daqeeqa} {4.1|kunt} {4.2|faakrak} {5|raayeh}
+---
+#87
+EN: {1|What's} {2|your mission?}
+AR: {1|شو} {2|مهمتك؟}
+LA: {1|shu} {2|muhimmtak?}
+---
+#88
+EN: {1|Tell me} {2|about} {3.1|North} {3.2|Tyris.}
+AR: {1|احكيلي} {2|عن} {3.1|شمال} {3.2|تايريس}
+LA: {1|ihkeeli} {2|'an} {3.1|shamaal} {3.2|Tyris}
+---
+#89
+EN: {1|You} {2.1|mentioned} {3.0|a} {3.2|fairy} {3.1|tale.}
+AR: {1|إنت} {2.1|حكيت} {2.0|عن} {3.1|حكاية} {3.2|خيالية}
+LA: {1|inta} {2.1|hkeet} {2.0|'an} {3.1|hikaaye} {3.2|khayaaliyye}
+---
+#90
+EN: {1|We are} {2|messengers} {3.1|from} {3.2|Vindale.} {4|Our journey} {5|ends} {6|here} {7|in North Tyris} {8|at the} {9|great} {8|city of Palmia} {10|where} {11|we're supposed to} {12|have a talk} {13|with} {14.1|King} {14.2|Xabi,} {15|a man} {16|of fairness} {17|and compassion.}
+AR: {1|إحنا} {2|رسل} {3.1|من} {3.2|فيندال.} {4|رحلتنا} {5|بتخلص} {6|هون} {7|بشمال تايريس} {8|بمدينة بالميا} {9|العظيمة،} {10|وين} {11|المفروض} {12|نحكي} {13|مع} {14.1|الملك} {14.2|زابي،} {15|رجّال} {16|عدل} {17|ورحمة}
+LA: {1|ihna} {2|rusul} {3.1|min} {3.2|Vindale.} {4|rihletna} {5|btikhlas} {6|hoon} {7|bi-shamaal Tyris} {8|bi-madeenet Palmia} {9|al-'azeeme,} {10|ween} {11|al-mafrood} {12|nihki} {13|ma'} {14.1|al-malik} {14.2|Xabi,} {15|rijjaal} {16|'adl} {17|w-rahme}
+---
+#91
+EN: {1.1|North} {1.2|Tyris} {0|is} {2|a continent} {3.0|in the} {3.2|western} {3.1|hemisphere} {4.1|of} {4.2|Irva.} {5|Lots of} {6|merchants} {7|and travelers} {8|set foot on} {9.1|North Tyris'} {9.2|soil} {10|with the dream} {11|of making a fortune} {12|in} {13|the} {14|ancient} {13|ruins} {15|of Nefia.}
+AR: {1.1|شمال} {1.2|تايريس} {2|قارة} {3.1|بالنصف} {3.2|الغربي} {4.1|من} {4.2|إيرفا.} {5|كتير} {6|تجّار} {7|ومسافرين} {8|بيدوسوا} {9.2|تراب} {9.1|شمال تايريس} {10|وهمّي حالمين} {0|إنهم} {11|يغتنوا} {12|من} {13|أطلال} {15|نيفيا} {14|القديمة}
+LA: {1.1|shamaal} {1.2|Tyris} {2|qaarra} {3.1|bin-nusf} {3.2|al-gharbi} {4.1|min} {4.2|Irva.} {5|kteer} {6|tujjaar} {7|w-msaafreen} {8|bidoosu} {9.2|traab} {9.1|shamaal Tyris} {10|w-humme haalmeen} {0|innhom} {11|yightanu} {12|min} {13|atlaal} {15|Nefia} {14|al-qadeeme}
+---
+#92
+EN: {1|If} {2.1|you} {2.2|haven't} {2.1|set} {3|your destination} {4|yet,} {5.1|you might} {5.2|want to} {6|visit} {7|Vernis.} {8|It's} {9.0|a} {9.2|mining} {9.1|town} {0|located} {10|south of} {11|here.}
+AR: {1|إذا} {4|لسّا} {2.2|ما} {2.1|حدّدت} {3|وجهتك،} {5.1|يمكن} {5.2|يفيدك} {6|تزور} {7|فيرنيس.} {8|هي} {9.1|بلدة} {9.2|مناجم} {10|جنوب} {11|هون}
+LA: {1|iza} {4|lissa} {2.2|ma} {2.1|haddadt} {3|wijhtak,} {5.1|yimkin} {5.2|yfeedak} {6|tzoor} {7|Vernis.} {8|hiyye} {9.1|baldet} {9.2|manaajim} {10|janoob} {11|hoon}
+---
+#93
+EN: {1|You may have} {2|heard of} {3|this story} {4|before...}
+AR: {1|يمكن} {2|سمعت} {3|بهالحكاية} {4|من قبل...}
+LA: {1|yimkin} {2|smi't} {3|bi-hal-hikaaye} {4|min qabl...}
+---
+#94
+EN: {1.1|There was once} {2|a prince} {3|who had} {4|his shape} {3|changed} {0|into that of} {5.0|an} {5.2|ugly} {5.1|beast} {6.0|by a} {6.1|witch.} {7.1|Despairing of} {8|his} {9|bloodcurdling} {8|appearance,} {10.1|he hid} {10.2|himself} {11.0|in a} {11.1|forest} {12|far} {13.1|from} {13.2|his kingdom.}
+AR: {1.1|بقديم الزمان} {1.0|كان في} {2|أمير} {3|حوّلت} {6.1|ساحرة} {4|شكله} {5.1|لوحش} {5.2|قبيح.} {7.1|ومن يأسه من} {8|منظره} {9|المرعب،} {10.1|خبّا} {10.2|حاله} {11.1|بغابة} {12|بعيدة} {13.1|عن} {13.2|مملكته}
+LA: {1.1|bi-qadeem az-zamaan} {1.0|kaan fi} {2|ameer} {3|hawwalat} {6.1|saahra} {4|shaklo} {5.1|la-wahsh} {5.2|qabeeh.} {7.1|w-min ya'so min} {8|manzaro} {9|al-mur'ib,} {10.1|khabba} {10.2|haalo} {11.1|bi-ghaabe} {12|b'eede} {13.1|'an} {13.2|mamlakto}
+---
+#95
+EN: {1.1|One day} {2.0|a} {2.1|woman} {3|rushed} {4.1|into} {4.2|his hut} {5.1|and passed out,} {6|having been} {7.1|badly wounded} {8.1|by a pack} {8.2|of wolves.} {9|He treated her} {10.1|with the knowledge} {11.1|and fear} {12|that} {13.2|his} {13.1|ugly body} {14|might} {15|scare her.} {16|This fear} {17|turned into} {18|reality} {19|soon enough} {20|for she} {21|cried out} {22|as} {23|she woke up.}
+AR: {1.1|بيوم} {1.0|من الأيام،} {2.1|مرا} {3|ركضت} {4.1|جوّا} {4.2|كوخه} {5.1|وغابت} {5.0|عن الوعي،} {6|وكانت} {7.1|مجروحة} {7.0|جرح خطير} {8.1|من قطيع} {8.2|ذياب.} {9|عالجها} {10.1|وهو عارف} {11.1|وخايف} {12|إنو} {13.2|جسمه} {13.1|القبيح} {14|ممكن} {15|يخوّفها.} {16|وخوفه} {17|صار} {18|حقيقة} {19|بسرعة،} {20|لأنها} {21|صرخت} {22|لما} {23|فاقت}
+LA: {1.1|bi-yoom} {1.0|min al-ayyaam,} {2.1|mara} {3|rakadat} {4.1|jowwa} {4.2|kookho} {5.1|w-ghaabat} {5.0|'an al-wa'i,} {6|w-kaanat} {7.1|majrooha} {7.0|jurh khateer} {8.1|min qatee'} {8.2|dyaab.} {9|'aalajha} {10.1|w-huwwe 'aarif} {11.1|w-khaayif} {12|inno} {13.2|jismo} {13.1|al-qabeeh} {14|mumkin} {15|ykhawwifha.} {16|w-khoofo} {17|saar} {18|haqeeqa} {19|b-sur'a,} {20|la-innha} {21|sarakhat} {22|lamma} {23|faaqat}
+---
+#96
+EN: {1|However,} {2.0|as} {2.2|days} {2.1|passed by} {3.1|and she regained} {3.2|her health,} {4.0|the} {4.1|woman} {5|had come to} {6.1|recognize} {7|the kindness} {8|and generosity} {9|that was} {10.1|within the heart} {11.0|of} {11.1|this beast.} {12|She decided} {13|to live} {14|with him.}
+AR: {1|بس} {2.1|مع مرور} {2.2|الأيام} {3.1|ورجوع} {3.2|صحتها،} {4.1|المرا} {5|صارت} {6.1|تتعرّف} {6.0|على} {7|الطيبة} {8|والكرم} {9|اللي} {10.1|بقلب} {11.1|هالوحش.} {12|قرّرت} {13|تعيش} {14|معه}
+LA: {1|bass} {2.1|ma' muroor} {2.2|al-ayyaam} {3.1|w-rjoo'} {3.2|sahhitha,} {4.1|al-mara} {5|saarat} {6.1|tit'arraf} {6.0|'ala} {7|at-tayybe} {8|wal-karam} {9|illi} {10.1|bi-qalb} {11.1|hal-wahsh.} {12|qarrarat} {13|t'eesh} {14|ma'o}
+---
+#97
+EN: {1.1|They surmounted} {2|various} {3|difficulties} {4.1|throughout their lives} {5.1|and the story} {6|comes to an end} {7|when} {8|the curse} {9.1|set upon} {10|the prince} {11|finally} {12|breaks} {13|and the beast} {14|returned to} {15.1|his former} {15.2|shape,} {0|that of a} {16|flawlessly} {17|handsome} {18|prince.} {19|The two of them} {20.1|got along} {20.2|very well} {21.1|from that} {21.2|time on.} {22|A happy} {23|ending...} {24|although} {25.1|just an ordinary} {25.2|story,} {26.1|don't you agree?}
+AR: {1.1|تغلّبوا} {1.0|على} {3|صعوبات} {2|كتيرة} {4.1|بحياتهم،} {5.1|والحكاية} {6|بتخلص} {7|لما} {8|اللعنة} {9.1|اللي على} {10|الأمير} {12|تنكسر} {11|بالآخر،} {14|ويرجع} {13|الوحش} {15.2|لشكله} {15.1|الأول،} {18|أمير} {17|وسيم} {16|بلا أي عيب.} {21.1|ومن هديك} {21.2|الوقت} {19|والاثنين} {20.1|متفاهمين} {20.2|كتير.} {23|نهاية} {22|سعيدة...} {24|مع إنها} {25.1|مجرد} {25.2|حكاية عادية،} {26.1|مش متفق معي؟}
+LA: {1.1|taghallabu} {1.0|'ala} {3|su'oobaat} {2|kteere} {4.1|bi-hayaathom,} {5.1|wal-hikaaye} {6|btikhlas} {7|lamma} {8|al-la'ne} {9.1|illi 'ala} {10|al-ameer} {12|tinkasir} {11|bil-aakhir,} {14|w-yirja'} {13|al-wahsh} {15.2|la-shaklo} {15.1|al-awwal,} {18|ameer} {17|waseem} {16|bala ayy 'eeb.} {21.1|w-min hadeek} {21.2|al-waqt} {19|al-itneen} {20.1|mitfaahmeen} {20.2|kteer.} {23|nihaaye} {22|sa'eede...} {24|ma' innha} {25.1|mujarrad} {25.2|hikaaye 'aadiyye,} {26.1|mish muttafiq ma'i?}
+---
+#98
+EN: {1.1|The elders} {1.2|of Vindale} {2.1|used to} {2.2|tell me} {3.1|this} {3.2|kind} {3.3|of} {4|story.} {5|But} {6|I} {7.1|never} {8|liked} {9|this one.} {10|Perhaps} {11|it is because} {12.1|I felt} {12.2|like} {13|the beast} {14.1|that} {14.2|she loved} {15.1|despite the fact that} {16|his ugliness} {17.1|had been} {17.2|left} {17.3|behind} {18.1|somewhere.}
+AR: {1.1|كبار} {1.2|فيندال} {2.1|كانوا} {2.2|يحكولي} {3.1|هيك} {3.2|نوع} {3.3|من} {4|الحكايات.} {5|بس} {6|أنا} {7.1|أبداً} {7.1|ما} {8|حبّيت} {9|هاي.} {10|يمكن} {11|لأني} {12.1|حسّيت} {12.0|حالي} {12.2|متل} {13|الوحش} {14.1|اللي} {14.2|حبّته،} {15.1|مع} {15.1|إنو} {16|قبحه} {17.1|كان} {17.2|انترك} {17.3|ورا} {18.1|بمكان} {18.1|ما}
+LA: {1.1|kbaar} {1.2|Vindale} {2.1|kaanu} {2.2|yihkooli} {3.1|heek} {3.2|noo'} {3.3|min} {4|al-hikaayaat.} {5|bass} {6|ana} {7.1|abadan} {7.1|ma} {8|habbeet} {9|haay.} {10|yimkin} {11|la-inni} {12.1|hasseet} {12.0|haali} {12.2|mitl} {13|al-wahsh} {14.1|illi} {14.2|habbato,} {15.1|ma'} {15.1|inno} {16|qubho} {17.1|kaan} {17.2|intarak} {17.3|wara} {18.1|bi-makaan} {18.1|ma}
+---
+#99
+EN: {1|Bah,} {2|a beggar} {3.1|without} {4|a penny.} {5|What} {6|a waste} {7|of time!} {8|Just} {9|go} {10.1|away!}
+AR: {1|تف،} {2|شحّاد} {3.1|بدون} {3.0|ولا} {4|قرش.} {5|شو} {6|ضيعة} {7|وقت!} {8|بس} {9|روح} {10.0|من} {10.1|هون!}
+LA: {1|tuff,} {2|shahhaad} {3.1|bidoon} {3.0|wala} {4|qirsh.} {5|shu} {6|day'et} {7|waqt!} {8|bass} {9|rooh} {10.0|min} {10.1|hoon!}
+---
+#100
+EN: {1|I surrender.}
+AR: {1|بستسلم}
+LA: {1|bastaslim}
+---
+#101
+EN: {1|Try me.}
+AR: {1|جرّبني}
+LA: {1|jarrebni}
+---
+#102
+EN: {1|You've got} {2|some guts.} {3|But} {4|your decision} {5|sure} {6|ain't} {7|a wise one.} {8|This} {9.1|will} {9.2|be} {10|your grave,} {11.1|kid.}
+AR: {1|فيك} {2|جرأة.} {3|بس} {4|قرارك} {5|أكيد} {6|مش} {7|حكيم.} {8|هون} {9.1|رح} {9.2|يكون} {10|قبرك} {11.0|يا} {11.1|ولد}
+LA: {1|feek} {2|jur'a.} {3|bass} {4|qaraarak} {5|akeed} {6|mish} {7|hakeem.} {8|hoon} {9.1|raH} {9.2|ykoon} {10|qabrak} {11.0|ya} {11.1|walad}
+---
+#103
+EN: {1|A wise} {2|choice.}
+AR: {2|قرار} {1|حكيم}
+LA: {2|qaraar} {1|hakeem}
+---
+#104
+EN: {1|It looks like you} {2|aren't} {3.1|familiar} {3.2|with} {4|this land.} {5.1|Before} {6|we leave,} {7|I can} {8|spare} {9|a moment} {10|to teach you} {11|a few} {12|lessons.}
+AR: {1|شكلك} {2|مش} {3.1|متعوّد} {3.2|على} {4|هالبلد.} {5.1|قبل} {5.0|ما} {6|نمشي،} {7|بقدر} {8|أفضّى} {9|شوي} {10|وأعلّمك} {11|كم} {12|درس}
+LA: {1|shaklak} {2|mish} {3.1|mit'awwid} {3.2|'ala} {4|hal-balad.} {5.1|qabl} {5.0|ma} {6|nimshi,} {7|baqdar} {8|afaddi} {9|shwayy} {10|w-a'allmak} {11|kam} {12|dars}
+---
+#105
+EN: {1|I would like to} {2|play} {3|the tutorial.}
+AR: {1|بدي} {2|ألعب} {3|الدرس التعليمي}
+LA: {1|biddi} {2|al'ab} {3|ad-dars at-ta'leemi}
+---
+#106
+EN: {1|I can} {2|take care of} {3|myself.}
+AR: {1|بقدر} {2|أدبّر} {3|حالي}
+LA: {1|baqdar} {2|adabber} {3|haali}
+---
+#107
+EN: {1|A wise} {2|choice.} {3|I will} {4|start} {5.1|from} {5.2|the beginning.}
+AR: {2|قرار} {1|حكيم.} {3|رح} {4|أبدأ} {5.1|من} {5.2|الأول}
+LA: {2|qaraar} {1|hakeem.} {3|raH} {4|abda} {5.1|min} {5.2|al-awwal}
+---
+#108
+EN: {1|Alright.}
+AR: {1|ماشي}
+LA: {1|maashi}
+---
+#109
+EN: {1|I ate it.}
+AR: {1|أكلته}
+LA: {1|akalto}
+---
+#110
+EN: {1|...err..}{2|you} {3|really} {4|ate} {5|that thing?} {6.1|Oh} {6.2|well..}
+AR: {1|...إي..}{2|إنت} {3|فعلاً} {4|أكلت} {5|هالإشي؟} {6.1|آه} {6.2|ماشي..}
+LA: {1|...ee..}{2|inta} {3|fi'lan} {4|akalt} {5|hal-ishi?} {6.1|aah} {6.2|maashi..}
+---
+#111
+EN: {1|What!}
+AR: {1|شو!}
+LA: {1|shu!}
+---
+#112
+EN: {1|What?}
+AR: {1|شو؟}
+LA: {1|shu?}
+---
+#113
+EN: {1|Okay.}
+AR: {1|طيب}
+LA: {1|tayyib}
+---
+#114
+EN: {1|Looks like you} {2|found} {3|something.}
+AR: {1|شكلك} {2|لقيت} {3|إشي}
+LA: {1|shaklak} {2|laqeet} {3|ishi}
+---
+#115
+EN: {1|Well done.}
+AR: {1|برافو عليك}
+LA: {1|braavo 'aleek}
+---
+#116
+EN: {1|Get out of} {2|my house!}
+AR: {1|اطلع من} {2|بيتي!}
+LA: {1|utla' min} {2|beeti!}
+---
+#117
+EN: {1|Nothing.}
+AR: {1|ولا إشي}
+LA: {1|wala ishi}
+---
+#118
+EN: {1|You...}{2|you} {3|scum!}
+AR: {1|إنت...} {2|إنت} {3|واطي!}
+LA: {1|inta...} {2|inta} {3|waati!}
+---
+#119
+EN: {1|Kill them} {2|all.}
+AR: {1|اقتلهم} {2|كلهم}
+LA: {1|uqtulhom} {2|kullhom}
+---
+#120
+EN: {1|Will do.}
+AR: {1|تمام}
+LA: {1|tamaam}
+---
+#121
+EN: {1|All} {2|done.}
+AR: {2|خلّصت} {1|كل إشي}
+LA: {2|khallast} {1|kull ishi}
+---
+#122
+EN: {1|Lomias} {2|releases} {3|tiny} {4|cute} {5|creatures.}
+AR: {1|لومياس} {2|بيطلق} {5|مخلوقات} {3|صغيرة} {4|وحلوة}
+LA: {1|Lomias} {2|byitliq} {5|makhlooqaat} {3|sgheere} {4|w-hilwe}
+---
+#123
+EN: {1|Alright,} {2|I will} {3|try.}
+AR: {1|ماشي،} {2|رح} {3|أجرّب}
+LA: {1|maashi,} {2|raH} {3|ajarreb}
+---
+#124
+EN: {1|Done...}
+AR: {1|خلّصت...}
+LA: {1|khallast...}
+---
+#125
+EN: {1|(You've finished} {2|the tutorial!)}
+AR: {1|(خلّصت} {2|الدرس التعليمي!)}
+LA: {1|(khallast} {2|ad-dars at-ta'leemi!)}
+---
+#126
+EN: {1|You might} {2|find} {3|chests} {4|containing} {5|loot} {6.1|in ruins.} {7|There's} {8|one} {9|nearby,} {10|open it.}
+AR: {1|يمكن} {2|تلاقي} {3|صناديق} {4|فيها} {5|غنايم} {6.1|بالأطلال.} {7|في} {8|واحد} {9|قريب،} {10|افتحه}
+LA: {1|yimkin} {2|tlaaqi} {3|sanaadeeq} {4|feeha} {5|ghanaayem} {6.1|bil-atlaal.} {7|fi} {8|waahid} {9|qareeb,} {10|iftaho}
+---
+#127
+EN: {1|Hmm!} {0|It's} {2|empty!}
+AR: {1|همم!} {2|فاضي!}
+LA: {1|hmm!} {2|faadi!}
+---
+#128
+EN: {1|*blush*}
+AR: {1|*خدودي احمرّت*}
+LA: {1|*khdoodi ihmarrat*}
+---
+#129
+EN: {1|To} {2|equip} {3|weapons} {4.1|or} {4.2|armor,} {5|press [c]} {6|and} {7|press [9]} {8|to} {9|select} {10|[Wear].} {11|Note that} {12|if} {13|you wear} {14.2|cursed} {14.1|equipment,} {15.0|they} {15.1|can't} {15.2|be removed} {16|normally} {17|and cause} {18|some unwelcome} {19|effects.} {20|That bow} {0|is} {21|cursed.} {22|Use} {23|this} {24.1|scroll} {24.0|of} {24.2|uncurse} {25|to} {26|uncurse it.}
+AR: {1|عشان} {2|تجهّز} {3|أسلحة} {4.1|أو} {4.2|دروع،} {5|اضغط [c]} {6|وبعدين} {7|اضغط [9]} {8|عشان} {9|تختار} {10|[لبس].} {11|خد بالك،} {12|إذا} {13|لبست} {14.1|معدات} {14.2|ملعونة،} {15.1|ما} {15.1|بتقدر} {15.2|تشيلها} {16|بشكل عادي} {17|وبتسبّب} {19|آثار} {18|مش منيحة.} {20|هالقوس} {21|ملعون.} {22|استعمل} {24.1|لفيفة} {24.2|فك} {24.2|اللعنة} {23|هاي} {25|عشان} {26|تفكّه}
+LA: {1|'ashaan} {2|tjahhez} {3|asliha} {4.1|aw} {4.2|duroo',} {5|idghat [c]} {6|w-ba'deen} {7|idghat [9]} {8|'ashaan} {9|tikhtaar} {10|[libs].} {11|khud baalak,} {12|iza} {13|libist} {14.1|mu'addaat} {14.2|mal'oone,} {15.1|ma} {15.1|btiqdar} {15.2|tsheelha} {16|bi-shakl 'aadi} {17|w-bitsabbib} {19|aathaar} {18|mish mneeha.} {20|hal-qaws} {21|mal'oon.} {22|ista'mil} {24.1|lafeefet} {24.2|fakk} {24.2|al-la'ne} {23|haay} {25|'ashaan} {26|tfukko}
+---
+#130
+EN: {1|...you...}{2|you're} {3|awake} {4|already?} {5|Remarkable.} {6.1|I was} {6.2|beginning to} {7|worry} {8|that} {9|nursing} {10.0|a} {10.2|lowly} {10.1|adventurer} {11|would} {12|bring} {13.1|our} {13.2|urgent} {13.1|travel} {12|to a halt.}
+AR: {1|...إنت...}{2|إنت} {3|فقت} {4|من هلأ؟} {5|إشي مذهل.} {6.1|كنت} {6.2|بلّشت} {7|أقلق} {8|إنو} {9|تمريض} {10.1|مغامر} {10.2|تافه} {11|رح} {12|يوقّف} {13.1|سفرنا} {13.2|المستعجل}
+LA: {1|...inta...}{2|inta} {3|fuqt} {4|min halla'?} {5|ishi mudhhil.} {6.1|kunt} {6.2|ballasht} {7|aqlaq} {8|inno} {9|tamreed} {10.1|mghaamir} {10.2|taafih} {11|raH} {12|ywaqqif} {13.1|safarna} {13.2|al-musta'jil}
+---
+#131
+EN: {1|You were} {2.1|badly} {2.2|wounded,} {3|passing out} {4.1|on} {4.2|the bank} {5.0|of a} {5.1|river.} {6.1|It was} {6.2|fortunate} {7|that we} {8|found you} {9.1|before} {10.1|the darkness} {10.2|of night} {11|covered} {12|this} {13|whole} {12|valley,} {14|as if} {15|Ehekatl,} {16.1|the goddess} {16.2|of luck} {17|herself,} {18|had} {19|her eye} {20|on you.}
+AR: {1|كنت} {2.2|مجروح} {2.1|جرح خطير،} {3|وطايح} {4.1|على} {4.2|ضفة} {5.1|نهر.} {6.1|كان} {6.2|من حسن الحظ} {7|إننا} {8|لقيناك} {9.1|قبل} {9.0|ما} {10.1|ظلام} {10.2|الليل} {11|يغطّي} {12|هالوادي} {13|كله،} {14|كإنو} {15|إيكاتل،} {16.1|إلهة} {16.2|الحظ} {17|نفسها،} {18|كانت حاطة} {19|عينها} {20|عليك}
+LA: {1|kunt} {2.2|majrooh} {2.1|jurh khateer,} {3|w-taayih} {4.1|'ala} {4.2|diffet} {5.1|nahr.} {6.1|kaan} {6.2|min husn al-hazz} {7|innna} {8|laqeenaak} {9.1|qabl} {9.0|ma} {10.1|zalaam} {10.2|al-leel} {11|yghatti} {12|hal-waadi} {13|killo,} {14|ka-inno} {15|Ehekatl,} {16.1|ilahet} {16.2|al-hazz} {17|nafisha,} {18|kaanat haatta} {19|'eenha} {20|'aleek}
+---
+#132
+EN: {1|...stop} {2|your} {3|curious} {2|eyes.} {4|Yes,} {5|we are} {6|sons of Vindale,} {7|the one they call} {8|the unholy forest.} {9|Although} {10|we are} {11|Elias,} {12|noble heretics} {13|yet} {14|without sin,} {15|we have no wish} {16|to waste} {17|our time} {18|answering} {19|every} {20|silly} {21|question} {22|about our race.} {23|You should be} {24|more} {25|thankful} {26|for your luck.} {27|Were it not for} {28|Lady Larnneire,} {29|who healed} {30|your fatal wound,} {31|you would not be} {32|hearing} {33|this} {34|speech of mine.} {35|For} {36|the lady} {37|is no} {38|ordinary} {39|Elea,} {40|and only she} {41|can...}
+AR: {1|...وقّف} {2|عيونك} {3|الفضولية.} {4|آه،} {5|إحنا} {6|أبناء فيندال} {7|اللي بيسمّوها} {8|الغابة اللا مقدسة.} {9|مع} {10|إنّا} {11|الإلياس،} {12|هراطقة نبلاء} {13|بس} {14|بلا ذنب،} {15|مش حابين} {16|نضيّع} {17|وقتنا} {18|نجاوب على} {19|كل} {21|سؤال} {20|سخيف} {22|عن عرقنا،} {23|لازم تكون} {24|أكتر} {25|شاكر} {26|لحظك.} {27|لولا} {28|الستّ لارنير} {29|اللي عالجت} {30|جرحك المميت،} {31|ما كنت رح} {32|تسمع} {34|خطبتي} {33|هاي.} {35|لأنو} {36|الستّ} {37|مش} {39|إليا} {38|عادية،} {40|وهي بس اللي} {41|بتقدر...}
+LA: {1|...waqqif} {2|'yoonak} {3|al-fudooliyye.} {4|aah,} {5|ihna} {6|abnaa Vindale} {7|illi bisammuha} {8|al-ghaabe al-laa muqaddase.} {9|ma'} {10|inna} {11|al-Elias,} {12|haraatiqa nubala} {13|bass} {14|bala dhanb,} {15|mish haabbeen} {16|ndayye'} {17|waqtna} {18|njaawib 'ala} {19|kull} {21|su'aal} {20|sakheef} {22|'an 'irqna,} {23|laazim tkoon} {24|aktar} {25|shaakir} {26|la-hazzak.} {27|lawla} {28|as-sitt Larnneire} {29|illi 'aalajat} {30|jurhak al-mumeet,} {31|ma kunt raH} {32|tisma'} {34|khutbti} {33|haay.} {35|la-inno} {36|as-sitt} {37|mish} {39|Elea} {38|'aadiyye,} {40|w-hiyye bass illi} {41|btiqdar...}
+---
+#133
+EN: {1.1|You} {1.2|talk} {1.1|too much} {2.1|Lomias,} {3.1|even though} {4|the one injured} {5.1|before you} {0|is} {6|still} {7|dazed.}
+AR: {1.1|بتكتّر} {1.2|حكي} {2.0|يا} {2.1|لومياس،} {3.1|مع إنو} {4|الجريح} {5.0|اللي} {5.1|قدامك} {6|لسّا} {7|مذهول}
+LA: {1.1|bitkattir} {1.2|haki} {2.0|ya} {2.1|Lomias,} {3.1|ma' inno} {4|al-jareeh} {5.0|illi} {5.1|qiddaamak} {6|lissa} {7|madhhool}
+---
+#134
+EN: {1|Pray tell me} {2.1|at} {2.2|least} {3|you know} {4.1|how} {4.0|to} {4.2|move.} {5|Of course,} {6|pressing} {7.0|the} {7.2|arrow} {7.1|keys} {8|is enough.} {9|But} {10|you had better} {11|use} {12.0|a} {12.2|numeric} {12.1|keypad} {13|if} {14|you have} {15|one.} {16.1|With the} {16.2|numeric} {16.1|keypad,} {17|you can} {18|easily} {17|reach} {19|keys} {20.1|you use} {21|often.} {22|Such as} {23|[0]} {24.1|to pick up} {24.2|items,} {25|[5]} {26.1|to skip} {26.0|a} {26.2|turn,} {27|and [*]} {28.1|to look} {28.2|around.}
+AR: {1|قلّي} {2.1|على} {2.2|الأقل} {0|إنك} {3|بتعرف} {4.1|كيف} {4.2|تتحرّك.} {5|أكيد،} {6|ضغط} {7.1|أزرار} {7.2|الأسهم} {8|بيكفي.} {9|بس} {10|الأحسن} {11|تستعمل} {12.1|لوحة} {12.2|أرقام} {13|إذا} {14|معك} {15|وحدة.} {16.1|بلوحة} {16.2|الأرقام،} {17|بتوصل} {18|بسهولة} {19|للأزرار} {20.0|اللي} {20.1|بتستعملها} {21|كتير.} {22|متل} {23|[0]} {24.1|لالتقاط} {24.2|الأغراض،} {25|و[5]} {26.1|لتخطّي} {26.2|دور،} {27|و[*]} {28.1|للتطلّع} {28.2|حواليك}
+LA: {1|qilli} {2.1|'ala} {2.2|al-aqall} {0|innak} {3|bti'raf} {4.1|keef} {4.2|tithharrak.} {5|akeed,} {6|daght} {7.1|azraar} {7.2|al-as-hum} {8|byikfi.} {9|bass} {10|al-ahsan} {11|tista'mil} {12.1|lawhet} {12.2|arqaam} {13|iza} {14|ma'ak} {15|wahde.} {16.1|bi-lawhet} {16.2|al-arqaam,} {17|btoosal} {18|bi-shoole} {19|lil-azraar} {20.0|illi} {20.1|btista'milha} {21|kteer.} {22|mitl} {23|[0]} {24.1|la-iltiqaat} {24.2|al-aghraad,} {25|w-[5]} {26.1|la-takhtti} {26.2|dawr,} {27|w-[*]} {28.1|lit-tatalla'} {28.2|hawaaleek}
+---
+#135
+EN: {1|Although} {2|there're} {3|many} {4|actions} {5|you can perform,} {6|basically} {7|you can access them} {8|by using} {9|only} {10|3} {11|keys,} {12|[z],[x] and [c].}
+AR: {1|مع إنو} {2|في} {3|كتير} {4|أفعال} {5|بتقدر تعملها،} {6|أساساً} {7|بتوصلها} {8|باستعمال} {10|3} {11|أزرار} {9|بس،} {12|[z] و[x] و[c]}
+LA: {1|ma' inno} {2|fi} {3|kteer} {4|af'aal} {5|btiqdar ti'malha,} {6|asaasan} {7|btoosalha} {8|bi-isti'maal} {10|3} {11|azraar} {9|bass,} {12|[z] w-[x] w-[c]}
+---
+#136
+EN: {1|Let's} {2|try them} {3|now.} {4|First,} {5|you need} {6|food} {7.0|to} {7.1|live.} {8|If} {9|your stomach} {10|is empty,} {11.1|you will} {11.2|lose} {12.2|hit} {12.1|points} {13.1|and your actions} {14|will slow down.} {15|Make sure} {16|you always} {17|carry} {18|enough} {19|food} {20|in your backpack.}
+AR: {1|يلّا} {2|نجرّبهم} {3|هلأ.} {4|أول إشي،} {5|محتاج} {6|أكل} {7.0|عشان} {7.1|تعيش.} {8|إذا} {9|معدتك} {10|فاضية،} {11.1|رح} {11.2|تخسر} {12.1|نقاط} {12.2|حياة} {13.0|وسرعة} {13.1|أفعالك} {14|بتبطّئ.} {15|تأكّد} {0|إنو} {16|دايماً} {17|معك} {19|أكل} {18|كافي} {20|بشنطتك}
+LA: {1|yalla} {2|njarrebhom} {3|halla'.} {4|awwal ishi,} {5|mihtaaj} {6|akl} {7.0|'ashaan} {7.1|t'eesh.} {8|iza} {9|ma'idtak} {10|faadye,} {11.1|raH} {11.2|tikhsar} {12.1|nuqaat} {12.2|hayaa} {13.0|w-sur'at} {13.1|af'aalak} {14|bitbatte'.} {15|ta'akkad} {0|inno} {16|daayman} {17|ma'ak} {19|akl} {18|kaafi} {20|bi-shantitak}
+---
+#137
+EN: {1|Here,} {2|you can} {3|have} {4|this meat.} {5|Press [x],} {6|then} {7|press [9]} {8.1|a few} {8.2|times} {9.1|to} {9.2|select} {10.0|the} {10.2|<Eat>} {10.1|menu.} {11|There,} {12|choose} {13|the meat} {14.1|on the ground.}
+AR: {1|تفضّل،} {2|بتقدر} {3|تاخد} {4|هاللحمة.} {5|اضغط [x]،} {6|وبعدين} {7|اضغط [9]} {8.1|كم} {8.2|مرة} {9.1|عشان} {9.2|تختار} {10.1|قائمة} {10.2|<الأكل>.} {11|وهنيك،} {12|اختار} {13|اللحمة} {14.0|اللي} {14.1|عالأرض}
+LA: {1|tafaddal,} {2|btiqdar} {3|taakhud} {4|hal-lahme.} {5|idghat [x],} {6|w-ba'deen} {7|idghat [9]} {8.1|kam} {8.2|marra} {9.1|'ashaan} {9.2|tikhtaar} {10.1|qaa'imet} {10.2|<al-akl>.} {11|w-hneek,} {12|ikhtaar} {13|al-lahme} {14.0|illi} {14.1|'al-ard}
+---
+#138
+EN: {1|You can} {2|also} {3|use} {4.2|other} {4.1|items} {5.1|by pressing} {5.2|[x].} {6|For example,} {7|if} {8|you want to} {9|read} {10|a book,} {11|press [x],} {12.1|tap} {12.2|[9]} {13.1|a few} {13.2|times} {14.1|to} {14.2|select} {15.0|the} {15.2|<Read>} {15.1|menu,} {16|then} {17|choose} {18|a book} {19.1|you want to} {19.2|read.}
+AR: {1|بتقدر} {2|كمان} {3|تستعمل} {4.1|أغراض} {4.2|تانية} {5.1|بالضغط} {5.0|على} {5.2|[x].} {6|مثلاً،} {7|إذا} {8|بدك} {9|تقرا} {10|كتاب،} {11|اضغط [x]،} {12.1|ودقّ} {12.2|[9]} {13.1|كم} {13.2|مرة} {14.1|عشان} {14.2|تختار} {15.1|قائمة} {15.2|<القراءة>،} {16|وبعدين} {17|اختار} {18|كتاب} {19.1|بدك} {19.2|تقراه}
+LA: {1|btiqdar} {2|kamaan} {3|tista'mil} {4.1|aghraad} {4.2|taanye} {5.1|bid-daght} {5.0|'ala} {5.2|[x].} {6|mathalan,} {7|iza} {8|biddak} {9|tiqra} {10|kitaab,} {11|idghat [x],} {12.1|w-duqq} {12.2|[9]} {13.1|kam} {13.2|marra} {14.1|'ashaan} {14.2|tikhtaar} {15.1|qaa'imet} {15.2|<al-qiraa'a>,} {16|w-ba'deen} {17|ikhtaar} {18|kitaab} {19.1|biddak} {19.2|tiqraa}
+---
+#139
+EN: {1|Now,} {2|allow me} {3|to explain} {4.1|how} {4.0|to} {4.2|act} {5|by using} {6.0|the} {6.2|[z]} {6.1|key.}
+AR: {1|هلأ،} {2|اسمحلي} {3|أشرحلك} {4.1|كيف} {4.2|تتصرّف} {5|باستعمال} {6.1|زر} {6.2|[z]}
+LA: {1|halla',} {2|ismahli} {3|ashrahlak} {4.1|keef} {4.2|titsarraf} {5|bi-isti'maal} {6.1|zirr} {6.2|[z]}
+---
+#140
+EN: {1|You can} {2|perform} {3|skills} {4.1|or} {4.3|other} {4.2|actions} {5|including} {6|bashing} {7|and digging} {8.1|by pressing} {8.2|[z].} {9.1|Here's} {9.2|a tip.} {10|You can} {11|bash} {12|doors} {13.1|to} {13.2|break} {14|their locks,} {15|and trees} {16.1|to} {16.2|get} {17|fruit.} {18.1|You can} {18.2|also} {19|wake} {21|someone} {19|up} {20|with it,} {22|though} {23|he surely} {24.1|won't} {24.2|be} {25|happy about it.}
+AR: {1|بتقدر} {2|تعمل} {3|مهارات} {4.1|أو} {4.2|أفعال} {4.3|تانية} {5|منها} {6|الضرب} {7|والحفر} {8.1|بالضغط} {8.0|على} {8.2|[z].} {9.1|هون} {9.2|نصيحة.} {10|بتقدر} {11|تضرب} {12|الأبواب} {13.1|عشان} {13.2|تفك} {14|أقفالها،} {15|والأشجار} {16.1|عشان} {16.2|تاخد} {17|فواكه.} {18.1|وبتقدر} {18.2|كمان} {19|تصحّي} {20|فيها} {21|حدا،} {22|بس} {23|أكيد} {24.2|رح} {24.2|يكون} {24.1|مش} {25|مبسوط}
+LA: {1|btiqdar} {2|ti'mal} {3|mahaaraat} {4.1|aw} {4.2|af'aal} {4.3|taanye} {5|minha} {6|ad-darb} {7|wal-hafr} {8.1|bid-daght} {8.0|'ala} {8.2|[z].} {9.1|hoon} {9.2|naseeha.} {10|btiqdar} {11|tudrub} {12|al-abwaab} {13.1|'ashaan} {13.2|tfukk} {14|aqfaalha,} {15|wal-ashjaar} {16.1|'ashaan} {16.2|taakhud} {17|fawaakih.} {18.1|w-btiqdar} {18.2|kamaan} {19|tsahhi} {20|feeha} {21|hada,} {22|bass} {23|akeed} {24.2|raH} {24.2|ykoon} {24.1|mish} {25|mabsoot}
+---
+#141
+EN: {1|Also,} {2|remember} {3|that} {4.2|[space]} {4.1|key} {0|is} {5.0|a} {5.3|very} {5.2|useful} {5.1|key.} {6|When} {7|there is} {8|something} {9.1|under} {9.2|your feet,} {10|it} {11|automatically} {10|selects} {12.2|a suitable} {12.1|action} {13|for you.}
+AR: {1|وكمان،} {2|تذكّر} {3|إنو} {4.1|زر} {4.2|[مسافة]} {5.1|زر} {5.2|مفيد} {5.3|كتير.} {6|لما} {7|يكون في} {8|إشي} {9.1|تحت} {9.2|إجرك،} {10|بيختار} {13|إلك} {11|تلقائياً} {12.1|الفعل} {12.2|المناسب}
+LA: {1|w-kamaan,} {2|tzakkar} {3|inno} {4.1|zirr} {4.2|[masaafe]} {5.1|zirr} {5.2|mufeed} {5.3|kteer.} {6|lamma} {7|ykoon fi} {8|ishi} {9.1|taht} {9.2|ijrak,} {10|byikhtaar} {13|ilak} {11|tilqaa'iyyan} {12.1|al-fi'l} {12.2|al-munaasib}
+---
+#142
+EN: {1|Let's} {2|try it} {3|now.} {4|Try} {5|digging} {6.1|some} {6.2|walls} {7.1|by pressing} {7.2|[z]} {8|and choosing} {9|<dig>.}
+AR: {1|يلّا} {2|نجرّب} {3|هلأ.} {4|جرّب} {5|تحفر} {6.1|بعض} {6.2|الحيطان} {7.1|بالضغط} {7.0|على} {7.2|[z]} {8|واختيار} {9|<احفر>}
+LA: {1|yalla} {2|njarreb} {3|halla'.} {4|jarreb} {5|tihfur} {6.1|ba'd} {6.2|al-heetaan} {7.1|bid-daght} {7.0|'ala} {7.2|[z]} {8|w-ikhtiyaar} {9|<ihfur>}
+---
+#143
+EN: {1|Many} {2|items} {3.1|need to be} {3.2|identified} {4.1|before} {5|you can know} {6|what} {7|exactly} {8|they are.} {9|You can} {10|identify} {11|items} {12.1|by reading} {13.1|certain} {13.2|scrolls} {14.1|or by} {14.2|asking} {15|a wizard} {16|in town.} {17|Remember} {18|that} {19|using} {20|unknown} {21|potions} {22.1|or} {22.2|scrolls} {23.2|is very} {23.1|dangerous.}
+AR: {1|كتير} {2|أغراض} {3.1|لازم} {3.2|تتعرّف} {4.1|قبل} {4.0|ما} {5|تعرف} {6|شو} {8|هي} {7|بالضبط.} {9|بتقدر} {10|تعرّف} {11|الأغراض} {12.1|بقراءة} {13.1|بعض} {13.2|اللفائف} {14.1|أو} {14.2|بسؤال} {15|ساحر} {16|بالمدينة.} {17|تذكّر} {18|إنو} {19|استعمال} {21|جرعات} {22.1|أو} {22.2|لفائف} {20|مجهولة} {23.1|خطير} {23.2|كتير}
+LA: {1|kteer} {2|aghraad} {3.1|laazim} {3.2|tit'arraf} {4.1|qabl} {4.0|ma} {5|ti'raf} {6|shu} {8|hiyye} {7|biz-zabt.} {9|btiqdar} {10|t'arrif} {11|al-aghraad} {12.1|bi-qiraa'et} {13.1|ba'd} {13.2|al-lafaa'if} {14.1|aw} {14.2|bi-su'aal} {15|saahir} {16|bil-madeene.} {17|tzakkar} {18|inno} {19|isti'maal} {21|jur'aat} {22.1|aw} {22.2|lafaa'if} {20|majhoole} {23.1|khateer} {23.2|kteer}
+---
+#144
+EN: {1|Weapons} {2|and armor} {3|also} {4.1|need to be} {4.2|identified.} {5|If} {6|you carry them} {7.1|long} {7.2|enough,} {8|you will get} {9|a hunch} {10|about how} {11|good} {12|they are.} {13|But} {14.1|to know them} {15.1|completely,} {16|you need to} {17|identify them.}
+AR: {1|الأسلحة} {2|والدروع} {3|كمان} {4.1|لازم} {4.2|تتعرّف.} {5|إذا} {6|حملتهم} {7.0|فترة} {7.1|طويلة} {7.2|كفاية،} {8|رح يصير عندك} {9|حدس} {10|قدّيش} {12|هني} {11|منيحين.} {13|بس} {14.1|عشان تعرفهم} {15.1|معرفة كاملة،} {16|لازم} {17|تعرّفهم}
+LA: {1|al-asliha} {2|wad-duroo'} {3|kamaan} {4.1|laazim} {4.2|tit'arraf.} {5|iza} {6|hamalthom} {7.0|fatra} {7.1|taweele} {7.2|kifaaye,} {8|raH yseer 'indak} {9|hads} {10|qaddeesh} {12|hinne} {11|mneeheen.} {13|bass} {14.1|'ashaan ti'rifhom} {15.1|ma'rife kaamle,} {16|laazim} {17|t'arrifhom}
+---
+#145
+EN: {1|Now} {2.1|I'll} {2.2|give you} {3.0|a} {3.1|scroll} {3.2|of identify.} {4|Read it} {5|using [x]} {6|and identify} {7.2|the gold} {7.1|bar} {8|you} {9|just} {8|found.}
+AR: {1|هلأ} {2.1|رح} {2.2|أعطيك} {3.1|لفيفة} {3.2|تعريف.} {4|اقراها} {5|باستعمال [x]} {6|وعرّف} {7.1|سبيكة} {7.2|الذهب} {8|اللي لقيتها} {9|هلأ}
+LA: {1|halla'} {2.1|raH} {2.2|a'teek} {3.1|lafeefet} {3.2|ta'reef.} {4|iqraaha} {5|bi-isti'maal [x]} {6|w-'arrif} {7.1|sabeeket} {7.2|adh-dhahab} {8|illi laqeetha} {9|halla'}
+---
+#146
+EN: {1|(Lomias} {2.1|grins.} {3|Looks like} {4|he buried it} {5|unnoticed.)}
+AR: {1|(لومياس} {2.1|بيضحك} {2.0|بخبث.} {3|شكله} {4|دفنها} {5|بالسر)}
+LA: {1|(Lomias} {2.1|byidhak} {2.0|bi-khubth.} {3|shaklo} {4|dafanha} {5|bis-sirr)}
+---
+#147
+EN: {1|Okay,} {2|I will} {3|now} {4|tell you} {5.1|how} {5.2|to fight.} {6.1|Before} {7|you start} {8|a battle,} {9|you need to} {10|equip} {11|weapons.} {12|Take} {13|my} {14|old} {13|bow} {15.1|and the arrows} {16.1|and equip them.}
+AR: {1|طيب،} {3|هلأ} {2|رح} {4|أقلّك} {5.1|كيف} {5.2|تحارب.} {6.1|قبل} {6.0|ما} {7|تبلّش} {8|المعركة،} {9|لازم} {10|تجهّز} {11|أسلحة.} {12|خد} {13|قوسي} {14|القديم} {15.1|والسهام} {16.1|وجهّزهم}
+LA: {1|tayyib,} {3|halla'} {2|raH} {4|aqillak} {5.1|keef} {5.2|thaarib.} {6.1|qabl} {6.0|ma} {7|tballesh} {8|al-ma'rake,} {9|laazim} {10|tjahhez} {11|asliha.} {12|khud} {13|qawsi} {14|al-qadeem} {15.1|was-sihaam} {16.1|w-jahhezhom}
+---
+#148
+EN: {1|Good.} {2|Now} {3|listen} {4|carefully.}
+AR: {1|منيح.} {2|هلأ} {3|اسمع} {4|منيح}
+LA: {1|mneeh.} {2|halla'} {3|isma'} {4|mneeh}
+---
+#149
+EN: {1.1|By moving} {2|towards} {3|a target,} {4|you} {5|automatically} {4|attack it} {6|with your} {7.1|close} {7.2|range} {6|weapon.} {8.1|To use} {9|your} {10.1|long} {10.2|range} {9|weapon,} {11|you can either} {12|press [z]} {13|and select} {14|[Fire]} {15|or} {16|just} {17|press [f] (fire).} {18.1|You will} {18.2|shoot} {19|at} {20.2|a nearby} {20.1|enemy.} {21|If} {22|you want to} {23|change} {24|your target,} {25|press [*].}
+AR: {1.1|لما تتحرّك} {2|باتجاه} {3|هدف،} {4|بتضربه} {5|تلقائياً} {6|بسلاحك} {7.1|القريب} {7.2|المدى.} {8.1|عشان تستعمل} {9|سلاحك} {10.1|البعيد} {10.2|المدى،} {11|إما} {12|تضغط [z]} {13|وتختار} {14|[إطلاق]} {15|أو} {16|بس} {17|تضغط [f] (نار).} {18.1|رح} {18.2|تطلق} {19|على} {20.1|عدو} {20.2|قريب.} {21|إذا} {22|بدك} {23|تغيّر} {24|هدفك،} {25|اضغط [*]}
+LA: {1.1|lamma tithharrak} {2|bi-ittijaah} {3|hadaf,} {4|btudrubo} {5|tilqaa'iyyan} {6|bi-silaahak} {7.1|al-qareeb} {7.2|al-mada.} {8.1|'ashaan tista'mil} {9|silaahak} {10.1|al-b'eed} {10.2|al-mada,} {11|imma} {12|tidghat [z]} {13|w-tikhtaar} {14|[itlaaq]} {15|aw} {16|bass} {17|tidghat [f] (naar).} {18.1|raH} {18.2|tutliq} {19|'ala} {20.1|'adoww} {20.2|qareeb.} {21|iza} {22|biddak} {23|tghayyir} {24|hadafak,} {25|idghat [*]}
+---
+#150
+EN: {1.1|Get ready.} {2|I will} {3|summon} {4|some} {5|weak} {6|monsters.} {7|Kill them} {8|with your bow} {9.1|if} {9.2|you can.} {10|Try to} {11.1|keep your distance} {12.1|from} {12.2|the enemies} {13|because} {14|bows} {15.1|are not} {15.2|effective} {16.1|at} {16.2|close} {16.1|range.} {17|I dropped} {18|a few} {19|potions} {20|in case} {21|you get wounded.} {22|You know} {23.1|how to use them,} {24|right?} {25|Yes,} {26|use} {27.0|the} {27.2|[x]} {27.1|key.}
+AR: {1.1|جهّز} {1.0|حالك.} {2|رح} {3|أستدعي} {4|بعض} {6|الوحوش} {5|الضعيفة.} {7|اقتلهم} {8|بقوسك} {9.1|إذا} {9.2|بتقدر.} {10|حاول} {11.1|تضلّ بعيد} {12.1|عن} {12.2|الأعداء} {13|لأنو} {14|الأقواس} {15.1|مش} {15.2|فعّالة} {16.1|بالمدى} {16.2|القريب.} {17|رميت} {18|كم} {19|جرعة} {20|بحال} {21|تنجرح.} {22|بتعرف} {23.1|كيف تستعملهم} {24|صح؟} {25|آه،} {26|استعمل} {27.1|زر} {27.2|[x]}
+LA: {1.1|jahhez} {1.0|haalak.} {2|raH} {3|astad'i} {4|ba'd} {6|al-whoosh} {5|ad-da'eefe.} {7|uqtulhom} {8|bi-qawsak} {9.1|iza} {9.2|btiqdar.} {10|haawil} {11.1|tdall b'eed} {12.1|'an} {12.2|al-a'daa} {13|la-inno} {14|al-aqwaas} {15.1|mish} {15.2|fa''aale} {16.1|bil-mada} {16.2|al-qareeb.} {17|rameet} {18|kam} {19|jur'a} {20|bi-haal} {21|tinjirih.} {22|bti'raf} {23.1|keef tista'milhom} {24|sahh?} {25|aah,} {26|ista'mil} {27.1|zirr} {27.2|[x]}
+---
+#151
+EN: {1.1|Let's} {1.2|learn} {2|a little} {3|history} {4.1|of} {4.2|North Tyris.} {5.1|This} {5.2|holy} {5.1|land} {6|ruled by} {7|Palmia} {8|is known for} {9|its} {10|ancient} {9|ruins,} {11|<<Nefia>>.} {12|From time to time,} {13.2|new} {13.1|ruins} {14|are found} {15|and lost} {16|again} {17|because of} {18|the unstable} {19|movements} {20.2|of the earth's} {20.1|crust.}
+AR: {1.1|يلّا} {1.2|نتعلّم} {2|شوية} {3|تاريخ} {4.1|عن} {4.2|شمال تايريس.} {5.1|هالأرض} {5.2|المقدسة} {6|اللي بتحكمها} {7|بالميا} {8|معروفة} {9|بأطلالها} {10|القديمة} {11|<<نيفيا>>.} {12|من وقت لوقت،} {14|بيلاقوا} {13.1|أطلال} {13.2|جديدة} {15|وبتضيع} {16|من جديد} {17|بسبب} {19|حركات} {20.1|قشرة} {20.2|الأرض} {18|المتقلّبة}
+LA: {1.1|yalla} {1.2|nit'allam} {2|shwayyet} {3|taareekh} {4.1|'an} {4.2|shamaal Tyris.} {5.1|hal-ard} {5.2|al-muqaddase} {6|illi btihkumha} {7|Palmia} {8|ma'roofe} {9|bi-atlaalha} {10|al-qadeeme} {11|<<Nefia>>.} {12|min waqt la-waqt,} {14|bilaaqu} {13.1|atlaal} {13.2|jdeede} {15|w-btdee'} {16|min jdeed} {17|bi-sabab} {19|harakaat} {20.1|qishret} {20.2|al-ard} {18|al-mutaqallbe}
+---
+#152
+EN: {1.1|A lord} {2|lives} {3.1|at the lowest} {3.2|layer} {4.1|of} {4.2|these ruins,} {5|guarding} {6.2|great} {6.1|treasures} {7|and therefore} {8|attracting} {9|many} {10|adventurers.} {11|However,} {12|avoid} {13|ruins} {14|that exceed} {15.1|your} {15.2|current} {15.1|level.} {16|You can} {17|gain} {18|a lot,} {19|but} {20|you can} {21|lose} {22|your life.}
+AR: {1.0|في} {1.1|سيّد} {2|عايش} {3.1|بأدنى} {3.2|طبقة} {4.1|من} {4.2|هالأطلال،} {5|بيحمي} {6.1|كنوز} {6.2|عظيمة} {7|وعشان هيك} {8|بيجذب} {10|مغامرين} {9|كتار.} {11|بس،} {12|تجنّب} {13|الأطلال} {14|اللي بتتعدّى} {15.1|مستواك} {15.2|الحالي.} {16|بتقدر} {17|تكسب} {18|كتير،} {19|بس} {20|بتقدر} {21|تخسر} {22|حياتك}
+LA: {1.0|fi} {1.1|sayyid} {2|'aayish} {3.1|bi-adna} {3.2|tabaqa} {4.1|min} {4.2|hal-atlaal,} {5|byihmi} {6.1|knooz} {6.2|'azeeme} {7|w-'ashaan heek} {8|byijzib} {10|mghaamreen} {9|ktaar.} {11|bass,} {12|tjannab} {13|al-atlaal} {14|illi btit'adda} {15.1|mustawaak} {15.2|al-haali.} {16|btiqdar} {17|tiksab} {18|kteer,} {19|bass} {20|btiqdar} {21|tikhsar} {22|hayaatak}
+---
+#153
+EN: {1|Notice} {2|the chest} {3|has} {4|a lock?} {5.2|Locked} {5.1|chests} {6|need} {7|enough} {8.2|lock picking} {8.1|skill} {9.1|and lockpicks} {10.1|to be} {10.2|opened.} {11.1|You need to train} {12.1|in order to} {12.2|open} {13|this chest.} {14|Beware,} {15|these chests} {16|are heavy,} {17.1|and believe me,} {18.1|leave one} {18.2|behind} {19.1|if} {19.2|you can't} {20|open it} {21|while you're} {22|in the dungeons.} {23|I once saw} {24|a fool} {25.1|wandering} {26.1|with a chest} {27.1|on} {27.2|his back} {28|and getting killed.}
+AR: {1|لاحظت} {0|إنو} {2|الصندوق} {3|عليه} {4|قفل؟} {5.1|الصناديق} {5.2|المقفولة} {6|بدها} {8.1|مهارة} {8.2|فتح} {8.2|أقفال} {7|كافية} {9.1|وعدّة فتح أقفال} {10.1|عشان} {10.2|تنفتح.} {11.1|لازم تتدرّب} {12.1|عشان} {12.2|تفتح} {13|هالصندوق.} {14|انتبه،} {15|هالصناديق} {16|تقيلة} {17.1|وصدّقني،} {18.1|خلّيها} {18.2|ورا} {19.1|إذا} {19.2|ما قدرت} {20|تفتحها} {21|وإنت} {22|بالأقبية.} {23|شفت} {24|غبي} {25.1|عم يلفّ} {26.1|وصندوق} {27.1|على} {27.2|ظهره} {28|وانقتل}
+LA: {1|laahazt} {0|inno} {2|as-sandooq} {3|'aleeh} {4|qifl?} {5.1|as-sanaadeeq} {5.2|al-maqfoole} {6|bidha} {8.1|mahaaret} {8.2|fath} {8.2|aqfaal} {7|kaafye} {9.1|w-'iddet fath aqfaal} {10.1|'ashaan} {10.2|tinfitih.} {11.1|laazim titdarrab} {12.1|'ashaan} {12.2|tiftah} {13|has-sandooq.} {14|intibih,} {15|has-sanaadeeq} {16|tqeele} {17.1|w-saddiqni,} {18.1|khalleeha} {18.2|wara} {19.1|iza} {19.2|ma qidirt} {20|tiftahha} {21|w-inta} {22|bil-aqbye.} {23|shuft} {24|ghabi} {25.1|'am yliff} {26.1|w-sandooq} {27.1|'ala} {27.2|dahro} {28|w-inqatal}
+---
+#154
+EN: {1|As} {2|you explore} {3|dungeons,} {4|your backpack} {5|may get} {6|heavier.}
+AR: {1|لما} {2|تستكشف} {3|الأقبية،} {4|شنطتك} {5|بتصير} {6|أتقل}
+LA: {1|lamma} {2|tistakshif} {3|al-aqbye,} {4|shantitak} {5|btseer} {6|atqal}
+---
+#155
+EN: {1|Finally,} {2|I'm going to} {3|explain} {4|a bit} {5.1|about} {5.2|your house.} {6|As you know,} {7|you can} {8|safely} {9|store} {10|your items} {11|in your house.} {12.1|And the} {12.2|salary} {12.1|chest} {13|is refilled} {14.1|with some} {14.2|gold} {15|and items} {16|every once in a while.} {17|Lastly,} {18|you may} {19|be able to} {20|buy} {21.2|a new} {21.1|house.}
+AR: {1|أخيراً،} {2|رح} {3|أشرحلك} {4|شوي} {5.1|عن} {5.2|بيتك.} {6|متل ما بتعرف،} {7|بتقدر} {9|تخزّن} {10|أغراضك} {8|بأمان} {11|ببيتك.} {12.1|وصندوق} {12.2|الراتب} {16|كل فترة} {13|بينعبّى} {14.1|بشوية} {14.2|ذهب} {15|وأغراض.} {17|آخر إشي،} {18|يمكن} {19|تقدر} {20|تشتري} {21.1|بيت} {21.2|جديد}
+LA: {1|akheeran,} {2|raH} {3|ashrahlak} {4|shwayy} {5.1|'an} {5.2|beetak.} {6|mitl ma bti'raf,} {7|btiqdar} {9|tkhazzen} {10|aghraadak} {8|bi-amaan} {11|bi-beetak.} {12.1|w-sandooq} {12.2|ar-raatib} {16|kull fatra} {13|byin'abbi} {14.1|bi-shwayyet} {14.2|dhahab} {15|w-aghraad.} {17|aakhir ishi,} {18|yimkin} {19|tiqdar} {20|tishtri} {21.1|beet} {21.2|jdeed}
+---
+#156
+EN: {1|You can} {2|do} {3.1|several} {3.2|things} {4|by using} {5.2|a house} {5.1|board} {6.1|in your house.} {7|Try it} {8|later.}
+AR: {1|بتقدر} {2|تعمل} {3.1|كذا} {3.2|إشي} {4|باستعمال} {5.1|لوحة} {5.2|البيت} {6.0|اللي} {6.1|ببيتك.} {7|جرّبها} {8|بعدين}
+LA: {1|btiqdar} {2|ti'mal} {3.1|kaza} {3.2|ishi} {4|bi-isti'maal} {5.1|lawhet} {5.2|al-beet} {6.0|illi} {6.1|bi-beetak.} {7|jarrebha} {8|ba'deen}
+---
+#157
+EN: {1|Alright,} {2|we're finished.} {3|Now} {4|you should} {5.1|know} {6.1|how} {6.2|to live} {7.1|in North} {7.2|Tyris.}
+AR: {1|طيب،} {2|خلّصنا.} {3|هلأ} {4|المفروض} {5.0|تكون} {5.1|عارف} {6.1|كيف} {6.2|تعيش} {7.1|بشمال} {7.2|تايريس}
+LA: {1|tayyib,} {2|khallasna.} {3|halla'} {4|al-mafrood} {5.0|tkoon} {5.1|'aarif} {6.1|keef} {6.2|t'eesh} {7.1|bi-shamaal} {7.2|Tyris}
+---
+#158
+EN: {1|Yes.} {2|Palmia} {3|is still} {4|far away.} {5|Perhaps} {6|it is lucky} {7|that} {8|we could} {9|rest} {10|a while} {11|before} {12|everything} {13|begins.}
+AR: {1|آه.} {2|بالميا} {3|لسّا} {4|بعيدة.} {5|يمكن} {6|من حسن الحظ} {7|إنا} {8|قدرنا} {9|نرتاح} {10|شوي} {11|قبل ما} {12|كل إشي} {13|يبلّش}
+LA: {1|aah.} {2|Palmia} {3|lissa} {4|b'eede.} {5|yimkin} {6|min husn al-hazz} {7|inna} {8|qdirna} {9|nirtaah} {10|shwayy} {11|qabl ma} {12|kull ishi} {13|yballesh}
+---
+#159
+EN: {1|Farewell..}{2|until} {3|we meet} {4|again.} {0|May} {5.1|the blessing} {5.2|of Lulwy} {6|be} {7|with you.}
+AR: {1|وداعاً..}{2|لحد ما} {3|نلتقي} {4|من جديد.} {5.1|بركة} {5.2|لولوي} {6|تكون} {7|معك}
+LA: {1|wadaa'an..}{2|la-hadd ma} {3|niltaqi} {4|min jdeed.} {5.1|barakat} {5.2|Lulwy} {6|tkoon} {7|ma'ak}
+---
+#160
+EN: {1|Thanks!}
+AR: {1|شكراً!}
+LA: {1|shukran!}
+---
+#161
+EN: {1|You kidding?}
+AR: {1|عم تمزح؟}
+LA: {1|'am timzah?}
+---
+#162
+EN: {1|Foe}
+AR: {1|عدو}
+LA: {1|'adoww}
+---
+#163
+EN: {1|Hate}
+AR: {1|كراهية}
+LA: {1|karaahiye}
+---
+#164
+EN: {1|Annoying}
+AR: {1|مزعج}
+LA: {1|muz'ij}
+---
+#165
+EN: {1|Normal}
+AR: {1|عادي}
+LA: {1|'aadi}
+---
+#166
+EN: {1|Amiable}
+AR: {1|لطيف}
+LA: {1|lateef}
+---
+#167
+EN: {1|Friend}
+AR: {1|صديق}
+LA: {1|sadeeq}
+---
+#168
+EN: {1|Fellow}
+AR: {1|رفيق}
+LA: {1|rafeeq}
+---
+#169
+EN: {1|Soul} {2|Mate}
+AR: {2|توأم} {1|الروح}
+LA: {2|taw'am} {1|ar-rooh}
+---
+#170
+EN: {1|*Love*}
+AR: {1|*حب*}
+LA: {1|*hubb*}
+---
+#171
+EN: {1|Impress}
+AR: {1|انطباع}
+LA: {1|intibaa'}
+---
+#172
+EN: {1|Attract}
+AR: {1|جاذبية}
+LA: {1|jaadhibiyye}
+---
+#173
+EN: {1|Appearance}
+AR: {1|المظهر}
+LA: {1|al-mazhar}
+---
+#174
+EN: {1|Attack}
+AR: {1|هجوم}
+LA: {1|hujoom}
+---
+#175
+EN: {1|Bring Out}
+AR: {1|أخرج}
+LA: {1|ukhruj}
+---
+#176
+EN: {1|Change} {2|Tone}
+AR: {1|غيّر} {2|النبرة}
+LA: {1|ghayyir} {2|an-nabra}
+---
+#177
+EN: {1|Equipment}
+AR: {1|المعدات}
+LA: {1|al-mu'addaat}
+---
+#178
+EN: {1|Give}
+AR: {1|اعطِ}
+LA: {1|i'ti}
+---
+#179
+EN: {1|Info}
+AR: {1|معلومات}
+LA: {1|ma'loomaat}
+---
+#180
+EN: {1|Inventory}
+AR: {1|الحقيبة}
+LA: {1|al-haqeebe}
+---
+#181
+EN: {1|Items}
+AR: {1|الأغراض}
+LA: {1|al-aghraad}
+---
+#182
+EN: {1|Name}
+AR: {1|الاسم}
+LA: {1|al-ism}
+---
+#183
+EN: {1|Release}
+AR: {1|إطلاق}
+LA: {1|itlaaq}
+---
+#184
+EN: {1|Talk}
+AR: {1|احكي}
+LA: {1|ihki}
+---
+#185
+EN: {1|Teach} {2|Words}
+AR: {1|علّم} {2|الكلمات}
+LA: {1|'allim} {2|al-kalimaat}
+---
+#186
+EN: {1|Scut} {2|stands for} {3|it's} {4|cute.}
+AR: {1|سكَت} {2|يعني} {3|إنو} {4|حلو}
+LA: {1|skat} {2|ya'ni} {3|inno} {4|hilu}
+---
+#187
+EN: {1.1|The land} {1.2|of North Tyris} {2|has} {3|countless} {4|ruins} {5|and dungeons} {2|on it.} {6|They are} {7.1|part} {7.2|of} {8|a} {9.2|long} {9.1|lost} {8|civilization} {10.1|we call} {10.2|Nefia.}
+AR: {1.1|أرض} {1.2|شمال تايريس} {2|عليها} {4|أطلال} {5|وأقبية} {3|ما إلها عدد.} {6|هي} {7.1|جزء} {7.2|من} {8|حضارة} {9.1|ضايعة} {9.2|من زمان،} {10.1|منسمّيها} {10.2|نيفيا}
+LA: {1.1|ard} {1.2|shamaal Tyris} {2|'aleeha} {4|atlaal} {5|w-aqbye} {3|ma ilha 'adad.} {6|hiyye} {7.1|juz'} {7.2|min} {8|hadaara} {9.1|daay'a} {9.2|min zamaan,} {10.1|mnsammeeha} {10.2|Nefia}
+---
+#188
+EN: {1.1|The land} {1.2|of North Tyris} {2|has} {3|countless} {4|ruins} {5|and dungeons} {2|on it.} {6|They are} {7.1|part} {7.2|of} {8|a} {9.2|long} {9.1|lost} {8|civilization} {10.1|called} {10.2|Nefia.}
+AR: {1.1|أرض} {1.2|شمال تايريس} {2|عليها} {4|أطلال} {5|وأقبية} {3|ما إلها عدد.} {6|هي} {7.1|جزء} {7.2|من} {8|حضارة} {9.1|ضايعة} {9.2|من زمان} {10.1|اسمها} {10.2|نيفيا}
+LA: {1.1|ard} {1.2|shamaal Tyris} {2|'aleeha} {4|atlaal} {5|w-aqbye} {3|ma ilha 'adad.} {6|hiyye} {7.1|juz'} {7.2|min} {8|hadaara} {9.1|daay'a} {9.2|min zamaan} {10.1|ismha} {10.2|Nefia}
+---
+#189
+EN: {1.1|The ether} {1.2|plague} {2|spreads} {3.1|from} {3.2|land} {3.3|to land.} {4|It started} {5.1|in} {5.3|the Vindale} {5.2|forest} {6|and brought} {7|ruin} {8|upon} {9.2|the eastern} {9.1|country} {10.1|of Karune.} {11|Luckily,} {12.3|the great} {12.2|central} {12.1|ocean} {13|shields us} {14.1|from} {14.2|the winds} {15|to some extent.} {16|I can't imagine} {17|any} {18|of the countries of North Tyris} {19|surviving} {20.1|such} {20.2|a catastrophe.}
+AR: {1.2|وباء} {1.1|الأثير} {2|بينتشر} {3.1|من} {3.2|أرض} {3.3|لأرض.} {4|بلّش} {5.1|من} {5.2|غابة} {5.3|فيندال} {6|وجلب} {7|الخراب} {8|على} {9.1|البلد} {9.2|الشرقي} {10.1|كارون.} {11|لحسن الحظ،} {12.1|المحيط} {12.2|المركزي} {12.3|الكبير} {13|عم يحمينا} {14.1|من} {14.2|الرياح} {15|لحد معيّن.} {16|ما بتخيّل} {0|إنو} {17|أي} {18|بلد من بلدان شمال تايريس} {19|بتنجو} {20.0|من} {20.1|هيك} {20.2|كارثة}
+LA: {1.2|wabaa} {1.1|al-atheer} {2|byintishir} {3.1|min} {3.2|ard} {3.3|la-ard.} {4|ballash} {5.1|min} {5.2|ghaabet} {5.3|Vindale} {6|w-jalab} {7|al-kharaab} {8|'ala} {9.1|al-balad} {9.2|ash-sharqi} {10.1|Karune.} {11|la-husn al-hazz,} {12.1|al-muheet} {12.2|al-markazi} {12.3|al-kbeer} {13|'am yihmeena} {14.1|min} {14.2|ar-riyaah} {15|la-hadd m'ayyan.} {16|ma batkhayyal} {0|inno} {17|ayy} {18|balad min buldaan shamaal Tyris} {19|btinju} {20.0|min} {20.1|heek} {20.2|kaaritha}
+---
+#190
+EN: {1|Eulderna} {2|always} {3|suffers} {4.1|from} {4.3|huge} {4.2|deficits,} {5|but} {6.1|it never} {7|really seems} {8|to} {9|slow them down.} {10|They can't} {11|keep} {12|inventing} {13|money} {14|like that} {15|forever.}
+AR: {1|أولدرنا} {2|دايماً} {3|بتعاني} {4.1|من} {4.2|عجوزات} {4.3|ضخمة،} {5|بس} {6.1|أبداً} {6.1|ما} {7|بيبيّن} {0|إنو} {8|هيك} {9|بيبطّئهم.} {10|ما فيهم} {11|يضلّوا} {12|يخترعوا} {13|فلوس} {14|هيك} {15|للأبد}
+LA: {1|Eulderna} {2|daayman} {3|bit'aani} {4.1|min} {4.2|'ujoozaat} {4.3|dakhme,} {5|bass} {6.1|abadan} {6.1|ma} {7|bibayyen} {0|inno} {8|heek} {9|bibatti'hom.} {10|ma feehom} {11|ydallu} {12|yikhtir'u} {13|floos} {14|heek} {15|lil-abad}
+---
+#191
+EN: {1|You're} {2|an adventurer} {3|right?} {4|Got} {5|any} {6|news} {7.1|from} {7.2|afar?}
+AR: {1|إنت} {2|مغامر} {3|صح؟} {4|معك} {5|أي} {6|أخبار} {7.1|من} {7.2|بعيد؟}
+LA: {1|inta} {2|mghaamir} {3|sahh?} {4|ma'ak} {5|ayy} {6|akhbaar} {7.1|min} {7.2|b'eed?}
+---
+#192
+EN: {1.1|Nothing} {2|beats} {3|a good} {4|old} {5.2|crim} {5.1|ale} {6.1|after} {6.2|work.}
+AR: {1.0|ما في} {1.1|إشي} {2|بيغلب} {5.1|بيرة} {5.2|كريم} {4|القديمة} {3|الحلوة} {6.1|بعد} {6.2|الشغل}
+LA: {1.0|ma fi} {1.1|ishi} {2|byighlib} {5.1|beerat} {5.2|crim} {4|al-qadeeme} {3|al-hilwe} {6.1|ba'd} {6.2|ash-shughul}
+---
+#193
+EN: {1.1|It is rumored} {2|that} {3.1|the prince} {3.2|of Zanan} {4.1|is planning} {5.1|a massive} {5.2|attack} {6.1|on} {6.3|the Vindale} {6.2|forests.}
+AR: {1.0|في} {1.1|إشاعة} {2|إنو} {3.1|أمير} {3.2|زانان} {4.0|عم} {4.1|يخطّط} {5.2|لهجوم} {5.1|ضخم} {6.1|على} {6.2|غابات} {6.3|فيندال}
+LA: {1.0|fi} {1.1|ishaa'a} {2|inno} {3.1|ameer} {3.2|Zanan} {4.0|'am} {4.1|ykhattit} {5.2|la-hujoom} {5.1|dakhm} {6.1|'ala} {6.2|ghaabaat} {6.3|Vindale}
+---
+#194
+EN: {1.1|The ether} {1.2|plague} {2|spreads} {3.1|from} {3.2|land} {3.3|to land.} {4|It started} {5.1|in} {5.3|the Vindale} {5.2|forest} {6|and brought} {7|ruin} {8|upon} {9.2|the eastern} {9.1|country} {10.1|of Karune.}
+AR: {1.2|وباء} {1.1|الأثير} {2|بينتشر} {3.1|من} {3.2|أرض} {3.3|لأرض.} {4|بلّش} {5.1|من} {5.2|غابة} {5.3|فيندال} {6|وجلب} {7|الخراب} {8|على} {9.1|البلد} {9.2|الشرقي} {10.1|كارون}
+LA: {1.2|wabaa} {1.1|al-atheer} {2|byintishir} {3.1|min} {3.2|ard} {3.3|la-ard.} {4|ballash} {5.1|min} {5.2|ghaabet} {5.3|Vindale} {6|w-jalab} {7|al-kharaab} {8|'ala} {9.1|al-balad} {9.2|ash-sharqi} {10.1|Karune}
+---
+#195
+EN: {1|I hear} {2|that} {3.1|South} {3.2|Tyris} {0|is} {4|a violent} {5|and uninhabitable} {6|land.} {7.1|Who} {7.2|knows} {8.1|what} {8.2|sort of} {9|horrors} {10.1|lurk} {11|there.}
+AR: {1|سمعت} {2|إنو} {3.1|جنوب} {3.2|تايريس} {6|أرض} {4|عنيفة} {5|وما بتنسكن.} {7.1|مين} {7.2|بيعرف} {8.1|شو} {8.2|أنواع} {9|الرعب} {10.0|اللي} {10.1|مخبّاية} {11|هناك}
+LA: {1|smi't} {2|inno} {3.1|janoob} {3.2|Tyris} {6|ard} {4|'aneefe} {5|w-ma btinsakan.} {7.1|meen} {7.2|bya'rif} {8.1|shu} {8.2|anwaa'} {9|ar-ru'b} {10.0|illi} {10.1|mkhabbaaye} {11|hnaak}
+---
+#196
+EN: {1|...?}
+AR: {1|...؟}
+LA: {1|...?}
+---
+#197
+EN: {1.1|Hey} {1.2|sexy,} {2|wanna} {3|relax} {4|for a while?}
+AR: {1.1|يا} {1.2|حلو،} {2|بدك} {3|ترتاح} {4|شوي؟}
+LA: {1.1|ya} {1.2|hilu,} {2|biddak} {3|tirtaah} {4|shwayy?}
+---
+#198
+EN: {1.1|King} {1.2|Xabi} {0|is} {2|a man} {3.1|of his word.} {4.1|You can} {4.2|trust him} {5.1|with} {5.2|anything.}
+AR: {1.1|الملك} {1.2|زابي} {2|رجّال} {3.1|كلمته} {3.1|كلمة.} {4.1|بتقدر} {4.2|تأتمنه} {5.1|على} {5.2|أي إشي}
+LA: {1.1|al-malik} {1.2|Xabi} {2|rijjaal} {3.1|kilimto} {3.1|kilme.} {4.1|btiqdar} {4.2|ti'tamno} {5.1|'ala} {5.2|ayy ishi}
+---
+#199
+EN: {1|I want to} {2|drink} {3.2|crim} {3.1|ale} {4.1|to death!}
+AR: {1|بدي} {2|أشرب} {3.1|بيرة} {3.2|كريم} {4.0|لحد ما} {4.1|أموت!}
+LA: {1|biddi} {2|ashrab} {3.1|beerat} {3.2|crim} {4.0|la-hadd ma} {4.1|amoot!}
+---
+#200
+EN: {1|What's} {2|an another} {3|name} {4.1|for a hare's} {4.2|tail?}
+AR: {1|شو} {3|اسم} {2|تاني} {4.2|لذيل} {4.1|الأرنب؟}
+LA: {1|shu} {3|ism} {2|taani} {4.2|la-dheel} {4.1|al-arnab?}
+---
+#201
+EN: {1.1|King} {1.2|Xabi} {0|is} {2|a wise} {3|man.} {4.1|At} {4.2|least,} {5|that's what} {6|I've heard.}
+AR: {1.1|الملك} {1.2|زابي} {3|رجّال} {2|حكيم.} {4.1|على} {4.2|الأقل،} {5|هيك} {6|سمعت}
+LA: {1.1|al-malik} {1.2|Xabi} {3|rijjaal} {2|hakeem.} {4.1|'ala} {4.2|al-aqall,} {5|heek} {6|smi't}
+---
+#202
+EN: {1|Sometimes} {2|I drink} {3.2|crim} {3.1|ale} {4|until} {5.1|I pass out.}
+AR: {1|بساعات} {2|بشرب} {3.1|بيرة} {3.2|كريم} {4|لحد ما} {5.1|أغيب} {5.0|عن الوعي}
+LA: {1|b-saa'aat} {2|bashrab} {3.1|beerat} {3.2|crim} {4|la-hadd ma} {5.1|agheeb} {5.0|'an al-wa'i}
+---
+#203
+EN: {1|Yerles} {0|is} {2|a new} {3|kingdom} {4|that has} {5.1|recently} {6.1|risen to} {6.2|prominence.}
+AR: {1|يرليس} {3|مملكة} {2|جديدة،} {4|طلعت} {5.0|من} {5.1|قريب} {6.1|لمرتبة} {6.2|بارزة}
+LA: {1|Yerles} {3|mamlake} {2|jdeede,} {4|til'at} {5.0|min} {5.1|qareeb} {6.1|la-martabe} {6.2|baarze}
+---
+#204
+EN: {1|Eulderna} {2|was} {3|the first} {4|country} {5|to explore} {6|and research} {7|the ruins} {8|of Nefia.}
+AR: {1|أولدرنا} {2|هي} {3|أول} {4|بلد} {5|استكشف} {6|ودرس} {7|أطلال} {8|نيفيا}
+LA: {1|Eulderna} {2|hiyye} {3|awwal} {4|balad} {5|istakshaf} {6|w-daras} {7|atlaal} {8|Nefia}
+---
+#205
+EN: {1|I wonder} {2|if} {3.1|the shopkeepers} {4|really} {5.1|are invincible...}
+AR: {1|بستغرب} {2|إذا} {3.1|أصحاب المحلات} {4|فعلاً} {5.1|ما حدا بيقدر عليهم...}
+LA: {1|bastaghrib} {2|iza} {3.1|ashaab al-mahallaat} {4|fi'lan} {5.1|ma hada byiqdar 'aleehom...}
+---
+#206
+EN: {1|Apparently,} {2|there is} {3|a way} {4.1|to learn} {5|the location} {6.1|of artifacts} {7|after all.}
+AR: {1|بيبيّن} {0|إنو} {2|في} {3|طريقة} {4.1|تعرف} {4.0|فيها} {5|مكان} {6.1|القطع الأثرية} {7|بالنهاية}
+LA: {1|bibayyen} {0|inno} {2|fi} {3|tareeqa} {4.1|ti'raf} {4.0|feeha} {5|makaan} {6.1|al-qita' al-athariyye} {7|bin-nihaaye}
+---
+#207
+EN: {1|Hungry} {2.1|sea} {2.2|lions} {3|love} {4|to eat} {5|fish.}
+AR: {2.2|أسود} {2.1|البحر} {1|الجوعانة} {3|بتحب} {4|تاكل} {5|سمك}
+LA: {2.2|usood} {2.1|al-bahr} {1|al-joo'aane} {3|bithibb} {4|taakul} {5|samak}
+---
+#208
+EN: {1|Sleep} {2|and rest} {3|well} {4.1|when} {4.2|you are} {5|sick!} {6|My grandma} {7|told me} {8.3|the blessed} {8.2|healing} {8.1|potion} {9|also} {10|works.}
+AR: {1|نام} {2|وارتاح} {3|منيح} {4.1|لما} {4.2|تكون} {5|مريض!} {6|ستّي} {7|قالتلي} {0|إنو} {8.1|جرعة} {8.2|الشفاء} {8.3|المباركة} {9|كمان} {10|بتنفع}
+LA: {1|naam} {2|w-irtaah} {3|mneeh} {4.1|lamma} {4.2|tkoon} {5|mareed!} {6|sitti} {7|qaalatli} {0|inno} {8.1|jur'at} {8.2|ash-shifaa} {8.3|al-mubaarake} {9|kamaan} {10|btinfa'}
+---
+#209
+EN: {1|Money} {2|makes} {3|the world} {2|go round.} {4|I wonder} {5|where} {6|I can} {7|get} {8|some more} {9|money.}
+AR: {1|الفلوس} {2|بتدوّر} {3|العالم.} {4|بستغرب} {5|من وين} {6|بقدر} {7|أجيب} {9|فلوس} {8|زيادة}
+LA: {1|al-floos} {2|bitdawwer} {3|al-'aalam.} {4|bastaghrib} {5|min ween} {6|baqdar} {7|ajeeb} {9|floos} {8|ziyaade}
+---
+#210
+EN: {1|Money} {2|and currency} {0|are} {3|critical} {4|to our society.}
+AR: {1|الفلوس} {2|والعملة} {3|أساسيين} {4|لمجتمعنا}
+LA: {1|al-floos} {2|wal-'umle} {3|asaasiyyeen} {4|la-mujtama'na}
+---
+#211
+EN: {1|Do you have} {2|any} {3|good} {4|ideas} {5|for investments?}
+AR: {1|معك} {2|أي} {4|أفكار} {3|منيحة} {5|للاستثمارات؟}
+LA: {1|ma'ak} {2|ayy} {4|afkaar} {3|mneeha} {5|lil-istithmaaraat?}
+---
+#212
+EN: {1|I'm} {2|very much} {3|into} {4|economics.}
+AR: {1|أنا} {2|كتير} {3|مهتم} {4|بالاقتصاد}
+LA: {1|ana} {2|kteer} {3|mihtamm} {4|bil-iqtisaad}
+---
+#213
+EN: {1.2|Platinum} {1.1|coins} {0|are} {2|a lot} {3|rarer} {4.1|than} {4.2|gold.} {5|Spend them} {6|wisely.}
+AR: {1.1|عملات} {1.2|البلاتين} {3|أندر} {2|بكتير} {4.1|من} {4.2|الذهب.} {5|اصرفها} {6|بحكمة}
+LA: {1.1|'umlaat} {1.2|al-blaateen} {3|andar} {2|b-kteer} {4.1|min} {4.2|adh-dhahab.} {5|isrifha} {6|bi-hikme}
+---
+#214
+EN: {1|Eulderna} {2|always} {3|suffers} {4.1|from} {4.3|huge} {4.2|deficits,} {5|but} {6.1|it never} {7|really seems} {8|to} {9|slow them down.}
+AR: {1|أولدرنا} {2|دايماً} {3|بتعاني} {4.1|من} {4.2|عجوزات} {4.3|ضخمة،} {5|بس} {6.1|أبداً} {6.1|ما} {7|بيبيّن} {0|إنو} {8|هيك} {9|بيبطّئهم}
+LA: {1|Eulderna} {2|daayman} {3|bit'aani} {4.1|min} {4.2|'ujoozaat} {4.3|dakhme,} {5|bass} {6.1|abadan} {6.1|ma} {7|bibayyen} {0|inno} {8|heek} {9|bibatti'hom}
+---
+#215
+EN: {1.1|Sierre} {1.2|Terre} {2|is} {3|the 11th} {4|era} {5.1|on} {5.2|Irva.}
+AR: {1.1|سيير} {1.2|تير} {2|هي} {4|الحقبة} {3|الحادية عشرة} {5.1|على} {5.2|إيرفا}
+LA: {1.1|Sierre} {1.2|Terre} {2|hiyye} {4|al-hiqbe} {3|al-haadye 'ashra} {5.1|'ala} {5.2|Irva}
+---
+#216
+EN: {1.1|Are you} {1.2|on} {2|drugs?} {3|Irva} {4|is} {5|our world,} {6|of course.}
+AR: {1.1|إنت} {1.0|عم} {1.2|تاخد} {2|مخدرات؟} {3|إيرفا} {4|هي} {5|عالمنا} {6|طبعاً}
+LA: {1.1|inta} {1.0|'am} {1.2|taakhud} {2|mukhaddiraat?} {3|Irva} {4|hiyye} {5|'aalamna} {6|tab'an}
+---
+#217
+EN: {1|Science} {2|in the} {3|eighth} {2|era} {4|of Eyth Terre} {5|was} {6|far} {7|more advanced} {8|than ours.}
+AR: {1|العلم} {2|بالحقبة} {3|التامنة} {4|من إيث تير} {5|كان} {7|متقدّم} {6|بكتير} {8|من علمنا}
+LA: {1|al-'ilm} {2|bil-hiqbe} {3|at-taamne} {4|min Eyth Terre} {5|kaan} {7|mitqaddim} {6|b-kteer} {8|min 'ilmna}
+---
+#218
+EN: {1.1|In Eyth} {1.2|Terre,} {2|magic} {3|and science} {4.1|were thought} {4.2|to be} {5|opposites.}
+AR: {1.1|بإيث} {1.2|تير،} {4.1|كانوا} {4.2|يعتبروا} {2|السحر} {3|والعلم} {5|ضدّين}
+LA: {1.1|bi-Eyth} {1.2|Terre,} {4.1|kaanu} {4.2|yi'tabru} {2|as-sihr} {3|wal-'ilm} {5|diddeen}
+---
+#219
+EN: {1|I like} {2|talking} {3|about} {4|science.}
+AR: {1|بحب} {2|أحكي} {3|عن} {4|العلم}
+LA: {1|bahibb} {2|ahki} {3|'an} {4|al-'ilm}
+---
+#220
+EN: {1|Vernis} {0|is} {2|the biggest} {3.1|coal-mining} {4|town} {5.1|in North} {5.2|Tyris.}
+AR: {1|فيرنيس} {2|أكبر} {4|بلدة} {3.1|مناجم فحم} {5.1|بشمال} {5.2|تايريس}
+LA: {1|Vernis} {2|akbar} {4|baldet} {3.1|manaajim fahm} {5.1|bi-shamaal} {5.2|Tyris}
+---
+#221
+EN: {1|Lumiest} {2|is} {3|the famous} {4|city} {5|of art.}
+AR: {1|لوميست} {2|هي} {4|مدينة} {5|الفن} {3|المشهورة}
+LA: {1|Lumiest} {2|hiyye} {4|madeenet} {5|al-fann} {3|al-mashhoore}
+---
+#222
+EN: {1.1|You should never} {2|leave} {3|home} {4|without} {5|an ample} {6|supply} {7|of food.} {8.2|Starving} {8.1|to death} {0|would be} {9|a pretty} {10|abysmal} {11|fate.}
+AR: {1.1|أبداً} {1.1|ما} {2|تسيب} {3|البيت} {4|بدون} {6|كمية} {7|أكل} {5|كافية.} {8.1|الموت} {8.2|من الجوع} {11|مصير} {10|بائس} {9|كتير}
+LA: {1.1|abadan} {1.1|ma} {2|tseeb} {3|al-beet} {4|bidoon} {6|kammiyyet} {7|akl} {5|kaafye.} {8.1|al-moot} {8.2|min al-joo'} {11|maseer} {10|baa'is} {9|kteer}
+---
+#223
+EN: {1|Eternal} {2|League...?} {3|I've} {4|never} {5|heard} {6|of that.}
+AR: {2|العصبة} {1|الأبدية...؟} {3|أنا} {4|أبداً ما} {5|سمعت} {6|فيها}
+LA: {2|al-'usbe} {1|al-abadiyye...?} {3|ana} {4|abadan ma} {5|smi't} {6|feeha}
+---
+#224
+EN: {1.1|Sierre} {1.2|Terre} {2|is} {3|the 11th} {4|era.}
+AR: {1.1|سيير} {1.2|تير} {2|هي} {4|الحقبة} {3|الحادية عشرة}
+LA: {1.1|Sierre} {1.2|Terre} {2|hiyye} {4|al-hiqbe} {3|al-haadye 'ashra}
+---
+#225
+EN: {1|I like} {2|travelling.} {3.1|I've been} {3.2|to} {4|so many} {5|places.}
+AR: {1|بحب} {2|السفر.} {3.1|رحت} {3.2|على} {4|كتير} {5|أماكن}
+LA: {1|bahibb} {2|as-safar.} {3.1|ruht} {3.2|'ala} {4|kteer} {5|amaakin}
+---
+#226
+EN: {1|If} {2|you find} {3|adventuring} {4.1|too difficult} {5|by yourself,} {6.1|go} {6.2|to} {7|Derphy} {8|and buy} {9|a few} {10|slaves} {11.1|to watch} {11.2|your back.}
+AR: {1|إذا} {2|لقيت} {3|المغامرة} {4.1|صعبة} {4.0|عليك} {5|لحالك،} {6.1|روح} {6.2|على} {7|درفي} {8|واشتري} {9|كم} {10|عبد} {11.1|يحموا} {11.2|ظهرك}
+LA: {1|iza} {2|laqeet} {3|al-mghaamara} {4.1|sa'be} {4.0|'aleek} {5|la-haalak,} {6.1|rooh} {6.2|'ala} {7|Derphy} {8|w-ishtri} {9|kam} {10|'abd} {11.1|yihmu} {11.2|dahrak}
+---
+#227
+EN: {1.2|Don't} {1.1|drop} {2|items} {3|in your shop} {4.1|that you want} {4.2|to keep.} {5|They will} {6|probably} {7|be sold!}
+AR: {1.2|ما} {1.1|ترمي} {3|بمحلك} {2|أغراض} {4.1|بدك} {4.2|تحتفظ فيها.} {6|غالباً} {5|رح} {7|تنباع!}
+LA: {1.2|ma} {1.1|tarmi} {3|bi-mahallak} {2|aghraad} {4.1|biddak} {4.2|tihtafiz feeha.} {6|ghaaliban} {5|raH} {7|tinbaa'!}
+---
+#228
+EN: {1|You can} {2|safely} {3|store} {4|items} {5.1|in buildings} {6.1|that you own.}
+AR: {1|بتقدر} {3|تخزّن} {4|أغراضك} {2|بأمان} {5.1|بالأبنية} {6.0|اللي} {6.1|بتملكها}
+LA: {1|btiqdar} {3|tkhazzen} {4|aghraadak} {2|bi-amaan} {5.1|bil-abnye} {6.0|illi} {6.1|btimlakha}
+---
+#229
+EN: {1|If} {2|you drop} {3|items} {4|in a town,} {5.1|the janitors} {6|will} {7|probably} {8|dump them.}
+AR: {1|إذا} {2|رميت} {3|أغراض} {4|بالمدينة،} {5.1|عمال النظافة} {7|غالباً} {6|رح} {8|يرميوها}
+LA: {1|iza} {2|rameet} {3|aghraad} {4|bil-madeene,} {5.1|'ummaal an-nadaafe} {7|ghaaliban} {6|raH} {8|yirmuha}
+---
+#230
+EN: {1|Guards} {2.1|will} {2.2|attack you} {3|if} {4|your karma} {5|drops} {6|too low.} {7.1|At} {7.2|least} {8|*try*} {9.1|to keep} {9.2|a low profile.}
+AR: {1|الحرس} {2.1|رح} {2.2|يهجموا عليك} {3|إذا} {4|كرمتك} {5|نزلت} {6|كتير.} {7.1|على} {7.2|الأقل} {8|*جرّب*} {9.1|تخلّي حالك} {9.2|بعيد عن الأنظار}
+LA: {1|al-haras} {2.1|raH} {2.2|yihjumu 'aleek} {3|iza} {4|karmatak} {5|nizlat} {6|kteer.} {7.1|'ala} {7.2|al-aqall} {8|*jarreb*} {9.1|tkhalli haalak} {9.2|b'eed 'an al-anzaar}
+---
+#231
+EN: {1|If} {2|your pets} {3|and allies} {4|fall} {5|in combat,} {6|bartenders} {7|in town} {8|can} {9|bring them back.}
+AR: {1|إذا} {4|وقعوا} {2|حيواناتك} {3|وحلفاءك} {5|بالمعركة،} {6|أصحاب الحانات} {7|بالمدينة} {8|بيقدروا} {9|يرجّعوهم}
+LA: {1|iza} {4|waqa'u} {2|hayawaanaatak} {3|w-hulafaa'ak} {5|bil-ma'rake,} {6|ashaab al-haanaat} {7|bil-madeene} {8|byiqdaru} {9|yrajji'oohom}
+---
+#232
+EN: {1|Be sure} {2|to give} {3.2|good} {3.1|equipment} {4|to your allies} {5|and pets,} {6|since} {7|it will make them} {8|more} {9|effective} {10|in battle.}
+AR: {1|تأكّد} {0|إنك} {2|تعطي} {4|حلفاءك} {5|وحيواناتك} {3.1|معدات} {3.2|منيحة،} {6|لأنو} {7|هيك بيصيروا} {8|أكتر} {9|فعالية} {10|بالمعركة}
+LA: {1|ta'akkad} {0|innak} {2|ti'ti} {4|hulafaa'ak} {5|w-hayawaanaatak} {3.1|mu'addaat} {3.2|mneeha,} {6|la-inno} {7|heek biseeru} {8|aktar} {9|fa''aaliyye} {10|bil-ma'rake}
+---
+#233
+EN: {1|Potions} {2|that reverse} {3|the effects} {4.0|of the} {4.1|etherwind} {5|exist,} {6|but} {7|they are rare} {8.1|and quite} {8.2|valuable.}
+AR: {5|في} {1|جرعات} {2|بتشيل} {3|آثار} {4.1|ريح الأثير،} {6|بس} {7|نادرة} {8.1|وقيمتها} {8.2|عالية}
+LA: {5|fi} {1|jur'aat} {2|btsheel} {3|aathaar} {4.1|reeh al-atheer,} {6|bass} {7|naadra} {8.1|w-qeemetha} {8.2|'aalye}
+---
+#234
+EN: {1|If} {2|you're planning} {3|to buy} {4|a building,} {5|start} {6|with a museum.} {7.1|The maintenance} {7.2|cost} {8|is cheap} {9|and they start} {10|making a profit} {11|quickly.}
+AR: {1|إذا} {2|ناوي} {3|تشتري} {4|مبنى،} {5|ابدأ} {6|بمتحف.} {7.2|تكلفة} {7.1|الصيانة} {8|رخيصة} {9|وبيبلّشوا} {10|يربحوا} {11|بسرعة}
+LA: {1|iza} {2|naawi} {3|tishtri} {4|mabna,} {5|ibda} {6|bi-mathaf.} {7.2|taklifet} {7.1|as-siyaane} {8|rkheese} {9|w-biballshu} {10|yirbahu} {11|b-sur'a}
+---
+#235
+EN: {1.1|One} {1.2|of} {2|your best} {3|sources} {4|of income} {5|and fame} {6|is} {7|the arena.}
+AR: {1.1|واحد} {1.2|من} {2|أحسن} {3|مصادر} {4|دخلك} {5|وشهرتك} {6|هي} {7|الحلبة}
+LA: {1.1|waahid} {1.2|min} {2|ahsan} {3|masaadir} {4|dakhlak} {5|w-shuhrtak} {6|hiyye} {7|al-halbe}
+---
+#236
+EN: {1|If} {2.1|you are having hard time} {3|traveling,} {4|maybe} {5|you should} {6.1|purposely} {7|lower} {8|your fame.}
+AR: {1|إذا} {3|السفر} {2.1|صعب} {2.0|عليك،} {4|يمكن} {5|لازم} {7|تنزّل} {8|شهرتك} {6.1|عن قصد}
+LA: {1|iza} {3|as-safar} {2.1|sa'b} {2.0|'aleek,} {4|yimkin} {5|laazim} {7|tnazzil} {8|shuhrtak} {6.1|'an qasd}
+---
+#237
+EN: {1.2|Gamble} {1.1|chests} {2|are good} {3.1|for practicing} {4.1|lock} {4.2|picking.}
+AR: {1.1|صناديق} {1.2|القمار} {2|منيحة} {3.1|للتمرّن} {3.0|على} {4.2|فتح} {4.1|الأقفال}
+LA: {1.1|sanaadeeq} {1.2|al-qimaar} {2|mneeha} {3.1|lit-tamarrun} {3.0|'ala} {4.2|fath} {4.1|al-aqfaal}
+---
+#238
+EN: {1.1|Welcome} {2.1|to the} {2.3|Holy} {2.2|Night} {2.1|Festival!} {3|Enjoy yourself!}
+AR: {1.1|أهلاً} {1.1|وسهلاً} {2.1|بمهرجان} {2.2|الليلة} {2.3|المقدسة!} {3|انبسط!}
+LA: {1.1|ahla} {1.1|w sahla} {2.1|bi-mahrajaan} {2.2|al-leele} {2.3|al-muqaddase!} {3|inbisit!}
+---
+#239
+EN: {1.1|The} {1.3|Holy} {1.2|Night} {1.1|Festival} {2|is} {3|also} {2|known} {4.1|as the Festival} {4.2|of St.Jure.} {5|This is} {6|a feast} {7|to honor} {8.1|the Goddess} {8.2|of Healing} {9|and to celebrate} {10.1|the end} {10.2|of the year.}
+AR: {1.1|مهرجان} {1.2|الليلة} {1.3|المقدسة} {2|معروف} {3|كمان} {4.1|بمهرجان} {4.2|القدّيسة جور.} {5|هي} {6|وليمة} {7|لتكريم} {8.1|إلهة} {8.2|الشفاء} {9|وللاحتفال} {10.1|بنهاية} {10.2|السنة}
+LA: {1.1|mahrajaan} {1.2|al-leele} {1.3|al-muqaddase} {2|ma'roof} {3|kamaan} {4.1|bi-mahrajaan} {4.2|al-qiddeese Jure.} {5|hiyye} {6|waleeme} {7|la-takreem} {8.1|ilahet} {8.2|ash-shifaa} {9|w-lil-ihtifaal} {10.1|bi-nihaayet} {10.2|as-sane}
+---
+#240
+EN: {1|I heard} {2|Moyer} {3.1|is preparing} {4.1|some} {4.2|showpiece} {5|for the festival.}
+AR: {1|سمعت} {0|إنو} {2|موير} {3.0|عم} {3.1|يجهّز} {4.1|شغلة} {4.2|استعراضية} {5|للمهرجان}
+LA: {1|smi't} {0|inno} {2|Moyer} {3.0|'am} {3.1|yjahhez} {4.1|shaghle} {4.2|isti'raadiyye} {5|lil-mahrajaan}
+---
+#241
+EN: {1|You,} {2|have you seen} {3|the great} {4|celestial} {5.1|statue} {5.2|of Jure} {6|yet?} {7|Oh,} {8|what a} {9|beautiful} {10|woman} {0|she is!}
+AR: {1|إنت،} {2|شفت} {5.1|تمثال} {5.2|جور} {4|السماوي} {3|العظيم} {6|لهلأ؟} {7|آه،} {8|شو} {10|هالمرا} {9|الحلوة!}
+LA: {1|inta,} {2|shuft} {5.1|timthaal} {5.2|Jure} {4|as-samaawi} {3|al-'azeem} {6|la-halla'?} {7|aah,} {8|shu} {10|hal-mara} {9|al-hilwe!}
+---
+#242
+EN: {1|I will} {2|meet} {3|my lover} {4|tonight!}
+AR: {1|رح} {2|أقابل} {3|حبيبي} {4|هالليلة!}
+LA: {1|raH} {2|aqaabil} {3|habeebi} {4|hal-leele!}
+---
+#243
+EN: {1|Many} {2|tourists} {3|visit} {4|this town} {5|just} {6.1|to see} {7|the festival} {8.1|at this} {8.2|time} {9.1|of} {9.2|year.}
+AR: {1|كتير} {2|سياح} {3|بيزوروا} {4|هالمدينة} {5|بس} {6.0|عشان} {6.1|يشوفوا} {7|المهرجان} {8.1|بهاي} {8.2|الفترة} {9.1|من} {9.2|السنة}
+LA: {1|kteer} {2|suyyaah} {3|bizooru} {4|hal-madeene} {5|bass} {6.0|'ashaan} {6.1|yshoofu} {7|al-mahrajaan} {8.1|bi-haay} {8.2|al-fatra} {9.1|min} {9.2|as-sane}
+---
+#244
+EN: {1.1|The} {1.3|Holy} {1.2|Night} {1.1|Festival} {0|is} {2|an old} {3|and historical} {4|event.} {5|It is said} {6|that} {7|even} {8.1|the royal} {8.2|family} {9.1|of} {9.2|Palmia} {10.1|used to} {10.2|visit} {11.1|this} {11.2|little} {11.1|town} {12.1|to offer their prayers} {13.1|to St.Jure.}
+AR: {1.1|مهرجان} {1.2|الليلة} {1.3|المقدسة} {4|حدث} {2|قديم} {3|وتاريخي.} {5|بيقولوا} {6|إنو} {7|حتى} {8.2|العيلة} {8.1|المالكة} {9.1|تبع} {9.2|بالميا} {10.1|كانوا} {10.2|يزوروا} {11.1|هالبلدة} {11.2|الصغيرة} {12.1|عشان يصلّوا} {13.1|للقدّيسة جور}
+LA: {1.1|mahrajaan} {1.2|al-leele} {1.3|al-muqaddase} {4|hadath} {2|qadeem} {3|w-taareekhi.} {5|biqoolu} {6|inno} {7|hatta} {8.2|al-'eele} {8.1|al-maalke} {9.1|taba'} {9.2|Palmia} {10.1|kaanu} {10.2|yzooru} {11.1|hal-balde} {11.2|as-sagheere} {12.1|'ashaan ysallu} {13.1|lil-qiddeese Jure}
+---
+#245
+EN: {1.1|A legend} {2|says} {3.1|Jure's} {3.2|tear} {4|can cure} {5.1|any} {5.2|diseases.} {6|In fact,} {7|there have been} {8|many} {9|witnesses} {10.1|of} {10.2|her miracles} {11.1|in the past} {11.2|events.} {12|Such as} {13|an old} {14|blind} {15|woman} {16.1|recovering} {16.2|sight,} {17|can you believe it?}
+AR: {1.0|في} {1.1|أسطورة} {2|بتقول} {0|إنو} {3.2|دمعة} {3.1|جور} {4|بتشفي} {5.1|أي} {5.2|مرض.} {6|بالحقيقة،} {7|كان في} {8|كتير} {9|شهود} {10.1|على} {10.2|معجزاتها} {11.2|بالمناسبات} {11.1|اللي فاتت.} {12|متل} {15|مرا} {13|عجوز} {14|عميا} {16.1|رجعت} {16.2|تشوف،} {17|بتصدّق؟}
+LA: {1.0|fi} {1.1|ustoora} {2|bitqool} {0|inno} {3.2|dam'at} {3.1|Jure} {4|btishfi} {5.1|ayy} {5.2|marad.} {6|bil-haqeeqa,} {7|kaan fi} {8|kteer} {9|shhood} {10.1|'ala} {10.2|mu'jizaatha} {11.2|bil-munaasabaat} {11.1|illi faatat.} {12|mitl} {15|mara} {13|'ajooz} {14|'amya} {16.1|rij'at} {16.2|tshoof,} {17|bitsaddiq?}
+---
+#246
+EN: {1.1|Hear} {1.1|hear!} {2|This monster} {3.1|before you} {4|is} {5|the notorious} {6.2|fire} {6.1|giant} {7.1|who ruled} {8.1|Verron} {8.2|of Nefia} {9.1|for a century.} {10.1|You are} {10.2|lucky,} {11.1|very} {11.2|lucky} {12.1|to see him} {13.1|chained} {14|before you} {15|today!} {16|Truly,} {17|this monster} {18.1|could} {18.2|burn down} {19|this} {20|whole} {19|village} {21|were it not for} {22.2|the magical} {22.1|chains} {23.1|that bind him.} {24|Buy} {25.1|some goods} {26.1|from} {26.2|my shop,} {27|and I'll even} {28|let you} {29|touch} {30.1|this terrifying} {30.2|giant!}
+AR: {1.1|اسمعوا} {1.1|اسمعوا!} {2|هالوحش} {3.0|اللي} {3.1|قدامك} {4|هو} {6.1|العملاق} {6.2|الناري} {5|الشهير} {7.0|اللي} {7.1|حكم} {8.1|فيرون} {8.2|من نيفيا} {9.1|لقرن كامل.} {10.1|إنت} {10.2|محظوظ،} {11.1|كتير} {11.2|محظوظ} {12.1|إنك شايفه} {13.1|مكبّل بالسلاسل} {14|قدامك} {15|اليوم!} {16|فعلاً،} {17|هالوحش} {18.1|بيقدر} {18.2|يحرق} {19|القرية} {20|كلها} {21|لولا} {22.1|السلاسل} {22.2|السحرية} {23.1|اللي مربوط فيها.} {24|اشتري} {25.1|بضاعة} {26.1|من} {26.2|محلي،} {27|وكمان} {28|بخلّيك} {29|تلمس} {30.2|هالعملاق} {30.1|المرعب!}
+LA: {1.1|isma'u} {1.1|isma'u!} {2|hal-wahsh} {3.0|illi} {3.1|qiddaamak} {4|huwwe} {6.1|al-'imlaaq} {6.2|an-naari} {5|ash-shaheer} {7.0|illi} {7.1|hakam} {8.1|Verron} {8.2|min Nefia} {9.1|la-qarn kaamil.} {10.1|inta} {10.2|mahzooz,} {11.1|kteer} {11.2|mahzooz} {12.1|innak shaayfo} {13.1|mkabbal bis-salaasil} {14|qiddaamak} {15|al-yoom!} {16|fi'lan,} {17|hal-wahsh} {18.1|byiqdar} {18.2|yihriq} {19|al-qarye} {20|killha} {21|lawla} {22.1|as-salaasil} {22.2|as-sihriyye} {23.1|illi marboot feeha.} {24|ishtri} {25.1|badaa'a} {26.1|min} {26.2|mahalli,} {27|w-kamaan} {28|bkhalleek} {29|tilmus} {30.2|hal-'imlaaq} {30.1|al-mur'ib!}
+---
+#247
+EN: {1.1|Don't} {1.2|worry.} {2.1|He} {2.2|can't} {3|move} {4|a muscle} {5|while he is} {6|shackled.}
+AR: {1.1|لا} {1.2|تقلق.} {2.2|ما} {2.1|بيقدر} {3|يحرّك} {4|عضلة} {5|وهو} {6|مكبّل}
+LA: {1.1|la} {1.2|tiqlaq.} {2.2|ma} {2.1|byiqdar} {3|yharrik} {4|'adale} {5|w-huwwe} {6|mkabbal}
+---
+#248
+EN: {1.2|Zanan's} {2.1|postwar} {1.1|system} {0|is} {3|a monarchy,} {4|but} {5|internally} {6|the country} {7|still} {8|operates on} {9.1|the outdated} {9.2|systems} {10|used} {11.1|during Eyth} {11.2|Terre.}
+AR: {1.1|نظام} {1.2|زانان} {2.1|بعد الحرب} {3|ملكي،} {4|بس} {5|من جوّا} {6|البلد} {7|لسّا} {8|شغّالة} {9.2|بالأنظمة} {9.1|القديمة} {10|اللي كانت مستعملة} {11.1|بأيام إيث} {11.2|تير}
+LA: {1.1|nizaam} {1.2|Zanan} {2.1|ba'd al-harb} {3|malaki,} {4|bass} {5|min jowwa} {6|al-balad} {7|lissa} {8|shaghghaale} {9.2|bil-anzime} {9.1|al-qadeeme} {10|illi kaanat musta'male} {11.1|bi-ayyaam Eyth} {11.2|Terre}
+---
+#249
+EN: {1.2|Rabbit's} {1.1|tails} {2.1|are said} {3|to bring} {4.1|good luck} {5|to those who eat them.}
+AR: {2.1|بيقولوا} {0|إنو} {1.1|ذيول} {1.2|الأرانب} {3|بتجيب} {4.1|الحظ} {5|لمين بياكلها}
+LA: {2.1|biqoolu} {0|inno} {1.1|dhyool} {1.2|al-araanib} {3|bitjeeb} {4.1|al-hazz} {5|la-meen byaakilha}
+---
+#250
+EN: {1.1|It's rumored} {2|that} {3.1|some} {3.2|beggars} {4|carry} {5.2|a magical} {5.1|pendant} {6|which purifies} {7|their stomach.}
+AR: {1.0|في} {1.1|إشاعة} {2|إنو} {3.1|بعض} {3.2|الشحّادين} {4|حاملين} {5.1|قلادة} {5.2|سحرية} {6|بتنقّي} {7|معدتهم}
+LA: {1.0|fi} {1.1|ishaa'a} {2|inno} {3.1|ba'd} {3.2|ash-shahhaadeen} {4|haamleen} {5.1|qalaade} {5.2|sihriyye} {6|btnaqqi} {7|ma'idithom}
+---
+#251
+EN: {1|Zombies} {2|sometimes} {3|drop} {4.2|a strange} {4.1|potion.}
+AR: {1|الزومبي} {2|أحياناً} {3|بيوقّعوا} {4.1|جرعة} {4.2|غريبة}
+LA: {1|az-zombi} {2|ahyaanan} {3|biwaqq'u} {4.1|jur'a} {4.2|ghareebe}
+---
+#252
+EN: {1|Once} {2|I met} {3|this extraordinary} {4.1|bard} {5.1|who played} {6|a truly} {7|exquisite} {8.2|stringed} {8.1|instrument.} {9.1|He was} {9.2|so good} {10|that} {11|I even threw} {12.2|my expensive} {12.1|shoes} {13|at him!}
+AR: {1|بمرة} {2|قابلت} {4.1|شاعر جوّال} {3|استثنائي} {5.1|كان يعزف} {5.0|على} {8.1|آلة} {8.2|وترية} {7|راقية} {6|فعلاً.} {9.1|كان} {9.2|حلو} {10|لدرجة إني} {11|رميت} {13|عليه} {12.1|حذائي} {12.2|الغالي!}
+LA: {1|bi-marra} {2|qaabalt} {4.1|shaa'ir jawwaal} {3|istithnaa'i} {5.1|kaan yi'zif} {5.0|'ala} {8.1|aale} {8.2|watariyye} {7|raaqye} {6|fi'lan.} {9.1|kaan} {9.2|hilu} {10|la-darajet inni} {11|rameet} {13|'aleeh} {12.1|hidhaa'i} {12.2|al-ghaali!}
+---
+#253
+EN: {1|I've heard} {2|mummies} {3|carry} {4|a book} {5|that has} {6|power} {7|to resurrect} {8|the dead.}
+AR: {1|سمعت} {0|إنو} {2|المومياءات} {3|حاملة} {4|كتاب} {5|فيه} {6|قوة} {7|تحيي} {8|الموتى}
+LA: {1|smi't} {0|inno} {2|al-mumyaa'aat} {3|haamle} {4|kitaab} {5|feeh} {6|quwwe} {7|thyi} {8|al-mawta}
+---
+#254
+EN: {1|I swear} {2|I saw it.} {3|The executioner} {4|came back to life} {5|after} {6|he got} {7|his head} {6|lopped off!}
+AR: {1|بحلف} {2|إني شفتها.} {3|الجلاد} {4|رجع عالحياة} {5|بعد ما} {6|قطعوا} {7|راسه!}
+LA: {1|bahlif} {2|inni shuftha.} {3|al-jallaad} {4|rija' 'al-hayaa} {5|ba'd ma} {6|qata'u} {7|raaso!}
+---
+#255
+EN: {1.1|Those who gaze} {2.1|into} {2.2|deformed} {2.1|eyes} {3.1|mutate.} {4|But} {5|they say} {6|that} {7|sometimes} {8|the eyes} {9|carry} {10|a potion} {11|that makes} {12|creatures} {13|evolve.}
+AR: {1.0|اللي} {1.1|بيحدّقوا} {2.1|بعيون} {2.2|مشوّهة} {3.1|بيصيرلهم تشوّه.} {4|بس} {5|بيقولوا} {6|إنو} {7|أحياناً} {8|العيون} {9|بتحمل} {10|جرعة} {11|بتخلّي} {12|المخلوقات} {13|تتطوّر}
+LA: {1.0|illi} {1.1|bihaddiqu} {2.1|bi-'yoon} {2.2|mshawwaha} {3.1|biserilhom tashawwuh.} {4|bass} {5|biqoolu} {6|inno} {7|ahyaanan} {8|al-'yoon} {9|btihmil} {10|jur'a} {11|btkhalli} {12|al-makhlooqaat} {13|titatawwar}
+---
+#256
+EN: {1|Fairies} {2|hide} {3|a secret} {4|experience!}
+AR: {1|الجنيّات} {2|بتخبّي} {4|خبرة} {3|سرية!}
+LA: {1|al-jinniyyaat} {2|bitkhabbi} {4|khibra} {3|sirriyye!}
+---
+#257
+EN: {1.2|Don't} {1.1|underestimate} {2.1|the rock} {2.2|thrower.} {3|His rock} {4.1|can} {4.2|be} {5|very} {6|deadly.}
+AR: {1.2|ما} {1.1|تستهين} {2.2|برامي} {2.1|الحجارة.} {3|حجرته} {4.1|بتقدر} {4.2|تكون} {6|مميتة} {5|كتير}
+LA: {1.2|ma} {1.1|tistaheen} {2.2|bi-raami} {2.1|al-hjaara.} {3|hajarto} {4.1|btiqdar} {4.2|tkoon} {6|mumeete} {5|kteer}
+---
+#258
+EN: {1|Those} {2.1|silver-eyed} {1|witches} {3|are deadly.} {4.1|You} {4.2|won't} {5|stand a chance} {6|against} {7|their} {8|huge} {7|swords.} {9|I hear} {10.1|they} {10.2|aren't} {11.1|fully} {11.2|human,} {12|and} {13.1|one} {13.2|of them} {12|is supposed to} {14|carry} {15|an even more} {16.2|dangerous} {16.1|weapon.}
+AR: {1|الساحرات} {2.1|صاحبات العيون الفضية} {3|مميتات.} {4.2|ما} {4.1|بتقدر} {5|تقف} {6|قبالهن} {7|بسيوفهن} {8|الضخمة.} {9|سمعت} {10.1|إنهن} {10.2|مش} {11.2|بشر} {11.1|كاملين،} {12|والمفروض إنو} {13.1|وحدة} {13.2|منهن} {14|حاملة} {16.1|سلاح} {16.2|أخطر} {15|كمان}
+LA: {1|as-saahiraat} {2.1|saahbaat al-'yoon al-fiddiyye} {3|mumeetaat.} {4.2|ma} {4.1|btiqdar} {5|tuqaf} {6|qbaalhin} {7|bi-syoofhin} {8|ad-dakhme.} {9|smi't} {10.1|inno-hin} {10.2|mish} {11.2|bashar} {11.1|kaamleen,} {12|wal-mafrood inno} {13.1|wahde} {13.2|minhin} {14|haamle} {16.1|silaah} {16.2|akhtar} {15|kamaan}
+---
+#259
+EN: {1|I saw} {2|a cupid} {3|carrying} {4|very} {5|heavy...} {6|thing.}
+AR: {1|شفت} {2|كيوبيد} {3|حامل} {6|إشي...} {5|تقيل} {4|كتير}
+LA: {1|shuft} {2|Cupid} {3|haamil} {6|ishi...} {5|tqeel} {4|kteer}
+---
+#260
+EN: {1|I met} {2|my god} {3|in a dream!}
+AR: {1|قابلت} {2|إلهي} {3|بالحلم!}
+LA: {1|qaabalt} {2|ilaahi} {3|bil-hilm!}
+---
+#261
+EN: {1.1|If} {1.2|you ever encounter} {2|a} {3.1|four-armed} {2|monster} {4|wearing} {5|a yellow} {6|necklace,} {7|you'd better} {8|run} {9.1|like hell.}
+AR: {1.1|إذا} {1.2|صادفت} {2|وحش} {3.1|بأربع إيدين} {4|لابس} {6|قلادة} {5|صفرا،} {7|الأحسن} {8|تهرب} {9.1|بأسرع} {9.0|ما فيك}
+LA: {1.1|iza} {1.2|saadaft} {2|wahsh} {3.1|bi-arba' eedeen} {4|laabis} {6|qalaade} {5|safra,} {7|al-ahsan} {8|tihrub} {9.1|bi-asra'} {9.0|ma feek}
+---
+#262
+EN: {1.2|Rogue} {1.1|assassins} {2|sometimes} {3|carry} {4.2|a magical} {4.1|necklace} {5|that gives you} {6|an extra} {7|attack.}
+AR: {1.1|القتلة} {1.2|المارقين} {2|أحياناً} {3|حاملين} {4.1|قلادة} {4.2|سحرية} {5|بتعطيك} {7|هجوم} {6|زيادة}
+LA: {1.1|al-qatale} {1.2|al-maarqeen} {2|ahyaanan} {3|haamleen} {4.1|qalaade} {4.2|sihriyye} {5|bti'teek} {7|hujoom} {6|ziyaade}
+---
+#263
+EN: {1.1|Some} {1.2|nobles} {2|collect} {3|strange} {4|things.}
+AR: {1.1|بعض} {1.2|النبلاء} {2|بيجمعوا} {4|أشياء} {3|غريبة}
+LA: {1.1|ba'd} {1.2|an-nubala} {2|byijma'u} {4|ashyaa} {3|ghareebe}
+---
+#264
+EN: {1.1|Watch out} {1.2|for} {2|drunkards} {3|at parties!} {4|They sometimes} {5|throw} {6|crazy} {7|things} {8|at you.}
+AR: {1.1|انتبه} {1.2|من} {2|السكرانين} {3|بالحفلات!} {4|أحياناً} {5|بيرموا} {8|عليك} {7|أشياء} {6|مجنونة}
+LA: {1.1|intibih} {1.2|min} {2|as-sakraaneen} {3|bil-hafalaat!} {4|ahyaanan} {5|byirmu} {8|'aleek} {7|ashyaa} {6|majnoone}
+---
+#265
+EN: {1|I saw} {2|a robot} {3|wearing} {4|a red} {5|plate} {6|girdle.}
+AR: {1|شفت} {2|روبوت} {3|لابس} {6|حزام} {5|صفايح} {4|أحمر}
+LA: {1|shuft} {2|robot} {3|laabis} {6|hzaam} {5|safaayih} {4|ahmar}
+---
+#266
+EN: {1.2|A magical} {1.1|scroll} {2|imps} {3|carry} {4.1|can} {4.2|change} {5|the name} {6.1|of an artifact.}
+AR: {1.0|في} {1.1|لفيفة} {1.2|سحرية} {3|حاملينها} {2|العفاريت} {4.1|بتقدر} {4.2|تغيّر} {5|اسم} {6.1|قطعة أثرية}
+LA: {1.0|fi} {1.1|lafeefe} {1.2|sihriyye} {3|haamleenha} {2|al-'afaareet} {4.1|btiqdar} {4.2|tghayyir} {5|ism} {6.1|qit'a athariyye}
+---
+#267
+EN: {1.1|The} {1.2|innocent} {1.1|girl} {2|in Yowyn} {3|has} {4|a secret} {5|treasure.}
+AR: {1.1|البنت} {1.2|البريئة} {2|بيووين} {3|عندها} {5|كنز} {4|سري}
+LA: {1.1|al-bint} {1.2|al-baree'a} {2|bi-Yowyn} {3|'indha} {5|kanz} {4|sirri}
+---
+#268
+EN: {1.1|Some time} {1.2|ago,} {2|I saw} {3.1|a hermit} {3.2|crab} {4|carrying} {5|a beautiful} {6|shell} {7.1|I've never seen} {8.1|before.}
+AR: {1.2|من} {1.1|فترة،} {2|شفت} {3.2|سلطعون} {3.1|ناسك} {4|حامل} {6|صدفة} {5|حلوة} {7.1|ما شفت متلها} {8.1|من قبل}
+LA: {1.2|min} {1.1|fatra,} {2|shuft} {3.2|slat'oon} {3.1|naasik} {4|haamil} {6|sadafe} {5|hilwe} {7.1|ma shuft mitilha} {8.1|min qabl}
+---
+#269
+EN: {1|Those} {2|robbing} {1|bastards,} {3|I hear} {4.1|they are} {4.2|addicted} {5.1|to} {5.2|some drugs.}
+AR: {1|هالأوغاد} {2|الحرامية،} {3|سمعت} {4.1|إنهم} {4.2|مدمنين} {5.1|على} {5.2|مخدرات}
+LA: {1|hal-awghaad} {2|al-haraamiyye,} {3|smi't} {4.1|innhom} {4.2|mudmineen} {5.1|'ala} {5.2|mukhaddiraat}
+---
+#270
+EN: {1|I can} {2|handle} {3|bandits} {4|myself.} {5.1|We have to} {5.2|be} {6|tough.}
+AR: {1|بقدر} {2|أواجه} {3|الحرامية} {4|لحالي.} {5.1|لازم} {5.2|نكون} {6|أقوياء}
+LA: {1|baqdar} {2|awaajih} {3|al-haraamiyye} {4|la-haali.} {5.1|laazim} {5.2|nkoon} {6|aqwiyaa}
+---
+#271
+EN: {1|Running} {2|a store} {0|is} {3|hard} {4|work!}
+AR: {1|إدارة} {2|محل} {4|شغل} {3|صعب!}
+LA: {1|idaaret} {2|mahall} {4|shughul} {3|sa'b!}
+---
+#272
+EN: {1|I have} {2|confidence} {3|in my assortment} {4|of goods.}
+AR: {1|عندي} {2|ثقة} {3|بتشكيلة} {4|بضاعتي}
+LA: {1|'indi} {2|thiqa} {3|bi-tashkeelet} {4|badaa'ti}
+---
+#273
+EN: {1|I feel} {2|the world} {3|is growing} {4|more and more dangerous.}
+AR: {1|بحسّ} {0|إنو} {2|العالم} {3|عم يصير} {4|أخطر وأخطر}
+LA: {1|bahiss} {0|inno} {2|al-'aalam} {3|'am yseer} {4|akhtar w-akhtar}
+---
+#274
+EN: {1.1|I} {1.2|can't} {2|give you} {3|a fair} {4|price} {5|if} {6|your weapons} {7|and armors} {8|aren't} {9|fully} {10|identified.}
+AR: {1.2|ما} {1.1|بقدر} {2|أعطيك} {4|سعر} {3|عادل} {5|إذا} {6|أسلحتك} {7|ودروعك} {8|مش} {10|متعرّفة} {9|بالكامل}
+LA: {1.2|ma} {1.1|baqdar} {2|a'teek} {4|si'r} {3|'aadil} {5|iza} {6|asslihtak} {7|w-duroo'ak} {8|mish} {10|mit'arrfe} {9|bil-kaamil}
+---
+#275
+EN: {1.1|He} {1.1|he} {1.1|he.} {2|I think} {3|I have} {4|just} {5.1|what you need.}
+AR: {1.1|هيه} {1.1|هيه} {1.1|هيه.} {2|بظن} {0|إنو} {3|معي} {4|بالضبط} {5.0|اللي} {5.1|بدك ياه}
+LA: {1.1|heeh} {1.1|heeh} {1.1|heeh.} {2|bazunn} {0|inno} {3|ma'i} {4|biz-zabt} {5.0|illi} {5.1|biddak yaah}
+---
+#276
+EN: {1.2|Don't} {1.1|look} {2|at me} {3|like that.}
+AR: {1.2|ما} {1.1|تتطلّع} {2|فيّي} {3|هيك}
+LA: {1.2|ma} {1.1|titalla'} {2|fiyyi} {3|heek}
+---
+#277
+EN: {1|What's} {2|your problem?}
+AR: {1|شو} {2|مشكلتك؟}
+LA: {1|shu} {2|mushkiltak?}
+---

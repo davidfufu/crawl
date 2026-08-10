@@ -1,0 +1,4 @@
+// Environmental and timed-effect narration.
+// cloud.cc, areas.cc, terrain.cc, and timed-effects.cc were audited.
+// All eligible static player-facing messages are already aligned elsewhere;
+// dynamic, map-rendering, UI, debug, and fragmentary messages are excluded.

@@ -1,0 +1,528 @@
+// Uncovered full player-facing spell-effect narration from spl-other.cc and spl-selfench.cc.
+
+# runtime_gap_draw_power_deaths_door
+EN: {1.1|You can't} {1.2|draw} {1.3|power} {1.4|from} {1.5|your own body} {2.1|while} {2.2|in death's door.}
+AR: {1.1|مَا} {1.1|بْتِقْدَرْ} {1.2|تِسْحَبْ} {1.3|قُوَّة} {1.4|مِنْ} {1.5|جِسْمَكْ} {2.1|وَإِنْتَ} {2.2|بِبَابْ} {2.2|الْمَوْتْ.}
+LA: {1.1|mā} {1.1|btiqdar} {1.2|tisaḥab} {1.3|quwwe} {1.4|min} {1.5|jismak} {2.1|w-ʾinta} {2.2|bi-bāb} {2.2|il-mawt.}
+
+# runtime_gap_body_bloodless
+EN: {1.1|Your body} {2.1|is} {2.2|bloodless.}
+AR: {1.1|جِسْمَكْ} {2.1|مَا} {2.1|فِيهْ} {2.2|دَمْ.}
+LA: {1.1|jismak} {2.1|mā} {2.1|fīh} {2.2|dam.}
+
+# runtime_gap_draw_power_fails
+EN: {1.1|Your attempt} {1.2|to draw} {1.3|power} {1.4|from} {1.5|your own body} {2.1|fails.}
+AR: {1.1|مُحَاوَلَتَكْ} {1.2|تِسْحَبْ} {1.3|قُوَّة} {1.4|مِنْ} {1.5|جِسْمَكْ} {2.1|بْتِفْشَلْ.}
+LA: {1.1|muḥāwalatak} {1.2|tisaḥab} {1.3|quwwe} {1.4|min} {1.5|jismak} {2.1|btifshal.}
+
+# runtime_gap_draw_magical_energy
+EN: {1.1|You draw} {1.2|magical} {1.3|energy} {2.1|from} {2.2|your own body!}
+AR: {1.1|بْتِسْحَبْ} {1.3|طَاقَة} {1.2|سِحْرِيِّة} {2.1|مِنْ} {2.2|جِسْمَكْ!}
+LA: {1.1|btisaḥab} {1.3|ṭāqa} {1.2|siḥriyye} {2.1|min} {2.2|jismak!}
+
+# runtime_gap_malign_forces_await
+EN: {1.1|Malign} {1.2|forces} {1.3|permeate} {1.4|your being,} {2.1|awaiting} {2.2|release.}
+AR: {1.2|قُوَى} {1.1|شِرِّيرِة} {1.3|بْتِسْرِي} {1.4|بِكِيَانَكْ،} {2.1|وَنَاطْرَة} {2.2|تِتْحَرَّرْ.}
+LA: {1.2|quwa} {1.1|shirrīre} {1.3|btisri} {1.4|bi-kiyānak,} {2.1|w-nāṭra} {2.2|titḥarrar.}
+
+# runtime_gap_dismiss_zombies
+EN: {1.1|You dismiss} {1.2|your zombies} {2.1|and call upon} {2.2|the dead} {2.3|to rise} {2.4|afresh.}
+AR: {1.1|بْتِصَرِّفْ} {1.2|زُومْبِيزَاتَكْ} {2.1|وبْتِنَادِي} {2.2|الْمَوْتَى} {2.3|يِقُومُوا} {2.4|مِنْ} {2.4|جْدِيدْ.}
+LA: {1.1|btiṣarrif} {1.2|zūmbīzātak} {2.1|w-btinādi} {2.2|il-mawta} {2.3|yqūmu} {2.4|min} {2.4|jdīd.}
+
+# runtime_gap_call_dead_rise
+EN: {1.1|You call upon} {1.2|the dead} {2.1|to rise.}
+AR: {1.1|بْتِنَادِي} {1.2|الْمَوْتَى} {2.1|يِقُومُوا.}
+LA: {1.1|btinādi} {1.2|il-mawta} {2.1|yqūmu.}
+
+# runtime_gap_nothing_answered_call
+EN: {1.1|Nothing} {1.2|appears} {2.1|to have answered} {2.2|your call.}
+AR: {1.1|مَا} {1.2|بَيِّنْ} {1.1|إِشِي} {2.0|إِنُّه} {2.1|رَدّْ} {2.0|عَلَى} {2.2|نِدَاكْ.}
+LA: {1.1|mā} {1.2|bayyan} {1.1|ishi} {2.0|innu} {2.1|radd} {2.0|ʿala} {2.2|nidāk.}
+
+# runtime_gap_intoxicate_foes
+EN: {1.1|You attempt} {2.1|to intoxicate} {2.2|your foes!}
+AR: {1.1|بْتِحَاوِلْ} {2.1|تْسَكِّرْ} {2.2|خُصُومَكْ!}
+LA: {1.1|btiḥāwil} {2.1|tsakkir} {2.2|khuṣūmak!}
+
+# runtime_gap_world_spins
+EN: {1.1|The world} {2.1|spins} {2.2|around you!}
+AR: {1.1|الدُّنْيَا} {2.1|بْتِلُفّْ} {2.2|حَوَالَيْكْ!}
+LA: {1.1|id-dunya} {2.1|btiluff} {2.2|ḥawālēk!}
+
+# runtime_gap_no_sigils_nearby
+EN: {1.1|There was} {1.2|nowhere} {1.3|nearby} {2.1|to inscribe} {2.2|sigils!}
+AR: {1.1|مَا} {1.1|كَانْ} {1.2|فِي} {1.2|مَحَلّ} {1.3|قَرِيبْ} {2.1|تِنْقُشْ} {2.0|عَلَيْهْ} {2.2|رُمُوزْ!}
+LA: {1.1|mā} {1.1|kān} {1.2|fī} {1.2|maḥall} {1.3|qarīb} {2.1|tinqush} {2.0|ʿalēh} {2.2|rumūz!}
+
+# runtime_gap_inscribe_pair_sigils
+EN: {1.1|You inscribe} {2.1|a pair} {2.2|of binding} {2.3|sigils.}
+AR: {1.1|بْتِنْقُشْ} {2.1|زَوْجْ} {2.3|رُمُوزْ} {2.2|رَبْطْ.}
+LA: {1.1|btinqush} {2.1|zawj} {2.3|rumūz} {2.2|rabṭ.}
+
+# runtime_gap_inscribe_binding_sigil
+EN: {1.1|You inscribe} {2.1|a binding} {2.2|sigil.}
+AR: {1.1|بْتِنْقُشْ} {2.2|رَمْزْ} {2.1|رَبْطْ.}
+LA: {1.1|btinqush} {2.2|ramz} {2.1|rabṭ.}
+
+# runtime_gap_slip_past_sigil
+EN: {1.1|You slip} {1.2|past} {2.1|the binding} {2.2|sigil.}
+AR: {1.1|بْتِفْلِتْ} {1.2|مِنْ} {1.2|جَنْبْ} {2.2|رَمْزْ} {2.1|الرَّبْطْ.}
+LA: {1.1|btiflit} {1.2|min} {1.2|janb} {2.2|ramz} {2.1|ir-rabṭ.}
+
+# runtime_gap_bound_by_sigil
+EN: {1.1|You move} {1.2|over} {1.3|the binding} {1.4|sigil} {2.1|and are bound} {2.2|in place!}
+AR: {1.1|بْتِمْشِي} {1.2|فَوْقْ} {1.4|رَمْزْ} {1.3|الرَّبْطْ} {2.1|وبْتِنْرَبَطْ} {2.2|مَحَلَّكْ!}
+LA: {1.1|btimshi} {1.2|fawq} {1.4|ramz} {1.3|ir-rabṭ} {2.1|w-btinrabaṭ} {2.2|maḥallak!}
+
+# runtime_gap_deaths_door_defiant
+EN: {1.1|You stand} {1.2|defiantly} {2.1|in} {2.3|death's} {2.2|doorway!}
+AR: {1.1|بْتِوْقَفْ} {1.2|بِتَحَدِّي} {2.1|عَ} {2.2|بَابْ} {2.3|الْمَوْتْ!}
+LA: {1.1|btiwqaf} {1.2|bi-taḥaddi} {2.1|ʿa} {2.2|bāb} {2.3|il-mawt!}
+
+# runtime_gap_hourglass_sand
+EN: {1.1|You seem} {1.2|to hear} {2.1|sand} {2.2|running} {2.3|through} {2.4|an hourglass...}
+AR: {1.1|كَإِنَّكْ} {1.2|بْتِسْمَعْ} {2.1|رَمْلْ} {2.2|بْيِنْزَلْ} {2.3|بِسَاعَة} {2.4|رَمْلِيِّة...}
+LA: {1.1|kaʾinnak} {1.2|btismaʿ} {2.1|raml} {2.2|byinzal} {2.3|bi-sāʿa} {2.4|ramliyye...}
+
+# runtime_gap_icy_armour_melts
+EN: {1.1|Your} {1.2|icy} {1.1|armour} {2.1|melts away.}
+AR: {1.1|دِرْعَكْ} {1.2|الْجْلِيدِي} {2.1|بْيِذُوبْ.}
+LA: {1.1|dirʿak} {1.2|il-jlīdi} {2.1|byidhūb.}
+
+# runtime_gap_icy_armour_thickens
+EN: {1.1|Your} {1.2|icy} {1.1|armour} {2.1|thickens.}
+AR: {1.1|دِرْعَكْ} {1.2|الْجْلِيدِي} {2.1|بْيِصِيرْ} {2.1|أَسْمَكْ.}
+LA: {1.1|dirʿak} {1.2|il-jlīdi} {2.1|byiṣīr} {2.1|ʾasmak.}
+
+# runtime_gap_ice_covers_body
+EN: {1.1|A film} {1.2|of ice} {2.1|covers} {2.2|your body!}
+AR: {1.1|طَبَقِة} {1.2|جْلِيدْ} {2.1|بْتِغَطِّي} {2.2|جِسْمَكْ!}
+LA: {1.1|ṭabaqe} {1.2|jlīd} {2.1|btighaṭṭi} {2.2|jismak!}
+
+# runtime_gap_flame_cloak_flares
+EN: {1.1|Your cloak} {1.2|of flame} {2.1|flares} {2.2|fiercely!}
+AR: {1.1|عَبَايَة} {1.2|النَّارْ} {1.1|تَبَعْتَكْ} {2.1|بْتِشْعَلْ} {2.2|بِقُوَّة!}
+LA: {1.1|ʿabāyet} {1.2|in-nār} {1.1|tabaʿtak} {2.1|btishʿal} {2.2|bi-quwwe!}
+
+# runtime_gap_flame_cloak_icy_armour
+EN: {1.1|A} {1.2|sizzling} {1.1|cloak} {1.3|of flame} {2.1|settles} {2.2|atop} {2.3|your} {2.4|icy} {2.3|armour.}
+AR: {1.1|عَبَايَة} {1.3|نَارْ} {1.2|بِتِزِزّْ} {2.1|بْتِسْتَقِرّ} {2.2|فَوْقْ} {2.3|دِرْعَكْ} {2.4|الْجْلِيدِي.}
+LA: {1.1|ʿabāyet} {1.3|nār} {1.2|btizizz} {2.1|btistaqirr} {2.2|fawq} {2.3|dirʿak} {2.4|il-jlīdi.}
+
+# runtime_gap_protective_flame_cloak
+EN: {1.1|A protective} {1.2|cloak} {1.3|of flame} {2.1|settles} {2.2|atop you.}
+AR: {1.2|عَبَايَة} {1.3|نَارْ} {1.1|وَاقِيِة} {2.1|بْتِسْتَقِرّ} {2.2|عَلَيْكْ.}
+LA: {1.2|ʿabāyet} {1.3|nār} {1.1|wāqiye} {2.1|btistaqirr} {2.2|ʿalēk.}
+
+# runtime_gap_painful_healing
+EN: {1.1|Your body} {1.2|is healed} {2.1|in an} {2.2|amazingly} {2.3|painful} {2.1|way.}
+AR: {1.1|جِسْمَكْ} {1.2|بْيِتْعَالَجْ} {2.1|بْطَرِيقِة} {2.3|مُوجِعِة} {2.2|بِشَكِلْ} {2.2|عَجِيبْ.}
+LA: {1.1|jismak} {1.2|byitʿālaj} {2.1|b-ṭarīqe} {2.3|mūjʿe} {2.2|bi-shakl} {2.2|ʿajīb.}
+
+# runtime_gap_life_own_hands
+EN: {1.1|Your life} {2.0|is} {2.1|in your own hands} {2.2|once again.}
+AR: {1.1|حَيَاتَكْ} {2.2|رَجْعَتْ} {2.1|بِإِيدَيْكْ.}
+LA: {1.1|ḥayātak} {2.2|rajʿat} {2.1|bi-ʾīdēk.}
+
+# runtime_gap_release_fallen_cycle
+EN: {1.1|You release} {1.2|your grip} {1.3|on the fallen} {2.1|and begin} {2.2|the cycle} {2.3|anew!}
+AR: {1.1|بْتِفُكّ} {1.2|قَبْضَتَكْ} {1.3|عَنِ} {1.3|الْوَاقْعِينْ} {2.1|وبْتِبْدَا} {2.2|الدَّوْرَة} {2.3|مِنْ} {2.3|جْدِيدْ!}
+LA: {1.1|btifukk} {1.2|qabḍatak} {1.3|ʿan} {1.3|il-wāqʿīn} {2.1|w-btibda} {2.2|id-dawra} {2.3|min} {2.3|jdīd!}
+
+# runtime_gap_call_remnants_fallen
+EN: {1.1|You call out} {2.1|to the remnants} {2.2|of the fallen!}
+AR: {1.1|بْتِنَادِي} {2.1|بَقَايَا} {2.2|الْوَاقْعِينْ!}
+LA: {1.1|btinādi} {2.1|baqāya} {2.2|il-wāqʿīn!}
+
+# runtime_gap_fallen_lash_pain
+EN: {1.1|The fallen} {2.1|lash out} {2.2|in pain!}
+AR: {1.1|الْوَاقْعِينْ} {2.1|بْيِضْرِبُوا} {2.2|مِنَ} {2.2|الْوَجَعْ!}
+LA: {1.1|il-wāqʿīn} {2.1|byiḍribu} {2.2|min} {2.2|il-wajaʿ!}
+
+# runtime_gap_profound_silence
+EN: {1.1|A profound} {1.2|silence} {2.1|engulfs you.}
+AR: {1.2|صَمْتْ} {1.1|عَمِيقْ} {2.1|بْيِغْمْرَكْ.}
+LA: {1.2|ṣamt} {1.1|ʿamīq} {2.1|byighmrak.}
+
+# runtime_gap_ground_liquefied
+EN: {1.1|The ground} {1.2|around you} {2.1|becomes} {2.2|liquefied!}
+AR: {1.1|الْأَرْضْ} {1.2|حَوَالَيْكْ} {2.1|بْتِصِيرْ} {2.2|سَايِلِة!}
+LA: {1.1|il-ʾarḍ} {1.2|ḥawālēk} {2.1|btiṣīr} {2.2|sāyle!}
+
+# runtime_gap_no_sprites_targets
+EN: {1.1|There is} {1.2|nobody} {1.3|nearby} {2.1|that the sprites} {2.2|are interested in.}
+AR: {1.1|مَا} {1.1|فِي} {1.2|حَدَا} {1.3|قَرِيبْ} {2.1|الْجِنِّيَّاتْ} {2.2|مُهْتَمِّينْ} {2.2|فِيهْ.}
+LA: {1.1|mā} {1.1|fī} {1.2|ḥada} {1.3|qarīb} {2.1|il-jinniyyāt} {2.2|mhtammīn} {2.2|fīh.}
+
+# runtime_gap_ready_explosive_catalyst
+EN: {1.1|You ready} {2.1|an explosive} {2.2|catalyst.}
+AR: {1.1|بْتِجَهِّزْ} {2.2|مُحَفِّزْ} {2.1|مُتَفَجِّرْ.}
+LA: {1.1|btijahhiz} {2.2|muḥaffiz} {2.1|mutafajjir.}
+
+// Uncovered full player-facing action and status narration from adjacent runtime sources.
+
+# runtime_gap_god_no_gold
+EN: {1.1|You don't have} {1.3|enough} {1.2|gold} {2.1|for that!}
+AR: {1.1|مَعَكْ} {1.2|ذَهَبْ} {1.3|كَافِي} {2.1|لِهَيكْ!}
+LA: {1.1|maʿak} {1.2|dhahab} {1.3|kāfi} {2.1|la-hēk!}
+
+# runtime_gap_god_no_merchants
+EN: {1.1|No} {1.2|merchants} {2.1|are willing} {2.2|to come} {2.3|to this location.}
+AR: {1.1|مَا} {1.1|فِي} {1.2|تُجَّارْ} {2.1|رَاضْيِينْ} {2.2|يِيجُوا} {2.3|لِهَالْمَكَانْ.}
+LA: {1.1|mā} {1.1|fī} {1.2|tujjār} {2.1|rāḍyīn} {2.2|yīju} {2.3|la-hal-makān.}
+
+# runtime_gap_god_open_floor_merchant
+EN: {1.1|You need} {1.2|to be standing} {1.3|on} {1.4|open floor} {2.1|to call} {2.2|a merchant.}
+AR: {1.1|لَازِمْ} {1.2|تْكُونْ} {1.2|وَاقِفْ} {1.3|عَلَى} {1.4|أَرْضْ} {1.4|فَاضْيِة} {2.1|تِنَادِي} {2.2|تَاجِرْ.}
+LA: {1.1|lāzim} {1.2|tkūn} {1.2|wāqif} {1.3|ʿala} {1.4|ʾarḍ} {1.4|fāḍye} {2.1|tinādi} {2.2|tājir.}
+
+# runtime_gap_god_no_gold_fund
+EN: {1.1|You don't have} {1.3|enough} {1.2|gold} {2.1|to fund} {2.2|that merchant!}
+AR: {1.1|مَعَكْ} {1.2|ذَهَبْ} {1.3|كَافِي} {2.1|تْمَوِّلْ} {2.2|هَالتَّاجِرْ!}
+LA: {1.1|maʿak} {1.2|dhahab} {1.3|kāfi} {2.1|tmawwil} {2.2|hal-tājir!}
+
+# runtime_gap_god_not_enough_space
+EN: {1.1|There isn't} {1.3|enough} {1.2|space} {2.1|here!}
+AR: {1.1|مَا} {1.1|فِي} {1.2|مَسَاحَة} {1.3|كَافْيِة} {2.1|هُونْ!}
+LA: {1.1|mā} {1.1|fī} {1.2|masāḥa} {1.3|kāfye} {2.1|hūn!}
+
+# runtime_gap_god_too_terrified_leap
+EN: {1.1|You are} {1.3|too} {1.2|terrified} {2.1|to leap} {2.2|around!}
+AR: {1.1|إِنْتَ} {1.2|مَرْعُوبْ} {1.3|كَتِيرْ} {2.1|تِنْطّْ} {2.2|حَوَالَيْكْ!}
+LA: {1.1|ʾinta} {1.2|marʿūb} {1.3|ktīr} {2.1|tinnṭ} {2.2|ḥawālēk!}
+
+# runtime_gap_god_cant_leap_monster
+EN: {1.1|You can't} {1.2|leap} {2.1|on top of} {2.2|the monster!}
+AR: {1.1|مَا} {1.1|بْتِقْدَرْ} {1.2|تِنْطّْ} {2.1|فَوْقْ} {2.2|الْوَحْشْ!}
+LA: {1.1|mā} {1.1|btiqdar} {1.2|tinnṭ} {2.1|fawq} {2.2|il-waḥsh!}
+
+# runtime_gap_god_cant_leap_sea
+EN: {1.1|You can't} {1.2|leap} {2.1|into the sea!}
+AR: {1.1|مَا} {1.1|بْتِقْدَرْ} {1.2|تِنْطّْ} {2.1|بِالْبَحَرْ!}
+LA: {1.1|mā} {1.1|btiqdar} {1.2|tinnṭ} {2.1|bi-il-baḥar!}
+
+# runtime_gap_god_cant_leap_lava
+EN: {1.1|You can't} {1.2|leap} {2.1|into the sea} {2.2|of lava!}
+AR: {1.1|مَا} {1.1|بْتِقْدَرْ} {1.2|تِنْطّْ} {2.1|بِبَحَرْ} {2.2|الْحَمَمْ!}
+LA: {1.1|mā} {1.1|btiqdar} {1.2|tinnṭ} {2.1|bi-baḥar} {2.2|il-ḥamam!}
+
+# runtime_gap_god_blocked_leap
+EN: {1.1|Something} {1.2|unexpectedly} {1.3|blocks you,} {2.1|preventing} {2.2|you from leaping!}
+AR: {1.1|إِشِي} {1.2|مَا} {1.2|تَوَقَّعْتُهْ} {1.3|بْيِمْنَعَكْ،} {2.1|وَمَا} {2.1|بْخَلِّيكْ} {2.2|تِنْطّْ!}
+LA: {1.1|ishi} {1.2|mā} {1.2|twaqqaʿtu} {1.3|byimnaʿak,} {2.1|w-mā} {2.1|bkhallīk} {2.2|tinnṭ!}
+
+# runtime_gap_god_cant_stand_monster
+EN: {1.1|You can't} {1.2|stand} {2.1|on top of} {2.2|the monster!}
+AR: {1.1|مَا} {1.1|بْتِقْدَرْ} {1.2|تُوقَفْ} {2.1|فَوْقْ} {2.2|الْوَحْشْ!}
+LA: {1.1|mā} {1.1|btiqdar} {1.2|tūqaf} {2.1|fawq} {2.2|il-waḥsh!}
+
+# runtime_gap_god_cant_pass_sea
+EN: {1.1|You can't} {1.2|line pass} {2.1|into the sea!}
+AR: {1.1|مَا} {1.1|بْتِقْدَرْ} {1.2|تِمُرّْ} {2.1|بِالْبَحَرْ!}
+LA: {1.1|mā} {1.1|btiqdar} {1.2|timurr} {2.1|bi-il-baḥar!}
+
+# runtime_gap_god_cant_pass_lava
+EN: {1.1|You can't} {1.2|line pass} {2.1|into the sea} {2.2|of lava!}
+AR: {1.1|مَا} {1.1|بْتِقْدَرْ} {1.2|تِمُرّْ} {2.1|بِبَحَرْ} {2.2|الْحَمَمْ!}
+LA: {1.1|mā} {1.1|btiqdar} {1.2|timurr} {2.1|bi-baḥar} {2.2|il-ḥamam!}
+
+# runtime_gap_god_blocked_pass
+EN: {1.1|Something} {1.2|unexpectedly} {1.3|blocks you,} {2.1|preventing} {2.2|you from passing!}
+AR: {1.1|إِشِي} {1.2|مَا} {1.2|تَوَقَّعْتُهْ} {1.3|بْيِمْنَعَكْ،} {2.1|وَمَا} {2.1|بْخَلِّيكْ} {2.2|تِمُرّْ!}
+LA: {1.1|ishi} {1.2|mā} {1.2|twaqqaʿtu} {1.3|byimnaʿak,} {2.1|w-mā} {2.1|bkhallīk} {2.2|timurr!}
+
+# runtime_gap_god_ancestor_elsewhere
+EN: {1.1|You can't} {1.2|make this choice} {2.1|while your ancestor} {2.2|is elsewhere.}
+AR: {1.1|مَا} {1.1|بْتِقْدَرْ} {1.2|تِخْتَارْ} {1.2|هَيكْ} {2.1|وَسَلَفَكْ} {2.2|بْمَكَانْ} {2.2|تَانِي.}
+LA: {1.1|mā} {1.1|btiqdar} {1.2|tikhtār} {1.2|hēk} {2.1|w-salafak} {2.2|bi-makān} {2.2|tāni.}
+
+# runtime_gap_god_no_monster_duel
+EN: {1.1|You can see} {1.2|no monster} {1.3|there} {2.1|to duel!}
+AR: {1.1|مَا} {1.1|بْتْشُوفْ} {1.2|وَحْشْ} {1.3|هْنِيكْ} {2.1|تِتْبَارَزْ} {1.2|مَعُهْ!}
+LA: {1.1|mā} {1.1|btshūf} {1.2|waḥsh} {1.3|hnīk} {2.1|titbāraz} {1.2|maʿu!}
+
+# runtime_gap_god_cannot_duel
+EN: {1.1|You cannot} {1.2|duel} {2.1|that!}
+AR: {1.1|مَا} {1.1|بْتِقْدَرْ} {1.2|تِتْبَارَزْ} {2.1|مَعْ} {2.1|هَادْ!}
+LA: {1.1|mā} {1.1|btiqdar} {1.2|titbāraz} {2.1|maʿ} {2.1|hād!}
+
+# runtime_gap_deck_entropy
+EN: {1.1|You radiate} {2.1|a wave} {2.2|of entropy!}
+AR: {1.1|بْتِشِعّْ} {2.1|مَوْجِة} {2.2|فَوْضَى!}
+LA: {1.1|btishiʿʿ} {2.1|mawje} {2.2|fawḍa!}
+
+# runtime_gap_deck_torment_symbol
+EN: {1.1|You reveal} {2.1|a symbol} {2.2|of torment!}
+AR: {1.1|بْتْكْشِفْ} {2.1|رَمْزْ} {2.2|عَذَابْ!}
+LA: {1.1|btkshif} {2.1|ramz} {2.2|ʿadhāb!}
+
+# runtime_gap_deck_regenerate
+EN: {1.1|You begin} {1.3|rapidly} {1.2|regenerating} {2.1|health} {2.2|and magic.}
+AR: {1.1|بْتِبْدَا} {1.2|تِتْعَافَى} {1.3|بِسُرْعَة} {2.1|صِحَّة} {2.2|وَسِحِرْ.}
+LA: {1.1|btibda} {1.2|titʿāfa} {1.3|bi-surʿa} {2.1|ṣiḥḥa} {2.2|w-siḥir.}
+
+# runtime_gap_deck_escape_divine_attention
+EN: {1.1|You} {1.2|somehow} {1.1|manage} {2.1|to escape} {2.2|divine} {2.3|attention...}
+AR: {1.2|بِطَرِيقَة} {1.2|مَا} {1.1|بْتِقْدَرْ} {2.1|تِهْرُبْ} {2.0|مِنْ} {2.3|اِنْتِبَاهْ} {2.2|إِلَهِي...}
+LA: {1.2|bi-ṭarīqa} {1.2|mā} {1.1|btiqdar} {2.1|tihrub} {2.0|min} {2.3|intibāh} {2.2|ʾilāhi...}
+
+# runtime_gap_deck_smoke
+EN: {1.1|You see} {2.1|a puff} {2.2|of smoke.}
+AR: {1.1|بْتْشُوفْ} {2.1|نَفْخَة} {2.2|دُخَّانْ.}
+LA: {1.1|btshūf} {2.1|nafḵha} {2.2|dukhkhān.}
+
+# runtime_gap_deck_unfriendly_presence
+EN: {1.1|You sense} {2.1|the presence} {2.2|of something} {2.3|unfriendly.}
+AR: {1.1|بْتِحِسّْ} {2.1|بِوُجُودْ} {2.2|إِشِي} {2.3|مُعَادِي.}
+LA: {1.1|btiḥiss} {2.1|bi-wujūd} {2.2|ishi} {2.3|muʿādi.}
+
+# runtime_gap_deck_clouds_foes
+EN: {1.1|Clouds} {1.2|appear} {2.1|around} {2.2|your foes!}
+AR: {1.1|غُيُومْ} {1.2|بْتِظْهَرْ} {2.1|حَوَالَيْنْ} {2.2|خُصُومَكْ!}
+LA: {1.1|ghuyūm} {1.2|btizhar} {2.1|ḥawālēn} {2.2|khuṣūmak!}
+
+# runtime_gap_deck_magic_surge
+EN: {1.1|You feel} {2.1|a surge} {2.2|of magic.}
+AR: {1.1|بْتِحِسّْ} {2.1|بِدَفْعَة} {2.2|سِحِرْ.}
+LA: {1.1|btiḥiss} {2.1|bi-dafʿa} {2.2|siḥir.}
+
+# runtime_gap_quiver_injured_reckless
+EN: {1.1|You are} {1.2|too} {1.3|injured} {2.1|to fight} {2.2|recklessly!}
+AR: {1.1|إِنْتَ} {1.3|مْصَابْ} {1.2|كَتِيرْ} {2.1|تِقَاتِلْ} {2.2|بِتَهَوُّرْ!}
+LA: {1.1|ʾinta} {1.3|mṣāb} {1.2|ktīr} {2.1|tiqātil} {2.2|bi-tahawwur!}
+
+# runtime_gap_quiver_out_magic
+EN: {1.1|You are out} {1.2|of magic!}
+AR: {1.1|خَلِصْ} {1.2|سِحْرَكْ!}
+LA: {1.1|khaliṣ} {1.2|siḥrak!}
+
+# runtime_gap_quiver_nearly_hit_self
+EN: {1.1|You} {1.2|nearly} {1.1|hit} {1.3|yourself!}
+AR: {1.2|كَانْ} {1.2|قَلِيلْ} {1.2|وَ}{1.1|بْتِضْرَبْ} {1.3|حَالَكْ!}
+LA: {1.2|kān} {1.2|qalīl} {1.2|w-}{1.1|btiḍrab} {1.3|ḥālak!}
+
+# runtime_gap_quiver_confused_aim
+EN: {1.1|You're} {1.2|too} {1.3|confused} {2.1|to aim} {2.2|your attacks!}
+AR: {1.1|إِنْتَ} {1.3|مْشَوَّشْ} {1.2|كَتِيرْ} {2.1|تْوَجِّهْ} {2.2|هَجَمَاتَكْ!}
+LA: {1.1|ʾinta} {1.3|mshawwash} {1.2|ktīr} {2.1|twajjih} {2.2|hajamātak!}
+
+# runtime_gap_quiver_confused_attack
+EN: {1.1|You're} {1.2|too} {1.3|confused} {2.1|to attack} {2.2|without} {2.3|stumbling around!}
+AR: {1.1|إِنْتَ} {1.3|مْشَوَّشْ} {1.2|كَتِيرْ} {2.1|تْهَاجِمْ} {2.2|مِنْ} {2.2|دُونْ} {2.2|مَا} {2.3|تِتْخَبَّطْ!}
+LA: {1.1|ʾinta} {1.3|mshawwash} {1.2|ktīr} {2.1|thājim} {2.2|min} {2.2|dūn} {2.2|mā} {2.3|titkhabbaṭ!}
+
+# runtime_gap_quiver_weapon_short
+EN: {1.1|Your weapon} {2.1|can't reach} {2.2|that far!}
+AR: {1.1|سِلَاحَكْ} {2.1|مَا} {2.1|بْيُوصَلْ} {2.2|لِهَالْبُعْدْ!}
+LA: {1.1|silāḥak} {2.1|mā} {2.1|byūṣal} {2.2|la-hal-buʿd!}
+
+# runtime_gap_quiver_reach_attack
+EN: {1.1|You reach} {2.1|to attack!}
+AR: {1.1|بْتِمُدّْ} {2.0|إِيدَكْ} {2.1|تْهَاجِمْ!}
+LA: {1.1|btimudd} {2.0|ʾīdak} {2.1|thājim!}
+
+# runtime_gap_quiver_swing_nothing
+EN: {1.1|You swing} {2.1|at} {2.2|nothing.}
+AR: {1.1|بْتِلُوحْ} {2.1|عَلَى} {2.2|وَلَا} {2.2|إِشِي.}
+LA: {1.1|btilūḥ} {2.1|ʿala} {2.2|walā} {2.2|ishi.}
+
+# runtime_gap_quiver_attack_empty_space
+EN: {1.1|You attack} {2.1|empty space.}
+AR: {1.1|بْتْهَاجِمْ} {2.1|فَرَاغْ.}
+LA: {1.1|bthājim} {2.1|farāgh.}
+
+# runtime_gap_quiver_no_hostiles
+EN: {1.1|You can't see} {1.2|any} {1.3|hostile} {1.4|targets} {2.1|in range.}
+AR: {1.1|مَا} {1.1|بْتْشُوفْ} {1.2|أَيّ} {1.4|أَهْدَافْ} {1.3|مُعَادْيِة} {2.1|بِالْمَدَى.}
+LA: {1.1|mā} {1.1|btshūf} {1.2|ʾayy} {1.4|ahdāf} {1.3|muʿādye} {2.1|bi-il-mada.}
+
+# runtime_gap_quiver_no_targets
+EN: {1.1|No} {1.2|targets} {1.3|found!}
+AR: {1.1|مَا} {1.3|لَقِيتْ} {1.2|أَهْدَافْ!}
+LA: {1.1|mā} {1.3|laqēt} {1.2|ahdāf!}
+
+# runtime_gap_player_large_halo
+EN: {1.1|You} {1.2|are illuminated} {2.1|by a} {2.2|large} {2.3|divine} {2.1|halo.}
+AR: {1.1|إِنْتَ} {1.2|مُنَوَّرْ} {2.1|بِهَالَة} {2.3|إِلَاهِيِّة} {2.2|كْبِيرِة.}
+LA: {1.1|ʾinta} {1.2|munawwar} {2.1|bi-hāle} {2.3|ʾilāhiyye} {2.2|kbīre.}
+
+# runtime_gap_player_halo
+EN: {1.1|You} {1.2|are illuminated} {2.1|by a} {2.2|divine} {2.1|halo.}
+AR: {1.1|إِنْتَ} {1.2|مُنَوَّرْ} {2.1|بِهَالَة} {2.2|إِلَاهِيِّة.}
+LA: {1.1|ʾinta} {1.2|munawwar} {2.1|bi-hāle} {2.2|ʾilāhiyye.}
+
+# runtime_gap_player_small_halo
+EN: {1.1|You} {1.2|are illuminated} {2.1|by a} {2.2|small} {2.3|divine} {2.1|halo.}
+AR: {1.1|إِنْتَ} {1.2|مُنَوَّرْ} {2.1|بِهَالَة} {2.3|إِلَاهِيِّة} {2.2|صْغِيرِة.}
+LA: {1.1|ʾinta} {1.2|munawwar} {2.1|bi-hāle} {2.3|ʾilāhiyye} {2.2|ṣghīre.}
+
+# runtime_gap_player_external_halo
+EN: {1.1|An} {1.2|external} {1.3|divine} {1.1|halo} {2.1|illuminates you.}
+AR: {1.1|هَالَة} {1.3|إِلَاهِيِّة} {1.2|خَارْجِيِّة} {2.1|بْتِنَوِّرَكْ.}
+LA: {1.1|hāle} {1.3|ʾilāhiyye} {1.2|khārijiyye} {2.1|btinawwarak.}
+
+# runtime_gap_book_already_know_spell
+EN: {1.1|You} {1.2|already} {1.3|know} {1.4|that} {1.5|spell!}
+AR: {1.1|إِنْتَ} {1.3|عَارِفْ} {1.4|هَادْ} {1.5|السِّحِرْ} {1.2|أَصْلًا!}
+LA: {1.1|ʾinta} {1.3|ʿārif} {1.4|hād} {1.5|is-siḥir} {1.2|ʾaṣlan!}
+
+# runtime_gap_book_mind_full
+EN: {1.1|Your mind} {1.2|is already} {1.3|too} {1.4|full} {2.1|of spells!}
+AR: {1.1|عَقْلَكْ} {1.4|مِلْيَانْ} {1.3|كَتِيرْ} {1.2|أَصْلًا} {2.1|بِالسُّحُورْ!}
+LA: {1.1|ʿaqlak} {1.4|milyān} {1.3|ktīr} {1.2|ʾaṣlan} {2.1|bi-is-suḥūr!}
+
+# runtime_gap_book_inexperienced
+EN: {1.1|You're} {1.2|too} {1.1|inexperienced} {2.1|to learn} {2.2|that} {2.3|spell!}
+AR: {1.1|خِبْرَتَكْ} {1.1|قَلِيلِة} {1.2|كَتِيرْ} {2.1|تِتْعَلَّمْ} {2.2|هَادْ} {2.3|السِّحِرْ!}
+LA: {1.1|khibritak} {1.1|qalīle} {1.2|ktīr} {2.1|tittaʿallam} {2.2|hād} {2.3|is-siḥir!}
+
+# runtime_gap_book_levels_magic
+EN: {1.1|You can't} {1.2|memorise} {2.1|that many} {2.2|levels} {2.3|of magic} {2.4|yet!}
+AR: {1.1|مَا} {1.1|بْتِقْدَرْ} {1.2|تِحْفَظْ} {2.1|هَالْقَدْ} {2.2|مُسْتَوَيَاتْ} {2.3|سِحِرْ} {2.4|لِسَّا!}
+LA: {1.1|mā} {1.1|btiqdar} {1.2|tiḥfaẓ} {2.1|hal-qadd} {2.2|mustawayāt} {2.3|siḥir} {2.4|lissa!}
+
+# runtime_gap_book_not_found
+EN: {1.1|You haven't} {1.2|found} {2.1|that} {2.2|spell!}
+AR: {1.1|مَا} {1.2|لَقِيتْ} {2.1|هَادْ} {2.2|السِّحِرْ!}
+LA: {1.1|mā} {1.2|laqēt} {2.1|hād} {2.2|is-siḥir!}
+
+# runtime_gap_book_no_spells
+EN: {1.1|You don't} {1.2|know} {2.1|of any} {2.2|spells!}
+AR: {1.1|مَا} {1.2|بْتِعْرَفْ} {2.1|وَلَا} {2.2|سِحِرْ!}
+LA: {1.1|mā} {1.2|btiʿraf} {2.1|walā} {2.2|siḥir!}
+
+# runtime_gap_book_servitor_no_spells
+EN: {1.1|You don't know} {1.2|any spells} {2.0|that} {2.1|your servitor} {2.2|could} {2.3|cast!}
+AR: {1.1|مَا} {1.1|بْتِعْرَفْ} {1.2|سُحُورْ} {2.1|خَادِمَكْ} {2.2|بْيِقْدَرْ} {2.3|يِسْحَرْهَا!}
+LA: {1.1|mā} {1.1|btiʿraf} {1.2|suḥūr} {2.1|khādmak} {2.2|byiqdar} {2.3|yisḥarha!}
+
+# runtime_gap_goditem_effects_refuse
+EN: {1.1|Your} {1.2|magical} {1.1|effects} {2.1|refuse} {2.2|to unravel!}
+AR: {1.1|تَأْثِيرَاتَكْ} {1.2|السِّحْرِيِّة} {2.1|رَافْضِة} {2.2|تِتْفَكَّكْ!}
+LA: {1.1|taʾthīrātak} {1.2|is-siḥriyye} {2.1|rāfḍa} {2.2|titfakkak!}
+
+# runtime_gap_goditem_walls_emerge
+EN: {1.1|Walls} {1.2|emerge} {2.1|from} {2.2|the floor!}
+AR: {1.1|حِيطَانْ} {1.2|بْتِطْلَعْ} {2.1|مِنَ} {2.2|الْأَرْضْ!}
+LA: {1.1|ḥīṭān} {1.2|btiṭlaʿ} {2.1|min} {2.2|il-ʾarḍ!}
+
+# runtime_gap_goditem_beogh_ally
+EN: {1.1|Beogh} {1.2|will} {1.3|not} {1.4|strike down} {2.1|an ally} {2.2|of the cause.}
+AR: {1.1|بِيُوغْ} {1.3|مَا} {1.2|رَحْ} {1.4|يِقْضِي} {1.4|عَلَى} {2.1|حَلِيفْ} {2.2|لِلْقَضِيِّة.}
+LA: {1.1|biyūgh} {1.3|mā} {1.2|raḥ} {1.4|yiqḍi} {1.4|ʿala} {2.1|ḥalīf} {2.2|lil-qaḍiyye.}
+
+# runtime_gap_goditem_holy_blast
+EN: {1.1|You} {1.2|are blasted} {2.1|by} {2.2|holy} {2.1|energy!}
+AR: {1.1|إِنْتَ} {1.2|بْتِنْضَرَبْ} {2.1|بِطَاقَة} {2.2|مُقَدَّسِة!}
+LA: {1.1|ʾinta} {1.2|btinḍarab} {2.1|bi-ṭāqa} {2.2|muqaddase!}
+
+# runtime_gap_goditem_unholy_surge
+EN: {1.1|You feel} {2.1|a surge} {2.2|of} {2.3|unholy} {2.2|energy.}
+AR: {1.1|بْتِحِسّْ} {2.1|بِدَفْعَة} {2.2|طَاقَة} {2.3|نَجِسِة.}
+LA: {1.1|btiḥiss} {2.1|bi-dafʿa} {2.2|ṭāqa} {2.3|najise.}
+
+# runtime_gap_goditem_body_pain
+EN: {1.1|Your body} {2.1|is wracked} {2.2|with pain!}
+AR: {1.1|جِسْمَكْ} {2.1|بْيِتْلَوَّى} {2.2|مِنَ} {2.2|الْوَجَعْ!}
+LA: {1.1|jismak} {2.1|byitlawwa} {2.2|min} {2.2|il-wajaʿ!}
+
+# runtime_gap_monench_aura_cold
+EN: {1.1|You radiate} {2.1|an aura} {2.2|of cold.}
+AR: {1.1|بْتِشِعّْ} {2.1|هَالَة} {2.2|بَرَدْ.}
+LA: {1.1|btishiʿʿ} {2.1|hāle} {2.2|barad.}
+
+# runtime_gap_monench_enfeebled
+EN: {1.1|You} {1.2|are enfeebled!}
+AR: {1.1|إِنْتَ} {1.2|ضَعُفْتْ!}
+LA: {1.1|ʾinta} {1.2|ḍaʿuft!}
+
+# runtime_gap_vortex_tree_falls
+EN: {1.1|A tree} {1.2|falls} {2.0|to} {2.2|the furious} {2.1|winds!}
+AR: {1.1|شَجَرَة} {1.2|بْتُوقَعْ} {2.0|مِنَ} {2.1|الرِّيَاحْ} {2.2|الْهَايْجِة!}
+LA: {1.1|shajare} {1.2|btūqaʿ} {2.0|min} {2.1|ir-riyāḥ} {2.2|il-hāyje!}
+
+# runtime_gap_vortex_lifts
+EN: {1.0|The} {1.2|freezing} {1.1|vortex} {2.1|lifts you} {2.2|up.}
+AR: {1.1|الدُّوَّامَة} {1.2|الْمُتَجَمِّدِة} {2.1|بْتِرْفَعَكْ} {2.2|لَفَوْقْ.}
+LA: {1.1|id-dawwāme} {1.2|il-mutajammide} {2.1|btirfaʿak} {2.2|la-fawq.}
+
+# runtime_gap_acquire_void_demon_smiles
+EN: {1.0|The} {1.1|demon} {1.0|of the} {1.2|infinite} {1.3|void} {2.1|smiles} {2.2|upon you.}
+AR: {1.1|شَيْطَانْ} {1.3|الْفَرَاغْ} {1.2|اللَّا-نِهَائِي} {2.1|بْيِبْتِسِمْ} {2.2|إِلَكْ.}
+LA: {1.1|shayṭān} {1.3|il-farāgh} {1.2|il-lā-nihāʾi} {2.1|byibtisim} {2.2|ʾilak.}
+
+# runtime_gap_attack_autodazzler_retaliates
+EN: {1.1|Your} {1.2|auto}{1.1|dazzler} {2.1|retaliates!}
+AR: {1.1|مِبْهَرَكْ} {1.2|الْآلِي} {2.1|بْيِرُدّْ} {2.1|الضَّرْبَة!}
+LA: {1.1|mibharak} {1.2|il-ʾāli} {2.1|byirudd} {2.1|iḍ-ḍarbe!}
+
+# runtime_gap_dactions_hog_vanishes
+EN: {1.1|The hog} {2.1|vanishes!}
+AR: {1.1|الْخِنْزِيرْ} {2.1|بْيِخْتَفِي!}
+LA: {1.1|il-khinzīr} {2.1|byikhtifi!}
+
+# runtime_gap_passive_distant_slurp
+EN: {1.1|You hear} {2.0|a} {2.3|distant} {2.2|slurping} {2.1|noise.}
+AR: {1.1|بْتِسْمَعْ} {2.1|صَوْتْ} {2.2|شَفْطْ} {2.3|بَعِيدْ.}
+LA: {1.1|btismaʿ} {2.1|ṣawt} {2.2|shafṭ} {2.3|baʿīd.}
+
+# runtime_gap_passive_speed_expires
+EN: {1.1|Your} {1.2|supernatural} {1.1|speed} {2.1|expires.}
+AR: {1.1|سُرْعَتَكْ} {1.2|الْخَارْقِة} {2.1|بْتِخْلَصْ.}
+LA: {1.1|surʿatak} {1.2|il-khārqe} {2.1|btikhlaṣ.}
+
+# runtime_gap_misc_stasis_prevents_teleport
+EN: {1.1|Your stasis} {2.1|prevents you} {2.2|from teleporting.}
+AR: {1.1|سُكُونَكْ} {2.1|بْيِمْنَعَكْ} {2.2|تِتْنَقَّلْ} {2.2|بِالْبَرْقْ.}
+LA: {1.1|sukūnak} {2.1|byimnaʿak} {2.2|titnaqqal} {2.2|bi-il-barq.}
+
+# runtime_gap_misc_spin_around
+EN: {1.1|You spin} {1.2|around.}
+AR: {1.1|بْتِلُفّْ} {1.2|حَوَالَيْكْ.}
+LA: {1.1|btiluff} {1.2|ḥawālēk.}
+
+# runtime_gap_clone_stand_beside_self
+EN: {1.1|Suddenly} {2.1|you stand} {2.2|beside} {2.3|yourself.}
+AR: {1.1|فَجْأَة} {2.1|بْتِوْقَفْ} {2.2|جَنْبْ} {2.3|نَفْسَكْ.}
+LA: {1.1|fajʾa} {2.1|btiwqaf} {2.2|janb} {2.3|nafsak.}
+
+# runtime_gap_tentacle_kraken_reaches
+EN: {1.1|A tentacle} {2.1|reaches out} {2.2|from} {2.3|the kraken!}
+AR: {1.1|مِجَسّْ} {2.1|بْيِمْتَدّْ} {2.2|مِنَ} {2.3|الْكْرَاكِنْ!}
+LA: {1.1|mijass} {2.1|byimtadd} {2.2|min} {2.3|il-krākin!}
+
+# runtime_gap_tentacles_kraken_reach
+EN: {1.1|Tentacles} {2.1|reach out} {2.2|from} {2.3|the kraken!}
+AR: {1.1|مَجَاسَّاتْ} {2.1|بْتِمْتَدّْ} {2.2|مِنَ} {2.3|الْكْرَاكِنْ!}
+LA: {1.1|majassāt} {2.1|btimtadd} {2.2|min} {2.3|il-krākin!}
+
+# runtime_gap_tentacle_starspawn_flies
+EN: {1.1|A tentacle} {2.1|flies out} {2.2|from} {2.4|the starspawn's} {2.3|body!}
+AR: {1.1|مِجَسّْ} {2.1|بْيِطِيرْ} {2.2|مِنْ} {2.3|جِسْمْ} {2.4|سْتَارْسْبُونْ!}
+LA: {1.1|mijass} {2.1|byiṭīr} {2.2|min} {2.3|jism} {2.4|stārspōn!}
+
+# runtime_gap_tentacles_starspawn_burst
+EN: {1.1|Tentacles} {2.1|burst} {2.2|from} {2.4|the starspawn's} {2.3|body!}
+AR: {1.1|مَجَاسَّاتْ} {2.1|بْتِنْفَجِرْ} {2.2|مِنْ} {2.3|جِسْمْ} {2.4|سْتَارْسْبُونْ!}
+LA: {1.1|majassāt} {2.1|btinfajir} {2.2|min} {2.3|jism} {2.4|stārspōn!}
+
+# runtime_gap_demonic_guardian_avoids
+EN: {1.1|Your} {1.2|demonic} {1.1|guardian} {2.1|avoids} {2.2|your attack.}
+AR: {1.1|حَارِسَكْ} {1.2|الشَّيْطَانِي} {2.1|بْيِتْجَنَّبْ} {2.2|هَجْمَتَكْ.}
+LA: {1.1|ḥārisak} {1.2|ish-shayṭāni} {2.1|byitjannab} {2.2|hajmtak.}
+
+# runtime_gap_aware_surroundings
+EN: {1.1|You feel} {2.1|aware} {2.2|of your surroundings.}
+AR: {1.1|بْتِحِسّْ} {2.0|إِنَّكْ} {2.1|مُنْتَبِهْ} {2.2|لِحَوَالَيْكْ.}
+LA: {1.1|btiḥiss} {2.0|ʾinnak} {2.1|muntabih} {2.2|li-ḥawālēk.}
+
+# runtime_gap_less_negative_protection
+EN: {1.1|You feel} {1.2|less} {1.3|protected} {2.1|from} {2.2|negative} {2.3|energy.}
+AR: {1.1|بْتِحِسّْ} {1.0|إِنَّكْ} {1.2|أَقَلّْ} {1.3|حِمَايِة} {2.1|مِنْ} {2.3|الطَّاقَة} {2.2|السَّالْبِة.}
+LA: {1.1|btiḥiss} {1.0|ʾinnak} {1.2|ʾaqall} {1.3|ḥimāye} {2.1|min} {2.3|iṭ-ṭāqa} {2.2|is-sālbe.}
+
+# runtime_gap_omnipotent
+EN: {1.1|You feel} {2.1|omnipotent.}
+AR: {1.1|بْتِحِسّْ} {2.0|إِنَّكْ} {2.1|قَدِيرْ} {2.1|عَلَى} {2.1|كُلّْ} {2.1|إِشِي.}
+LA: {1.1|btiḥiss} {2.0|ʾinnak} {2.1|qadīr} {2.1|ʿala} {2.1|kull} {2.1|ishi.}

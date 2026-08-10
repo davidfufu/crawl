@@ -1,0 +1,1132 @@
+OpenNefia - NPC Dialogue Translation Review Sheet (CORRECTED PASS, 2026-08-09)
+
+Dialect: Jordanian colloquial (urban Ammani). The Arabic column uses dialect
+orthography (هلأ، شو، إنو، بدي) rather than MSA.
+
+Latinization (LA) key - plain ASCII, no chat numerals (no 7 / 3 / 2):
+  h  = ح      kh = خ      gh = غ      sh = ش      th = ث      dh = ذ
+  s  = ص      d  = ض      t  = ط      z  = ظ
+  '  = ع and hamza (ء / أ / إ)
+  q  = ق. Written as q to keep it visually distinct from ع. Urban Jordanian
+       speakers realize it as a GLOTTAL STOP (qaal -> 'aal, waqt -> wa't).
+       Rural / bedouin speakers use a hard g. Direct the actor accordingly.
+  Long vowels: aa / ee / oo. Doubled consonants = gemination (shadda).
+
+Notes for this pass:
+  - All second-person forms are MASCULINE by default. If the game exposes
+    player gender, a parallel feminine set is required.
+  - [RESTORED] on an EN line means the English was truncated in the source
+    extract; it has been reconstructed from the complete Arabic. Verify these
+    against the game's original strings before shipping.
+  - Setting terms are now standardized: etherwind = ريح الأثير,
+    ether plague = وباء الأثير, inventory = الحقيبة, backpack = الشنطة.
+
+---
+EN: It seems your party is already full. Come see me again when you're ready.
+AR: شكله فريقك صار كامل. ارجعلي لما تكون جاهز
+LA: shaklo fareeqak saar kaamil. irja'li lamma tkoon jaahiz
+---
+EN: Interested in a little tail t'night?
+AR: حابب شوية دلع الليلة؟
+LA: haabib shwayyet dala' al-leele?
+---
+EN: Let's do it.
+AR: يلّا نعملها
+LA: yalla ni'malha
+---
+EN: W-wai.t..
+AR: ا-اس-تنى..
+LA: i-sta-nna..
+---
+EN: You are... quite attractive. I'll buy you.
+AR: إنت... كتير حلو. رح أشتريك
+LA: inta... kteer hilu. raH ashtreek
+---
+EN: Come on!
+AR: يلّا!
+LA: yalla!
+---
+EN: Okay, no turning back now!
+AR: طيب، ما في رجعة هلأ!
+LA: tayyib, ma fi raj'a halla'!
+---
+EN: Bye bye.
+AR: باي باي
+LA: bay bay
+---
+EN: (More)
+AR: (كمان)
+LA: (kamaan)
+---
+EN: Bye
+AR: باي
+LA: bay
+---
+EN: More
+AR: كمان
+LA: kamaan
+---
+EN: Yes
+AR: آه
+LA: aah
+---
+EN: No
+AR: لأ
+LA: la'
+---
+EN: Okay
+AR: طيب
+LA: tayyib
+---
+EN: Alright
+AR: ماشي
+LA: maashi
+---
+EN: Nothing
+AR: ولا إشي
+LA: wala ishi
+---
+EN: Never mind.
+AR: ولا يهمك
+LA: wala yhimmak
+---
+EN: Goodbye.
+AR: مع السلامة
+LA: ma' as-salaame
+---
+EN: Welcome.
+AR: أهلاً وسهلاً
+LA: ahla w sahla
+---
+EN: Bring me something to eat.
+AR: جيبلي إشي آكله
+LA: jeebli ishi aakloh
+---
+EN: Take me to the shelter.
+AR: خدني على المأوى
+LA: khudni 'ala al-ma'wa
+---
+EN: You don't seem that hungry.
+AR: شكلك مش جوعان هالقد
+LA: shaklak mish joo'aan hal-qadd
+---
+EN: Here you are.
+AR: تفضّل
+LA: tafaddal
+---
+EN: It was tasty.
+AR: كان طيّب
+LA: kaan tayyib
+---
+EN: Not bad at all.
+AR: مش بطّال أبداً
+LA: mish battaal abadan
+---
+EN: You smack your lips.
+AR: عم تمصمص شفايفك
+LA: 'am tmasmis shafaayfak
+---
+EN: The shelter is free to use for anyone. Here, come in.
+AR: المأوى مجاني لأي حدا بدو يستعمله. تفضّل فوت
+LA: al-ma'wa majjaani la-ayy hada biddo yista'mlo. tafaddal foot
+---
+EN: Train me.
+AR: دربني
+LA: darribni
+---
+EN: What skills can you teach me?
+AR: شو المهارات اللي بتقدر تعلّمني ياها؟
+LA: shu al-mahaaraat illi btiqdar t'allimni yaaha?
+---
+EN: Come see me again when you need more training.
+AR: ارجعلي لما تحتاج تدريب كمان
+LA: irja'li lamma tihtaaj tadreeb kamaan
+---
+EN: Teach me the skill.
+AR: علّمني المهارة
+LA: 'allimni al-mahaara
+---
+EN: Well done. You've got more room to develop than anyone else I've ever drilled. Keep training.
+AR: برافو عليك. عندك مجال تتطوّر أكتر من أي حدا دربته بحياتي. ضلّك تتمرّن
+LA: braavo 'aleek. 'indak majaal titatawwar aktar min ayy hada darrabto bi-hayaati. dallak titmarran
+---
+EN: I've taught you all that I know of the skill. Now develop it by yourself.
+AR: علّمتك كل اللي بعرفه عن المهارة. هلأ طوّرها لحالك
+LA: 'allamtak kull illi ba'rifo 'an al-mahaara. halla' tawwerha la-haalak
+---
+EN: I need ammos for my weapon.
+AR: محتاج ذخيرة لسلاحي
+LA: mihtaaj dhakheera la-silaahi
+---
+EN: Prepare to die!
+AR: جهّز حالك تموت!
+LA: jahhez haalak tmoot!
+---
+EN: I want to buy something.
+AR: بدي أشتري إشي
+LA: biddi ashtari ishi
+---
+EN: Need someone to invest in your shop?
+AR: محتاج حدا يستثمر بمحلك؟
+LA: mihtaaj hada yistathmir bi-mahallak?
+---
+EN: I want to sell something.
+AR: بدي أبيع إشي
+LA: biddi abee' ishi
+---
+EN: Invest
+AR: استثمر
+LA: istathmir
+---
+EN: Reject
+AR: ارفض
+LA: irfud
+---
+EN: Another time.
+AR: مرة تانية
+LA: marra taanye
+---
+EN: Reload what? You don't have any ammo in your inventory.
+AR: تعبّي شو؟ ما معك ولا ذخيرة بالحقيبة
+LA: t'abbi shu? ma ma'ak wala dhakheera bil-haqeebe
+---
+EN: Pray to your God.
+AR: صلّي لإلهك
+LA: salli la-ilaahak
+---
+EN: W-Wait! I was just kidding.
+AR: ا-استنى! كنت بس عم بمزح
+LA: i-stanna! kunt bass 'am bamzah
+---
+EN: Oh crap. Another bandit trying to spoil my business! Form up, mercenaries.
+AR: يا زفت. حرامي تاني عم يحاول يخرّب شغلي! اصطفّوا يا مرتزقة
+LA: ya zift. haraami taani 'am yhaawil ykharreb shughli! istaffu ya murtaziqa
+---
+EN: I don't have business with criminals.
+AR: ما عندي شغل مع مجرمين
+LA: ma 'indi shughul ma' mujrimeen
+---
+EN: It's nothing.
+AR: ولا إشي
+LA: wala ishi
+---
+EN: Oops...!
+AR: أوبا...!
+LA: ooba...!
+---
+EN: I really found it on the street!
+AR: أنا فعلاً لقيته بالشارع!
+LA: ana fi'lan laqeeto bish-shaari'!
+---
+EN: How nice of you to take the trouble to bring it. You're a model citizen indeed!
+AR: شو منيح منك إنك تعّبت حالك وجبته. إنت فعلاً مواطن مثالي!
+LA: shu mneeh minnak innak ta''abt haalak w-jibto. inta fi'lan muwaatin mithaali!
+---
+EN: Oh forget it, dead for now.
+AR: آه انسى الموضوع، ميّت لهلأ
+LA: aah insa al-mawdoo', mayyit la-halla'
+---
+EN: Oh, it's you again? How come you find the wallets so often?
+AR: آه، إنت كمان مرة؟ كيف بتلاقي المحافظ هالقد كتير؟
+LA: aah, inta kamaan marra? keef bitlaaqi al-mahaafiz hal-qadd kteer?
+---
+EN: (...suspicious)
+AR: (...مريب)
+LA: (...mureeb)
+---
+EN: I'm going to abandon you.
+AR: رح أتخلّى عنك
+LA: raH atkhalla 'annak
+---
+EN: May I ask for your hand?
+AR: ممكن أطلب إيدك؟
+LA: mumkin atlub eedak?
+---
+EN: Let's make a gene.
+AR: يلّا نصنع جين
+LA: yalla nisna' jeen
+---
+EN: Shut up.
+AR: اسكت
+LA: uskut
+---
+EN: You can speak now.
+AR: هلأ فيك تحكي
+LA: halla' feek tihki
+---
+EN: Wait at the town.
+AR: استنى بالمدينة
+LA: istanna bil-madeene
+---
+EN: Yes.
+AR: آه
+LA: aah
+---
+EN: No.
+AR: لأ
+LA: la'
+---
+EN: With pleasure.
+AR: بكل سرور
+LA: bi-kull sroor
+---
+EN: Not here!
+AR: مش هون!
+LA: mish hoon!
+---
+EN: I'll buy you.
+AR: رح أشتريك
+LA: raH ashtreek
+---
+EN: Let's Talk.
+AR: يلّا نحكي
+LA: yalla nihki
+---
+EN: Are you interested in trade?
+AR: مهتم بالتجارة؟
+LA: mihtamm bit-tijaara?
+---
+EN: I've got nothing to do.
+AR: ما عندي إشي أعمله
+LA: ma 'indi ishi a'mlo
+---
+EN: Some say the Vindale forest is the source of the etherwind. I guess it's not impossible but it seems a bit silly.
+AR: في ناس بيقولوا إنو غابة فيندال هي مصدر ريح الأثير. بظن إنو مش مستحيل، بس بتبيّن شوي سخيفة
+LA: fi naas biqoolu inno ghaabet Vindale hiyye masdar reeh al-atheer. bazunn inno mish mustaheel, bass bitbayyen shwayy sakheefa
+---
+EN: Our lives would be meaningless without the gods.
+AR: حياتنا ما إلها معنى بدون الآلهة
+LA: hayaatna ma ilha ma'na bidoon al-aaliha
+---
+EN: I'm so bored!
+AR: أنا ميّت من الملل!
+LA: ana mayyit min al-malal!
+---
+EN: Cats... why are they so cute?
+AR: القطط... ليش هيك حلوة؟
+LA: al-qitat... leesh heek hilwe?
+---
+EN: What are you looking at?
+AR: شو عم تتطلّع فيّي؟
+LA: shu 'am tittalla' fiyyi?
+---
+EN: Ah, another adventurer looking for a fortune.
+AR: آه، مغامر تاني عم يدوّر على ثروة
+LA: aah, mghaamir taani 'am ydawwer 'ala tharwa
+---
+EN: Eh? What do you want?
+AR: إيه؟ شو بدك؟
+LA: eeh? shu biddak?
+---
+EN: Did you need something?
+AR: محتاج إشي؟
+LA: mihtaaj ishi?
+---
+EN: What do you want?
+AR: شو بدك؟
+LA: shu biddak?
+---
+EN: What's up?
+AR: شو الأخبار؟
+LA: shu al-akhbaar?
+---
+EN: Is something wrong?
+AR: في مشكلة؟
+LA: fi mushkile?
+---
+EN: What is it?
+AR: شو صار؟
+LA: shu saar?
+---
+EN: Welcome to my shop!
+AR: أهلاً وسهلاً بمحلي!
+LA: ahla w sahla bi-mahalli!
+---
+EN: We have the best selection of goods!
+AR: عنّا أحسن تشكيلة بضاعة!
+LA: 'inna ahsan tashkeele badaa'a!
+---
+EN: I hate thieves. No, not you, right?
+AR: بكره الحرامية. لأ، مش إنت، صح؟
+LA: bakrah al-haraamiyye. la', mish inta, sahh?
+---
+EN: It's difficult to maintain a shop.
+AR: صعب تحافظ على محل
+LA: sa'b thaafiz 'ala mahall
+---
+EN: Come in. Take a closer look at my wares.
+AR: تفضّل. شوف بضاعتي من قريب
+LA: tafaddal. shoof badaa'ti min qareeb
+---
+EN: Look at our fine selection.
+AR: شوف تشكيلتنا الحلوة
+LA: shoof tashkeeletna al-hilwe
+---
+EN: I'm glad you got well again. I thought you were a goner until just a few minutes ago.
+AR: منيح إنك رجعت طيّب. لحد قبل كم دقيقة كنت فاكرك رايح
+LA: mneeh innak rji't tayyib. la-hadd qabl kam daqeeqa kunt faakrak raayeh
+---
+EN: What's your mission?
+AR: شو مهمتك؟
+LA: shu muhimmtak?
+---
+EN: Tell me about North Tyris.
+AR: احكيلي عن شمال تايريس
+LA: ihkeeli 'an shamaal Tyris
+---
+EN: You mentioned a fairy tale.
+AR: إنت حكيت عن حكاية خيالية
+LA: inta hkeet 'an hikaaye khayaaliyye
+---
+EN: We are messengers from Vindale. Our journey ends here in North Tyris at the great city of Palmia where we're supposed to have a talk with King Xabi, a man of fairness and compassion.
+AR: إحنا رسل من فيندال. رحلتنا بتخلص هون بشمال تايريس بمدينة بالميا العظيمة، وين المفروض نحكي مع الملك زابي، رجّال عدل ورحمة
+LA: ihna rusul min Vindale. rihletna btikhlas hoon bi-shamaal Tyris bi-madeenet Palmia al-'azeeme, ween al-mafrood nihki ma' al-malik Xabi, rijjaal 'adl w-rahme
+---
+EN: North Tyris is a continent in the western hemisphere of Irva. Lots of merchants and travelers set foot on North Tyris' soil with the dream of making a fortune in the ancient ruins of Nefia.
+AR: شمال تايريس قارة بالنصف الغربي من إيرفا. كتير تجّار ومسافرين بيدوسوا تراب شمال تايريس وهمّي حالمين إنهم يغتنوا من أطلال نيفيا القديمة
+LA: shamaal Tyris qaarra bin-nusf al-gharbi min Irva. kteer tujjaar w-msaafreen bidoosu traab shamaal Tyris w-humme haalmeen innhom yightanu min atlaal Nefia al-qadeeme
+---
+EN: If you haven't set your destination yet, you might want to visit Vernis. It's a mining town located south of here.
+AR: إذا لسّا ما حدّدت وجهتك، يمكن يفيدك تزور فيرنيس. هي بلدة مناجم جنوب هون
+LA: iza lissa ma haddadt wijhtak, yimkin yfeedak tzoor Vernis. hiyye baldet manaajim janoob hoon
+---
+EN: You may have heard of this story before...
+AR: يمكن سمعت بهالحكاية من قبل...
+LA: yimkin smi't bi-hal-hikaaye min qabl...
+---
+EN: There was once a prince who had his shape changed into that of an ugly beast by a witch. Despairing of his bloodcurdling appearance, he hid himself in a forest far from his kingdom.
+AR: بقديم الزمان كان في أمير حوّلت ساحرة شكله لوحش قبيح. ومن يأسه من منظره المرعب، خبّا حاله بغابة بعيدة عن مملكته
+LA: bi-qadeem az-zamaan kaan fi ameer hawwalat saahra shaklo la-wahsh qabeeh. w-min ya'so min manzaro al-mur'ib, khabba haalo bi-ghaabe b'eede 'an mamlakto
+---
+EN: One day a woman rushed into his hut and passed out, having been badly wounded by a pack of wolves. He treated her with the knowledge and fear that his ugly body might scare her. This fear turned into reality soon enough for she cried out as she woke up.
+AR: بيوم من الأيام، مرا ركضت جوّا كوخه وغابت عن الوعي، وكانت مجروحة جرح خطير من قطيع ذياب. عالجها وهو عارف وخايف إنو جسمه القبيح ممكن يخوّفها. وخوفه صار حقيقة بسرعة، لأنها صرخت لما فاقت
+LA: bi-yoom min al-ayyaam, mara rakadat jowwa kookho w-ghaabat 'an al-wa'i, w-kaanat majrooha jurh khateer min qatee' dyaab. 'aalajha w-huwwe 'aarif w-khaayif inno jismo al-qabeeh mumkin ykhawwifha. w-khoofo saar haqeeqa b-sur'a, la-innha sarakhat lamma faaqat
+---
+EN: However, as days passed by and she regained her health, the woman had come to recognize the kindness and generosity that was within the heart of this beast. She decided to live with him.
+AR: بس مع مرور الأيام ورجوع صحتها، المرا صارت تتعرّف على الطيبة والكرم اللي بقلب هالوحش. قرّرت تعيش معه
+LA: bass ma' muroor al-ayyaam w-rjoo' sahhitha, al-mara saarat tit'arraf 'ala at-tayybe wal-karam illi bi-qalb hal-wahsh. qarrarat t'eesh ma'o
+---
+EN: They surmounted various difficulties throughout their lives and the story comes to an end when the curse set upon the prince finally breaks and the beast returned to his former shape, that of a flawlessly handsome prince. The two of them got along very well from that time on. A happy ending... although just an ordinary story, don't you agree?
+AR: تغلّبوا على صعوبات كتيرة بحياتهم، والحكاية بتخلص لما اللعنة اللي على الأمير تنكسر بالآخر، ويرجع الوحش لشكله الأول، أمير وسيم بلا أي عيب. ومن هديك الوقت والاثنين متفاهمين كتير. نهاية سعيدة... مع إنها مجرد حكاية عادية، مش متفق معي؟
+LA: taghallabu 'ala su'oobaat kteere bi-hayaathom, wal-hikaaye btikhlas lamma al-la'ne illi 'ala al-ameer tinkasir bil-aakhir, w-yirja' al-wahsh la-shaklo al-awwal, ameer waseem bala ayy 'eeb. w-min hadeek al-waqt al-itneen mitfaahmeen kteer. nihaaye sa'eede... ma' innha mujarrad hikaaye 'aadiyye, mish muttafiq ma'i?
+---
+EN: The elders of Vindale used to tell me this kind of story. But I never liked this one. Perhaps it is because I felt like the beast that she loved despite the fact that his ugliness had been left behind somewhere.
+AR: كبار فيندال كانوا يحكولي هيك نوع من الحكايات. بس أنا أبداً ما حبّيت هاي. يمكن لأني حسّيت حالي متل الوحش اللي حبّته، مع إنو قبحه كان انترك ورا بمكان ما
+LA: kbaar Vindale kaanu yihkooli heek noo' min al-hikaayaat. bass ana abadan ma habbeet haay. yimkin la-inni hasseet haali mitl al-wahsh illi habbato, ma' inno qubho kaan intarak wara bi-makaan ma
+---
+EN: Bah, a beggar without a penny. What a waste of time! Just go away!
+AR: تف، شحّاد بدون ولا قرش. شو ضيعة وقت! بس روح من هون!
+LA: tuff, shahhaad bidoon wala qirsh. shu day'et waqt! bass rooh min hoon!
+---
+EN: I surrender.
+AR: بستسلم
+LA: bastaslim
+---
+EN: Try me.
+AR: جرّبني
+LA: jarrebni
+---
+EN: You've got some guts. But your decision sure ain't a wise one. This will be your grave, kid.
+AR: فيك جرأة. بس قرارك أكيد مش حكيم. هون رح يكون قبرك يا ولد
+LA: feek jur'a. bass qaraarak akeed mish hakeem. hoon raH ykoon qabrak ya walad
+---
+EN: A wise choice.
+AR: قرار حكيم
+LA: qaraar hakeem
+---
+EN: It looks like you aren't familiar with this land. Before we leave, I can spare a moment to teach you a few lessons.
+AR: شكلك مش متعوّد على هالبلد. قبل ما نمشي، بقدر أفضّى شوي وأعلّمك كم درس
+LA: shaklak mish mit'awwid 'ala hal-balad. qabl ma nimshi, baqdar afaddi shwayy w-a'allmak kam dars
+---
+EN: I would like to play the tutorial.
+AR: بدي ألعب الدرس التعليمي
+LA: biddi al'ab ad-dars at-ta'leemi
+---
+EN: I can take care of myself.
+AR: بقدر أدبّر حالي
+LA: baqdar adabber haali
+---
+EN: A wise choice. I will start from the beginning.
+AR: قرار حكيم. رح أبدأ من الأول
+LA: qaraar hakeem. raH abda min al-awwal
+---
+EN: Alright.
+AR: ماشي
+LA: maashi
+---
+EN: I ate it.
+AR: أكلته
+LA: akalto
+---
+EN: ...err..you really ate that thing? Oh well..
+AR: ...إي..إنت فعلاً أكلت هالإشي؟ آه ماشي..
+LA: ...ee..inta fi'lan akalt hal-ishi? aah maashi..
+---
+EN: What!
+AR: شو!
+LA: shu!
+---
+EN: What?
+AR: شو؟
+LA: shu?
+---
+EN: Okay.
+AR: طيب
+LA: tayyib
+---
+EN: Looks like you found something.
+AR: شكلك لقيت إشي
+LA: shaklak laqeet ishi
+---
+EN: Well done.
+AR: برافو عليك
+LA: braavo 'aleek
+---
+EN: Get out of my house!
+AR: اطلع من بيتي!
+LA: utla' min beeti!
+---
+EN: Nothing.
+AR: ولا إشي
+LA: wala ishi
+---
+EN: You...you scum!
+AR: إنت... إنت واطي!
+LA: inta... inta waati!
+---
+EN: Kill them all.
+AR: اقتلهم كلهم
+LA: uqtulhom kullhom
+---
+EN: Will do.
+AR: تمام
+LA: tamaam
+---
+EN: All done.
+AR: خلّصت كل إشي
+LA: khallast kull ishi
+---
+EN: Lomias releases tiny cute creatures.
+AR: لومياس بيطلق مخلوقات صغيرة وحلوة
+LA: Lomias byitliq makhlooqaat sgheere w-hilwe
+---
+EN: Alright, I will try.
+AR: ماشي، رح أجرّب
+LA: maashi, raH ajarreb
+---
+EN: Done...
+AR: خلّصت...
+LA: khallast...
+---
+EN: (You've finished the tutorial!)
+AR: (خلّصت الدرس التعليمي!)
+LA: (khallast ad-dars at-ta'leemi!)
+---
+EN: You might find chests containing loot in ruins. There's one nearby, open it.
+AR: يمكن تلاقي صناديق فيها غنايم بالأطلال. في واحد قريب، افتحه
+LA: yimkin tlaaqi sanaadeeq feeha ghanaayem bil-atlaal. fi waahid qareeb, iftaho
+---
+EN: Hmm! It's empty!
+AR: همم! فاضي!
+LA: hmm! faadi!
+---
+EN: *blush*
+AR: *خدودي احمرّت*
+LA: *khdoodi ihmarrat*
+---
+EN: To equip weapons or armor, press [c] and press [9] to select [Wear]. Note that if you wear cursed equipment, they can't be removed normally and cause some unwelcome effects. That bow is cursed. Use this scroll of uncurse to uncurse it.
+AR: عشان تجهّز أسلحة أو دروع، اضغط [c] وبعدين اضغط [9] عشان تختار [لبس]. خد بالك، إذا لبست معدات ملعونة، ما بتقدر تشيلها بشكل عادي وبتسبّب آثار مش منيحة. هالقوس ملعون. استعمل لفيفة فك اللعنة هاي عشان تفكّه
+LA: 'ashaan tjahhez asliha aw duroo', idghat [c] w-ba'deen idghat [9] 'ashaan tikhtaar [libs]. khud baalak, iza libist mu'addaat mal'oone, ma btiqdar tsheelha bi-shakl 'aadi w-bitsabbib aathaar mish mneeha. hal-qaws mal'oon. ista'mil lafeefet fakk al-la'ne haay 'ashaan tfukko
+---
+EN: ...you...you're awake already? Remarkable. I was beginning to worry that nursing a lowly adventurer would bring our urgent travel to a halt.
+AR: ...إنت...إنت فقت من هلأ؟ إشي مذهل. كنت بلّشت أقلق إنو تمريض مغامر تافه رح يوقّف سفرنا المستعجل
+LA: ...inta...inta fuqt min halla'? ishi mudhhil. kunt ballasht aqlaq inno tamreed mghaamir taafih raH ywaqqif safarna al-musta'jil
+---
+EN: You were badly wounded, passing out on the bank of a river. It was fortunate that we found you before the darkness of night covered this whole valley, as if Ehekatl, the goddess of luck herself, had her eye on you. [RESTORED]
+AR: كنت مجروح جرح خطير، وطايح على ضفة نهر. كان من حسن الحظ إننا لقيناك قبل ما ظلام الليل يغطّي هالوادي كله، كإنو إيكاتل، إلهة الحظ نفسها، كانت حاطة عينها عليك
+LA: kunt majrooh jurh khateer, w-taayih 'ala diffet nahr. kaan min husn al-hazz innna laqeenaak qabl ma zalaam al-leel yghatti hal-waadi killo, ka-inno Ehekatl, ilahet al-hazz nafisha, kaanat haatta 'eenha 'aleek
+---
+EN: ...stop your curious eyes. Yes, we are sons of Vindale, the one they call the unholy forest. Although we are Elias, noble heretics yet without sin, we have no wish to waste our time answering every silly question about our race. You should be more thankful for your luck. Were it not for Lady Larnneire, who healed your fatal wound, you would not be hearing this speech of mine. For the lady is no ordinary Elea, and only she can... [RESTORED]
+AR: ...وقّف عيونك الفضولية. آه، إحنا أبناء فيندال اللي بيسمّوها الغابة اللا مقدسة. مع إنّا الإلياس، هراطقة نبلاء بس بلا ذنب، مش حابين نضيّع وقتنا نجاوب على كل سؤال سخيف عن عرقنا، لازم تكون أكتر شاكر لحظك. لولا الستّ لارنير اللي عالجت جرحك المميت، ما كنت رح تسمع خطبتي هاي. لأنو الستّ مش إليا عادية، وهي بس اللي بتقدر...
+LA: ...waqqif 'yoonak al-fudooliyye. aah, ihna abnaa Vindale illi bisammuha al-ghaabe al-laa muqaddase. ma' inna al-Elias, haraatiqa nubala bass bala dhanb, mish haabbeen ndayye' waqtna njaawib 'ala kull su'aal sakheef 'an 'irqna, laazim tkoon aktar shaakir la-hazzak. lawla as-sitt Larnneire illi 'aalajat jurhak al-mumeet, ma kunt raH tisma' khutbti haay. la-inno as-sitt mish Elea 'aadiyye, w-hiyye bass illi btiqdar...
+---
+EN: You talk too much Lomias, even though the one injured before you is still dazed.
+AR: بتكتّر حكي يا لومياس، مع إنو الجريح اللي قدامك لسّا مذهول
+LA: bitkattir haki ya Lomias, ma' inno al-jareeh illi qiddaamak lissa madhhool
+---
+EN: Pray tell me at least you know how to move. Of course, pressing the arrow keys is enough. But you had better use a numeric keypad if you have one. With the numeric keypad, you can easily reach keys you use often. Such as [0] to pick up items, [5] to skip a turn, and [*] to look around. [RESTORED]
+AR: قلّي على الأقل إنك بتعرف كيف تتحرّك. أكيد، ضغط أزرار الأسهم بيكفي. بس الأحسن تستعمل لوحة أرقام إذا معك وحدة. بلوحة الأرقام، بتوصل بسهولة للأزرار اللي بتستعملها كتير. متل [0] لالتقاط الأغراض، و[5] لتخطّي دور، و[*] للتطلّع حواليك
+LA: qilli 'ala al-aqall innak bti'raf keef tithharrak. akeed, daght azraar al-as-hum byikfi. bass al-ahsan tista'mil lawhet arqaam iza ma'ak wahde. bi-lawhet al-arqaam, btoosal bi-shoole lil-azraar illi btista'milha kteer. mitl [0] la-iltiqaat al-aghraad, w-[5] la-takhtti dawr, w-[*] lit-tatalla' hawaaleek
+---
+EN: Although there're many actions you can perform, basically you can access them by using only 3 keys, [z],[x] and [c].
+AR: مع إنو في كتير أفعال بتقدر تعملها، أساساً بتوصلها باستعمال 3 أزرار بس، [z] و[x] و[c]
+LA: ma' inno fi kteer af'aal btiqdar ti'malha, asaasan btoosalha bi-isti'maal 3 azraar bass, [z] w-[x] w-[c]
+---
+EN: Let's try them now. First, you need food to live. If your stomach is empty, you will lose hit points and your actions will slow down. Make sure you always carry enough food in your backpack. [RESTORED]
+AR: يلّا نجرّبهم هلأ. أول إشي، محتاج أكل عشان تعيش. إذا معدتك فاضية، رح تخسر نقاط حياة وسرعة أفعالك بتبطّئ. تأكّد إنو دايماً معك أكل كافي بشنطتك
+LA: yalla njarrebhom halla'. awwal ishi, mihtaaj akl 'ashaan t'eesh. iza ma'idtak faadye, raH tikhsar nuqaat hayaa w-sur'at af'aalak bitbatte'. ta'akkad inno daayman ma'ak akl kaafi bi-shantitak
+---
+EN: Here, you can have this meat. Press [x], then press [9] a few times to select the <Eat> menu. There, choose the meat on the ground. [RESTORED]
+AR: تفضّل، بتقدر تاخد هاللحمة. اضغط [x]، وبعدين اضغط [9] كم مرة عشان تختار قائمة <الأكل>. وهنيك، اختار اللحمة اللي عالأرض
+LA: tafaddal, btiqdar taakhud hal-lahme. idghat [x], w-ba'deen idghat [9] kam marra 'ashaan tikhtaar qaa'imet <al-akl>. w-hneek, ikhtaar al-lahme illi 'al-ard
+---
+EN: You can also use other items by pressing [x]. For example, if you want to read a book, press [x], tap [9] a few times to select the <Read> menu, then choose a book you want to read. [RESTORED]
+AR: بتقدر كمان تستعمل أغراض تانية بالضغط على [x]. مثلاً، إذا بدك تقرا كتاب، اضغط [x]، ودقّ [9] كم مرة عشان تختار قائمة <القراءة>، وبعدين اختار كتاب بدك تقراه
+LA: btiqdar kamaan tista'mil aghraad taanye bid-daght 'ala [x]. mathalan, iza biddak tiqra kitaab, idghat [x], w-duqq [9] kam marra 'ashaan tikhtaar qaa'imet <al-qiraa'a>, w-ba'deen ikhtaar kitaab biddak tiqraa
+---
+EN: Now, allow me to explain how to act by using the [z] key.
+AR: هلأ، اسمحلي أشرحلك كيف تتصرّف باستعمال زر [z]
+LA: halla', ismahli ashrahlak keef titsarraf bi-isti'maal zirr [z]
+---
+EN: You can perform skills or other actions including bashing and digging by pressing [z]. Here's a tip. You can bash doors to break their locks, and trees to get fruit. You can also wake someone up with it, though he surely won't be happy about it. [RESTORED]
+AR: بتقدر تعمل مهارات أو أفعال تانية منها الضرب والحفر بالضغط على [z]. هون نصيحة. بتقدر تضرب الأبواب عشان تفك أقفالها، والأشجار عشان تاخد فواكه. وبتقدر كمان تصحّي فيها حدا، بس أكيد رح يكون مش مبسوط
+LA: btiqdar ti'mal mahaaraat aw af'aal taanye minha ad-darb wal-hafr bid-daght 'ala [z]. hoon naseeha. btiqdar tudrub al-abwaab 'ashaan tfukk aqfaalha, wal-ashjaar 'ashaan taakhud fawaakih. w-btiqdar kamaan tsahhi feeha hada, bass akeed raH ykoon mish mabsoot
+---
+EN: Also, remember that [space] key is a very useful key. When there is something under your feet, it automatically selects a suitable action for you. [RESTORED]
+AR: وكمان، تذكّر إنو زر [مسافة] زر مفيد كتير. لما يكون في إشي تحت إجرك، بيختار إلك تلقائياً الفعل المناسب
+LA: w-kamaan, tzakkar inno zirr [masaafe] zirr mufeed kteer. lamma ykoon fi ishi taht ijrak, byikhtaar ilak tilqaa'iyyan al-fi'l al-munaasib
+---
+EN: Let's try it now. Try digging some walls by pressing [z] and choosing <dig>.
+AR: يلّا نجرّب هلأ. جرّب تحفر بعض الحيطان بالضغط على [z] واختيار <احفر>
+LA: yalla njarreb halla'. jarreb tihfur ba'd al-heetaan bid-daght 'ala [z] w-ikhtiyaar <ihfur>
+---
+EN: Many items need to be identified before you can know what exactly they are. You can identify items by reading certain scrolls or by asking a wizard in town. Remember that using unknown potions or scrolls is very dangerous. [RESTORED]
+AR: كتير أغراض لازم تتعرّف قبل ما تعرف شو هي بالضبط. بتقدر تعرّف الأغراض بقراءة بعض اللفائف أو بسؤال ساحر بالمدينة. تذكّر إنو استعمال جرعات أو لفائف مجهولة خطير كتير
+LA: kteer aghraad laazim tit'arraf qabl ma ti'raf shu hiyye biz-zabt. btiqdar t'arrif al-aghraad bi-qiraa'et ba'd al-lafaa'if aw bi-su'aal saahir bil-madeene. tzakkar inno isti'maal jur'aat aw lafaa'if majhoole khateer kteer
+---
+EN: Weapons and armor also need to be identified. If you carry them long enough, you will get a hunch about how good they are. But to know them completely, you need to identify them. [RESTORED]
+AR: الأسلحة والدروع كمان لازم تتعرّف. إذا حملتهم فترة طويلة كفاية، رح يصير عندك حدس قدّيش هني منيحين. بس عشان تعرفهم معرفة كاملة، لازم تعرّفهم
+LA: al-asliha wad-duroo' kamaan laazim tit'arraf. iza hamalthom fatra taweele kifaaye, raH yseer 'indak hads qaddeesh hinne mneeheen. bass 'ashaan ti'rifhom ma'rife kaamle, laazim t'arrifhom
+---
+EN: Now I'll give you a scroll of identify. Read it using [x] and identify the gold bar you just found. [RESTORED]
+AR: هلأ رح أعطيك لفيفة تعريف. اقراها باستعمال [x] وعرّف سبيكة الذهب اللي لقيتها هلأ
+LA: halla' raH a'teek lafeefet ta'reef. iqraaha bi-isti'maal [x] w-'arrif sabeeket adh-dhahab illi laqeetha halla'
+---
+EN: (Lomias grins. Looks like he buried it unnoticed.)
+AR: (لومياس بيضحك بخبث. شكله دفنها بالسر)
+LA: (Lomias byidhak bi-khubth. shaklo dafanha bis-sirr)
+---
+EN: Okay, I will now tell you how to fight. Before you start a battle, you need to equip weapons. Take my old bow and the arrows and equip them. [RESTORED]
+AR: طيب، هلأ رح أقلّك كيف تحارب. قبل ما تبلّش المعركة، لازم تجهّز أسلحة. خد قوسي القديم والسهام وجهّزهم
+LA: tayyib, halla' raH aqillak keef thaarib. qabl ma tballesh al-ma'rake, laazim tjahhez asliha. khud qawsi al-qadeem was-sihaam w-jahhezhom
+---
+EN: Good. Now listen carefully.
+AR: منيح. هلأ اسمع منيح
+LA: mneeh. halla' isma' mneeh
+---
+EN: By moving towards a target, you automatically attack it with your close range weapon. To use your long range weapon, you can either press [z] and select [Fire] or just press [f] (fire). You will shoot at a nearby enemy. If you want to change your target, press [*]. [RESTORED]
+AR: لما تتحرّك باتجاه هدف، بتضربه تلقائياً بسلاحك القريب المدى. عشان تستعمل سلاحك البعيد المدى، إما تضغط [z] وتختار [إطلاق] أو بس تضغط [f] (نار). رح تطلق على عدو قريب. إذا بدك تغيّر هدفك، اضغط [*]
+LA: lamma tithharrak bi-ittijaah hadaf, btudrubo tilqaa'iyyan bi-silaahak al-qareeb al-mada. 'ashaan tista'mil silaahak al-b'eed al-mada, imma tidghat [z] w-tikhtaar [itlaaq] aw bass tidghat [f] (naar). raH tutliq 'ala 'adoww qareeb. iza biddak tghayyir hadafak, idghat [*]
+---
+EN: Get ready. I will summon some weak monsters. Kill them with your bow if you can. Try to keep your distance from the enemies because bows are not effective at close range. I dropped a few potions in case you get wounded. You know how to use them, right? Yes, use the [x] key. [RESTORED]
+AR: جهّز حالك. رح أستدعي بعض الوحوش الضعيفة. اقتلهم بقوسك إذا بتقدر. حاول تضلّ بعيد عن الأعداء لأنو الأقواس مش فعّالة بالمدى القريب. رميت كم جرعة بحال تنجرح. بتعرف كيف تستعملهم صح؟ آه، استعمل زر [x]
+LA: jahhez haalak. raH astad'i ba'd al-whoosh ad-da'eefe. uqtulhom bi-qawsak iza btiqdar. haawil tdall b'eed 'an al-a'daa la-inno al-aqwaas mish fa''aale bil-mada al-qareeb. rameet kam jur'a bi-haal tinjirih. bti'raf keef tista'milhom sahh? aah, ista'mil zirr [x]
+---
+EN: Let's learn a little history of North Tyris. This holy land ruled by Palmia is known for its ancient ruins, <<Nefia>>. From time to time, new ruins are found and lost again because of the unstable movements of the earth's crust. [RESTORED]
+AR: يلّا نتعلّم شوية تاريخ عن شمال تايريس. هالأرض المقدسة اللي بتحكمها بالميا معروفة بأطلالها القديمة <<نيفيا>>. من وقت لوقت، بيلاقوا أطلال جديدة وبتضيع من جديد بسبب حركات قشرة الأرض المتقلّبة
+LA: yalla nit'allam shwayyet taareekh 'an shamaal Tyris. hal-ard al-muqaddase illi btihkumha Palmia ma'roofe bi-atlaalha al-qadeeme <<Nefia>>. min waqt la-waqt, bilaaqu atlaal jdeede w-btdee' min jdeed bi-sabab harakaat qishret al-ard al-mutaqallbe
+---
+EN: A lord lives at the lowest layer of these ruins, guarding great treasures and therefore attracting many adventurers. However, avoid ruins that exceed your current level. You can gain a lot, but you can lose your life. [RESTORED]
+AR: في سيّد عايش بأدنى طبقة من هالأطلال، بيحمي كنوز عظيمة وعشان هيك بيجذب مغامرين كتار. بس، تجنّب الأطلال اللي بتتعدّى مستواك الحالي. بتقدر تكسب كتير، بس بتقدر تخسر حياتك
+LA: fi sayyid 'aayish bi-adna tabaqa min hal-atlaal, byihmi knooz 'azeeme w-'ashaan heek byijzib mghaamreen ktaar. bass, tjannab al-atlaal illi btit'adda mustawaak al-haali. btiqdar tiksab kteer, bass btiqdar tikhsar hayaatak
+---
+EN: Notice the chest has a lock? Locked chests need enough lock picking skill and lockpicks to be opened. You need to train in order to open this chest. Beware, these chests are heavy, and believe me, leave one behind if you can't open it while you're in the dungeons. I once saw a fool wandering with a chest on his back and getting killed. [RESTORED]
+AR: لاحظت إنو الصندوق عليه قفل؟ الصناديق المقفولة بدها مهارة فتح أقفال كافية وعدّة فتح أقفال عشان تنفتح. لازم تتدرّب عشان تفتح هالصندوق. انتبه، هالصناديق تقيلة وصدّقني، خلّيها ورا إذا ما قدرت تفتحها وإنت بالأقبية. شفت غبي عم يلفّ وصندوق على ظهره وانقتل
+LA: laahazt inno as-sandooq 'aleeh qifl? as-sanaadeeq al-maqfoole bidha mahaaret fath aqfaal kaafye w-'iddet fath aqfaal 'ashaan tinfitih. laazim titdarrab 'ashaan tiftah has-sandooq. intibih, has-sanaadeeq tqeele w-saddiqni, khalleeha wara iza ma qidirt tiftahha w-inta bil-aqbye. shuft ghabi 'am yliff w-sandooq 'ala dahro w-inqatal
+---
+EN: As you explore dungeons, your backpack may get heavier.
+AR: لما تستكشف الأقبية، شنطتك بتصير أتقل
+LA: lamma tistakshif al-aqbye, shantitak btseer atqal
+---
+EN: Finally, I'm going to explain a bit about your house. As you know, you can safely store your items in your house. And the salary chest is refilled with some gold and items every once in a while. Lastly, you may be able to buy a new house. [RESTORED]
+AR: أخيراً، رح أشرحلك شوي عن بيتك. متل ما بتعرف، بتقدر تخزّن أغراضك بأمان ببيتك. وصندوق الراتب كل فترة بينعبّى بشوية ذهب وأغراض. آخر إشي، يمكن تقدر تشتري بيت جديد
+LA: akheeran, raH ashrahlak shwayy 'an beetak. mitl ma bti'raf, btiqdar tkhazzen aghraadak bi-amaan bi-beetak. w-sandooq ar-raatib kull fatra byin'abbi bi-shwayyet dhahab w-aghraad. aakhir ishi, yimkin tiqdar tishtri beet jdeed
+---
+EN: You can do several things by using a house board in your house. Try it later. [RESTORED]
+AR: بتقدر تعمل كذا إشي باستعمال لوحة البيت اللي ببيتك. جرّبها بعدين
+LA: btiqdar ti'mal kaza ishi bi-isti'maal lawhet al-beet illi bi-beetak. jarrebha ba'deen
+---
+EN: Alright, we're finished. Now you should know how to live in North Tyris. [RESTORED]
+AR: طيب، خلّصنا. هلأ المفروض تكون عارف كيف تعيش بشمال تايريس
+LA: tayyib, khallasna. halla' al-mafrood tkoon 'aarif keef t'eesh bi-shamaal Tyris
+---
+EN: Yes. Palmia is still far away. Perhaps it is lucky that we could rest a while before everything begins. [RESTORED]
+AR: آه. بالميا لسّا بعيدة. يمكن من حسن الحظ إنا قدرنا نرتاح شوي قبل ما كل إشي يبلّش
+LA: aah. Palmia lissa b'eede. yimkin min husn al-hazz inna qdirna nirtaah shwayy qabl ma kull ishi yballesh
+---
+EN: Farewell..until we meet again. May the blessing of Lulwy be with you. [RESTORED]
+AR: وداعاً..لحد ما نلتقي من جديد. بركة لولوي تكون معك
+LA: wadaa'an..la-hadd ma niltaqi min jdeed. barakat Lulwy tkoon ma'ak
+---
+EN: Thanks!
+AR: شكراً!
+LA: shukran!
+---
+EN: You kidding?
+AR: عم تمزح؟
+LA: 'am timzah?
+---
+EN: Foe
+AR: عدو
+LA: 'adoww
+---
+EN: Hate
+AR: كراهية
+LA: karaahiye
+---
+EN: Annoying
+AR: مزعج
+LA: muz'ij
+---
+EN: Normal
+AR: عادي
+LA: 'aadi
+---
+EN: Amiable
+AR: لطيف
+LA: lateef
+---
+EN: Friend
+AR: صديق
+LA: sadeeq
+---
+EN: Fellow
+AR: رفيق
+LA: rafeeq
+---
+EN: Soul Mate
+AR: توأم الروح
+LA: taw'am ar-rooh
+---
+EN: *Love*
+AR: *حب*
+LA: *hubb*
+---
+EN: Impress
+AR: انطباع
+LA: intibaa'
+---
+EN: Attract
+AR: جاذبية
+LA: jaadhibiyye
+---
+EN: Appearance
+AR: المظهر
+LA: al-mazhar
+---
+EN: Attack
+AR: هجوم
+LA: hujoom
+---
+EN: Bring Out
+AR: أخرج
+LA: ukhruj
+---
+EN: Change Tone
+AR: غيّر النبرة
+LA: ghayyir an-nabra
+---
+EN: Equipment
+AR: المعدات
+LA: al-mu'addaat
+---
+EN: Give
+AR: اعطِ
+LA: i'ti
+---
+EN: Info
+AR: معلومات
+LA: ma'loomaat
+---
+EN: Inventory
+AR: الحقيبة
+LA: al-haqeebe
+---
+EN: Items
+AR: الأغراض
+LA: al-aghraad
+---
+EN: Name
+AR: الاسم
+LA: al-ism
+---
+EN: Release
+AR: إطلاق
+LA: itlaaq
+---
+EN: Talk
+AR: احكي
+LA: ihki
+---
+EN: Teach Words
+AR: علّم الكلمات
+LA: 'allim al-kalimaat
+---
+EN: Scut stands for it's cute.
+AR: سكَت يعني إنو حلو
+LA: skat ya'ni inno hilu
+---
+EN: The land of North Tyris has countless ruins and dungeons on it. They are part of a long lost civilization we call Nefia.
+AR: أرض شمال تايريس عليها أطلال وأقبية ما إلها عدد. هي جزء من حضارة ضايعة من زمان، منسمّيها نيفيا
+LA: ard shamaal Tyris 'aleeha atlaal w-aqbye ma ilha 'adad. hiyye juz' min hadaara daay'a min zamaan, mnsammeeha Nefia
+---
+EN: The land of North Tyris has countless ruins and dungeons on it. They are part of a long lost civilization called Nefia.
+AR: أرض شمال تايريس عليها أطلال وأقبية ما إلها عدد. هي جزء من حضارة ضايعة من زمان اسمها نيفيا
+LA: ard shamaal Tyris 'aleeha atlaal w-aqbye ma ilha 'adad. hiyye juz' min hadaara daay'a min zamaan ismha Nefia
+---
+EN: The ether plague spreads from land to land. It started in the Vindale forest and brought ruin upon the eastern country of Karune. Luckily, the great central ocean shields us from the winds to some extent. I can't imagine any of the countries of North Tyris surviving such a catastrophe. [RESTORED]
+AR: وباء الأثير بينتشر من أرض لأرض. بلّش من غابة فيندال وجلب الخراب على البلد الشرقي كارون. لحسن الحظ، المحيط المركزي الكبير عم يحمينا من الرياح لحد معيّن. ما بتخيّل إنو أي بلد من بلدان شمال تايريس بتنجو من هيك كارثة
+LA: wabaa al-atheer byintishir min ard la-ard. ballash min ghaabet Vindale w-jalab al-kharaab 'ala al-balad ash-sharqi Karune. la-husn al-hazz, al-muheet al-markazi al-kbeer 'am yihmeena min ar-riyaah la-hadd m'ayyan. ma batkhayyal inno ayy balad min buldaan shamaal Tyris btinju min heek kaaritha
+---
+EN: Eulderna always suffers from huge deficits, but it never really seems to slow them down. They can't keep inventing money like that forever. [RESTORED]
+AR: أولدرنا دايماً بتعاني من عجوزات ضخمة، بس أبداً ما بيبيّن إنو هيك بيبطّئهم. ما فيهم يضلّوا يخترعوا فلوس هيك للأبد
+LA: Eulderna daayman bit'aani min 'ujoozaat dakhme, bass abadan ma bibayyen inno heek bibatti'hom. ma feehom ydallu yikhtir'u floos heek lil-abad
+---
+EN: You're an adventurer right? Got any news from afar?
+AR: إنت مغامر صح؟ معك أي أخبار من بعيد؟
+LA: inta mghaamir sahh? ma'ak ayy akhbaar min b'eed?
+---
+EN: Nothing beats a good old crim ale after work.
+AR: ما في إشي بيغلب بيرة كريم القديمة الحلوة بعد الشغل
+LA: ma fi ishi byighlib beerat crim al-qadeeme al-hilwe ba'd ash-shughul
+---
+EN: It is rumored that the prince of Zanan is planning a massive attack on the Vindale forests.
+AR: في إشاعة إنو أمير زانان عم يخطّط لهجوم ضخم على غابات فيندال
+LA: fi ishaa'a inno ameer Zanan 'am ykhattit la-hujoom dakhm 'ala ghaabaat Vindale
+---
+EN: The ether plague spreads from land to land. It started in the Vindale forest and brought ruin upon the eastern country of Karune.
+AR: وباء الأثير بينتشر من أرض لأرض. بلّش من غابة فيندال وجلب الخراب على البلد الشرقي كارون
+LA: wabaa al-atheer byintishir min ard la-ard. ballash min ghaabet Vindale w-jalab al-kharaab 'ala al-balad ash-sharqi Karune
+---
+EN: I hear that South Tyris is a violent and uninhabitable land. Who knows what sort of horrors lurk there.
+AR: سمعت إنو جنوب تايريس أرض عنيفة وما بتنسكن. مين بيعرف شو أنواع الرعب اللي مخبّاية هناك
+LA: smi't inno janoob Tyris ard 'aneefe w-ma btinsakan. meen bya'rif shu anwaa' ar-ru'b illi mkhabbaaye hnaak
+---
+EN: ...?
+AR: ...؟
+LA: ...?
+---
+EN: Hey sexy, wanna relax for a while?
+AR: يا حلو، بدك ترتاح شوي؟
+LA: ya hilu, biddak tirtaah shwayy?
+---
+EN: King Xabi is a man of his word. You can trust him with anything.
+AR: الملك زابي رجّال كلمته كلمة. بتقدر تأتمنه على أي إشي
+LA: al-malik Xabi rijjaal kilimto kilme. btiqdar ti'tamno 'ala ayy ishi
+---
+EN: I want to drink crim ale to death!
+AR: بدي أشرب بيرة كريم لحد ما أموت!
+LA: biddi ashrab beerat crim la-hadd ma amoot!
+---
+EN: What's an another name for a hare's tail?
+AR: شو اسم تاني لذيل الأرنب؟
+LA: shu ism taani la-dheel al-arnab?
+---
+EN: King Xabi is a wise man. At least, that's what I've heard.
+AR: الملك زابي رجّال حكيم. على الأقل، هيك سمعت
+LA: al-malik Xabi rijjaal hakeem. 'ala al-aqall, heek smi't
+---
+EN: Sometimes I drink crim ale until I pass out.
+AR: بساعات بشرب بيرة كريم لحد ما أغيب عن الوعي
+LA: b-saa'aat bashrab beerat crim la-hadd ma agheeb 'an al-wa'i
+---
+EN: Yerles is a new kingdom that has recently risen to prominence.
+AR: يرليس مملكة جديدة، طلعت من قريب لمرتبة بارزة
+LA: Yerles mamlake jdeede, til'at min qareeb la-martabe baarze
+---
+EN: Eulderna was the first country to explore and research the ruins of Nefia.
+AR: أولدرنا هي أول بلد استكشف ودرس أطلال نيفيا
+LA: Eulderna hiyye awwal balad istakshaf w-daras atlaal Nefia
+---
+EN: I wonder if the shopkeepers really are invincible...
+AR: بستغرب إذا أصحاب المحلات فعلاً ما حدا بيقدر عليهم...
+LA: bastaghrib iza ashaab al-mahallaat fi'lan ma hada byiqdar 'aleehom...
+---
+EN: Apparently, there is a way to learn the location of artifacts after all.
+AR: بيبيّن إنو في طريقة تعرف فيها مكان القطع الأثرية بالنهاية
+LA: bibayyen inno fi tareeqa ti'raf feeha makaan al-qita' al-athariyye bin-nihaaye
+---
+EN: Hungry sea lions love to eat fish.
+AR: أسود البحر الجوعانة بتحب تاكل سمك
+LA: usood al-bahr al-joo'aane bithibb taakul samak
+---
+EN: Sleep and rest well when you are sick! My grandma told me the blessed healing potion also works.
+AR: نام وارتاح منيح لما تكون مريض! ستّي قالتلي إنو جرعة الشفاء المباركة كمان بتنفع
+LA: naam w-irtaah mneeh lamma tkoon mareed! sitti qaalatli inno jur'at ash-shifaa al-mubaarake kamaan btinfa'
+---
+EN: Money makes the world go round. I wonder where I can get some more money.
+AR: الفلوس بتدوّر العالم. بستغرب من وين بقدر أجيب فلوس زيادة
+LA: al-floos bitdawwer al-'aalam. bastaghrib min ween baqdar ajeeb floos ziyaade
+---
+EN: Money and currency are critical to our society.
+AR: الفلوس والعملة أساسيين لمجتمعنا
+LA: al-floos wal-'umle asaasiyyeen la-mujtama'na
+---
+EN: Do you have any good ideas for investments?
+AR: معك أي أفكار منيحة للاستثمارات؟
+LA: ma'ak ayy afkaar mneeha lil-istithmaaraat?
+---
+EN: I'm very much into economics.
+AR: أنا كتير مهتم بالاقتصاد
+LA: ana kteer mihtamm bil-iqtisaad
+---
+EN: Platinum coins are a lot rarer than gold. Spend them wisely.
+AR: عملات البلاتين أندر بكتير من الذهب. اصرفها بحكمة
+LA: 'umlaat al-blaateen andar b-kteer min adh-dhahab. isrifha bi-hikme
+---
+EN: Eulderna always suffers from huge deficits, but it never really seems to slow them down.
+AR: أولدرنا دايماً بتعاني من عجوزات ضخمة، بس أبداً ما بيبيّن إنو هيك بيبطّئهم
+LA: Eulderna daayman bit'aani min 'ujoozaat dakhme, bass abadan ma bibayyen inno heek bibatti'hom
+---
+EN: Sierre Terre is the 11th era on Irva.
+AR: سيير تير هي الحقبة الحادية عشرة على إيرفا
+LA: Sierre Terre hiyye al-hiqbe al-haadye 'ashra 'ala Irva
+---
+EN: Are you on drugs? Irva is our world, of course.
+AR: إنت عم تاخد مخدرات؟ إيرفا هي عالمنا طبعاً
+LA: inta 'am taakhud mukhaddiraat? Irva hiyye 'aalamna tab'an
+---
+EN: Science in the eighth era of Eyth Terre was far more advanced than ours.
+AR: العلم بالحقبة التامنة من إيث تير كان متقدّم بكتير من علمنا
+LA: al-'ilm bil-hiqbe at-taamne min Eyth Terre kaan mitqaddim b-kteer min 'ilmna
+---
+EN: In Eyth Terre, magic and science were thought to be opposites.
+AR: بإيث تير، كانوا يعتبروا السحر والعلم ضدّين
+LA: bi-Eyth Terre, kaanu yi'tabru as-sihr wal-'ilm diddeen
+---
+EN: I like talking about science.
+AR: بحب أحكي عن العلم
+LA: bahibb ahki 'an al-'ilm
+---
+EN: Vernis is the biggest coal-mining town in North Tyris.
+AR: فيرنيس أكبر بلدة مناجم فحم بشمال تايريس
+LA: Vernis akbar baldet manaajim fahm bi-shamaal Tyris
+---
+EN: Lumiest is the famous city of art.
+AR: لوميست هي مدينة الفن المشهورة
+LA: Lumiest hiyye madeenet al-fann al-mashhoore
+---
+EN: You should never leave home without an ample supply of food. Starving to death would be a pretty abysmal fate.
+AR: أبداً ما تسيب البيت بدون كمية أكل كافية. الموت من الجوع مصير بائس كتير
+LA: abadan ma tseeb al-beet bidoon kammiyyet akl kaafye. al-moot min al-joo' maseer baa'is kteer
+---
+EN: Eternal League...? I've never heard of that.
+AR: العصبة الأبدية...؟ أنا أبداً ما سمعت فيها
+LA: al-'usbe al-abadiyye...? ana abadan ma smi't feeha
+---
+EN: Sierre Terre is the 11th era.
+AR: سيير تير هي الحقبة الحادية عشرة
+LA: Sierre Terre hiyye al-hiqbe al-haadye 'ashra
+---
+EN: I like travelling. I've been to so many places.
+AR: بحب السفر. رحت على كتير أماكن
+LA: bahibb as-safar. ruht 'ala kteer amaakin
+---
+EN: If you find adventuring too difficult by yourself, go to Derphy and buy a few slaves to watch your back.
+AR: إذا لقيت المغامرة صعبة عليك لحالك، روح على درفي واشتري كم عبد يحموا ظهرك
+LA: iza laqeet al-mghaamara sa'be 'aleek la-haalak, rooh 'ala Derphy w-ishtri kam 'abd yihmu dahrak
+---
+EN: Don't drop items in your shop that you want to keep. They will probably be sold!
+AR: ما ترمي بمحلك أغراض بدك تحتفظ فيها. غالباً رح تنباع!
+LA: ma tarmi bi-mahallak aghraad biddak tihtafiz feeha. ghaaliban raH tinbaa'!
+---
+EN: You can safely store items in buildings that you own.
+AR: بتقدر تخزّن أغراضك بأمان بالأبنية اللي بتملكها
+LA: btiqdar tkhazzen aghraadak bi-amaan bil-abnye illi btimlakha
+---
+EN: If you drop items in a town, the janitors will probably dump them.
+AR: إذا رميت أغراض بالمدينة، عمال النظافة غالباً رح يرميوها
+LA: iza rameet aghraad bil-madeene, 'ummaal an-nadaafe ghaaliban raH yirmuha
+---
+EN: Guards will attack you if your karma drops too low. At least *try* to keep a low profile.
+AR: الحرس رح يهجموا عليك إذا كرمتك نزلت كتير. على الأقل *جرّب* تخلّي حالك بعيد عن الأنظار
+LA: al-haras raH yihjumu 'aleek iza karmatak nizlat kteer. 'ala al-aqall *jarreb* tkhalli haalak b'eed 'an al-anzaar
+---
+EN: If your pets and allies fall in combat, bartenders in town can bring them back.
+AR: إذا وقعوا حيواناتك وحلفاءك بالمعركة، أصحاب الحانات بالمدينة بيقدروا يرجّعوهم
+LA: iza waqa'u hayawaanaatak w-hulafaa'ak bil-ma'rake, ashaab al-haanaat bil-madeene byiqdaru yrajji'oohom
+---
+EN: Be sure to give good equipment to your allies and pets, since it will make them more effective in battle.
+AR: تأكّد إنك تعطي حلفاءك وحيواناتك معدات منيحة، لأنو هيك بيصيروا أكتر فعالية بالمعركة
+LA: ta'akkad innak ti'ti hulafaa'ak w-hayawaanaatak mu'addaat mneeha, la-inno heek biseeru aktar fa''aaliyye bil-ma'rake
+---
+EN: Potions that reverse the effects of the etherwind exist, but they are rare and quite valuable.
+AR: في جرعات بتشيل آثار ريح الأثير، بس نادرة وقيمتها عالية
+LA: fi jur'aat btsheel aathaar reeh al-atheer, bass naadra w-qeemetha 'aalye
+---
+EN: If you're planning to buy a building, start with a museum. The maintenance cost is cheap and they start making a profit quickly.
+AR: إذا ناوي تشتري مبنى، ابدأ بمتحف. تكلفة الصيانة رخيصة وبيبلّشوا يربحوا بسرعة
+LA: iza naawi tishtri mabna, ibda bi-mathaf. taklifet as-siyaane rkheese w-biballshu yirbahu b-sur'a
+---
+EN: One of your best sources of income and fame is the arena.
+AR: واحد من أحسن مصادر دخلك وشهرتك هي الحلبة
+LA: waahid min ahsan masaadir dakhlak w-shuhrtak hiyye al-halbe
+---
+EN: If you are having hard time traveling, maybe you should purposely lower your fame.
+AR: إذا السفر صعب عليك، يمكن لازم تنزّل شهرتك عن قصد
+LA: iza as-safar sa'b 'aleek, yimkin laazim tnazzil shuhrtak 'an qasd
+---
+EN: Gamble chests are good for practicing lock picking.
+AR: صناديق القمار منيحة للتمرّن على فتح الأقفال
+LA: sanaadeeq al-qimaar mneeha lit-tamarrun 'ala fath al-aqfaal
+---
+EN: Welcome to the Holy Night Festival! Enjoy yourself!
+AR: أهلاً وسهلاً بمهرجان الليلة المقدسة! انبسط!
+LA: ahla w sahla bi-mahrajaan al-leele al-muqaddase! inbisit!
+---
+EN: The Holy Night Festival is also known as the Festival of St.Jure. This is a feast to honor the Goddess of Healing and to celebrate the end of the year.
+AR: مهرجان الليلة المقدسة معروف كمان بمهرجان القدّيسة جور. هي وليمة لتكريم إلهة الشفاء وللاحتفال بنهاية السنة
+LA: mahrajaan al-leele al-muqaddase ma'roof kamaan bi-mahrajaan al-qiddeese Jure. hiyye waleeme la-takreem ilahet ash-shifaa w-lil-ihtifaal bi-nihaayet as-sane
+---
+EN: I heard Moyer is preparing some showpiece for the festival.
+AR: سمعت إنو موير عم يجهّز شغلة استعراضية للمهرجان
+LA: smi't inno Moyer 'am yjahhez shaghle isti'raadiyye lil-mahrajaan
+---
+EN: You, have you seen the great celestial statue of Jure yet? Oh, what a beautiful woman she is!
+AR: إنت، شفت تمثال جور السماوي العظيم لهلأ؟ آه، شو هالمرا الحلوة!
+LA: inta, shuft timthaal Jure as-samaawi al-'azeem la-halla'? aah, shu hal-mara al-hilwe!
+---
+EN: I will meet my lover tonight!
+AR: رح أقابل حبيبي هالليلة!
+LA: raH aqaabil habeebi hal-leele!
+---
+EN: Many tourists visit this town just to see the festival at this time of year.
+AR: كتير سياح بيزوروا هالمدينة بس عشان يشوفوا المهرجان بهاي الفترة من السنة
+LA: kteer suyyaah bizooru hal-madeene bass 'ashaan yshoofu al-mahrajaan bi-haay al-fatra min as-sane
+---
+EN: The Holy Night Festival is an old and historical event. It is said that even the royal family of Palmia used to visit this little town to offer their prayers to St.Jure.
+AR: مهرجان الليلة المقدسة حدث قديم وتاريخي. بيقولوا إنو حتى العيلة المالكة تبع بالميا كانوا يزوروا هالبلدة الصغيرة عشان يصلّوا للقدّيسة جور
+LA: mahrajaan al-leele al-muqaddase hadath qadeem w-taareekhi. biqoolu inno hatta al-'eele al-maalke taba' Palmia kaanu yzooru hal-balde as-sagheere 'ashaan ysallu lil-qiddeese Jure
+---
+EN: A legend says Jure's tear can cure any diseases. In fact, there have been many witnesses of her miracles in the past events. Such as an old blind woman recovering sight, can you believe it?
+AR: في أسطورة بتقول إنو دمعة جور بتشفي أي مرض. بالحقيقة، كان في كتير شهود على معجزاتها بالمناسبات اللي فاتت. متل مرا عجوز عميا رجعت تشوف، بتصدّق؟
+LA: fi ustoora bitqool inno dam'at Jure btishfi ayy marad. bil-haqeeqa, kaan fi kteer shhood 'ala mu'jizaatha bil-munaasabaat illi faatat. mitl mara 'ajooz 'amya rij'at tshoof, bitsaddiq?
+---
+EN: Hear hear! This monster before you is the notorious fire giant who ruled Verron of Nefia for a century. You are lucky, very lucky to see him chained before you today! Truly, this monster could burn down this whole village were it not for the magical chains that bind him. Buy some goods from my shop, and I'll even let you touch this terrifying giant! [RESTORED]
+AR: اسمعوا اسمعوا! هالوحش اللي قدامك هو العملاق الناري الشهير اللي حكم فيرون من نيفيا لقرن كامل. إنت محظوظ، كتير محظوظ إنك شايفه مكبّل بالسلاسل قدامك اليوم! فعلاً، هالوحش بيقدر يحرق القرية كلها لولا السلاسل السحرية اللي مربوط فيها. اشتري بضاعة من محلي، وكمان بخلّيك تلمس هالعملاق المرعب!
+LA: isma'u isma'u! hal-wahsh illi qiddaamak huwwe al-'imlaaq an-naari ash-shaheer illi hakam Verron min Nefia la-qarn kaamil. inta mahzooz, kteer mahzooz innak shaayfo mkabbal bis-salaasil qiddaamak al-yoom! fi'lan, hal-wahsh byiqdar yihriq al-qarye killha lawla as-salaasil as-sihriyye illi marboot feeha. ishtri badaa'a min mahalli, w-kamaan bkhalleek tilmus hal-'imlaaq al-mur'ib!
+---
+EN: Don't worry. He can't move a muscle while he is shackled.
+AR: لا تقلق. ما بيقدر يحرّك عضلة وهو مكبّل
+LA: la tiqlaq. ma byiqdar yharrik 'adale w-huwwe mkabbal
+---
+EN: Zanan's postwar system is a monarchy, but internally the country still operates on the outdated systems used during Eyth Terre.
+AR: نظام زانان بعد الحرب ملكي، بس من جوّا البلد لسّا شغّالة بالأنظمة القديمة اللي كانت مستعملة بأيام إيث تير
+LA: nizaam Zanan ba'd al-harb malaki, bass min jowwa al-balad lissa shaghghaale bil-anzime al-qadeeme illi kaanat musta'male bi-ayyaam Eyth Terre
+---
+EN: Rabbit's tails are said to bring good luck to those who eat them.
+AR: بيقولوا إنو ذيول الأرانب بتجيب الحظ لمين بياكلها
+LA: biqoolu inno dhyool al-araanib bitjeeb al-hazz la-meen byaakilha
+---
+EN: It's rumored that some beggars carry a magical pendant which purifies their stomach.
+AR: في إشاعة إنو بعض الشحّادين حاملين قلادة سحرية بتنقّي معدتهم
+LA: fi ishaa'a inno ba'd ash-shahhaadeen haamleen qalaade sihriyye btnaqqi ma'idithom
+---
+EN: Zombies sometimes drop a strange potion.
+AR: الزومبي أحياناً بيوقّعوا جرعة غريبة
+LA: az-zombi ahyaanan biwaqq'u jur'a ghareebe
+---
+EN: Once I met this extraordinary bard who played a truly exquisite stringed instrument. He was so good that I even threw my expensive shoes at him!
+AR: بمرة قابلت شاعر جوّال استثنائي كان يعزف على آلة وترية راقية فعلاً. كان حلو لدرجة إني رميت عليه حذائي الغالي!
+LA: bi-marra qaabalt shaa'ir jawwaal istithnaa'i kaan yi'zif 'ala aale watariyye raaqye fi'lan. kaan hilu la-darajet inni rameet 'aleeh hidhaa'i al-ghaali!
+---
+EN: I've heard mummies carry a book that has power to resurrect the dead.
+AR: سمعت إنو المومياءات حاملة كتاب فيه قوة تحيي الموتى
+LA: smi't inno al-mumyaa'aat haamle kitaab feeh quwwe thyi al-mawta
+---
+EN: I swear I saw it. The executioner came back to life after he got his head lopped off!
+AR: بحلف إني شفتها. الجلاد رجع عالحياة بعد ما قطعوا راسه!
+LA: bahlif inni shuftha. al-jallaad rija' 'al-hayaa ba'd ma qata'u raaso!
+---
+EN: Those who gaze into deformed eyes mutate. But they say that sometimes the eyes carry a potion that makes creatures evolve.
+AR: اللي بيحدّقوا بعيون مشوّهة بيصيرلهم تشوّه. بس بيقولوا إنو أحياناً العيون بتحمل جرعة بتخلّي المخلوقات تتطوّر
+LA: illi bihaddiqu bi-'yoon mshawwaha biserilhom tashawwuh. bass biqoolu inno ahyaanan al-'yoon btihmil jur'a btkhalli al-makhlooqaat titatawwar
+---
+EN: Fairies hide a secret experience!
+AR: الجنيّات بتخبّي خبرة سرية!
+LA: al-jinniyyaat bitkhabbi khibra sirriyye!
+---
+EN: Don't underestimate the rock thrower. His rock can be very deadly.
+AR: ما تستهين برامي الحجارة. حجرته بتقدر تكون مميتة كتير
+LA: ma tistaheen bi-raami al-hjaara. hajarto btiqdar tkoon mumeete kteer
+---
+EN: Those silver-eyed witches are deadly. You won't stand a chance against their huge swords. I hear they aren't fully human, and one of them is supposed to carry an even more dangerous weapon. [RESTORED]
+AR: الساحرات صاحبات العيون الفضية مميتات. ما بتقدر تقف قبالهن بسيوفهن الضخمة. سمعت إنهن مش بشر كاملين، والمفروض إنو وحدة منهن حاملة سلاح أخطر كمان
+LA: as-saahiraat saahbaat al-'yoon al-fiddiyye mumeetaat. ma btiqdar tuqaf qbaalhin bi-syoofhin ad-dakhme. smi't inno-hin mish bashar kaamleen, wal-mafrood inno wahde minhin haamle silaah akhtar kamaan
+---
+EN: I saw a cupid carrying very heavy... thing.
+AR: شفت كيوبيد حامل إشي... تقيل كتير
+LA: shuft Cupid haamil ishi... tqeel kteer
+---
+EN: I met my god in a dream!
+AR: قابلت إلهي بالحلم!
+LA: qaabalt ilaahi bil-hilm!
+---
+EN: If you ever encounter a four-armed monster wearing a yellow necklace, you'd better run like hell.
+AR: إذا صادفت وحش بأربع إيدين لابس قلادة صفرا، الأحسن تهرب بأسرع ما فيك
+LA: iza saadaft wahsh bi-arba' eedeen laabis qalaade safra, al-ahsan tihrub bi-asra' ma feek
+---
+EN: Rogue assassins sometimes carry a magical necklace that gives you an extra attack.
+AR: القتلة المارقين أحياناً حاملين قلادة سحرية بتعطيك هجوم زيادة
+LA: al-qatale al-maarqeen ahyaanan haamleen qalaade sihriyye bti'teek hujoom ziyaade
+---
+EN: Some nobles collect strange things.
+AR: بعض النبلاء بيجمعوا أشياء غريبة
+LA: ba'd an-nubala byijma'u ashyaa ghareebe
+---
+EN: Watch out for drunkards at parties! They sometimes throw crazy things at you.
+AR: انتبه من السكرانين بالحفلات! أحياناً بيرموا عليك أشياء مجنونة
+LA: intibih min as-sakraaneen bil-hafalaat! ahyaanan byirmu 'aleek ashyaa majnoone
+---
+EN: I saw a robot wearing a red plate girdle.
+AR: شفت روبوت لابس حزام صفايح أحمر
+LA: shuft robot laabis hzaam safaayih ahmar
+---
+EN: A magical scroll imps carry can change the name of an artifact.
+AR: في لفيفة سحرية حاملينها العفاريت بتقدر تغيّر اسم قطعة أثرية
+LA: fi lafeefe sihriyye haamleenha al-'afaareet btiqdar tghayyir ism qit'a athariyye
+---
+EN: The innocent girl in Yowyn has a secret treasure.
+AR: البنت البريئة بيووين عندها كنز سري
+LA: al-bint al-baree'a bi-Yowyn 'indha kanz sirri
+---
+EN: Some time ago, I saw a hermit crab carrying a beautiful shell I've never seen before.
+AR: من فترة، شفت سلطعون ناسك حامل صدفة حلوة ما شفت متلها من قبل
+LA: min fatra, shuft slat'oon naasik haamil sadafe hilwe ma shuft mitilha min qabl
+---
+EN: Those robbing bastards, I hear they are addicted to some drugs.
+AR: هالأوغاد الحرامية، سمعت إنهم مدمنين على مخدرات
+LA: hal-awghaad al-haraamiyye, smi't innhom mudmineen 'ala mukhaddiraat
+---
+EN: I can handle bandits myself. We have to be tough.
+AR: بقدر أواجه الحرامية لحالي. لازم نكون أقوياء
+LA: baqdar awaajih al-haraamiyye la-haali. laazim nkoon aqwiyaa
+---
+EN: Running a store is hard work!
+AR: إدارة محل شغل صعب!
+LA: idaaret mahall shughul sa'b!
+---
+EN: I have confidence in my assortment of goods.
+AR: عندي ثقة بتشكيلة بضاعتي
+LA: 'indi thiqa bi-tashkeelet badaa'ti
+---
+EN: I feel the world is growing more and more dangerous.
+AR: بحسّ إنو العالم عم يصير أخطر وأخطر
+LA: bahiss inno al-'aalam 'am yseer akhtar w-akhtar
+---
+EN: I can't give you a fair price if your weapons and armors aren't fully identified.
+AR: ما بقدر أعطيك سعر عادل إذا أسلحتك ودروعك مش متعرّفة بالكامل
+LA: ma baqdar a'teek si'r 'aadil iza asslihtak w-duroo'ak mish mit'arrfe bil-kaamil
+---
+EN: He he he. I think I have just what you need.
+AR: هيه هيه هيه. بظن إنو معي بالضبط اللي بدك ياه
+LA: heeh heeh heeh. bazunn inno ma'i biz-zabt illi biddak yaah
+---
+EN: Don't look at me like that.
+AR: ما تتطلّع فيّي هيك
+LA: ma titalla' fiyyi heek
+---
+EN: What's your problem?
+AR: شو مشكلتك؟
+LA: shu mushkiltak?
+---

@@ -1,0 +1,22 @@
+// Complete, bounded demon-taunt templates from dat/database/insult.txt.
+// Fragment pools and the recursively generated generic-insult taunts are excluded.
+// The remaining full template is excluded: its "will" capture is ambiguous with
+// the spiritual-part noun and the shared term glossary is context-independent.
+
+# dbinsult_demon_claims_body
+TEMPLATE: Thy @body_or_spiritual_part@ shall be my @meal@!
+EN: {1.1|Thy @body_or_spiritual_part@} {2.1|shall be} {3.1|my @meal@!}
+AR: {1.1|@body_or_spiritual_part@} {2.1|رَحْ} {2.1|يْصِيرْ} {3.1|@meal@} {3.1|إِلِي!}
+LA: {1.1|@body_or_spiritual_part@} {2.1|raḥ} {2.1|yṣīr} {3.1|@meal@} {3.1|ʾili!}
+
+# dbinsult_demon_tasty_meal
+TEMPLATE: @give_up@, thou tasty @meal@!
+EN: {1.1|@give_up@,} {2.1|thou} {2.2|tasty} {2.3|@meal@!}
+AR: {1.1|@give_up@،} {2.1|يَا} {2.3|@meal@} {2.2|الزَّاكِي!}
+LA: {1.1|@give_up@,} {2.1|yā} {2.3|@meal@} {2.2|iz-zāki!}
+
+# dbinsult_demon_flee_while_possible
+TEMPLATE: @run_away@ @whilst_thou_can@!
+EN: {1.1|@run_away@} {2.1|@whilst_thou_can@!}
+AR: {1.1|@run_away@} {2.1|@whilst_thou_can@!}
+LA: {1.1|@run_away@} {2.1|@whilst_thou_can@!}

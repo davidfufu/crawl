@@ -1,0 +1,2365 @@
+// First bounded godspeak.txt batch: Xom general, gifts, summons, flora, and scenery.
+
+# dbgods_xom_snicker
+EN: {1.1|Xom} {1.2|snickers.}
+AR: {1.1|زُومْ} {1.2|بْيِضْحَكْ} {1.2|بِمَكْرْ.}
+LA: {1.1|Zūm} {1.2|byiḍḥak} {1.2|bi-makr.}
+
+# dbgods_how_about_this
+EN: {1.1|"How about} {1.2|this?"}
+AR: {1.1|«شُو} {1.1|رَأْيَكْ} {1.2|بْهَادْ؟»}
+LA: {1.1|“shū} {1.1|raʾyak} {1.2|b-hād?”}
+
+# dbgods_try_experiment
+EN: {1.1|"Let's} {1.2|try} {1.0|an} {1.3|experiment,} {1.4|hmmm?"}
+AR: {1.1|«خَلِّينَا} {1.2|نْجَرِّبْ} {1.3|تَجْرِبَةْ،} {1.4|هْمْمْ؟»}
+LA: {1.1|“khallīna} {1.2|njarrib} {1.3|tajribe,} {1.4|hmmm?”}
+
+# dbgods_button_wonder
+EN: {1.1|"I wonder...} {1.2|What does} {1.0|this} {1.3|button} {1.4|do?"}
+AR: {1.1|«يَا} {1.1|تَرَى...} {1.2|شُو} {1.4|بْيِعْمَلْ} {1.3|هَالزِّرّْ؟»}
+LA: {1.1|“yā} {1.1|tara...} {1.2|shū} {1.4|byiʿmal} {1.3|haz-zirr?”}
+
+# dbgods_xom_gift
+EN: {1.1|Xom} {1.2|grants you} {1.0|a} {1.3|gift!}
+AR: {1.1|زُومْ} {1.2|بْيِعْطِيكْ} {1.3|هَدِيِّةْ!}
+LA: {1.1|Zūm} {1.2|byiʿṭīk} {1.3|hadiyye!}
+
+# dbgods_here
+EN: {1.1|"Here."}
+AR: {1.1|«هَاكْ.»}
+LA: {1.1|“hāk.”}
+
+# dbgods_generous_nature
+EN: {1.3|Xom's} {1.2|generous} {1.1|nature} {1.4|manifests itself.}
+AR: {1.1|طَبِيعَةْ} {1.3|زُومْ} {1.2|الْكَرِيمَةْ} {1.4|بْتِظْهَرْ.}
+LA: {1.1|ṭabīʿet} {1.3|Zūm} {1.2|il-karīme} {1.4|btiẓhar.}
+
+# dbgods_implement
+EN: {1.1|Xom} {1.2|grants you} {1.0|an} {1.3|implement} {1.4|of} {1.6|some} {1.5|kind.}
+AR: {1.1|زُومْ} {1.2|بْيِعْطِيكْ} {1.3|أَدَاةْ} {1.4|مِنْ} {1.5|نَوْعْ} {1.6|مَا.}
+LA: {1.1|Zūm} {1.2|byiʿṭīk} {1.3|adāh} {1.4|min} {1.5|nawʿ} {1.6|mā.}
+
+# dbgods_instrument_something
+EN: {1.1|"Take} {1.2|this instrument} {1.3|of} {1.4|something!"}
+AR: {1.1|«خُذْ} {1.2|هَالْأَدَاةْ} {1.3|تَبَعَةْ} {1.4|إِشِي} {1.4|مَا!»}
+LA: {1.1|“khudh} {1.2|hal-adāh} {1.3|tabaʿet} {1.4|ishi} {1.4|mā!”}
+
+# dbgods_token_esteem
+EN: {1.1|"Take} {1.2|this token} {1.3|of} {1.4|my esteem."}
+AR: {1.1|«خُذْ} {1.2|هَالرَّمْزْ} {1.3|مِنْ} {1.4|تَقْدِيرِي.»}
+LA: {1.1|“khudh} {1.2|har-ramz} {1.3|min} {1.4|taqdīri.”}
+
+# dbgods_xom_smiles
+EN: {1.1|Xom} {1.2|smiles on you.}
+AR: {1.1|زُومْ} {1.2|بْيِبْتِسِمْلَكْ.}
+LA: {1.1|Zūm} {1.2|byibtisimlak.}
+
+# dbgods_catch
+EN: {1.1|"Catch!"}
+AR: {1.1|«اِلْقَطْ!»}
+LA: {1.1|“ilqaṭ!”}
+
+# dbgods_orb_wanted
+EN: {1.1|"Is this} {1.0|the} {1.2|Orb} {1.3|you wanted?"}
+AR: {1.1|«هَايْ} {1.2|الْكُرَةْ} {1.3|اللِّي} {1.3|بِدَّكْ} {1.3|إِيَّاهَا؟»}
+LA: {1.1|“hāy} {1.2|il-kure} {1.3|illi} {1.3|biddak} {1.3|iyyāha?”}
+
+# dbgods_adventurers_sought_orb
+EN: {1.2|"Many} {1.1|adventurers} {1.3|have sought} {1.4|this Orb."}
+AR: {1.1|«مُغَامْرِينْ} {1.2|كْثِيرْ} {1.3|دَوَّرُوا} {1.3|عَلَى} {1.4|هَالْكُرَةْ.»}
+LA: {1.1|“mughāmrīn} {1.2|kthīr} {1.3|dawwaru} {1.3|ʿala} {1.4|hal-kure.”}
+
+# dbgods_ponder_orb
+EN: {1.1|"Ponder} {1.2|my} {1.3|incredible} {1.2|Orb!"}
+AR: {1.1|«تَأَمَّلْ} {1.2|كُرَتِي} {1.3|الْخُرَافِيِّةْ!»}
+LA: {1.1|“taʾammal} {1.2|kurati} {1.3|il-khurāfiyye!”}
+
+# dbgods_serve_mortal_child
+EN: {1.1|"Serve} {1.0|the} {1.2|mortal,} {1.3|my child!"}
+AR: {1.1|«اِخْدِمْ} {1.2|الْفَانِي،} {1.0|يَا} {1.3|وَلَدِي!»}
+LA: {1.1|“ikhdim} {1.2|il-fāni,} {1.0|yā} {1.3|waladi!”}
+
+# dbgods_serve_toy_child
+EN: {1.1|"Serve} {1.0|the} {1.2|toy,} {1.3|my child!"}
+AR: {1.1|«اِخْدِمْ} {1.2|اللُّعْبَةْ،} {1.0|يَا} {1.3|وَلَدِي!»}
+LA: {1.1|“ikhdim} {1.2|il-luʿbe,} {1.0|yā} {1.3|waladi!”}
+
+# dbgods_xom_opens_gate
+EN: {1.1|Xom} {1.2|opens} {1.0|a} {1.3|gate.}
+AR: {1.1|زُومْ} {1.2|بْيِفْتَحْ} {1.3|بَوَّابَةْ.}
+LA: {1.1|Zūm} {1.2|byiftaḥ} {1.3|bawwābe.}
+
+# dbgods_serve_mortal_children
+EN: {1.1|"Serve} {1.0|the} {1.2|mortal,} {1.3|my children!"}
+AR: {1.1|«اِخْدِمُوا} {1.2|الْفَانِي،} {1.0|يَا} {1.3|وْلَادِي!»}
+LA: {1.1|“ikhdimu} {1.2|il-fāni,} {1.0|yā} {1.3|wlādi!”}
+
+# dbgods_temporary_aid
+EN: {1.1|Xom} {1.2|grants you} {1.0|some} {1.4|temporary} {1.3|aid.}
+AR: {1.1|زُومْ} {1.2|بْيِعْطِيكْ} {1.3|مُسَاعَدَةْ} {1.4|مُؤَقَّتَةْ.}
+LA: {1.1|Zūm} {1.2|byiʿṭīk} {1.3|musāʿade} {1.4|muʾaqqata.}
+
+# dbgods_momentary_gate
+EN: {1.1|Xom} {1.2|momentarily} {1.3|opens} {1.0|a} {1.4|gate.}
+AR: {1.1|زُومْ} {1.3|بْيِفْتَحْ} {1.4|بَوَّابَةْ} {1.2|لَحْظَةْ.}
+LA: {1.1|Zūm} {1.3|byiftaḥ} {1.4|bawwābe} {1.2|laḥẓa.}
+
+# dbgods_time_fun
+EN: {1.1|"Time} {1.0|to have} {1.2|some} {1.3|fun!"}
+AR: {1.1|«وَقْتْ} {1.2|شْوَيِّةْ} {1.3|مَرَحْ!»}
+LA: {1.1|“waqt} {1.2|shwayyet} {1.3|maraḥ!”}
+
+# dbgods_hear_laughter
+EN: {1.1|You hear} {1.2|Xom's} {1.4|maniacal} {1.3|laughter.}
+AR: {1.1|بْتِسْمَعْ} {1.3|ضِحْكَةْ} {1.2|زُومْ} {1.4|الْمَجْنُونَةْ.}
+LA: {1.1|btismaʿ} {1.3|ḍiḥket} {1.2|Zūm} {1.4|il-majnūne.}
+
+# dbgods_minor_favour
+EN: {1.1|Xom} {1.2|grants you} {1.0|a} {1.4|minor} {1.3|favour.}
+AR: {1.1|زُومْ} {1.2|بْيِعْمَلَكْ} {1.3|مَعْرُوفْ} {1.4|صْغِيرْ.}
+LA: {1.1|Zūm} {1.2|byiʿmalak} {1.3|maʿrūf} {1.4|ṣghīr.}
+
+# dbgods_green_thumbs
+EN: {1.1|Xom} {1.2|shows off} {1.0|a} {1.3|fistful} {1.0|of} {1.5|green} {1.4|thumbs.}
+AR: {1.1|زُومْ} {1.2|بْيِتْفَاخَرْ} {1.3|بْحَفْنَةْ} {1.4|أَصَابِعْ} {1.5|خَضْرَا.}
+LA: {1.1|Zūm} {1.2|byitfākhar} {1.3|b-ḥafne} {1.4|aṣābiʿ} {1.5|khaḍra.}
+
+# dbgods_life_in_dungeon
+EN: {1.1|Xom} {1.2|spreads} {1.3|life} {1.4|in this Dungeon} {1.5|full} {1.0|of} {1.6|death.}
+AR: {1.1|زُومْ} {1.2|بْيِنْشُرْ} {1.3|الْحَيَاةْ} {1.4|بِهَالدَّهْلِيزْ} {1.5|الْمَلْيَانْ} {1.6|مَوْتْ.}
+LA: {1.1|Zūm} {1.2|byinshur} {1.3|il-ḥayāh} {1.4|bi-hal-dahlīz} {1.5|il-malyān} {1.6|mawt.}
+
+# dbgods_dramatic_evolution
+EN: {1.1|Xom} {1.2|incites} {1.0|some} {1.4|dramatic} {1.3|evolution} {1.5|in the} {1.7|adjacent} {1.6|floor} {1.5|mould.}
+AR: {1.1|زُومْ} {1.2|بْيِحَفِّزْ} {1.3|تَطَوُّرْ} {1.4|دْرَامَاتِيكِيّْ} {1.5|بِعَفَنْ} {1.6|الْأَرْضْ} {1.7|الْمُجَاوِرْ.}
+LA: {1.1|Zūm} {1.2|byiḥaffiz} {1.3|taṭawwur} {1.4|drāmātīkiyy} {1.5|bi-ʿafan} {1.6|il-arḍ} {1.7|il-mujāwir.}
+
+# dbgods_its_alive
+EN: {1.1|"It's alive!} {1.2|It's alive!"}
+AR: {1.1|«عَايِشْ!} {1.2|عَايِشْ!»}
+LA: {1.1|“ʿāyish!} {1.2|ʿāyish!”}
+
+# dbgods_fresh_vegetables
+EN: {1.1|Xom} {1.2|adds} {1.4|fresh} {1.3|vegetables} {1.5|to} {1.6|this Dungeon} {1.5|dish.}
+AR: {1.1|زُومْ} {1.2|بْيِضِيفْ} {1.3|خُضْرَةْ} {1.4|طَازَةْ} {1.5|لِطَبْقْ} {1.6|هَالدَّهْلِيزْ.}
+LA: {1.1|Zūm} {1.2|byiḍīf} {1.3|khuḍra} {1.4|ṭāze} {1.5|li-ṭabaq} {1.6|hal-dahlīz.}
+
+# dbgods_magic_beans
+EN: {1.1|Xom} {1.2|plants} {1.0|some} {1.4|magic} {1.3|beans} {1.5|in the ground.}
+AR: {1.1|زُومْ} {1.2|بْيِزْرَعْ} {1.3|فَاصُولْيَا} {1.4|سِحْرِيِّةْ} {1.5|بِالْأَرْضْ.}
+LA: {1.1|Zūm} {1.2|byizraʿ} {1.3|fāṣūlya} {1.4|siḥriyye} {1.5|bil-arḍ.}
+
+# dbgods_touches_surroundings
+EN: {1.1|Xom} {1.3|briefly} {1.2|touches} {1.4|your surroundings.}
+AR: {1.1|زُومْ} {1.2|بْيِلْمَسْ} {1.3|لَحْظَةْ} {1.4|الْأَشْيَا} {1.4|حَوَالَيْكْ.}
+LA: {1.1|Zūm} {1.2|byilmas} {1.3|laḥẓa} {1.4|il-ashyā} {1.4|ḥawālēk.}
+
+# dbgods_scenery_complaint
+EN: {1.1|Xom} {1.2|complains} {1.3|about} {1.4|the scenery.}
+AR: {1.1|زُومْ} {1.2|بْيِتْشَكَّا} {1.3|مِنْ} {1.4|الْمَنْظَرْ.}
+LA: {1.1|Zūm} {1.2|byitshakka} {1.3|min} {1.4|il-manẓar.}
+
+# dbgods_alters_dungeon
+EN: {1.1|Xom} {1.2|alters} {1.0|the} {1.3|dungeon} {1.4|around you.}
+AR: {1.1|زُومْ} {1.2|بْيِغَيِّرْ} {1.3|الدَّهْلِيزْ} {1.4|حَوَالَيْكْ.}
+LA: {1.1|Zūm} {1.2|byighayyir} {1.3|id-dahlīz} {1.4|ḥawālēk.}
+
+# dbgods_personal_touches
+EN: {1.1|Xom} {1.2|adds} {1.0|some} {1.4|personal} {1.3|touches} {1.5|to your environment.}
+AR: {1.1|زُومْ} {1.2|بْيِضِيفْ} {1.3|لَمْسَاتْ} {1.4|شَخْصِيِّةْ} {1.5|لِبِيئْتَكْ.}
+LA: {1.1|Zūm} {1.2|byiḍīf} {1.3|lamsāt} {1.4|shakhṣiyye} {1.5|li-bīʾtak.}
+
+# dbgods_looks_better
+EN: {1.1|"There,} {1.2|this looks} {1.3|better."}
+AR: {1.1|«هَيْكْ،} {1.2|شَكْلُهْ} {1.3|أَحْسَنْ.»}
+LA: {1.1|“hēk,} {1.2|shaklu} {1.3|aḥsan.”}
+
+# dbgods_minor_improvement
+EN: {1.1|"Just} {1.0|a} {1.3|minor} {1.2|improvement..."}
+AR: {1.1|«بَسْ} {1.2|تَحْسِينْ} {1.3|صْغِيرْ...»}
+LA: {1.1|“bas} {1.2|taḥsīn} {1.3|ṣghīr...”}
+
+# dbgods_drops_snacks
+EN: {1.1|Xom} {1.3|accidentally} {1.2|drops} {1.4|some} {1.5|snacks.}
+AR: {1.1|زُومْ} {1.2|بْيُوقِّعْ} {1.3|بِالْغَلَطْ} {1.4|شْوَيِّةْ} {1.5|سْنَاكْسْ.}
+LA: {1.1|Zūm} {1.2|byūqqiʿ} {1.3|bil-ghalaṭ} {1.4|shwayyet} {1.5|snāks.}
+
+# dbgods_fruit_cultivars
+EN: {1.1|Xom} {1.2|prepares} {1.0|the} {1.3|finest} {1.4|cultivars} {1.5|of fruit} {1.6|found anywhere,} {1.7|then} {1.8|drops them.}
+AR: {1.1|زُومْ} {1.2|بْيِجَهِّزْ} {1.3|أَفْخَرْ} {1.4|أَنْوَاعْ} {1.5|الْفَوَاكِهْ} {1.6|اللِّي} {1.6|مُمْكِنْ} {1.6|تِلَاقِيهَا،} {1.7|وْبَعْدَيْنْ} {1.8|بْيُوقِّعْهَا.}
+LA: {1.1|Zūm} {1.2|byijahhiz} {1.3|afkhar} {1.4|anwāʿ} {1.5|il-fawākih} {1.6|illi} {1.6|mumkin} {1.6|tilāqīha,} {1.7|w-baʿdēn} {1.8|byūqqiʿha.}
+
+# dbgods_offers_fetches_snacks
+TEMPLATE: Xom [offers|fetches] you some snacks.
+EN: {1.1|Xom} {1.2|[offers|fetches]} {1.3|you} {1.0|some} {1.4|snacks.}
+AR: {1.1|زُومْ} {1.2|[offers|fetches]} {1.3|إِلَكْ} {1.4|سْنَاكْسْ.}
+LA: {1.1|Zūm} {1.2|[offers|fetches]} {1.3|ilak} {1.4|snāks.}
+
+# dbgods_banquet_carnage
+EN: {1.1|Xom} {1.2|prepares} {1.0|a} {1.3|banquet} {1.4|formed} {1.5|from} {1.8|your} {1.6|trail} {1.0|of} {1.7|carnage} {1.9|through the Dungeon.}
+AR: {1.1|زُومْ} {1.2|بْيِجَهِّزْ} {1.3|وَلِيمَةْ} {1.4|مْتْكَوِّنَةْ} {1.5|مِنْ} {1.6|أَثَرْ} {1.7|الْمَذْبَحَةْ} {1.8|تَبَعْتَكْ} {1.9|بِالدَّهْلِيزْ.}
+LA: {1.1|Zūm} {1.2|byijahhiz} {1.3|walīme} {1.4|mtkawwne} {1.5|min} {1.6|athar} {1.7|il-madhbaḥa} {1.8|tabaʿtak} {1.9|bid-dahlīz.}
+
+# dbgods_oven_snacks
+EN: {1.1|Xom} {1.2|offers} {1.0|some} {1.3|snacks,} {1.4|fresh} {1.5|out of} {1.0|the} {1.6|oven.}
+AR: {1.1|زُومْ} {1.2|بْيِقَدِّمْ} {1.3|سْنَاكْسْ،} {1.4|طَازَةْ} {1.5|مِنْ} {1.6|الْفُرْنْ.}
+LA: {1.1|Zūm} {1.2|byiqaddim} {1.3|snāks,} {1.4|ṭāze} {1.5|min} {1.6|il-furn.}
+
+// Second bounded godspeak.txt batch: Xom scenery, features, inventory, and bandages.
+
+# dbgods_refreshing_change
+EN: {1.1|Xom} {1.2|suggests} {1.0|a} {1.4|refreshing} {1.3|change} {1.5|of pace.}
+AR: {1.1|زُومْ} {1.2|بْيِقْتَرِحْ} {1.3|تَغْيِيرْ} {1.4|مُنْعِشْ} {1.5|بِالرُّوتِينْ.}
+LA: {1.1|Zūm} {1.2|byiqtariḥ} {1.3|taghyīr} {1.4|munʿish} {1.5|bir-rutīn.}
+
+# dbgods_holes_reality
+EN: {1.1|Xom} {1.2|tears open} {1.3|a few} {1.5|small} {1.4|holes} {1.6|in reality.}
+AR: {1.1|زُومْ} {1.2|بْيِمَزِّقْ} {1.3|كَمْ} {1.4|فَتْحَةْ} {1.5|صْغِيرَةْ} {1.6|بِالْوَاقِعْ.}
+LA: {1.1|Zūm} {1.2|byimazziq} {1.3|kam} {1.4|fatḥa} {1.5|ṣghīra} {1.6|bil-wāqiʿ.}
+
+# dbgods_space_knots
+EN: {1.1|Xom} {1.2|bends} {1.3|space} {1.4|into knots.}
+AR: {1.1|زُومْ} {1.2|بْيِلْوِي} {1.3|الْفَضَا} {1.4|لِعُقَدْ.}
+LA: {1.1|Zūm} {1.2|byilwi} {1.3|il-faḍa} {1.4|li-ʿuqad.}
+
+# dbgods_safe_solidity
+EN: {1.0|A }{1.2|short} {1.1|distance} {1.3|around you} {1.4|seems} {1.5|to assume} {1.0|a} {1.8|strange} {1.7|safe} {1.6|solidity.}
+AR: {1.1|الْمَكَانْ} {1.2|الْقَرِيبْ} {1.3|حَوَالَيْكْ} {1.4|بْيِبَيِّنْ} {1.5|إِنُّهْ} {1.6|صَارْ} {1.6|صُلْبْ} {1.7|وْآمِنْ} {1.8|بْغَرَابَةْ.}
+LA: {1.1|il-makān} {1.2|il-qarīb} {1.3|ḥawālēk} {1.4|byibayyin} {1.5|innu} {1.6|ṣār} {1.6|ṣulb} {1.7|w-āmin} {1.8|b-gharābe.}
+
+# dbgods_safe_enclosure
+EN: {1.1|Xom} {1.2|creates} {1.0|a} {1.4|safe} {1.5|adventurer} {1.3|enclosure.}
+AR: {1.1|زُومْ} {1.2|بْيِعْمَلْ} {1.3|حَظِيرَةْ} {1.4|آمْنَةْ} {1.5|لِلْمُغَامِرْ.}
+LA: {1.1|Zūm} {1.2|byiʿmal} {1.3|ḥaẓīra} {1.4|āmne} {1.5|lil-mughāmir.}
+
+# dbgods_space_yourself
+EN: {1.1|"Would you like} {1.2|some} {1.3|space} {1.4|to yourself,} {1.5|mortal?"}
+AR: {1.1|«بِدَّكْ} {1.2|شْوَيِّةْ} {1.3|مَسَاحَةْ} {1.4|لَحَالَكْ،} {1.0|يَا} {1.5|فَانِي؟»}
+LA: {1.1|“biddak} {1.2|shwayyet} {1.3|masāḥa} {1.4|la-ḥālak,} {1.0|yā} {1.5|fāni?”}
+
+# dbgods_makeshift_arena
+TEMPLATE: Xom raises up and pulls in a makeshift [warmonger|duelist]'s arena.
+EN: {1.1|Xom} {1.2|raises up} {1.0|and} {1.3|pulls} {1.4|in} {1.0|a} {1.6|makeshift} {1.7|[warmonger|duelist]'s} {1.5|arena.}
+AR: {1.1|زُومْ} {1.2|بْيِرْفَعْ} {1.3|وْبْيِجُرّْ} {1.4|لِجُوَّا} {1.5|حَلْبَةْ} {1.6|ارْتِجَالِيِّةْ} {1.7|تَبَعَةْ} {1.7|[warmonger|duelist].}
+LA: {1.1|Zūm} {1.2|byirfaʿ} {1.3|w-byijurr} {1.4|la-juwwa} {1.5|ḥalbe} {1.6|irtijāliyye} {1.7|tabaʿet} {1.7|[warmonger|duelist].}
+
+# dbgods_exhibit_study
+EN: {1.1|Xom} {1.2|locks you up} {1.3|as an exhibit} {1.4|to study.}
+AR: {1.1|زُومْ} {1.2|بْيِحْبِسَكْ} {1.3|كَعَيِّنَةْ} {1.4|لِلدِّرَاسَةْ.}
+LA: {1.1|Zūm} {1.2|byiḥbisak} {1.3|ka-ʿayyine} {1.4|lid-dirāse.}
+
+# dbgods_petting_zoo
+TEMPLATE: Xom constructs another @player_genus@ Petting Zoo.
+EN: {1.1|Xom} {1.2|constructs} {1.6|another} {1.3|@player_genus@} {1.5|Petting} {1.4|Zoo.}
+AR: {1.1|زُومْ} {1.2|بْيِبْنِي} {1.4|حَدِيقَةْ} {1.4|حَيَوَانَاتْ} {1.5|أَلِيفَةْ} {1.6|ثَانْيَةْ} {1.3|لِـ@player_genus@.}
+LA: {1.1|Zūm} {1.2|byibni} {1.4|ḥadīqet} {1.4|ḥayawānāt} {1.5|alīfe} {1.6|thānye} {1.3|li-@player_genus@.}
+
+# dbgods_bazaar_savings
+EN: {1.1|Xom} {1.2|whisks you away} {1.3|into} {1.0|a} {1.4|realm} {1.0|of} {1.6|unfathomable} {1.5|savings!}
+AR: {1.1|زُومْ} {1.2|بْيِخْطَفَكْ} {1.3|لِـ} {1.4|عَالَمْ} {1.5|تَوْفِيرْ} {1.6|مَا} {1.6|بْيِنْفَهَمْ!}
+LA: {1.1|Zūm} {1.2|byikhṭafak} {1.3|la-} {1.4|ʿālam} {1.5|tawfīr} {1.6|mā} {1.6|byinfaham!}
+
+# dbgods_shopping_extravaganza
+EN: {1.1|Xom} {1.2|casts you} {1.3|into...} {1.0|a} {1.5|shopping} {1.4|extravaganza?}
+AR: {1.1|زُومْ} {1.2|بْيِرْمِيكْ} {1.3|بِـ...} {1.4|مَهْرَجَانْ} {1.5|تَسَوُّقْ؟}
+LA: {1.1|Zūm} {1.2|byirmīk} {1.3|bi-...} {1.4|mahrajān} {1.5|tasawwuq?}
+
+# dbgods_everything_amuse
+EN: {1.1|Xom} {1.2|offers you} {1.3|everything} {1.4|you} {1.5|could ever} {1.4|need} {1.6|(to amuse} {1.7|Xom).}
+AR: {1.1|زُومْ} {1.2|بْيِعْرِضْلَكْ} {1.3|كُلّْ} {1.3|إِشِي} {1.5|مُمْكِنْ} {1.4|تِحْتَاجُهْ} {1.6|لْتْسَلِّي} {1.7|زُومْ.}
+LA: {1.1|Zūm} {1.2|byiʿriḍlak} {1.3|kull} {1.3|ishi} {1.5|mumkin} {1.4|tiḥtāju} {1.6|la-tsalli} {1.7|Zūm.}
+
+# dbgods_everything_judgment
+EN: {1.1|Xom} {1.2|offers you} {1.3|everything} {1.4|you} {1.5|could ever} {1.4|need} {1.6|(in} {1.7|Xom's} {1.9|infallible} {1.8|divine} {1.6|judgment).}
+AR: {1.1|زُومْ} {1.2|بْيِعْرِضْلَكْ} {1.3|كُلّْ} {1.3|إِشِي} {1.5|مُمْكِنْ} {1.4|تِحْتَاجُهْ} {1.6|بِحُكْمْ} {1.7|زُومْ} {1.8|الْإِلَاهِيّْ} {1.9|الْمَعْصُومْ.}
+LA: {1.1|Zūm} {1.2|byiʿriḍlak} {1.3|kull} {1.3|ishi} {1.5|mumkin} {1.4|tiḥtāju} {1.6|bi-ḥukm} {1.7|Zūm} {1.8|il-ilāhi} {1.9|il-maʿṣūm.}
+
+# dbgods_world_spins_laughter
+EN: {1.0|The} {1.1|world} {1.2|spins} {1.3|wildly} {1.0|as} {1.4|Xom's} {1.6|jovial} {1.5|laughter} {1.7|rings.}
+AR: {1.1|الدُّنْيَا} {1.2|بْتِلِفّْ} {1.3|بِجُنُونْ} {1.5|وْضِحْكَةْ} {1.4|زُومْ} {1.6|الْمَرِحَةْ} {1.7|بْتِرِنّْ.}
+LA: {1.1|id-dunya} {1.2|btiliff} {1.3|bi-junūn} {1.5|w-ḍiḥket} {1.4|Zūm} {1.6|il-mariḥa} {1.7|btirinn.}
+
+# dbgods_coin_purse_comfortable
+EN: {1.2|"Your} {1.1|coin purse} {1.3|has grown} {1.5|too} {1.4|comfortable} {1.6|in its} {1.7|little} {1.6|world,} {1.8|mortal!"}
+AR: {1.1|«كِيسْ} {1.2|مَصَارِيكْ} {1.3|صَارْ} {1.4|مِرْتَاحْ} {1.5|زْيَادَةْ} {1.6|بْعَالَمُهْ} {1.7|الصْغِيرْ،} {1.0|يَا} {1.8|فَانِي!»}
+LA: {1.1|“kīs} {1.2|maṣārīk} {1.3|ṣār} {1.4|mirtāḥ} {1.5|zyāda} {1.6|b-ʿālamu} {1.7|iṣ-ṣghīr,} {1.0|yā} {1.8|fāni!”}
+
+# dbgods_almost_notices
+EN: {1.1|Xom} {1.3|almost} {1.2|notices you.}
+AR: {1.1|زُومْ} {1.3|كَادْ} {1.2|يِنْتِبِهْلَكْ.}
+LA: {1.1|Zūm} {1.3|kād} {1.2|yintibihlak.}
+
+# dbgods_attention_almost
+EN: {1.2|Xom's} {1.1|attention} {1.3|almost} {1.4|turns to you} {1.5|for a moment.}
+AR: {1.1|انْتِبَاهْ} {1.2|زُومْ} {1.3|كَادْ} {1.4|يِلْتِفِتْلَكْ} {1.5|لَحْظَةْ.}
+LA: {1.1|intibāh} {1.2|Zūm} {1.3|kād} {1.4|yiltifitlak} {1.5|laḥẓa.}
+
+# dbgods_power_almost
+EN: {1.2|Xom's} {1.1|power} {1.3|almost} {1.4|touches on you} {1.5|for a moment.}
+AR: {1.1|قُوَّةْ} {1.2|زُومْ} {1.3|كَادَتْ} {1.4|تِلْمَسَكْ} {1.5|لَحْظَةْ.}
+LA: {1.1|quwwet} {1.2|Zūm} {1.3|kādat} {1.4|tilmasak} {1.5|laḥẓa.}
+
+# dbgods_almost_hear_laughter
+EN: {1.1|You} {1.2|almost} {1.3|hear} {1.4|Xom's} {1.6|maniacal} {1.5|laughter.}
+AR: {1.1|إِنْتَ} {1.2|كَدْتْ} {1.3|تِسْمَعْ} {1.5|ضِحْكَةْ} {1.4|زُومْ} {1.6|الْمَجْنُونَةْ.}
+LA: {1.1|inta} {1.2|kidt} {1.3|tismaʿ} {1.5|ḍiḥket} {1.4|Zūm} {1.6|il-majnūne.}
+
+# dbgods_feature_spits_sparks
+TEMPLATE: @The_feature@ spits out sparks!
+EN: {1.1|@The_feature@} {1.2|spits out} {1.3|sparks!}
+AR: {1.1|@The_feature@} {1.2|بْتِطَلِّعْ} {1.3|شَرَرْ!}
+LA: {1.1|@The_feature@} {1.2|btiṭalliʿ} {1.3|sharar!}
+
+# dbgods_feature_solidifies
+TEMPLATE: @The_feature@ briefly solidifies.
+EN: {1.1|@The_feature@} {1.3|briefly} {1.2|solidifies.}
+AR: {1.1|@The_feature@} {1.2|بْتِصِيرْ} {1.2|صُلْبَةْ} {1.3|شْوَيّْ.}
+LA: {1.1|@The_feature@} {1.2|btiṣīr} {1.2|ṣulbe} {1.3|shwayy.}
+
+# dbgods_feature_bubbles
+TEMPLATE: @The_feature@ briefly bubbles.
+EN: {1.1|@The_feature@} {1.3|briefly} {1.2|bubbles.}
+AR: {1.1|@The_feature@} {1.2|بْتِفَوِّرْ} {1.3|شْوَيّْ.}
+LA: {1.1|@The_feature@} {1.2|btifawwir} {1.3|shwayy.}
+
+# dbgods_feature_swirls
+TEMPLATE: @The_feature@ briefly swirls.
+EN: {1.1|@The_feature@} {1.3|briefly} {1.2|swirls.}
+AR: {1.1|@The_feature@} {1.2|بْتِلِفّْ} {1.3|شْوَيّْ.}
+LA: {1.1|@The_feature@} {1.2|btiliff} {1.3|shwayy.}
+
+# dbgods_feature_glows
+TEMPLATE: @The_feature@ briefly glows.
+EN: {1.1|@The_feature@} {1.3|briefly} {1.2|glows.}
+AR: {1.2|فِيهْ} {1.2|نُورْ} {1.3|خَفِيفْ} {1.2|طَالِعْ} {1.2|مِنْ} {1.1|@The_feature@.}
+LA: {1.2|fīh} {1.2|nūr} {1.3|khafīf} {1.2|ṭāliʿ} {1.2|min} {1.1|@The_feature@.}
+
+# dbgods_feature_glows_colour
+TEMPLATE: @The_feature@ briefly glows @any_glowing_colour@.
+EN: {1.1|@The_feature@} {1.3|briefly} {1.2|glows} {1.4|@any_glowing_colour@.}
+AR: {1.2|فِيهْ} {1.2|نُورْ} {1.4|@any_glowing_colour@} {1.3|خَفِيفْ} {1.2|طَالِعْ} {1.2|مِنْ} {1.1|@The_feature@.}
+LA: {1.2|fīh} {1.2|nūr} {1.4|@any_glowing_colour@} {1.3|khafīf} {1.2|ṭāliʿ} {1.2|min} {1.1|@The_feature@.}
+
+# dbgods_feature_flashes_colour
+TEMPLATE: @The_feature@ briefly flashes @any_colour@.
+EN: {1.1|@The_feature@} {1.3|briefly} {1.2|flashes} {1.4|@any_colour@.}
+AR: {1.2|بْتِطْلَعْ} {1.2|لَمْعَةْ} {1.4|@any_colour@} {1.3|خَفِيفَةْ} {1.2|مِنْ} {1.1|@The_feature@.}
+LA: {1.2|btiṭlaʿ} {1.2|lamʿa} {1.4|@any_colour@} {1.3|khafīfe} {1.2|min} {1.1|@The_feature@.}
+
+# dbgods_feature_boils
+TEMPLATE: @The_feature@ briefly boils.
+EN: {1.1|@The_feature@} {1.3|briefly} {1.2|boils.}
+AR: {1.1|@The_feature@} {1.2|بْتِغْلِي} {1.3|شْوَيّْ.}
+LA: {1.1|@The_feature@} {1.2|btighli} {1.3|shwayy.}
+
+# dbgods_feature_freezes
+TEMPLATE: @The_feature@ briefly freezes.
+EN: {1.1|@The_feature@} {1.3|briefly} {1.2|freezes.}
+AR: {1.1|@The_feature@} {1.2|بْتِجَمِّدْ} {1.3|شْوَيّْ.}
+LA: {1.1|@The_feature@} {1.2|btijammid} {1.3|shwayy.}
+
+# dbgods_deep_lurking
+TEMPLATE: Off to the side, you spot something lurking in @the_feature@.
+EN: {1.1|Off to the side,} {1.2|you spot} {1.3|something} {1.4|lurking} {1.5|in @the_feature@.}
+AR: {1.1|عَالْجَنْبْ،} {1.2|بْتِلْمَحْ} {1.3|إِشِي} {1.4|مِتْخَبِّي} {1.5|بِـ@the_feature@.}
+LA: {1.1|ʿal-janb,} {1.2|btilmaḥ} {1.3|ishi} {1.4|mitkhabbi} {1.5|bi-@the_feature@.}
+
+# dbgods_feature_coagulates
+TEMPLATE: @The_feature@ briefly coagulates.
+EN: {1.1|@The_feature@} {1.3|briefly} {1.2|coagulates.}
+AR: {1.1|@The_feature@} {1.2|بْتِتْجَلَّطْ} {1.3|شْوَيّْ.}
+LA: {1.1|@The_feature@} {1.2|btitjallaṭ} {1.3|shwayy.}
+
+# dbgods_feature_looks_curiously
+TEMPLATE: @The_feature@ looks at you curiously.
+EN: {1.1|@The_feature@} {1.2|looks at you} {1.3|curiously.}
+AR: {1.1|@The_feature@} {1.2|بْتِطَلِّعْلَكْ} {1.3|بِفُضُولْ.}
+LA: {1.1|@The_feature@} {1.2|btiṭalliʿlak} {1.3|bi-fuḍūl.}
+
+# dbgods_feature_looks_through
+TEMPLATE: @The_feature@ looks right through you.
+EN: {1.1|@The_feature@} {1.2|looks} {1.0|right} {1.3|through you.}
+AR: {1.1|@The_feature@} {1.2|بْتِطَلِّعْ} {1.3|مِنْ} {1.3|خِلَالَكْ.}
+LA: {1.1|@The_feature@} {1.2|btiṭalliʿ} {1.3|min} {1.3|khilālak.}
+
+# dbgods_water_sprays
+TEMPLATE: Water briefly sprays from @the_feature@.
+EN: {1.1|Water} {1.3|briefly} {1.2|sprays} {1.4|from} {1.5|@the_feature@.}
+AR: {1.1|مَيّْ} {1.2|بْتِرُشّْ} {1.3|شْوَيّْ} {1.4|مِنْ} {1.5|@the_feature@.}
+LA: {1.1|mayy} {1.2|btirushsh} {1.3|shwayy} {1.4|min} {1.5|@the_feature@.}
+
+# dbgods_sparkling_water_sprays
+TEMPLATE: Sparkling water briefly sprays from @the_feature@.
+EN: {1.2|Sparkling} {1.1|water} {1.4|briefly} {1.3|sprays} {1.5|from} {1.6|@the_feature@.}
+AR: {1.1|مَيّْ} {1.2|فَوَّارَةْ} {1.3|بْتِرُشّْ} {1.4|شْوَيّْ} {1.5|مِنْ} {1.6|@the_feature@.}
+LA: {1.1|mayy} {1.2|fawwāra} {1.3|btirushsh} {1.4|shwayy} {1.5|min} {1.6|@the_feature@.}
+
+# dbgods_blood_sprays
+TEMPLATE: Blood briefly sprays from @the_feature@.
+EN: {1.1|Blood} {1.3|briefly} {1.2|sprays} {1.4|from} {1.5|@the_feature@.}
+AR: {1.1|دَمّْ} {1.2|بْيِرُشّْ} {1.3|شْوَيّْ} {1.4|مِنْ} {1.5|@the_feature@.}
+LA: {1.1|damm} {1.2|byirushsh} {1.3|shwayy} {1.4|min} {1.5|@the_feature@.}
+
+# dbgods_dust_puffs
+TEMPLATE: Dust puffs up from @the_feature@.
+EN: {1.1|Dust} {1.2|puffs up} {1.3|from} {1.4|@the_feature@.}
+AR: {1.1|غُبَارْ} {1.2|بْيِطْلَعْ} {1.3|مِنْ} {1.4|@the_feature@.}
+LA: {1.1|ghubār} {1.2|byiṭlaʿ} {1.3|min} {1.4|@the_feature@.}
+
+# dbgods_feature_glares
+TEMPLATE: @The_feature@ turns to glare at you.
+EN: {1.1|@The_feature@} {1.2|turns} {1.3|to glare} {1.4|at you.}
+AR: {1.1|@The_feature@} {1.2|بْتِلْتَفِتْ} {1.3|وْبْتِحْدَقْ} {1.4|فِيكْ.}
+LA: {1.1|@The_feature@} {1.2|btiltafit} {1.3|w-btiḥdaq} {1.4|fīk.}
+
+# dbgods_feature_stares
+TEMPLATE: @The_feature@ turns to stare at you.
+EN: {1.1|@The_feature@} {1.2|turns} {1.3|to stare} {1.4|at you.}
+AR: {1.1|@The_feature@} {1.2|بْتِلْتَفِتْ} {1.3|وْبْتِطَوِّلْ} {1.3|النَّظَرْ} {1.4|فِيكْ.}
+LA: {1.1|@The_feature@} {1.2|btiltafit} {1.3|w-btiṭawwil} {1.3|in-naẓar} {1.4|fīk.}
+
+# dbgods_feature_turns_away
+TEMPLATE: @The_feature@ turns away from you.
+EN: {1.1|@The_feature@} {1.2|turns} {1.3|away} {1.4|from you.}
+AR: {1.1|@The_feature@} {1.2|بْتِلْتَفِتْ} {1.3|بْعِيدْ} {1.4|عَنْكْ.}
+LA: {1.1|@The_feature@} {1.2|btiltafit} {1.3|bʿīd} {1.4|ʿannak.}
+
+# dbgods_feature_spins
+TEMPLATE: @The_feature@ spins in place.
+EN: {1.1|@The_feature@} {1.2|spins} {1.3|in place.}
+AR: {1.1|@The_feature@} {1.2|بْتِلِفّْ} {1.3|مَحَلَّهَا.}
+LA: {1.1|@The_feature@} {1.2|btiliff} {1.3|maḥallha.}
+
+# dbgods_feature_bends_towards
+TEMPLATE: @The_feature@ bends towards you.
+EN: {1.1|@The_feature@} {1.2|bends} {1.3|towards you.}
+AR: {1.1|@The_feature@} {1.2|بْتِنْحَنِي} {1.3|نَاحِيَتَكْ.}
+LA: {1.1|@The_feature@} {1.2|btinḥani} {1.3|nāḥytak.}
+
+# dbgods_feature_bends_away
+TEMPLATE: @The_feature@ bends away from you.
+EN: {1.1|@The_feature@} {1.2|bends} {1.3|away} {1.4|from you.}
+AR: {1.1|@The_feature@} {1.2|بْتِنْحَنِي} {1.3|بْعِيدْ} {1.4|عَنْكْ.}
+LA: {1.1|@The_feature@} {1.2|btinḥani} {1.3|bʿīd} {1.4|ʿannak.}
+
+# dbgods_feature_sways
+TEMPLATE: @The_feature@ sways in place.
+EN: {1.1|@The_feature@} {1.2|sways} {1.3|in place.}
+AR: {1.1|@The_feature@} {1.2|بْتِتْمَايَلْ} {1.3|مَحَلَّهَا.}
+LA: {1.1|@The_feature@} {1.2|btitmāyal} {1.3|maḥallha.}
+
+# dbgods_dim_shapes_swim
+TEMPLATE: Dim shapes swim through @the_feature@.
+EN: {1.2|Dim} {1.1|shapes} {1.3|swim} {1.4|through} {1.5|@the_feature@.}
+AR: {1.1|أَشْكَالْ} {1.2|بَاهْتَةْ} {1.3|بْتِسْبَحْ} {1.4|خِلَالْ} {1.5|@the_feature@.}
+LA: {1.1|ashkāl} {1.2|bāhte} {1.3|btisbaḥ} {1.4|khilāl} {1.5|@the_feature@.}
+
+# dbgods_faint_flames_crawl
+TEMPLATE: Faint @any_colour@ flames crawl over @the_feature@.
+EN: {1.3|Faint} {1.2|@any_colour@} {1.1|flames} {1.4|crawl} {1.5|over} {1.6|@the_feature@.}
+AR: {1.1|لَهَبْ} {1.2|@any_colour@} {1.3|خَافِتْ} {1.4|بْيِزْحَفْ} {1.5|فَوْقْ} {1.6|@the_feature@.}
+LA: {1.1|lahab} {1.2|@any_colour@} {1.3|khāfit} {1.4|byizḥaf} {1.5|fawq} {1.6|@the_feature@.}
+
+# dbgods_feature_colour_pattern
+TEMPLATE: @The_feature@ is briefly covered in @any_colour_pattern@.
+EN: {1.1|@The_feature@} {1.3|is briefly} {1.2|covered in} {1.4|@any_colour_pattern@.}
+AR: {1.1|@The_feature@} {1.2|بْتِنْغَطِّي} {1.4|بِـ@any_colour_pattern@} {1.3|شْوَيّْ.}
+LA: {1.1|@The_feature@} {1.2|btinghaṭṭi} {1.4|bi-@any_colour_pattern@} {1.3|shwayy.}
+
+# dbgods_electric_tendrils
+TEMPLATE: Tendrils of electricity crawl over @the_feature@.
+EN: {1.1|Tendrils} {1.2|of electricity} {1.3|crawl} {1.4|over} {1.5|@the_feature@.}
+AR: {1.1|خُيُوطْ} {1.2|كَهْرَبَا} {1.3|بْتِزْحَفْ} {1.4|فَوْقْ} {1.5|@the_feature@.}
+LA: {1.1|khuyūṭ} {1.2|kahraba} {1.3|btizḥaf} {1.4|fawq} {1.5|@the_feature@.}
+
+# dbgods_feature_tarnished
+TEMPLATE: @The_feature@ briefly appears tarnished.
+EN: {1.1|@The_feature@} {1.3|briefly} {1.4|appears} {1.2|tarnished.}
+AR: {1.1|@The_feature@} {1.4|بْيِبَيِّنْ} {1.2|مَطْفِيّْ} {1.3|شْوَيّْ.}
+LA: {1.1|@The_feature@} {1.4|byibayyin} {1.2|maṭfi} {1.3|shwayy.}
+
+# dbgods_arch_sunny_meadow
+TEMPLATE: @The_feature@ briefly shows a sunny meadow on the other side.
+EN: {1.1|@The_feature@} {1.3|briefly} {1.2|shows} {1.0|a} {1.5|sunny} {1.4|meadow} {1.6|on the} {1.7|other} {1.6|side.}
+AR: {1.1|@The_feature@} {1.2|بْتِفَرْجِي} {1.3|شْوَيّْ} {1.4|مَرْجْ} {1.5|مْشَمِّسْ} {1.6|عَالْجِهَةْ} {1.7|الثَّانْيَةْ.}
+LA: {1.1|@The_feature@} {1.2|btifarji} {1.3|shwayy} {1.4|marj} {1.5|mshammis} {1.6|ʿal-jiha} {1.7|ith-thānye.}
+
+# dbgods_arch_lifeless_wasteland
+TEMPLATE: @The_feature@ briefly shows a lifeless wasteland on the other side.
+EN: {1.1|@The_feature@} {1.3|briefly} {1.2|shows} {1.0|a} {1.5|lifeless} {1.4|wasteland} {1.6|on the} {1.7|other} {1.6|side.}
+AR: {1.1|@The_feature@} {1.2|بْتِفَرْجِي} {1.3|شْوَيّْ} {1.4|أَرْضْ} {1.4|قَاحْلَةْ} {1.5|مَيِّتَةْ} {1.6|عَالْجِهَةْ} {1.7|الثَّانْيَةْ.}
+LA: {1.1|@The_feature@} {1.2|btifarji} {1.3|shwayy} {1.4|arḍ} {1.4|qāḥle} {1.5|mayyte} {1.6|ʿal-jiha} {1.7|ith-thānye.}
+
+# dbgods_arch_strange_figures
+TEMPLATE: @The_feature@ briefly shows strange @glowing_adj@ figures on the other side.
+EN: {1.1|@The_feature@} {1.3|briefly} {1.2|shows} {1.5|strange} {1.6|@glowing_adj@} {1.4|figures} {1.7|on the} {1.8|other} {1.7|side.}
+AR: {1.1|@The_feature@} {1.2|بْتِفَرْجِي} {1.3|شْوَيّْ} {1.4|أَشْكَالْ} {1.5|غَرِيبَةْ} {1.6|@glowing_adj@} {1.7|عَالْجِهَةْ} {1.8|الثَّانْيَةْ.}
+LA: {1.1|@The_feature@} {1.2|btifarji} {1.3|shwayy} {1.4|ashkāl} {1.5|gharībe} {1.6|@glowing_adj@} {1.7|ʿal-jiha} {1.8|ith-thānye.}
+
+# dbgods_arch_bizarre_buildings
+TEMPLATE: @The_feature@ briefly shows bizarre @glowing_adj@ buildings on the other side.
+EN: {1.1|@The_feature@} {1.3|briefly} {1.2|shows} {1.5|bizarre} {1.6|@glowing_adj@} {1.4|buildings} {1.7|on the} {1.8|other} {1.7|side.}
+AR: {1.1|@The_feature@} {1.2|بْتِفَرْجِي} {1.3|شْوَيّْ} {1.4|مَبَانِي} {1.5|عَجِيبَةْ} {1.6|@glowing_adj@} {1.7|عَالْجِهَةْ} {1.8|الثَّانْيَةْ.}
+LA: {1.1|@The_feature@} {1.2|btifarji} {1.3|shwayy} {1.4|mabāni} {1.5|ʿajībe} {1.6|@glowing_adj@} {1.7|ʿal-jiha} {1.8|ith-thānye.}
+
+# dbgods_arch_wall_colour_pattern
+TEMPLATE: @The_feature@ briefly shows a translucent wall covered in @any_colour_pattern@ on the other side.
+EN: {1.1|@The_feature@} {1.3|briefly} {1.2|shows} {1.0|a} {1.5|translucent} {1.4|wall} {1.6|covered in} {1.7|@any_colour_pattern@} {1.8|on the} {1.9|other} {1.8|side.}
+AR: {1.1|@The_feature@} {1.2|بْتِفَرْجِي} {1.3|شْوَيّْ} {1.4|حِيطْ} {1.5|شَفَّافْ} {1.6|مْغَطَّى} {1.7|بِـ@any_colour_pattern@} {1.8|عَالْجِهَةْ} {1.9|الثَّانْيَةْ.}
+LA: {1.1|@The_feature@} {1.2|btifarji} {1.3|shwayy} {1.4|ḥīṭ} {1.5|shaffāf} {1.6|mghaṭṭa} {1.7|bi-@any_colour_pattern@} {1.8|ʿal-jiha} {1.9|ith-thānye.}
+
+# dbgods_underfoot_shifts
+TEMPLATE: @The_feature@ briefly shifts under you.
+EN: {1.1|@The_feature@} {1.3|briefly} {1.2|shifts} {1.4|under you.}
+AR: {1.1|@The_feature@} {1.2|بْتِتْحَرَّكْ} {1.3|شْوَيّْ} {1.4|تَحْتَكْ.}
+LA: {1.1|@The_feature@} {1.2|btitḥarrak} {1.3|shwayy} {1.4|taḥtak.}
+
+# dbgods_spirit_brushes_feature
+TEMPLATE: An imperceptible spirit brushes against @the_feature@ beside you.
+EN: {1.0|An} {1.2|imperceptible} {1.1|spirit} {1.3|brushes against} {1.4|@the_feature@} {1.5|beside you.}
+AR: {1.1|رُوحْ} {1.2|مِشْ} {1.2|مَحْسُوسَةْ} {1.3|بْتِمُرّْ} {1.4|جَنْبْ} {1.4|@the_feature@} {1.0|اللِّي} {1.5|حَدَّكْ.}
+LA: {1.1|rūḥ} {1.2|mish} {1.2|maḥsūse} {1.3|btimurr} {1.4|janb} {1.4|@the_feature@} {1.0|illi} {1.5|ḥaddak.}
+
+# dbgods_underfoot_recedes
+TEMPLATE: @The_feature@ briefly recedes away from you.
+EN: {1.1|@The_feature@} {1.4|briefly} {1.2|recedes} {1.3|away} {1.5|from you.}
+AR: {1.1|@The_feature@} {1.2|بْتِرْجَعْ} {1.3|لْوَرَا} {1.4|شْوَيّْ} {1.5|عَنْكْ.}
+LA: {1.1|@The_feature@} {1.2|btirjaʿ} {1.3|la-wara} {1.4|shwayy} {1.5|ʿannak.}
+
+# dbgods_spirit_sends_ripples
+TEMPLATE: An imperceptible spirit sends ripples through @the_feature@ beside you.
+EN: {1.0|An} {1.2|imperceptible} {1.1|spirit} {1.3|sends} {1.4|ripples} {1.5|through} {1.6|@the_feature@} {1.7|beside you.}
+AR: {1.1|رُوحْ} {1.2|مِشْ} {1.2|مَحْسُوسَةْ} {1.3|بْتِبْعَتْ} {1.4|تَمَوُّجَاتْ} {1.5|جُوَّا} {1.6|@the_feature@} {1.0|اللِّي} {1.7|حَدَّكْ.}
+LA: {1.1|rūḥ} {1.2|mish} {1.2|maḥsūse} {1.3|btibʿat} {1.4|tamawwujāt} {1.5|juwwa} {1.6|@the_feature@} {1.0|illi} {1.7|ḥaddak.}
+
+# dbgods_underfoot_falls_away
+TEMPLATE: @The_feature@ seems to fall away from under you!
+EN: {1.1|@The_feature@} {1.2|seems} {1.3|to fall} {1.4|away} {1.5|from} {1.6|under you!}
+AR: {1.1|@The_feature@} {1.2|بْتِبَيِّنْ} {1.3|بْتُوقَعْ} {1.4|وْبْتِبْعَدْ} {1.5|مِنْ} {1.6|تَحْتَكْ!}
+LA: {1.1|@The_feature@} {1.2|btibayyin} {1.3|btūqaʿ} {1.4|w-btibʿad} {1.5|min} {1.6|taḥtak!}
+
+# dbgods_underfoot_rushes_up
+TEMPLATE: @The_feature@ seems to rush up at you!
+EN: {1.1|@The_feature@} {1.2|seems} {1.3|to rush} {1.4|up} {1.5|at you!}
+AR: {1.1|@The_feature@} {1.2|بْتِبَيِّنْ} {1.3|بْتِنْدَفِعْ} {1.4|لْفَوْقْ} {1.5|عَلَيْكْ!}
+LA: {1.1|@The_feature@} {1.2|btibayyin} {1.3|btindafiʿ} {1.4|la-fawq} {1.5|ʿalēk!}
+
+# dbgods_spirit_flows_feature
+TEMPLATE: An imperceptible spirit flows into @the_feature@ beneath you.
+EN: {1.0|An} {1.2|imperceptible} {1.1|spirit} {1.3|flows} {1.4|into} {1.5|@the_feature@} {1.6|beneath you.}
+AR: {1.1|رُوحْ} {1.2|مِشْ} {1.2|مَحْسُوسَةْ} {1.3|بْتِنْسَابْ} {1.4|جُوَّا} {1.5|@the_feature@} {1.6|تَحْتَكْ.}
+LA: {1.1|rūḥ} {1.2|mish} {1.2|maḥsūse} {1.3|btinsāb} {1.4|juwwa} {1.5|@the_feature@} {1.6|taḥtak.}
+
+# dbgods_item_vibrates
+TEMPLATE: @Your_item@ briefly vibrates.
+EN: {1.1|@Your_item@} {1.3|briefly} {1.2|vibrates.}
+AR: {1.1|@Your_item@} {1.2|بْيِرْتَجّْ} {1.3|شْوَيّْ.}
+LA: {1.1|@Your_item@} {1.2|byirtajj} {1.3|shwayy.}
+
+# dbgods_one_item_glows
+TEMPLATE: One of @your_item@ briefly glows.
+EN: {1.1|One} {1.2|of} {1.3|@your_item@} {1.5|briefly} {1.4|glows.}
+AR: {1.1|وَاحْدَةْ} {1.2|مِنْ} {1.3|@your_item@} {1.4|بْتِضَوِّي} {1.5|شْوَيّْ.}
+LA: {1.1|wāḥde} {1.2|min} {1.3|@your_item@} {1.4|btiḍawwi} {1.5|shwayy.}
+
+# dbgods_one_item_glows_colour
+TEMPLATE: One of @your_item@ briefly glows @any_glowing_colour@.
+EN: {1.1|One} {1.2|of} {1.3|@your_item@} {1.5|briefly} {1.4|glows} {1.6|@any_glowing_colour@.}
+AR: {1.1|وَاحْدَةْ} {1.2|مِنْ} {1.3|@your_item@} {1.4|بْتِضَوِّي} {1.6|@any_glowing_colour@} {1.5|شْوَيّْ.}
+LA: {1.1|wāḥde} {1.2|min} {1.3|@your_item@} {1.4|btiḍawwi} {1.6|@any_glowing_colour@} {1.5|shwayy.}
+
+# dbgods_one_item_vibrates
+TEMPLATE: One of @your_item@ briefly vibrates.
+EN: {1.1|One} {1.2|of} {1.3|@your_item@} {1.5|briefly} {1.4|vibrates.}
+AR: {1.1|وَاحْدَةْ} {1.2|مِنْ} {1.3|@your_item@} {1.4|بْتِرْتَجّْ} {1.5|شْوَيّْ.}
+LA: {1.1|wāḥde} {1.2|min} {1.3|@your_item@} {1.4|btirtajj} {1.5|shwayy.}
+
+# dbgods_one_item_flashes_colour
+TEMPLATE: One of @your_item@ briefly flashes @any_colour@.
+EN: {1.1|One} {1.2|of} {1.3|@your_item@} {1.5|briefly} {1.4|flashes} {1.6|@any_colour@.}
+AR: {1.1|وَاحْدَةْ} {1.2|مِنْ} {1.3|@your_item@} {1.4|بْتِلْمَعْ} {1.6|@any_colour@} {1.5|شْوَيّْ.}
+LA: {1.1|wāḥde} {1.2|min} {1.3|@your_item@} {1.4|btilmaʿ} {1.6|@any_colour@} {1.5|shwayy.}
+
+# dbgods_items_glow
+TEMPLATE: @Your_item@ briefly glow.
+EN: {1.1|@Your_item@} {1.3|briefly} {1.2|glow.}
+AR: {1.1|@Your_item@} {1.2|بْيِضَوُّوا} {1.3|شْوَيّْ.}
+LA: {1.1|@Your_item@} {1.2|byiḍawwu} {1.3|shwayy.}
+
+# dbgods_items_glow_colour
+TEMPLATE: @Your_item@ briefly glow @any_glowing_colour@.
+EN: {1.1|@Your_item@} {1.3|briefly} {1.2|glow} {1.4|@any_glowing_colour@.}
+AR: {1.1|@Your_item@} {1.2|بْيِضَوُّوا} {1.4|@any_glowing_colour@} {1.3|شْوَيّْ.}
+LA: {1.1|@Your_item@} {1.2|byiḍawwu} {1.4|@any_glowing_colour@} {1.3|shwayy.}
+
+# dbgods_items_vibrate
+TEMPLATE: @Your_item@ briefly vibrate.
+EN: {1.1|@Your_item@} {1.3|briefly} {1.2|vibrate.}
+AR: {1.1|@Your_item@} {1.2|بْيِرْتَجُّوا} {1.3|شْوَيّْ.}
+LA: {1.1|@Your_item@} {1.2|byirtajju} {1.3|shwayy.}
+
+# dbgods_items_flash_colour
+TEMPLATE: @Your_item@ briefly flash @any_colour@.
+EN: {1.1|@Your_item@} {1.3|briefly} {1.2|flash} {1.4|@any_colour@.}
+AR: {1.1|@Your_item@} {1.2|بْيِلْمَعُوا} {1.4|@any_colour@} {1.3|شْوَيّْ.}
+LA: {1.1|@Your_item@} {1.2|byilmaʿu} {1.4|@any_colour@} {1.3|shwayy.}
+
+# dbgods_item_pack_jump
+TEMPLATE: @Your_item@ falls out of your pack, then immediately jumps back in!
+EN: {1.1|@Your_item@} {1.2|falls} {1.3|out} {1.4|of} {1.5|your pack,} {1.6|then} {1.7|immediately} {1.8|jumps} {1.9|back} {1.10|in!}
+AR: {1.1|@Your_item@} {1.2|بْيُوقَعْ} {1.3|لَبَرَّا} {1.4|مِنْ} {1.5|شَنْطِتَكْ،} {1.6|وْبَعْدَيْنْ} {1.8|بْيِنُطّْ} {1.9|وْبِرْجَعْ} {1.7|عَالطُّولْ} {1.10|لِجُوَّا!}
+LA: {1.1|@Your_item@} {1.2|byūqaʿ} {1.3|la-barra} {1.4|min} {1.5|shanṭitak,} {1.6|w-baʿdēn} {1.8|byinuṭṭ} {1.9|w-birjaʿ} {1.7|ʿaṭ-ṭūl} {1.10|la-juwwa!}
+
+# dbgods_one_item_pack_jump
+TEMPLATE: One of @your_item@ falls out of your pack, then immediately jumps back in!
+EN: {1.1|One} {1.2|of} {1.3|@your_item@} {1.4|falls out} {1.5|of} {1.6|your pack,} {1.7|then} {1.8|immediately} {1.9|jumps} {1.10|back} {1.11|in!}
+AR: {1.1|وَاحْدَةْ} {1.2|مِنْ} {1.3|@your_item@} {1.4|بْتُوقَعْ} {1.5|مِنْ} {1.6|شَنْطِتَكْ،} {1.7|وْبَعْدَيْنْ} {1.9|بْتِنُطّْ} {1.10|وْبِتْرْجَعْ} {1.8|عَالطُّولْ} {1.11|لِجُوَّا!}
+LA: {1.1|wāḥde} {1.2|min} {1.3|@your_item@} {1.4|btūqaʿ} {1.5|min} {1.6|shanṭitak,} {1.7|w-baʿdēn} {1.9|btinuṭṭ} {1.10|w-bitirjaʿ} {1.8|ʿaṭ-ṭūl} {1.11|la-juwwa!}
+
+# dbgods_items_pack_jump
+TEMPLATE: @Your_item@ fall out of your pack, then immediately jump back in!
+EN: {1.1|@Your_item@} {1.2|fall out} {1.3|of} {1.4|your pack,} {1.5|then} {1.6|immediately} {1.7|jump} {1.8|back} {1.9|in!}
+AR: {1.1|@Your_item@} {1.2|بْيُوقَعُوا} {1.3|مِنْ} {1.4|شَنْطِتَكْ،} {1.5|وْبَعْدَيْنْ} {1.7|بْيِنُطُّوا} {1.8|وْبِرْجَعُوا} {1.6|عَالطُّولْ} {1.9|لِجُوَّا!}
+LA: {1.1|@Your_item@} {1.2|byūqaʿu} {1.3|min} {1.4|shanṭitak,} {1.5|w-baʿdēn} {1.7|byinuṭṭu} {1.8|w-birjaʿu} {1.6|ʿaṭ-ṭūl} {1.9|la-juwwa!}
+
+# dbgods_bandages_tangled
+EN: {1.1|You} {1.3|briefly} {1.2|get tangled} {1.4|in your bandages.}
+AR: {1.1|إِنْتَ} {1.2|بْتِتْشَرْبَكْ} {1.3|شْوَيّْ} {1.4|بِلَفَافَاتَكْ.}
+LA: {1.1|inta} {1.2|btitsharbak} {1.3|shwayy} {1.4|bi-lafāfātak.}
+
+// The final seven alternatives completing the second 80-message source-order batch.
+
+# dbgods_bandages_trip
+EN: {1.1|You} {1.2|trip over} {1.3|your bandages.}
+AR: {1.1|إِنْتَ} {1.2|بْتِتْعَثَّرْ} {1.3|بِلَفَافَاتَكْ.}
+LA: {1.1|inta} {1.2|btitʿaththar} {1.3|bi-lafāfātak.}
+
+# dbgods_monocle_eye
+EN: {1.1|A monocle} {1.2|briefly} {1.3|appears} {1.4|over} {1.5|your eye.}
+AR: {1.1|نُظَّارَةْ} {1.1|أُحَادِيِّةْ} {1.3|بْتِظْهَرْ} {1.2|شْوَيّْ} {1.4|فَوْقْ} {1.5|عَيْنَكْ.}
+LA: {1.1|nuẓẓāra} {1.1|uḥādiyye} {1.3|btiẓhar} {1.2|shwayy} {1.4|fawq} {1.5|ʿēnak.}
+
+# dbgods_eyepatch_eye
+EN: {1.1|An eyepatch} {1.2|briefly} {1.3|covers} {1.4|your eye.}
+AR: {1.1|رِقْعَةْ} {1.1|عَيْنْ} {1.3|بْتِغَطِّي} {1.4|عَيْنَكْ} {1.2|شْوَيّْ.}
+LA: {1.1|riqʿet} {1.1|ʿēn} {1.3|btighaṭṭi} {1.4|ʿēnak} {1.2|shwayy.}
+
+# dbgods_eye_light_burst
+TEMPLATE: A burst of @any_colour@ light briefly shoots from your eye!
+EN: {1.0|A} {1.1|burst} {1.0|of} {1.2|@any_colour@} {1.3|light} {1.4|briefly} {1.5|shoots} {1.6|from} {1.7|your eye!}
+AR: {1.1|دَفْعَةْ} {1.3|ضَوْ} {1.2|@any_colour@} {1.5|بْتِطْلَعْ} {1.4|شْوَيّْ} {1.6|مِنْ} {1.7|عَيْنَكْ!}
+LA: {1.1|dafʿa} {1.3|ḍaw} {1.2|@any_colour@} {1.5|btiṭlaʿ} {1.4|shwayy} {1.6|min} {1.7|ʿēnak!}
+
+# dbgods_monocle_one_eye
+EN: {1.1|A monocle} {1.2|briefly} {1.3|appears} {1.4|over} {1.5|one} {1.6|of} {1.7|your eyes.}
+AR: {1.1|نُظَّارَةْ} {1.1|أُحَادِيِّةْ} {1.3|بْتِظْهَرْ} {1.2|شْوَيّْ} {1.4|فَوْقْ} {1.5|وَحْدَةْ} {1.6|مِنْ} {1.7|عُيُونَكْ.}
+LA: {1.1|nuẓẓāra} {1.1|uḥādiyye} {1.3|btiẓhar} {1.2|shwayy} {1.4|fawq} {1.5|waḥde} {1.6|min} {1.7|ʿuyūnak.}
+
+# dbgods_eyepatch_one_eye
+EN: {1.1|An eyepatch} {1.2|briefly} {1.3|covers} {1.4|one} {1.5|of} {1.6|your eyes.}
+AR: {1.1|رِقْعَةْ} {1.1|عَيْنْ} {1.3|بْتِغَطِّي} {1.4|وَحْدَةْ} {1.5|مِنْ} {1.6|عُيُونَكْ} {1.2|شْوَيّْ.}
+LA: {1.1|riqʿet} {1.1|ʿēn} {1.3|btighaṭṭi} {1.4|waḥde} {1.5|min} {1.6|ʿuyūnak} {1.2|shwayy.}
+
+# dbgods_eyes_light_bursts
+TEMPLATE: Bursts of @any_colour@ light briefly shoot from your eyes!
+EN: {1.1|Bursts} {1.0|of} {1.2|@any_colour@} {1.3|light} {1.4|briefly} {1.5|shoot} {1.6|from} {1.7|your eyes!}
+AR: {1.1|دَفَعَاتْ} {1.3|ضَوْ} {1.2|@any_colour@} {1.5|بْتِطْلَعْ} {1.4|شْوَيّْ} {1.6|مِنْ} {1.7|عُيُونَكْ!}
+LA: {1.1|dafaʿāt} {1.3|ḍaw} {1.2|@any_colour@} {1.5|btiṭlaʿ} {1.4|shwayy} {1.6|min} {1.7|ʿuyūnak!}
+
+# dbgods_ears_flap
+EN: {1.1|Your ears} {1.2|flap} {1.3|wildly.}
+AR: {1.1|ذَانَيْكْ} {1.2|بْيِرْفْرِفُوا} {1.3|بِجُنُونْ.}
+LA: {1.1|dhānēk} {1.2|byirfṛifu} {1.3|bi-junūn.}
+
+# dbgods_ears_wiggle
+EN: {1.1|Your ears} {1.2|wiggle.}
+AR: {1.1|ذَانَيْكْ} {1.2|بْيِتْحَرَّكُوا.}
+LA: {1.1|dhānēk} {1.2|byitḥarraku.}
+
+# dbgods_ears_smoke_steam
+TEMPLATE: [Smoke|Steam] briefly shoots from your ears!
+EN: {1.1|[Smoke|Steam]} {1.2|briefly} {1.3|shoots} {1.4|from} {1.5|your ears!}
+AR: {1.1|[Smoke|Steam]} {1.3|بْيِطْلَعْ} {1.2|شْوَيّْ} {1.4|مِنْ} {1.5|ذَانَيْكْ!}
+LA: {1.1|[Smoke|Steam]} {1.3|byiṭlaʿ} {1.2|shwayy} {1.4|min} {1.5|dhānēk!}
+
+# dbgods_mouth_shrinks
+EN: {1.1|Your mouth} {1.2|briefly} {1.3|shrinks away} {1.4|entirely.}
+AR: {1.1|تَمَّكْ} {1.3|بْيِخْتَفِي} {1.2|شْوَيّْ} {1.4|تَمَامًا.}
+LA: {1.1|tammak} {1.3|byikhtafi} {1.2|shwayy} {1.4|tamāman.}
+
+# dbgods_mouth_widens
+EN: {1.1|Your mouth} {1.2|briefly} {1.3|widens} {1.4|across} {1.5|your} {1.6|entire} {1.5|face.}
+AR: {1.1|تَمَّكْ} {1.3|بْيِتْوَسَّعْ} {1.2|شْوَيّْ} {1.4|عَـ}{1.6|كُلّْ} {1.5|وِجْهَكْ.}
+LA: {1.1|tammak} {1.3|byitwassaʿ} {1.2|shwayy} {1.4|ʿa-}{1.6|kull} {1.5|wijhak.}
+
+# dbgods_another_mouth
+EN: {1.1|You} {1.2|briefly} {1.3|grow} {1.5|another} {1.4|mouth.}
+AR: {1.1|إِنْتَ} {1.3|بْيِطْلَعْلَكْ} {1.4|تَمّْ} {1.5|ثَانِي} {1.2|شْوَيّْ.}
+LA: {1.1|inta} {1.3|byiṭlaʿlak} {1.4|tamm} {1.5|thāni} {1.2|shwayy.}
+
+# dbgods_mouth_smoke_steam
+TEMPLATE: [Smoke|Steam] briefly pours from your mouth!
+EN: {1.1|[Smoke|Steam]} {1.2|briefly} {1.3|pours} {1.4|from} {1.5|your mouth!}
+AR: {1.1|[Smoke|Steam]} {1.3|بْيِفُورْ} {1.2|شْوَيّْ} {1.4|مِنْ} {1.5|تَمَّكْ!}
+LA: {1.1|[Smoke|Steam]} {1.3|byifūr} {1.2|shwayy} {1.4|min} {1.5|tammak!}
+
+# dbgods_eyebrows_bushy
+EN: {1.1|Your eyebrows} {1.2|briefly} {1.3|feel} {1.5|incredibly} {1.4|bushy.}
+AR: {1.1|حَوَاجِبَكْ} {1.3|بْتِحِسِّهَا} {1.2|شْوَيّْ} {1.4|كَثِيفَةْ} {1.5|بِشَكِلْ} {1.5|مِشْ} {1.5|مَعْقُولْ.}
+LA: {1.1|ḥawājibak} {1.3|btiḥissha} {1.2|shwayy} {1.4|kathīfe} {1.5|bi-shakl} {1.5|mish} {1.5|maʿqūl.}
+
+# dbgods_eyebrows_wriggle
+EN: {1.1|Your eyebrows} {1.2|wriggle.}
+AR: {1.1|حَوَاجِبَكْ} {1.2|بْتِتْلَوَّى.}
+LA: {1.1|ḥawājibak} {1.2|btitlawwa.}
+
+# dbgods_moustache_beard
+EN: {1.1|You} {1.2|briefly} {1.3|grow} {1.0|a} {1.7|large} {1.4|moustache} {1.5|and} {1.6|beard.}
+AR: {1.1|إِنْتَ} {1.3|بْيِطْلَعْلَكْ} {1.4|شَارِبْ} {1.5|وْ}{1.6|لِحْيَةْ} {1.7|كْبَارْ} {1.2|شْوَيّْ.}
+LA: {1.1|inta} {1.3|byiṭlaʿlak} {1.4|shārib} {1.5|w-}{1.6|liḥye} {1.7|kbār} {1.2|shwayy.}
+
+# dbgods_dance_name
+TEMPLATE: You perform an impromptu @dance_name@.
+EN: {1.1|You} {1.2|perform} {1.0|an} {1.3|impromptu} {1.4|@dance_name@.}
+AR: {1.1|إِنْتَ} {1.2|بْتِعْمَلْ} {1.4|@dance_name@} {1.3|عَالطَّايِرْ.}
+LA: {1.1|inta} {1.2|btiʿmal} {1.4|@dance_name@} {1.3|ʿaṭ-ṭāyir.}
+
+# dbgods_acrobatic_move
+TEMPLATE: You do an impromptu @acrobatic_move_name@.
+EN: {1.1|You} {1.2|do} {1.0|an} {1.3|impromptu} {1.4|@acrobatic_move_name@.}
+AR: {1.1|إِنْتَ} {1.2|بْتِعْمَلْ} {1.4|@acrobatic_move_name@} {1.3|عَالطَّايِرْ.}
+LA: {1.1|inta} {1.2|btiʿmal} {1.4|@acrobatic_move_name@} {1.3|ʿaṭ-ṭāyir.}
+
+# dbgods_click_heels
+TEMPLATE: You compulsively click your heels together @_xom_number_@ times.
+EN: {1.1|You} {1.2|compulsively} {1.3|click} {1.4|your heels} {1.5|together} {1.6|@_xom_number_@} {1.7|times.}
+AR: {1.1|إِنْتَ} {1.2|غَصْبْ} {1.2|عَنْكْ} {1.3|بْتِخَبِّطْ} {1.4|كُعُوبَكْ} {1.5|بِبَعْضْ} {1.6|@_xom_number_@} {1.7|مَرَّاتْ.}
+LA: {1.1|inta} {1.2|ghaṣb} {1.2|ʿannak} {1.3|btikhabbiṭ} {1.4|kuʿūbak} {1.5|bi-baʿḍ} {1.6|@_xom_number_@} {1.7|marrāt.}
+
+# dbgods_stomp_feet
+TEMPLATE: You compulsively stomp your @feet@ @_xom_number_@ times.
+EN: {1.1|You} {1.2|compulsively} {1.3|stomp} {1.4|your @feet@} {1.5|@_xom_number_@} {1.6|times.}
+AR: {1.1|إِنْتَ} {1.2|غَصْبْ} {1.2|عَنْكْ} {1.3|بْتِدُعَسْ} {1.4|@feet@} {1.5|@_xom_number_@} {1.6|مَرَّاتْ.}
+LA: {1.1|inta} {1.2|ghaṣb} {1.2|ʿannak} {1.3|btidʿas} {1.4|@feet@} {1.5|@_xom_number_@} {1.6|marrāt.}
+
+# dbgods_tail_retracts
+EN: {1.1|Your tail} {1.2|briefly} {1.3|retracts} {1.4|into} {1.5|your body.}
+AR: {1.1|ذَيْلَكْ} {1.3|بْيِرْجَعْ} {1.4|لِجُوَّا} {1.5|جِسْمَكْ} {1.2|شْوَيّْ.}
+LA: {1.1|dhēlak} {1.3|byirjaʿ} {1.4|la-juwwa} {1.5|jismak} {1.2|shwayy.}
+
+# dbgods_tail_grows
+EN: {1.1|Your tail} {1.2|briefly} {1.3|grows} {1.4|to} {1.0|an} {1.6|incredible} {1.5|length.}
+AR: {1.1|ذَيْلَكْ} {1.3|بْيِطُولْ} {1.2|شْوَيّْ} {1.4|لِـ} {1.5|طُولْ} {1.6|مُذْهِلْ.}
+LA: {1.1|dhēlak} {1.3|byiṭūl} {1.2|shwayy} {1.4|li-} {1.5|ṭūl} {1.6|mudhhil.}
+
+# dbgods_another_tail
+EN: {1.1|You} {1.2|briefly} {1.3|grow} {1.5|another} {1.4|tail.}
+AR: {1.1|إِنْتَ} {1.3|بْيِطْلَعْلَكْ} {1.4|ذَيْلْ} {1.5|ثَانِي} {1.2|شْوَيّْ.}
+LA: {1.1|inta} {1.3|byiṭlaʿlak} {1.4|dhēl} {1.5|thāni} {1.2|shwayy.}
+
+# dbgods_bodypart_internal_singular
+TEMPLATE: Your @random_body_part_internal_singular@ briefly wanders out of your body, then fuses itself back in!
+EN: {1.1|Your @random_body_part_internal_singular@} {1.2|briefly} {1.3|wanders out} {1.4|of} {1.5|your body,} {1.6|then} {1.7|fuses itself} {1.8|back in!}
+AR: {1.1|@random_body_part_internal_singular@} {1.3|بْيِطْلَعْ} {1.4|مِنْ} {1.5|جِسْمَكْ،} {1.2|شْوَيّْ} {1.6|وْبَعْدَيْنْ} {1.7|بْيِلْتَحِمْ} {1.8|لِجُوَّا!}
+LA: {1.1|@random_body_part_internal_singular@} {1.3|byiṭlaʿ} {1.4|min} {1.5|jismak,} {1.2|shwayy} {1.6|w-baʿdēn} {1.7|byiltaḥim} {1.8|la-juwwa!}
+
+# dbgods_bodypart_external_singular
+TEMPLATE: Your @random_body_part_external_singular@ briefly jumps off your body, then reattaches itself!
+EN: {1.1|Your @random_body_part_external_singular@} {1.2|briefly} {1.3|jumps} {1.4|off} {1.5|your body,} {1.6|then} {1.7|reattaches} {1.8|itself!}
+AR: {1.1|@random_body_part_external_singular@} {1.3|بْيِنُطّْ} {1.4|عَنْ} {1.5|جِسْمَكْ،} {1.2|شْوَيّْ} {1.6|وْبَعْدَيْنْ} {1.7|بْيِرْكَبْ} {1.8|مَحَلُّهْ!}
+LA: {1.1|@random_body_part_external_singular@} {1.3|byinuṭṭ} {1.4|ʿan} {1.5|jismak,} {1.2|shwayy} {1.6|w-baʿdēn} {1.7|byirkab} {1.8|maḥallu!}
+
+# dbgods_bodypart_internal_plural
+TEMPLATE: Your @random_body_part_internal_plural@ briefly wander out of your body, then fuse themselves back in!
+EN: {1.1|Your @random_body_part_internal_plural@} {1.2|briefly} {1.3|wander out} {1.4|of} {1.5|your body,} {1.6|then} {1.7|fuse themselves} {1.8|back in!}
+AR: {1.1|@random_body_part_internal_plural@} {1.3|بْيِطْلَعُوا} {1.4|مِنْ} {1.5|جِسْمَكْ،} {1.2|شْوَيّْ} {1.6|وْبَعْدَيْنْ} {1.7|بْيِلْتَحِمُوا} {1.8|لِجُوَّا!}
+LA: {1.1|@random_body_part_internal_plural@} {1.3|byiṭlaʿu} {1.4|min} {1.5|jismak,} {1.2|shwayy} {1.6|w-baʿdēn} {1.7|byiltaḥimu} {1.8|la-juwwa!}
+
+# dbgods_bodypart_external_plural
+TEMPLATE: Your @random_body_part_external_plural@ briefly jump off your body, then reattach themselves!
+EN: {1.1|Your @random_body_part_external_plural@} {1.2|briefly} {1.3|jump} {1.4|off} {1.5|your body,} {1.6|then} {1.7|reattach} {1.8|themselves!}
+AR: {1.1|@random_body_part_external_plural@} {1.3|بْيِنُطُّوا} {1.4|عَنْ} {1.5|جِسْمَكْ،} {1.2|شْوَيّْ} {1.6|وْبَعْدَيْنْ} {1.7|بْيِرْكَبُوا} {1.8|مَحَلُّهُمْ!}
+LA: {1.1|@random_body_part_external_plural@} {1.3|byinuṭṭu} {1.4|ʿan} {1.5|jismak,} {1.2|shwayy} {1.6|w-baʿdēn} {1.7|byirkabu} {1.8|maḥalluhum!}
+
+# dbgods_fancy_cane
+TEMPLATE: A fancy cane briefly appears in your @hand@.
+EN: {1.0|A} {1.1|fancy} {1.2|cane} {1.3|briefly} {1.4|appears} {1.5|in your @hand@.}
+AR: {1.2|عَصَايَةْ} {1.1|شِيكْ} {1.4|بْتِظْهَرْ} {1.3|شْوَيّْ} {1.5|بِـ@hand@.}
+LA: {1.2|ʿaṣāye} {1.1|shīk} {1.4|btiẓhar} {1.3|shwayy} {1.5|bi-@hand@.}
+
+# dbgods_punch_air
+EN: {1.1|You} {1.2|compulsively} {1.3|punch} {1.4|the air.}
+AR: {1.1|إِنْتَ} {1.2|غَصْبْ} {1.2|عَنْكْ} {1.3|بْتِضْرِبْ} {1.4|الْهَوَا.}
+LA: {1.1|inta} {1.2|ghaṣb} {1.2|ʿannak} {1.3|btiḍrib} {1.4|il-hawa.}
+
+# dbgods_fancy_canes
+TEMPLATE: Two fancy canes briefly appear in your @hands@.
+EN: {1.1|Two} {1.2|fancy} {1.1|canes} {1.3|briefly} {1.4|appear} {1.5|in your @hands@.}
+AR: {1.1|عَصَايَتَيْنْ} {1.2|شِيكْ} {1.4|بْيِظْهَرُوا} {1.3|شْوَيّْ} {1.5|بِـ@hands@.}
+LA: {1.1|ʿaṣāyatēn} {1.2|shīk} {1.4|byiẓharu} {1.3|shwayy} {1.5|bi-@hands@.}
+
+# dbgods_clap_hands
+TEMPLATE: You compulsively clap your @hands@ @_xom_number_@ times.
+EN: {1.1|You} {1.2|compulsively} {1.3|clap} {1.4|your @hands@} {1.5|@_xom_number_@} {1.6|times.}
+AR: {1.1|إِنْتَ} {1.2|غَصْبْ} {1.2|عَنْكْ} {1.3|بْتِزَقِّفْ} {1.4|بِـ@hands@} {1.5|@_xom_number_@} {1.6|مَرَّاتْ.}
+LA: {1.1|inta} {1.2|ghaṣb} {1.2|ʿannak} {1.3|btizaqqif} {1.4|bi-@hands@} {1.5|@_xom_number_@} {1.6|marrāt.}
+
+# dbgods_item_billows
+TEMPLATE: @Your_item@ billows in an unfelt wind.
+EN: {1.1|@Your_item@} {1.2|billows} {1.3|in} {1.0|an} {1.4|unfelt} {1.5|wind.}
+AR: {1.1|@Your_item@} {1.2|بْيِرْفْرِفْ} {1.3|بِـ}{1.5|هَوَا} {1.4|مِشْ} {1.4|مَحْسُوسْ.}
+LA: {1.1|@Your_item@} {1.2|byirfṛif} {1.3|bi-}{1.5|hawa} {1.4|mish} {1.4|maḥsūs.}
+
+# dbgods_item_wraps_head
+TEMPLATE: @Your_item@ briefly wraps itself around your @head@!
+EN: {1.1|@Your_item@} {1.2|briefly} {1.3|wraps itself} {1.4|around} {1.5|your @head@!}
+AR: {1.1|@Your_item@} {1.3|بْيِلِفّْ} {1.4|حَوَالَيْنْ} {1.5|@head@} {1.2|شْوَيّْ!}
+LA: {1.1|@Your_item@} {1.3|byiliff} {1.4|ḥawālēn} {1.5|@head@} {1.2|shwayy!}
+
+# dbgods_item_glowing_pattern
+TEMPLATE: @Your_item@ is briefly covered in @any_glowing_colour_pattern@!
+EN: {1.1|@Your_item@} {1.3|is briefly} {1.2|covered in} {1.4|@any_glowing_colour_pattern@!}
+AR: {1.1|@Your_item@} {1.2|بْيِتْغَطَّى} {1.4|بِـ@any_glowing_colour_pattern@} {1.3|شْوَيّْ!}
+LA: {1.1|@Your_item@} {1.2|byitghaṭṭa} {1.4|bi-@any_glowing_colour_pattern@} {1.3|shwayy!}
+
+# dbgods_item_air_spin_head
+TEMPLATE: @Your_item@ leaps into the air, briefly spins, then lands back on your @head@!
+EN: {1.1|@Your_item@} {1.2|leaps} {1.3|into the air,} {1.5|briefly} {1.4|spins,} {1.6|then} {1.7|lands} {1.8|back} {1.9|on your @head@!}
+AR: {1.1|@Your_item@} {1.2|بْيِنُطّْ} {1.3|بِالْهَوَا،} {1.4|وْبْيِلِفّْ} {1.5|شْوَيّْ،} {1.6|وْبَعْدَيْنْ} {1.7|بْيِنْزَلْ} {1.8|بِرْجَعْ} {1.9|عَ@head@!}
+LA: {1.1|@Your_item@} {1.2|byinuṭṭ} {1.3|bil-hawa,} {1.4|w-byiliff} {1.5|shwayy,} {1.6|w-baʿdēn} {1.7|byinzal} {1.8|birjaʿ} {1.9|ʿa-@head@!}
+
+# dbgods_item_spins
+TEMPLATE: @Your_item@ spins!
+EN: {1.1|@Your_item@} {1.2|spins!}
+AR: {1.1|@Your_item@} {1.2|بْيِلِفّْ!}
+LA: {1.1|@Your_item@} {1.2|byiliff!}
+
+# dbgods_item_flashes_glowing_colour
+TEMPLATE: @Your_item@ briefly flashes @any_glowing_colour@!
+EN: {1.1|@Your_item@} {1.3|briefly} {1.2|flashes} {1.4|@any_glowing_colour@!}
+AR: {1.1|@Your_item@} {1.2|بْيِلْمَعْ} {1.4|@any_glowing_colour@} {1.3|شْوَيّْ!}
+LA: {1.1|@Your_item@} {1.2|byilmaʿ} {1.4|@any_glowing_colour@} {1.3|shwayy!}
+
+# dbgods_item_extra_fingers
+TEMPLATE: @Your_item@ briefly grows @_xom_number_@ extra fingers!
+EN: {1.1|@Your_item@} {1.3|briefly} {1.2|grows} {1.4|@_xom_number_@} {1.6|extra} {1.5|fingers!}
+AR: {1.1|@Your_item@} {1.2|بْيِطْلَعْلُهْ} {1.4|@_xom_number_@} {1.5|أَصَابِعْ} {1.6|زَايْدَةْ} {1.3|شْوَيّْ!}
+LA: {1.1|@Your_item@} {1.2|byiṭlaʿlu} {1.4|@_xom_number_@} {1.5|aṣābiʿ} {1.6|zāyde} {1.3|shwayy!}
+
+# dbgods_item_huge_shrinks
+TEMPLATE: @Your_item@ grows to a huge size, then shrinks back down!
+EN: {1.1|@Your_item@} {1.2|grows} {1.3|to} {1.0|a} {1.5|huge} {1.4|size,} {1.6|then} {1.7|shrinks} {1.8|back down!}
+AR: {1.1|@Your_item@} {1.2|بْيِكْبَرْ} {1.3|لِـ} {1.4|حَجْمْ} {1.5|هَايِلْ،} {1.6|وْبَعْدَيْنْ} {1.7|بْيِصْغَرْ} {1.8|مَرَّةْ} {1.8|ثَانْيَةْ!}
+LA: {1.1|@Your_item@} {1.2|byikbar} {1.3|li-} {1.4|ḥajm} {1.5|hāyil,} {1.6|w-baʿdēn} {1.7|byiṣghar} {1.8|marra} {1.8|thānye!}
+
+# dbgods_item_pulsates
+TEMPLATE: @Your_item@ pulsates!
+EN: {1.1|@Your_item@} {1.2|pulsates!}
+AR: {1.1|@Your_item@} {1.2|بْيِنْبُضْ!}
+LA: {1.1|@Your_item@} {1.2|byinbuḍ!}
+
+# dbgods_item_flares_colour
+TEMPLATE: @Your_item@ flares @any_glowing_colour@, then returns to normal.
+EN: {1.1|@Your_item@} {1.2|flares} {1.3|@any_glowing_colour@,} {1.4|then} {1.5|returns} {1.6|to normal.}
+AR: {1.1|@Your_item@} {1.2|بْيِشِعّْ} {1.3|@any_glowing_colour@،} {1.4|وْبَعْدَيْنْ} {1.5|بْيِرْجَعْ} {1.6|طَبِيعِيّْ.}
+LA: {1.1|@Your_item@} {1.2|byishiʿʿ} {1.3|@any_glowing_colour@,} {1.4|w-baʿdēn} {1.5|byirjaʿ} {1.6|ṭabīʿi.}
+
+# dbgods_item_flies_head
+TEMPLATE: @Your_item@ briefly flies off and hovers over your @head@!
+EN: {1.1|@Your_item@} {1.3|briefly} {1.2|flies off} {1.4|and} {1.5|hovers} {1.6|over} {1.7|your @head@!}
+AR: {1.1|@Your_item@} {1.2|بْيِطِيرْ} {1.3|شْوَيّْ} {1.4|وْبِـ} {1.5|بْيِظَلّْ} {1.6|فَوْقْ} {1.7|@head@!}
+LA: {1.1|@Your_item@} {1.2|byiṭīr} {1.3|shwayy} {1.4|w-bi-} {1.5|byiẓall} {1.6|fawq} {1.7|@head@!}
+
+# dbgods_item_jiggles
+TEMPLATE: @Your_item@ jiggles!
+EN: {1.1|@Your_item@} {1.2|jiggles!}
+AR: {1.1|@Your_item@} {1.2|بْيِهْتَزّْ!}
+LA: {1.1|@Your_item@} {1.2|byihtazz!}
+
+# dbgods_item_leaks_smoke
+TEMPLATE: @Your_item@ leaks @rainbow_colour@ smoke!
+EN: {1.1|@Your_item@} {1.2|leaks} {1.3|@rainbow_colour@} {1.4|smoke!}
+AR: {1.1|@Your_item@} {1.2|بْيِطَلِّعْ} {1.4|دُخَّانْ} {1.3|@rainbow_colour@!}
+LA: {1.1|@Your_item@} {1.2|byiṭalliʿ} {1.4|dukhkhān} {1.3|@rainbow_colour@!}
+
+# dbgods_item_twitches
+TEMPLATE: @Your_item@ twitches!
+EN: {1.1|@Your_item@} {1.2|twitches!}
+AR: {1.1|@Your_item@} {1.2|بْيِنْتِفِضْ!}
+LA: {1.1|@Your_item@} {1.2|byintifiḍ!}
+
+# dbgods_item_dulls_brightens
+TEMPLATE: @Your_item@ briefly dulls, then brightens again!
+EN: {1.1|@Your_item@} {1.3|briefly} {1.2|dulls,} {1.4|then} {1.5|brightens} {1.6|again!}
+AR: {1.1|@Your_item@} {1.2|بْيِطْفَى} {1.3|شْوَيّْ،} {1.4|وْبَعْدَيْنْ} {1.5|بْيِضَوِّي} {1.6|مَرَّةْ} {1.6|ثَانْيَةْ!}
+LA: {1.1|@Your_item@} {1.2|byiṭfa} {1.3|shwayy,} {1.4|w-baʿdēn} {1.5|byiḍawwi} {1.6|marra} {1.6|thānye!}
+
+# dbgods_item_brightens_dulls
+TEMPLATE: @Your_item@ briefly brightens, then dulls again!
+EN: {1.1|@Your_item@} {1.3|briefly} {1.2|brightens,} {1.4|then} {1.5|dulls} {1.6|again!}
+AR: {1.1|@Your_item@} {1.2|بْيِضَوِّي} {1.3|شْوَيّْ،} {1.4|وْبَعْدَيْنْ} {1.5|بْيِطْفَى} {1.6|مَرَّةْ} {1.6|ثَانْيَةْ!}
+LA: {1.1|@Your_item@} {1.2|byiḍawwi} {1.3|shwayy,} {1.4|w-baʿdēn} {1.5|byiṭfa} {1.6|marra} {1.6|thānye!}
+
+# dbgods_scales_wiggle
+TEMPLATE: The scales on @your_item@ wiggle briefly.
+EN: {1.0|The} {1.1|scales} {1.2|on @your_item@} {1.4|wiggle} {1.3|briefly.}
+AR: {1.1|حَرَاشِفْ} {1.2|@your_item@} {1.4|بْتِتْحَرَّكْ} {1.3|شْوَيّْ.}
+LA: {1.1|ḥarāshif} {1.2|@your_item@} {1.4|btitḥarrak} {1.3|shwayy.}
+
+# dbgods_fur_grows_retracts
+TEMPLATE: The fur on @your_item@ grows longer at an alarming rate, then retracts back to normal.
+EN: {1.0|The} {1.1|fur} {1.2|on @your_item@} {1.3|grows longer} {1.4|at an }{1.8|alarming}{1.4| rate,} {1.5|then} {1.6|retracts} {1.7|back to normal.}
+AR: {1.1|فَرْوْ} {1.2|@your_item@} {1.3|بْيِطُولْ} {1.4|بِسُرْعَةْ} {1.8|مُخِيفَةْ،} {1.5|وْبَعْدَيْنْ} {1.6|بْيِرْجَعْ} {1.7|طَبِيعِيّْ.}
+LA: {1.1|farw} {1.2|@your_item@} {1.3|byiṭūl} {1.4|bi-surʿa} {1.8|mukhīfe,} {1.5|w-baʿdēn} {1.6|byirjaʿ} {1.7|ṭabīʿi.}
+
+# dbgods_item_grows_fur
+TEMPLATE: @Your_item@ briefly grows fur, then returns to normal.
+EN: {1.1|@Your_item@} {1.3|briefly} {1.2|grows} {1.4|fur,} {1.5|then} {1.6|returns} {1.7|to normal.}
+AR: {1.1|@Your_item@} {1.2|بْيِطْلَعْلُهْ} {1.4|فَرْوْ،} {1.3|شْوَيّْ} {1.5|وْبَعْدَيْنْ} {1.6|بْيِرْجَعْ} {1.7|طَبِيعِيّْ.}
+LA: {1.1|@Your_item@} {1.2|byiṭlaʿlu} {1.4|farw,} {1.3|shwayy} {1.5|w-baʿdēn} {1.6|byirjaʿ} {1.7|ṭabīʿi.}
+
+# dbgods_tangled_item
+TEMPLATE: You briefly become tangled in @your_item@.
+EN: {1.1|You} {1.3|briefly} {1.2|become tangled} {1.4|in @your_item@.}
+AR: {1.1|إِنْتَ} {1.2|بْتِتْشَرْبَكْ} {1.3|شْوَيّْ} {1.4|بِـ@your_item@.}
+LA: {1.1|inta} {1.2|btitsharbak} {1.3|shwayy} {1.4|bi-@your_item@.}
+
+# dbgods_item_rusty
+TEMPLATE: @Your_item@ briefly appears rusty.
+EN: {1.1|@Your_item@} {1.3|briefly} {1.4|appears} {1.2|rusty.}
+AR: {1.1|@Your_item@} {1.4|بْيِبَيِّنْ} {1.2|مُصَدِّي} {1.3|شْوَيّْ.}
+LA: {1.1|@Your_item@} {1.4|byibayyin} {1.2|muṣaddi} {1.3|shwayy.}
+
+// Xom rearranges the pieces, then applies disruptive effects.
+
+# dbgods_rearranges_pieces
+EN: {1.1|Xom} {1.2|decides} {1.3|to rearrange} {1.0|the} {1.4|pieces.}
+AR: {1.1|زُومْ} {1.2|بْيِقَرِّرْ} {1.3|يْرَتِّبْ} {1.4|الْقِطَعْ} {1.3|مِنْ} {1.3|جْدِيدْ.}
+LA: {1.1|Zūm} {1.2|byiqarrir} {1.3|yrattib} {1.4|il-qiṭaʿ} {1.3|min} {1.3|jdīd.}
+
+# dbgods_first_here_now_there
+EN: {1.1|"First} {1.2|here,} {1.3|now} {1.4|there."}
+AR: {1.1|«أَوَّلْ} {1.1|إِشِي} {1.2|هُونْ،} {1.3|هَسَّعْ} {1.4|هْنَاكْ.»}
+LA: {1.1|“awwal} {1.1|ishi} {1.2|hūn,} {1.3|hassaʿ} {1.4|hnāk.”}
+
+# dbgods_might_be_better
+EN: {1.1|"This} {1.2|might be} {1.3|better!"}
+AR: {1.1|«هَادْ} {1.2|مُمْكِنْ} {1.2|يْكُونْ} {1.3|أَحْسَنْ!»}
+LA: {1.1|“hād} {1.2|mumkin} {1.2|ykūn} {1.3|aḥsan!”}
+
+# dbgods_how_i_like_it
+EN: {1.1|"This} {1.2|is how} {1.3|I like it!"}
+AR: {1.1|«هَيْكْ} {1.2|بْتِكُونْ} {1.3|عَاجْبَتْنِي!»}
+LA: {1.1|“hēk} {1.2|btikūn} {1.3|ʿājbatni!”}
+
+# dbgods_whee
+EN: {1.1|"Whee!"}
+AR: {1.1|«وِي!»}
+LA: {1.1|“wī!”}
+
+# dbgods_ride
+EN: {1.1|"Let's} {1.2|go} {1.3|for a ride!"}
+AR: {1.1|«يَلَّا} {1.2|نْرُوحْ} {1.3|نْتْمَشَّى!»}
+LA: {1.1|“yalla} {1.2|nrūḥ} {1.3|ntmashsha!”}
+
+# dbgods_where_stops
+EN: {1.1|"Where} {1.2|it stops,} {1.3|nobody knows!"}
+AR: {1.1|«وَيْنْ} {1.2|رَحْ} {1.2|تْوَقَفْ،} {1.3|مَا} {1.3|حَدَا} {1.3|بْيِعْرَفْ!»}
+LA: {1.1|“wēn} {1.2|raḥ} {1.2|twaqaf,} {1.3|mā} {1.3|ḥada} {1.3|byiʿraf!”}
+
+# dbgods_twists_space
+EN: {1.1|Xom} {1.2|twists} {1.3|space} {1.4|around you.}
+AR: {1.1|زُومْ} {1.2|بْيِلُفّْ} {1.3|الْفَضَا} {1.4|حَوَالَيْكْ.}
+LA: {1.1|Zūm} {1.2|byiluff} {1.3|il-faḍā} {1.4|ḥawālēk.}
+
+# dbgods_heh_heh
+EN: {1.1|"Heh} {1.2|heh} {1.3|heh..."}
+AR: {1.1|«هِهْ} {1.2|هِهْ} {1.3|هِهْ...»}
+LA: {1.1|“heh} {1.2|heh} {1.3|heh...”}
+
+# dbgods_power_mind_moment
+EN: {1.2|Xom's} {1.1|power} {1.3|touches} {1.4|on your mind} {1.5|for a moment.}
+AR: {1.1|قُوَّةْ} {1.2|زُومْ} {1.3|بْتِلْمَسْ} {1.4|عَقْلَكْ} {1.5|لِـلَحْظَةْ.}
+LA: {1.1|quwwet} {1.2|Zūm} {1.3|btilmas} {1.4|ʿaqlak} {1.5|li-laḥẓa.}
+
+# dbgods_xom_laughter_titters
+EN: {1.1|Xom} {1.2|titters.}
+AR: {1.1|زُومْ} {1.2|بْيِضْحَكْ} {1.2|بْخِفَّةْ.}
+LA: {1.1|Zūm} {1.2|byiḍḥak} {1.2|bi-khiffe.}
+
+# dbgods_stumble_well
+EN: {1.1|"Stumble} {1.2|well,} {1.3|my pet!"}
+AR: {1.1|«تْعَثَّرْ} {1.2|مْنِيحْ،} {1.0|يَا} {1.3|حَيَوَانِي!»}
+LA: {1.1|“tʿaththar} {1.2|mnīḥ,} {1.0|yā} {1.3|ḥayawāni!”}
+
+# dbgods_power_body_mind_moment
+EN: {1.2|Xom's} {1.1|power} {1.3|touches} {1.4|upon your body} {1.5|and mind} {1.6|for a moment.}
+AR: {1.1|قُوَّةْ} {1.2|زُومْ} {1.3|بْتِلْمَسْ} {1.4|جِسْمَكْ} {1.5|وْعَقْلَكْ} {1.6|لِـلَحْظَةْ.}
+LA: {1.1|quwwet} {1.2|Zūm} {1.3|btilmas} {1.4|jismak} {1.5|w-ʿaqlak} {1.6|li-laḥẓa.}
+
+# dbgods_displeased_mortal
+EN: {1.1|"You} {1.0|have} {1.2|displeased} {1.3|me,} {1.4|mortal."}
+AR: {1.1|«إِنْتَ} {1.2|زَعَّلْتَ} {1.3|نِي،} {1.0|يَا} {1.4|فَانِي.»}
+LA: {1.1|“inta} {1.2|zaʿʿalt} {1.3|ni,} {1.0|yā} {1.4|fāni.”}
+
+# dbgods_too_confident
+EN: {1.1|"You have grown} {1.2|too} {1.3|confident} {1.4|for} {1.5|your} {1.6|meagre} {1.5|worth."}
+AR: {1.1|«صِرْتْ} {1.3|وَاثِقْ} {1.3|بْحَالَكْ} {1.2|زِيَادَةْ} {1.4|عَنْ} {1.5|قِيمَتَكْ} {1.6|التَّافْهَةْ.»}
+LA: {1.1|“ṣirt} {1.3|wāthiq} {1.3|b-ḥālak} {1.2|ziyāde} {1.4|ʿan} {1.5|qīmatak} {1.6|it-tāfhe.”}
+
+# dbgods_power_you_moment
+EN: {1.2|Xom's} {1.1|power} {1.3|touches} {1.4|on you} {1.5|for a moment.}
+AR: {1.1|قُوَّةْ} {1.2|زُومْ} {1.3|بْتِلْمَسْ} {1.4|عَلَيْكْ} {1.5|لِـلَحْظَةْ.}
+LA: {1.1|quwwet} {1.2|Zūm} {1.3|btilmas} {1.4|ʿalēk} {1.5|li-laḥẓa.}
+
+# dbgods_suffer
+EN: {1.1|"Suffer!"}
+AR: {1.1|«تْعَذَّبْ!»}
+LA: {1.1|“tʿadhdhab!”}
+
+# dbgods_malign_attention_you
+EN: {1.2|Xom's} {1.3|malign} {1.1|attention} {1.4|turns to you} {1.5|for a moment.}
+AR: {1.1|اِنْتِبَاهْ} {1.2|زُومْ} {1.3|الشِّرِّيرْ} {1.4|بْيِلْتِفِتْلَكْ} {1.5|لِـلَحْظَةْ.}
+LA: {1.1|intibāh} {1.2|Zūm} {1.3|ish-shirrīr} {1.4|byiltifitlak} {1.5|li-laḥẓa.}
+
+# dbgods_torments_living
+EN: {1.1|Xom} {1.2|torments} {1.0|the} {1.3|living!}
+AR: {1.1|زُومْ} {1.2|بْيِعَذِّبْ} {1.3|الأَحْيَاءْ!}
+LA: {1.1|Zūm} {1.2|byiʿadhdhib} {1.3|il-aḥyāʾ!}
+
+# dbgods_torment_darkness
+EN: {1.1|Xom} {1.2|spreads} {1.3|torment} {1.4|and darkness!}
+AR: {1.1|زُومْ} {1.2|بْيِنْشُرْ} {1.3|الْعَذَابْ} {1.4|وَالظَّلَامْ!}
+LA: {1.1|Zūm} {1.2|bynshur} {1.3|il-ʿadhāb} {1.4|w-aẓ-ẓalām!}
+
+# dbgods_waves_agony
+EN: {1.1|Xom} {1.2|unleashes} {1.3|waves} {1.4|of agony!}
+AR: {1.1|زُومْ} {1.2|بْيِطْلِقْ} {1.3|مَوْجَاتْ} {1.4|وَجَعْ!}
+LA: {1.1|Zūm} {1.2|byiṭliq} {1.3|mawjāt} {1.4|wajaʿ!}
+
+# dbgods_malign_attention_situation
+EN: {1.2|Xom's} {1.3|malign} {1.1|attention} {1.4|turns} {1.5|towards your situation} {1.6|for a moment.}
+AR: {1.1|اِنْتِبَاهْ} {1.2|زُومْ} {1.3|الشِّرِّيرْ} {1.4|بْيِلْتِفِتْ} {1.5|لِـوَضْعَكْ} {1.6|لِـلَحْظَةْ.}
+LA: {1.1|intibāh} {1.2|Zūm} {1.3|ish-shirrīr} {1.4|byiltifit} {1.5|li-waḍʿak} {1.6|li-laḥẓa.}
+
+# dbgods_hand_pokes_souls
+EN: {1.2|The hand} {1.3|of Xom} {1.1|pokes} {1.4|all} {1.6|present} {1.5|souls.}
+AR: {1.2|إِيدْ} {1.3|زُومْ} {1.1|بْتِنْكُشْ} {1.4|كُلّْ} {1.5|الأَرْوَاحْ} {1.6|الْحَاضِرَةْ.}
+LA: {1.2|īd} {1.3|Zūm} {1.1|btnukush} {1.4|kull} {1.5|il-arwāḥ} {1.6|il-ḥāḍire.}
+
+# dbgods_fight_survive
+EN: {1.1|"Fight} {1.2|to} {1.3|survive,} {1.4|mortal."}
+AR: {1.1|«قَاتِلْ} {1.2|عَشَانْ} {1.3|تْعِيشْ،} {1.0|يَا} {1.4|فَانِي.»}
+LA: {1.1|“qātil} {1.2|ʿashān} {1.3|tʿīsh,} {1.0|yā} {1.4|fāni.”}
+
+# dbgods_strong_enough
+EN: {1.1|"Let's} {1.2|see} {1.3|if} {1.4|it's} {1.5|strong} {1.6|enough} {1.0|to} {1.8|survive} {1.7|yet."}
+AR: {1.1|«خَلِّينَا} {1.2|نْشُوفْ} {1.3|إِذَا} {1.4|هُوَّ} {1.5|قَوِي} {1.6|بِكْفَايَةْ} {1.7|لِسَّهْ} {1.8|يْعِيشْ.»}
+LA: {1.1|“khallīna} {1.2|nshūf} {1.3|idha} {1.4|huwwe} {1.5|qawi} {1.6|bi-kfāye} {1.7|lissa} {1.8|yʿīsh.”}
+
+# dbgods_more_of_you
+EN: {1.1|Xom} {1.2|feels like} {1.0|there} {1.3|should} {1.4|be} {1.5|more} {1.6|of you} {1.7|to share} {1.8|with} {1.0|the} {1.9|Dungeon.}
+AR: {1.1|زُومْ} {1.2|بْحِسّْ} {1.0|إِنُّهْ} {1.3|لَازِمْ} {1.4|يْكُونْ} {1.6|مِنَّكْ} {1.5|أَكْتَرْ} {1.7|عَشَانْ} {1.7|يِتْقَاسَمْ} {1.8|مَعْ} {1.9|الدَّهْلِيزْ.}
+LA: {1.1|Zūm} {1.2|bḥiss} {1.0|innu} {1.3|lāzim} {1.4|ykūn} {1.6|minnak} {1.5|aktar} {1.7|ʿashān} {1.7|yitqāsam} {1.8|maʿ} {1.9|id-dahlīz.}
+
+# dbgods_smashes_mirror
+TEMPLATE: Xom gently smashes a mirror over your [@random_body_part_external_singular@|@random_body_part_external_plural@].
+EN: {1.1|Xom} {1.3|gently} {1.2|smashes} {1.4|a mirror} {1.5|over your} {1.6|[@random_body_part_external_singular@|@random_body_part_external_plural@].}
+AR: {1.1|زُومْ} {1.2|بْيِكَسِّرْ} {1.3|بِرِفْقْ} {1.4|مِرَايَةْ} {1.5|فَوْقْ} {1.6|[@random_body_part_external_singular@|@random_body_part_external_plural@].}
+LA: {1.1|Zūm} {1.2|byikassir} {1.3|bi-rifq} {1.4|mirāye} {1.5|fawq} {1.6|[@random_body_part_external_singular@|@random_body_part_external_plural@].}
+
+# dbgods_multiply_go_forth
+EN: {1.1|"Multiply} {1.2|and go forth!"}
+AR: {1.1|«تْكَاثَرْ} {1.2|وَانْطَلِقْ!»}
+LA: {1.1|“tkāthar} {1.2|w-anṭaliq!”}
+
+# dbgods_displaces_magic
+EN: {1.1|Xom} {1.2|displaces} {1.3|most of} {1.4|your magic} {1.5|for a moment.}
+AR: {1.1|زُومْ} {1.2|بْيِزِيحْ} {1.3|مُعْظَمْ} {1.4|سِحْرَكْ} {1.5|لِـلَحْظَةْ.}
+LA: {1.1|Zūm} {1.2|byizīḥ} {1.3|muʿẓam} {1.4|siḥrak} {1.5|li-laḥẓa.}
+
+# dbgods_magic_secrets
+EN: {1.1|Xom} {1.2|reveals to you} {1.3|one} {1.4|of} {1.0|the} {1.6|great} {1.7|and} {1.8|terrible} {1.5|secrets} {1.9|of magic.}
+AR: {1.1|زُومْ} {1.2|بْيِكْشِفْلَكْ} {1.3|وَاحِدْ} {1.4|مِنْ} {1.5|أَسْرَارْ} {1.9|السِّحِرْ} {1.6|الْعَظِيمَةْ} {1.7|وَ}{1.8|الْمُرْعِبَةْ.}
+LA: {1.1|Zūm} {1.2|byikshiflak} {1.3|wāḥid} {1.4|min} {1.5|asrār} {1.9|is-siḥir} {1.6|il-ʿaẓīme} {1.7|w-}{1.8|il-murʿibe.}
+
+# dbgods_channels_energy
+EN: {1.1|Xom} {1.3|curiously} {1.2|channels} {1.4|energy} {1.5|out of} {1.6|your body.}
+AR: {1.1|زُومْ} {1.2|بْيِسْحَبْ} {1.3|بِاسْتِغْرَابْ} {1.4|طَاقَةْ} {1.5|مِنْ} {1.6|جِسْمَكْ.}
+LA: {1.1|Zūm} {1.2|byisḥab} {1.3|bi-istighrāb} {1.4|ṭāqa} {1.5|min} {1.6|jismak.}
+
+# dbgods_drops_mind
+EN: {1.1|Xom} {1.2|picks up} {1.3|your mind} {1.4|and} {1.6|accidentally} {1.5|drops it.}
+AR: {1.1|زُومْ} {1.2|بْيِلْقَطْ} {1.3|عَقْلَكْ} {1.4|وْ}{1.5|بِوَقِّعُهْ} {1.6|بِالْغَلَطْ.}
+LA: {1.1|Zūm} {1.2|byilqaṭ} {1.3|ʿaqlak} {1.4|w-}{1.5|biwaqqiʿu} {1.6|bi-il-ghalaṭ.}
+
+# dbgods_terrible_headache
+EN: {1.1|Xom} {1.2|gives you} {1.0|a} {1.5|terrible} {1.4|head}{1.3|ache.}
+AR: {1.1|زُومْ} {1.2|بْيِعْطِيكْ} {1.3|وَجَعْ} {1.4|رَاسْ} {1.5|فْظِيعْ.}
+LA: {1.1|Zūm} {1.2|byiʿṭīk} {1.3|wajaʿ} {1.4|rās} {1.5|fẓīʿ.}
+
+# dbgods_dont_need_this
+EN: {1.2|"You} {1.1|don't} {1.2|need} {1.3|this,} {1.4|do you?"}
+AR: {1.1|«مَا} {1.2|بْتِحْتَاجْ} {1.3|هَادْ،} {1.4|مُشْ} {1.4|هَيْكْ؟»}
+LA: {1.1|“mā} {1.2|btiḥtāj} {1.3|hād,} {1.4|mush} {1.4|hēk?”}
+
+# dbgods_magic_slithers_mind
+EN: {1.1|Your magic} {1.2|slithers out} {1.3|of} {1.4|your} {1.5|reeling} {1.4|mind!}
+AR: {1.1|سِحْرَكْ} {1.2|بْيِتْسَلَّلْ} {1.3|مِنْ} {1.4|عَقْلَكْ} {1.5|الْمُتْخَبِّطْ!}
+LA: {1.1|siḥrak} {1.2|byitsallal} {1.3|min} {1.4|ʿaqlak} {1.5|il-mutkhabbiṭ!}
+
+# dbgods_magic_eaters_manifest
+EN: {1.1|Your power} {1.2|and} {1.3|thoughts} {1.4|are overwhelmed} {1.5|by} {1.6|magic-eaters} {1.7|manifest!}
+AR: {1.1|قُوَّتَكْ} {1.2|وْ}{1.3|أَفْكَارَكْ} {1.4|بْتِغْلِبْهَا} {1.5|بِـ}{1.6|آكِلَاتْ} {1.6|السِّحِرْ} {1.7|الظَّاهْرَةْ!}
+LA: {1.1|quwwetak} {1.2|w-}{1.3|afkārak} {1.4|btighlibha} {1.5|bi-}{1.6|ākilāt} {1.6|is-siḥir} {1.7|iẓ-ẓāhre!}
+
+# dbgods_magic_wrenches_bodypart
+TEMPLATE: Your magic wrenches itself out of your [@random_body_part_internal_singular@|@random_body_part_internal_plural@]!
+EN: {1.1|Your magic} {1.2|wrenches} {1.3|itself} {1.4|out of} {1.5|your [@random_body_part_internal_singular@|@random_body_part_internal_plural@]!}
+AR: {1.1|سِحْرَكْ} {1.2|بْيِشُدّْ} {1.3|حَالُهْ} {1.4|مِنْ} {1.5|[@random_body_part_internal_singular@|@random_body_part_internal_plural@]!}
+LA: {1.1|siḥrak} {1.2|byishudd} {1.3|ḥālu} {1.4|min} {1.5|[@random_body_part_internal_singular@|@random_body_part_internal_plural@]!}
+
+# dbgods_magic_flows_bodypart
+TEMPLATE: Your magic flows out through your [@random_body_part_external_singular@|@random_body_part_external_plural@]!
+EN: {1.1|Your magic} {1.2|flows out} {1.3|through} {1.4|your [@random_body_part_external_singular@|@random_body_part_external_plural@]!}
+AR: {1.1|سِحْرَكْ} {1.2|بْيِطْلَعْ} {1.3|مِنْ} {1.4|[@random_body_part_external_singular@|@random_body_part_external_plural@]!}
+LA: {1.1|siḥrak} {1.2|byiṭlaʿ} {1.3|min} {1.4|[@random_body_part_external_singular@|@random_body_part_external_plural@]!}
+
+# dbgods_magic_rips_bodypart
+TEMPLATE: Your magic rips itself out through your [@random_body_part_any_singular@|@random_body_part_any_plural@]!
+EN: {1.1|Your magic} {1.2|rips} {1.3|itself} {1.4|out through} {1.5|your [@random_body_part_any_singular@|@random_body_part_any_plural@]!}
+AR: {1.1|سِحْرَكْ} {1.2|بْيِنْتَزِعْ} {1.3|حَالُهْ} {1.4|مِنْ} {1.5|[@random_body_part_any_singular@|@random_body_part_any_plural@]!}
+LA: {1.1|siḥrak} {1.2|byintaziʿ} {1.3|ḥālu} {1.4|min} {1.5|[@random_body_part_any_singular@|@random_body_part_any_plural@]!}
+
+# dbgods_comfortable_world
+EN: {1.1|"You have grown} {1.3|too} {1.2|comfortable} {1.4|in your} {1.6|little} {1.5|world,} {1.7|mortal!"}
+AR: {1.1|«صِرْتْ} {1.2|مُرْتَاحْ} {1.3|زِيَادَةْ} {1.4|بْ}{1.5|عَالَمَكْ} {1.6|الصَّغِيرْ،} {1.0|يَا} {1.7|فَانِي!»}
+LA: {1.1|“ṣirt} {1.2|murtāḥ} {1.3|ziyāde} {1.4|b-}{1.5|ʿālamak} {1.6|iṣ-ṣaghīr,} {1.0|yā} {1.7|fāni!”}
+
+# dbgods_casts_abyss
+EN: {1.1|Xom} {1.2|casts you} {1.3|into the Abyss!}
+AR: {1.1|زُومْ} {1.2|بْيِرْمِيكْ} {1.3|بِالْهَاوِيَةْ!}
+LA: {1.1|Zūm} {1.2|byirmīk} {1.3|bi-il-hāwiye!}
+
+# dbgods_world_spins_maniacal_laughter
+EN: {1.1|The world} {1.2|seems} {1.3|to spin} {1.4|as} {1.6|Xom's} {1.7|maniacal} {1.5|laughter} {1.8|rings.}
+AR: {1.1|الدُّنْيَا} {1.2|كَأَنَّهَا} {1.3|بْتِلِفّْ} {1.4|لَمَّا} {1.5|ضَحْكَةْ} {1.6|زُومْ} {1.7|الْمَجْنُونَةْ} {1.8|بْتِرِنّْ.}
+LA: {1.1|id-dunya} {1.2|kaʾannaha} {1.3|btiliff} {1.4|lamma} {1.5|ḍaḥket} {1.6|Zūm} {1.7|il-majnūne} {1.8|btirinn.}
+
+# dbgods_kidding
+EN: {1.1|"Kidding!"}
+AR: {1.1|«بْمْزَحْ!»}
+LA: {1.1|“bmzaḥ!”}
+
+# dbgods_second_thoughts
+EN: {1.1|"On second thoughts,} {1.2|though..."}
+AR: {1.1|«مَعْ} {1.1|إِنِّي} {1.1|فَكَّرْتْ} {1.1|مَرَّةْ} {1.1|ثَانْيَةْ،} {1.2|بَرْضُهْ...»}
+LA: {1.1|“maʿ} {1.1|inni} {1.1|fakkart} {1.1|marra} {1.1|thānye,} {1.2|barḍu...”}
+
+# dbgods_changed_mind
+EN: {1.1|"No,} {1.2|I've changed} {1.3|my mind."}
+AR: {1.1|«لَا،} {1.2|غَيَّرْتْ} {1.3|رَأْيِي.»}
+LA: {1.1|“lā,} {1.2|ghayyart} {1.3|raʾyi.”}
+
+# dbgods_pulls_back_quietude
+EN: {1.1|Xom} {1.2|pulls you back} {1.3|into the} {1.5|comparable} {1.4|quietude} {1.6|of the} {1.7|dungeon.}
+AR: {1.1|زُومْ} {1.2|بْيِرَجِّعَكْ} {1.3|لِلْ}{1.4|هُدُوءْ} {1.5|الْمُشَابِهْ} {1.6|تَبَعْ} {1.7|الدَّهْلِيزْ.}
+LA: {1.1|Zūm} {1.2|byirajjiʿak} {1.3|lil-}{1.4|hudūʾ} {1.5|il-mushābih} {1.6|tabaʿ} {1.7|id-dahlīz.}
+
+# dbgods_get_back_here
+EN: {1.1|"Get back} {1.2|here!"}
+AR: {1.1|«اِرْجَعْ} {1.2|لْهُونْ!»}
+LA: {1.1|“irjaʿ} {1.2|l-hūn!”}
+
+# dbgods_no_you_dont
+EN: {1.1|"No} {1.2|you don't!"}
+AR: {1.1|«لَا} {1.2|مَا} {1.2|رَحْ} {1.2|تِعْمَلْهَا!»}
+LA: {1.1|“lā} {1.2|mā} {1.2|raḥ} {1.2|tiʿmalha!”}
+
+# dbgods_power_nearby_weapon
+EN: {1.2|Xom's} {1.1|power} {1.3|touches} {1.0|on a} {1.5|nearby} {1.4|weapon.}
+AR: {1.1|قُوَّةْ} {1.2|زُومْ} {1.3|بْتِلْمَسْ} {1.4|سِلَاحْ} {1.5|قَرِيبْ.}
+LA: {1.1|quwwet} {1.2|Zūm} {1.3|btilmas} {1.4|silāḥ} {1.5|qarīb.}
+
+# dbgods_taste_chaos
+EN: {1.1|"Have a taste} {1.2|of chaos,} {1.3|mortal."}
+AR: {1.1|«ذُوقْ} {1.1|شُوَيَّةْ} {1.2|فَوْضَى،} {1.3|يَا} {1.3|فَانِي.»}
+LA: {1.1|“dhūq} {1.1|shwayyet} {1.2|fawḍa,} {1.3|yā} {1.3|fāni.”}
+
+# dbgods_xom_laughter_chortles
+EN: {1.1|Xom} {1.2|chortles.}
+AR: {1.1|زُومْ} {1.2|بْيِضْحَكْ} {1.2|بْخَبَثْ.}
+LA: {1.1|Zūm} {1.2|byiḍḥak} {1.2|bi-khabath.}
+
+# dbgods_makes_noise
+TEMPLATE: Xom makes a sudden noise! You hear @weapon_noise@
+EN: {1.1|Xom} {1.2|makes} {1.0|a} {1.4|sudden} {1.3|noise!} {1.5|You hear} {1.6|@weapon_noise@}
+AR: {1.1|زُومْ} {1.2|بْيِعْمَلْ} {1.3|صَوْتْ} {1.4|مُفَاجِئْ!} {1.5|بْتِسْمَعْ} {1.6|@weapon_noise@}
+LA: {1.1|Zūm} {1.2|byiʿmal} {1.3|ṣawt} {1.4|mufājiʾ!} {1.5|btismaʿ} {1.6|@weapon_noise@}
+
+# dbgods_boo
+EN: {1.1|"Boo!"}
+AR: {1.1|«بُو!»}
+LA: {1.1|“bū!”}
+
+# dbgods_drum_roll
+EN: {1.1|Xom} {1.2|does} {1.3|a drum roll.}
+AR: {1.1|زُومْ} {1.2|بْيِعْمَلْ} {1.3|دَقَّةْ} {1.3|طُبُولْ.}
+LA: {1.1|Zūm} {1.2|byiʿmal} {1.3|daqqet} {1.3|ṭubūl.}
+
+# dbgods_kacrash
+EN: {1.1|"Ka-crash!"}
+AR: {1.1|«كَا-كْرَاشْ!»}
+LA: {1.1|“kā-krāsh!”}
+
+# dbgods_chaos_tear_down
+EN: {1.1|"Let} {1.0|the} {1.2|forces} {1.3|of chaos} {1.4|tear it} {1.5|all} {1.4|down!"}
+AR: {1.1|«خَلِّي} {1.2|قُوَّاتْ} {1.3|الْفَوْضَى} {1.4|تْهَدّْهَا} {1.5|كُلَّهَا!»}
+LA: {1.1|“khalli} {1.2|quwwāt} {1.3|il-fawḍa} {1.4|thaddha} {1.5|kullaha!”}
+
+# dbgods_reshapes_earth
+EN: {1.1|Xom} {1.2|reshapes} {1.0|the} {1.3|earth.}
+AR: {1.1|زُومْ} {1.2|بْيِعِيدْ} {1.2|تَشْكِيلْ} {1.3|الأَرْضْ.}
+LA: {1.1|Zūm} {1.2|byiʿīd} {1.2|tashkīl} {1.3|il-arḍ.}
+
+# dbgods_walls_truth
+EN: {1.1|Xom} {1.2|reveals} {1.0|the} {1.4|great} {1.5|annihilating} {1.3|truth} {1.6|to} {1.0|the} {1.7|Dungeon's} {1.8|walls!}
+AR: {1.1|زُومْ} {1.2|بْيِكْشِفْ} {1.3|الْحَقِيقَةْ} {1.4|الْعَظِيمَةْ} {1.5|الْمُبِيدَةْ} {1.6|لِـ}{1.8|حِيطَانْ} {1.7|الدَّهْلِيزْ!}
+LA: {1.1|Zūm} {1.2|byikshif} {1.3|il-ḥaqīqa} {1.4|il-ʿaẓīme} {1.5|il-mubīde} {1.6|li-}{1.8|ḥīṭān} {1.7|id-dahlīz!}
+
+# dbgods_over_there_now
+EN: {1.1|"Over there} {1.2|now!"}
+AR: {1.1|«هْنَاكْ} {1.2|هَسَّعْ!»}
+LA: {1.1|“hnāk} {1.2|hassaʿ!”}
+
+# dbgods_get_over_here
+EN: {1.1|"Get over} {1.2|here!"}
+AR: {1.1|«تْعَالَ} {1.2|لْهُونْ!»}
+LA: {1.1|“tʿāla} {1.2|l-hūn!”}
+
+# dbgods_shifts_things
+EN: {1.1|Xom} {1.2|decides} {1.0|to} {1.3|shift} {1.5|things} {1.4|around} {1.6|a little.}
+AR: {1.1|زُومْ} {1.2|بْيِقَرِّرْ} {1.3|يْغَيِّرْ} {1.4|مَوَاقِعْ} {1.5|الشُّغْلَاتْ} {1.6|شُوَيّْ.}
+LA: {1.1|Zūm} {1.2|byiqarrir} {1.3|yghayyir} {1.4|mawāqiʿ} {1.5|ish-shughlāt} {1.6|shwayy.}
+
+# dbgods_speeds_battle
+EN: {1.1|Xom} {1.2|speeds up} {1.0|the} {1.3|battle.}
+AR: {1.1|زُومْ} {1.2|بْيِسَرِّعْ} {1.3|الْمَعْرَكَةْ.}
+LA: {1.1|Zūm} {1.2|byisarriʿ} {1.3|il-maʿrake.}
+
+# dbgods_demands_faster_pace
+EN: {1.1|Xom} {1.2|demands} {1.0|a} {1.4|faster} {1.3|pace.}
+AR: {1.1|زُومْ} {1.2|بْيِطْلُبْ} {1.3|وَتِيرَةْ} {1.4|أَسْرَعْ.}
+LA: {1.1|Zūm} {1.2|byiṭlub} {1.3|watīra} {1.4|asraʿ.}
+
+# dbgods_hurry_up
+EN: {1.1|"Hurry it up!"}
+AR: {1.1|«اِسْتَعْجِلْ!»}
+LA: {1.1|“istaʿjil!”}
+
+# dbgods_taking_easy
+EN: {1.1|Xom} {1.2|feels like} {1.3|nobody} {1.4|present} {1.5|is taking it easy} {1.6|enough.}
+AR: {1.1|زُومْ} {1.2|بْحِسّْ} {1.0|إِنُّهْ} {1.3|مَا} {1.3|حَدَا} {1.4|حَاضِرْ} {1.5|مْهَوِّنْهَا} {1.6|بِكْفَايَةْ.}
+LA: {1.1|Zūm} {1.2|bḥiss} {1.0|innu} {1.3|mā} {1.3|ḥada} {1.4|ḥāḍir} {1.5|mhawwinha} {1.6|bi-kfāye.}
+
+# dbgods_bends_time_knots
+EN: {1.1|Xom} {1.2|bends} {1.3|time} {1.4|into knots.}
+AR: {1.1|زُومْ} {1.2|بْيِلْفّْ} {1.3|الْوَقْتْ} {1.4|عُقَدْ.}
+LA: {1.1|Zūm} {1.2|byiluff} {1.3|il-waqt} {1.4|ʿuqad.}
+
+# dbgods_not_hasty
+EN: {1.1|"Don't} {1.2|be} {1.3|so} {1.2|hasty!"}
+AR: {1.1|«لَا} {1.2|تْسْتَعْجِلْ} {1.3|هَالْقَدّْ!»}
+LA: {1.1|“lā} {1.2|tstaʿjil} {1.3|hal-qadd!”}
+
+# dbgods_savours_moment
+EN: {1.1|Xom} {1.2|stops} {1.3|everything} {1.4|to} {1.5|savour} {1.0|the} {1.6|moment.}
+AR: {1.1|زُومْ} {1.2|بْيِوَقِّفْ} {1.3|كُلّْ} {1.3|إِشِي} {1.4|عَشَانْ} {1.5|يْتْمَتَّعْ} {1.6|بِاللَّحْظَةْ.}
+LA: {1.1|Zūm} {1.2|byiwaqqif} {1.3|kull} {1.3|ishi} {1.4|ʿashān} {1.5|ytmattaʿ} {1.6|bi-il-laḥẓa.}
+
+# dbgods_stomps_time
+EN: {1.1|Xom} {1.2|stomps} {1.3|on} {1.4|time} {1.5|for} {1.0|a} {1.6|few} {1.7|moments.}
+AR: {1.1|زُومْ} {1.2|بْيِدْعَسْ} {1.3|عَلَى} {1.4|الْوَقْتْ} {1.5|لِـ}{1.6|كَمْ} {1.7|لَحْظَةْ.}
+LA: {1.1|Zūm} {1.2|byidʿas} {1.3|ʿala} {1.4|il-waqt} {1.5|li-}{1.6|kam} {1.7|laḥẓa.}
+
+# dbgods_party_needs_guests
+EN: {1.1|Xom} {1.2|feels like} {1.3|this} {1.4|meagre} {1.5|party} {1.6|needs} {1.7|more} {1.8|guests.}
+AR: {1.1|زُومْ} {1.2|بْحِسّْ} {1.0|إِنُّهْ} {1.3|هَا}{1.5|لْحَفْلَةْ} {1.4|التَّافْهَةْ} {1.6|بْتِحْتَاجْ} {1.8|ضْيُوفْ} {1.7|أَكْتَرْ.}
+LA: {1.1|Zūm} {1.2|bḥiss} {1.0|innu} {1.3|ha}{1.5|l-ḥafle} {1.4|it-tāfhe} {1.6|btiḥtāj} {1.8|ḍyūf} {1.7|aktar.}
+
+# dbgods_concerning_invitations
+EN: {1.1|Xom} {1.2|sends out} {1.5|highly} {1.4|concerning} {1.3|invitations.}
+AR: {1.1|زُومْ} {1.2|بْيِبْعَتْ} {1.3|دَعَوَاتْ} {1.4|مُقْلِقَةْ} {1.5|كْتِيرْ.}
+LA: {1.1|Zūm} {1.2|byibʿat} {1.3|daʿawāt} {1.4|muqliqe} {1.5|ktīr.}
+
+# dbgods_dramatic_dialogue
+EN: {1.1|Xom} {1.2|demands} {1.0|a} {1.4|dramatic} {1.3|dialogue!}
+AR: {1.1|زُومْ} {1.2|بْيِطْلُبْ} {1.3|حِوَارْ} {1.4|دْرَامِيّْ!}
+LA: {1.1|Zūm} {1.2|byiṭlub} {1.3|ḥiwār} {1.4|drāmi!}
+
+# dbgods_voice_voiceless
+EN: {1.1|Xom} {1.2|grants} {1.0|a} {1.4|terrible} {1.3|voice} {1.5|to the voiceless.}
+AR: {1.1|زُومْ} {1.2|بْيِعْطِي} {1.3|صَوْتْ} {1.4|مُرْعِبْ} {1.5|لِلنَّاسْ} {1.5|اللِّي} {1.5|مَا} {1.5|عِنْدْهُمْ} {1.5|صَوْتْ.}
+LA: {1.1|Zūm} {1.2|byiʿṭi} {1.3|ṣawt} {1.4|murʿib} {1.5|lin-nās} {1.5|illi} {1.5|mā} {1.5|ʿindhum} {1.5|ṣawt.}
+
+// godspeak.txt source order: Xom potion effect through Xom wave of despair.
+
+# dbgods_go_forth_destroy
+EN: {1.1|"Go forth} {1.2|and destroy!"}
+AR: {1.1|«اِطْلَعْ} {1.2|وَدَمِّرْ!»}
+LA: {1.1|“iṭlaʿ} {1.2|w-dammir!”}
+
+# dbgods_go_forth_havoc_mortal
+EN: {1.1|"Go forth} {1.2|and} {1.3|cause} {1.4|havoc,} {1.5|mortal!"}
+AR: {1.1|«اِطْلَعْ} {1.2|وَ}{1.3|اعْمِلْ} {1.4|فَوْضَى،} {1.0|يَا} {1.5|فَانِي!»}
+LA: {1.1|“iṭlaʿ} {1.2|w-}{1.3|iʿmal} {1.4|fawḍa,} {1.0|yā} {1.5|fāni!”}
+
+# dbgods_see_what_i_see
+EN: {1.1|"See} {1.2|what} {1.3|I see,} {1.4|my child!"}
+AR: {1.1|«شُوفْ} {1.2|اللِّي} {1.3|بْشُوفُهْ،} {1.0|يَا} {1.4|وَلَدِي!»}
+LA: {1.1|“shūf} {1.2|illi} {1.3|bshūfu,} {1.0|yā} {1.4|waladi!”}
+
+# dbgods_grants_insight
+EN: {1.1|Xom} {1.2|grants you} {1.3|insight.}
+AR: {1.1|زُومْ} {1.2|بْيِعْطِيكْ} {1.3|بَصِيرَةْ.}
+LA: {1.1|Zūm} {1.2|byiʿṭīk} {1.3|baṣīre.}
+
+# dbgods_xom_smirks
+EN: {1.1|Xom} {1.2|smirks.}
+AR: {1.1|زُومْ} {1.2|بْيِبْتِسِمْ} {1.2|بْخَبَثْ.}
+LA: {1.1|Zūm} {1.2|byibtisim} {1.2|bi-khabath.}
+
+# dbgods_power_flows_through_you
+EN: {1.2|Xom's} {1.1|power} {1.3|flows} {1.4|through you!}
+AR: {1.1|قُوَّةْ} {1.2|زُومْ} {1.3|بْتِمُرّْ} {1.4|فِيكْ!}
+LA: {1.1|quwwet} {1.2|Zūm} {1.3|btimurr} {1.4|fīk!}
+
+# dbgods_plays_reality
+EN: {1.1|Xom} {1.2|plays} {1.3|with} {1.4|reality} {1.5|for a moment.}
+AR: {1.1|زُومْ} {1.2|بْيِلْعَبْ} {1.3|مَعْ} {1.4|الْوَاقِعْ} {1.5|شُوَيّْ.}
+LA: {1.1|Zūm} {1.2|byilʿab} {1.3|maʿ} {1.4|il-wāqiʿ} {1.5|shwayy.}
+
+# dbgods_xom_guffaws
+EN: {1.1|Xom} {1.2|guffaws.}
+AR: {1.1|زُومْ} {1.2|بْيِضْحَكْ} {1.2|بِصَوْتْ} {1.2|عَالِي.}
+LA: {1.1|Zūm} {1.2|byiḍḥak} {1.2|bi-ṣawt} {1.2|ʿāli.}
+
+# dbgods_go_forth_redecorate
+EN: {1.1|"Go forth} {1.2|and} {1.3|redecorate,} {1.4|my child!"}
+AR: {1.1|«اِطْلَعْ} {1.2|وَ}{1.3|غَيِّرْ} {1.3|الدِّيكُورْ،} {1.0|يَا} {1.4|وَلَدِي!»}
+LA: {1.1|“iṭlaʿ} {1.2|w-}{1.3|ghayyir} {1.3|id-dīkōr,} {1.0|yā} {1.4|waladi!”}
+
+# dbgods_needs_atmosphere
+EN: {1.1|"This place} {1.2|needs} {1.0|a} {1.5|little} {1.4|more} {1.3|atmosphere."}
+AR: {1.1|«هَالْمَكَانْ} {1.2|بْحْتَاجْ} {1.3|جَوّْ} {1.4|أَكْتَرْ} {1.5|شُوَيّْ.»}
+LA: {1.1|“hal-makān} {1.2|bḥtāj} {1.3|jaww} {1.4|aktar} {1.5|shwayy.”}
+
+# dbgods_hum_dee_hum
+EN: {1.1|"Hum-dee-hum-dee-hum..."}
+AR: {1.1|«هَمْ-دِي-هَمْ-دِي-هَمْ...»}
+LA: {1.1|“ham-dī-ham-dī-ham...”}
+
+# dbgods_power_touches_surroundings
+EN: {1.2|Xom}{0.0|'s} {1.1|power} {1.3|touches} {1.5|your} {1.4|surroundings.}
+AR: {1.1|قُوَّةْ} {1.2|زُومْ} {1.3|بْتِلْمَسْ} {1.4|الْمَكَانْ} {1.5|حَوَالَيْكْ.}
+LA: {1.1|quwwet} {1.2|Zūm} {1.3|btilmas} {1.4|il-makān} {1.5|ḥawālēk.}
+
+# dbgods_hear_avuncular_chuckle
+EN: {1.1|You hear} {1.2|Xom}{0.0|'s} {1.3|avuncular} {1.4|chuckle.}
+AR: {1.1|بْتِسْمَعْ} {1.4|ضَحْكَةْ} {1.2|زُومْ} {1.3|الْعَمِّيَّةْ.}
+LA: {1.1|btismaʿ} {1.4|ḍaḥket} {1.2|Zūm} {1.3|il-ʿammiyye.}
+
+# dbgods_recounts_horror_story
+EN: {1.1|Xom} {1.2|recounts} {1.0|a} {1.4|horror} {1.3|story} {1.5|in an instant.}
+AR: {1.1|زُومْ} {1.2|بْيِحْكِيلَكْ} {1.3|قِصَّةْ} {1.4|رُعْبْ} {1.5|بِلَحْظَةْ.}
+LA: {1.1|Zūm} {1.2|byiḥkīlak} {1.3|qiṣṣe} {1.4|ruʿb} {1.5|bi-laḥẓa.}
+
+# dbgods_recalls_dungeon_civilisations
+EN: {1.1|Xom} {1.3|joyfully} {1.2|recalls} {1.4|the collapse} {1.5|of} {1.7|multiple} {1.8|Dungeon} {1.6|civilisations.}
+AR: {1.1|زُومْ} {1.2|بْيِتْذَكَّرْ} {1.3|بِفَرَحْ} {1.4|اِنْهِيَارْ} {1.6|حَضَارَاتْ} {1.7|كْتِيرَةْ} {1.5|تَبَعَةْ} {1.8|الدَّهْلِيزْ.}
+LA: {1.1|Zūm} {1.2|byitdhakkar} {1.3|bi-faraḥ} {1.4|inhiyār} {1.6|ḥaḍārāt} {1.7|ktīre} {1.5|tabaʿet} {1.8|id-dahlīz.}
+
+# dbgods_folds_spacetime_origami
+TEMPLATE: Xom folds spacetime into a dazzling origami [yak|yak|quokka|quokka|duck]!
+EN: {1.1|Xom} {1.2|folds} {1.3|spacetime} {1.4|into} {1.0|a} {1.6|dazzling} {1.5|origami} {1.7|[yak|yak|quokka|quokka|duck]!}
+AR: {1.1|زُومْ} {1.2|بْيِطْوِي} {1.3|الزَّمَانْ} {1.3|وَالْمَكَانْ} {1.4|لِـ} {1.5|أُورِيغَامِي} {1.6|لَامِعْ} {1.7|[yak|yak|quokka|quokka|duck]!}
+LA: {1.1|Zūm} {1.2|byiṭwi} {1.3|iz-zamān} {1.3|w-il-makān} {1.4|li-} {1.5|ʾūrīghāmi} {1.6|lāmiʿ} {1.7|[yak|yak|quokka|quokka|duck]!}
+
+# dbgods_fills_spatial_manifold
+EN: {1.1|Xom} {1.2|fills} {1.5|the local} {1.4|spatial} {1.3|manifold} {1.6|with} {1.8|blazing} {1.7|incandescence!}
+AR: {1.1|زُومْ} {1.2|بْيِمْلَا} {1.3|الْمَتَّصَلْ} {1.4|الْفَضَائِيّْ} {1.5|الْمَحَلِّي} {1.6|بِ}{1.7|نُورْ} {1.8|مِلْتَهِبْ!}
+LA: {1.1|Zūm} {1.2|byimla} {1.3|il-muttaṣal} {1.4|il-faḍāʾiyy} {1.5|il-maḥalli} {1.6|bi-}{1.7|nūr} {1.8|miltahib!}
+
+# dbgods_bedazzles_quantum_yoyo
+EN: {1.1|Xom} {1.2|bedazzles} {1.3|everyone} {1.4|with} {1.8|quantum} {1.7|filament} {1.6|yo-yo} {1.5|tricks!}
+AR: {1.1|زُومْ} {1.2|بْيِبْهَرْ} {1.3|كُلّْ} {1.3|حَدَا} {1.4|بِ}{1.5|حِيَلْ} {1.6|يُو-يُو} {1.7|مِنْ} {1.7|خُيُوطْ} {1.8|كَمِّيَّةْ!}
+LA: {1.1|Zūm} {1.2|byibhar} {1.3|kull} {1.3|ḥada} {1.4|bi-}{1.5|ḥiyal} {1.6|yū-yū} {1.7|min} {1.7|khyūṭ} {1.8|kammiye!}
+
+# dbgods_tears_gravimetric_shear
+EN: {1.1|Xom} {1.2|tears open} {1.0|a} {1.5|glimmering} {1.4|gravimetric} {1.3|shear!}
+AR: {1.1|زُومْ} {1.2|بْيِفْتَحْ} {1.3|شَقّْ} {1.4|جَاذِبِيّْ} {1.5|لَامِعْ!}
+LA: {1.1|Zūm} {1.2|byiftaḥ} {1.3|shaqq} {1.4|jādhibi} {1.5|lāmiʿ!}
+
+# dbgods_hand_warping_reaches
+EN: {1.2|Xom's} {1.1|Hand} {1.3|of Warping} {1.4|reaches out!}
+AR: {1.1|إِيدْ} {1.2|زُومْ} {1.3|لِلْيّْ} {1.4|بْتْمُدّْ!}
+LA: {1.1|ʾīd} {1.2|Zūm} {1.3|lil-layy} {1.4|btimudd!}
+
+# dbgods_calls_bloodshed_fanfare
+EN: {1.1|Xom} {1.2|calls for} {1.0|a} {1.3|fanfare} {1.4|of bloodshed!}
+AR: {1.1|زُومْ} {1.2|بْيِنَادِي} {1.3|لِمَعْزُوفَةْ} {1.4|مِنْ} {1.4|سَفْكْ} {1.4|الدَّمْ!}
+LA: {1.1|Zūm} {1.2|byinādi} {1.3|li-maʿzūfe} {1.4|min} {1.4|safk} {1.4|id-damm!}
+
+# dbgods_infuses_enemies_chaos
+EN: {1.1|Xom} {1.2|infuses} {1.3|your enemies} {1.4|with} {1.6|raw} {1.5|chaos!}
+AR: {1.1|زُومْ} {1.2|بْيِحْشِي} {1.3|أَعْدَاكْ} {1.4|بِ}{1.5|فَوْضَى} {1.6|خَامْ!}
+LA: {1.1|Zūm} {1.2|byiḥshi} {1.3|aʿdāk} {1.4|bi-}{1.5|fawḍa} {1.6|khām!}
+
+# dbgods_incites_dance_death
+EN: {1.1|Xom} {1.2|incites} {1.0|a} {1.5|rapturous} {1.3|dance} {1.4|of death!}
+AR: {1.1|زُومْ} {1.2|بْيِشَعِّلْ} {1.3|رَقْصَةْ} {1.4|مَوْتْ} {1.5|مُبْتَهِجَةْ!}
+LA: {1.1|Zūm} {1.2|byishaʿʿil} {1.3|raqṣet} {1.4|mawt} {1.5|mubtahije!}
+
+# dbgods_minor_adjustments_mortal
+EN: {1.1|"You need} {1.2|some} {1.4|minor} {1.3|adjustments,} {1.5|mortal!"}
+AR: {1.1|«بْتِحْتَاجْ} {1.2|شْوَيِّةْ} {1.3|تَعْدِيلَاتْ} {1.4|صْغِيرَةْ،} {1.0|يَا} {1.5|فَانِي!»}
+LA: {1.1|“btiḥtāj} {1.2|shwayyet} {1.3|taʿdīlāt} {1.4|ṣghīre,} {1.0|yā} {1.5|fāni!”}
+
+# dbgods_alter_pitiful_body
+EN: {1.1|"Let me} {1.2|alter} {1.3|your} {1.4|pitiful} {1.3|body."}
+AR: {1.1|«خَلِّينِي} {1.2|أُغَيِّرْ} {1.3|جِسْمَكْ} {1.4|الْمِسْكِينْ.»}
+LA: {1.1|“khallīni} {1.2|ʾughayyir} {1.3|jismak} {1.4|il-miskīn.”}
+
+# dbgods_hear_maniacal_cackling
+EN: {1.1|You hear} {1.3|Xom's} {1.4|maniacal} {1.2|cackling.}
+AR: {1.1|بْتِسْمَعْ} {1.2|ضِحْكَةْ} {1.3|زُومْ} {1.4|الْمَجْنُونَةْ.}
+LA: {1.1|btismaʿ} {1.2|ḍiḥket} {1.3|Zūm} {1.4|il-majnūne.}
+
+# dbgods_rebuilds_you_gout_light
+TEMPLATE: With a gout of [@rainbow_colour@|@misc_colour@] light, Xom rebuilds you.
+EN: {1.1|With a gout of} {1.2|[@rainbow_colour@|@misc_colour@]} {1.3|light,} {1.4|Xom} {1.5|rebuilds you.}
+AR: {1.1|بِدَفْقَةْ} {1.2|[@rainbow_colour@|@misc_colour@]} {1.3|نُورْ،} {1.4|زُومْ} {1.5|بْيِرَكِّبَكْ} {1.5|مِنْ} {1.5|جْدِيدْ.}
+LA: {1.1|bi-dafqe} {1.2|[@rainbow_colour@|@misc_colour@]} {1.3|nūr,} {1.4|Zūm} {1.5|byirakkabak} {1.5|min} {1.5|jdīd.}
+
+# dbgods_minor_improvements_mortal
+EN: {1.1|"You need} {1.2|some} {1.4|minor} {1.3|improvements,} {1.5|mortal!"}
+AR: {1.1|«بْتِحْتَاجْ} {1.2|شْوَيِّةْ} {1.3|تَحْسِيناتْ} {1.4|صْغِيرَةْ،} {1.0|يَا} {1.5|فَانِي!»}
+LA: {1.1|“btiḥtāj} {1.2|shwayyet} {1.3|taḥsīnāt} {1.4|ṣghīre,} {1.0|yā} {1.5|fāni!”}
+
+# dbgods_alter_your_body
+EN: {1.1|"Let me} {1.2|alter} {1.3|your body."}
+AR: {1.1|«خَلِّينِي} {1.2|أُغَيِّرْ} {1.3|جِسْمَكْ.»}
+LA: {1.1|“khallīni} {1.2|ʾughayyir} {1.3|jismak.”}
+
+# dbgods_power_brushes_you_moment
+EN: {1.1|Xom's power} {1.2|brushes against you} {1.3|for a moment.}
+AR: {1.1|قُوَّةْ} {1.1|زُومْ} {1.2|بْتِلْمَسَكْ} {1.2|بْخِفَّةْ} {1.3|لِـلَحْظَةْ.}
+LA: {1.1|quwwet} {1.1|Zūm} {1.2|btilmasak} {1.2|bi-khiffe} {1.3|li-laḥẓa.}
+
+# dbgods_rebuilds_you_flash_light
+TEMPLATE: With a flash of [@rainbow_colour@|@misc_colour@] light, Xom rebuilds you.
+EN: {1.1|With a flash of} {1.2|[@rainbow_colour@|@misc_colour@]} {1.3|light,} {1.4|Xom} {1.5|rebuilds you.}
+AR: {1.1|بْلَمْعَةْ} {1.2|[@rainbow_colour@|@misc_colour@]} {1.3|نُورْ،} {1.4|زُومْ} {1.5|بْيِرَكِّبَكْ} {1.5|مِنْ} {1.5|جْدِيدْ.}
+LA: {1.1|bi-lamʿa} {1.2|[@rainbow_colour@|@misc_colour@]} {1.3|nūr,} {1.4|Zūm} {1.5|byirakkabak} {1.5|min} {1.5|jdīd.}
+
+# dbgods_divine_lightning_area
+EN: {1.1|The area} {1.2|is suffused} {1.3|with} {1.5|divine} {1.4|lightning!}
+AR: {1.1|الْمِنْطَقَةْ} {1.2|مَعْبِيِّةْ} {1.3|بْ}{1.4|بَرْقْ} {1.5|إِلَهِيّْ!}
+LA: {1.1|il-minṭaqa} {1.2|maʿbiyye} {1.3|b-}{1.4|barq} {1.5|ʾilāhiyy!}
+
+# dbgods_hurls_lightning_blasts
+EN: {1.1|Xom} {1.2|hurls} {1.3|blasts} {1.4|of lightning!}
+AR: {1.1|زُومْ} {1.2|بْيِرْمِي} {1.3|ضَرَبَاتْ} {1.4|بَرْقْ!}
+LA: {1.1|Zūm} {1.2|byirmi} {1.3|ḍarabāt} {1.4|barq!}
+
+# dbgods_ready_aim_fire
+EN: {1.1|"Ready,} {1.2|aim,} {1.3|fire!"}
+AR: {1.1|«جَاهِزْ،} {1.2|صَوِّبْ،} {1.3|اِضْرَبْ!»}
+LA: {1.1|“jāhiz,} {1.2|ṣawwib,} {1.3|iḍrab!”}
+
+# dbgods_transforms_those_around
+EN: {1.1|Xom} {1.2|transforms} {1.3|those} {1.4|around you.}
+AR: {1.1|زُومْ} {1.2|بْيِحَوِّلْ} {1.3|اللِّي} {1.4|حَوَالَيْكْ.}
+LA: {1.1|Zūm} {1.2|byiḥawwil} {1.3|illi} {1.4|ḥawālēk.}
+
+# dbgods_like_them_better
+EN: {1.1|"I like} {1.1|them} {1.2|better} {1.3|like this."}
+AR: {1.1|«بْحِبّهُمْ} {1.2|أَكْتَرْ} {1.3|هَيْكْ.»}
+LA: {1.1|“bḥibbhum} {1.2|aktar} {1.3|hēk.”}
+
+# dbgods_never_liked_squiggly
+EN: {1.1|"Never liked} {1.2|these} {1.4|squiggly} {1.3|things."}
+AR: {1.1|«عُمْرِي} {1.1|مَا} {1.1|حَبِّيتْ} {1.2|هَالْ}{1.3|أَشْيَا} {1.4|الْمْلَوْلَبَةْ.»}
+LA: {1.1|“ʿumri} {1.1|mā} {1.1|ḥabbēt} {1.2|hal-}{1.3|ashyā} {1.4|il-mlawlabe.”}
+
+# dbgods_touches_your_surroundings
+EN: {1.1|Xom} {1.2|touches} {1.3|your surroundings.}
+AR: {1.1|زُومْ} {1.2|بْيِلْمَسْ} {1.3|الْأَشْيَا} {1.3|حَوَالَيْكْ.}
+LA: {1.1|Zūm} {1.2|byilmas} {1.3|il-ashyā} {1.3|ḥawālēk.}
+
+# dbgods_wrecks_arachnid_artwork
+TEMPLATE: Xom [gleefully|mirthfully] wrecks local arachnid artwork.
+EN: {1.1|Xom} {1.2|[gleefully|mirthfully]} {1.3|wrecks} {1.6|local} {1.5|arachnid} {1.4|artwork.}
+AR: {1.1|زُومْ} {1.2|[gleefully|mirthfully]} {1.3|بْيِخَرِّبْ} {1.4|فَنّْ} {1.5|الْعَنَاكِبْ} {1.6|الْمَحَلِّيّْ.}
+LA: {1.1|Zūm} {1.2|[gleefully|mirthfully]} {1.3|byikharrib} {1.4|fann} {1.5|il-ʿanākib} {1.6|il-maḥalliyy.}
+
+# dbgods_light_surroundings
+TEMPLATE: The light of Xom [brushes upon|sweeps through] your surroundings.
+EN: {1.1|The light} {1.2|of Xom} {1.3|[brushes upon|sweeps through]} {1.4|your surroundings.}
+AR: {1.1|نُورْ} {1.2|زُومْ} {1.3|[brushes upon|sweeps through]} {1.4|الْأَشْيَا} {1.4|حَوَالَيْكْ.}
+LA: {1.1|nūr} {1.2|Zūm} {1.3|[brushes upon|sweeps through]} {1.4|il-ashyā} {1.4|ḥawālēk.}
+
+# dbgods_burn_baby_burn
+EN: {1.1|"Burn,} {1.2|baby,} {1.3|burn!"}
+AR: {1.1|«اِحْتَرِقْ،} {1.2|يَا} {1.2|حَبِيبِي،} {1.3|اِحْتَرِقْ!»}
+LA: {1.1|“iḥtariq,} {1.2|yā} {1.2|ḥabībi,} {1.3|iḥtariq!”}
+
+# dbgods_ka_boom
+EN: {1.1|"Ka-boom!"}
+AR: {1.1|«كَابُومْ!»}
+LA: {1.1|“kābūm!”}
+
+# dbgods_calls_mighty_explosions
+EN: {1.1|Xom} {1.2|calls forth} {1.4|mighty} {1.3|explosions.}
+AR: {1.1|زُومْ} {1.2|بْيِطْلُبْ} {1.3|اِنْفِجَارَاتْ} {1.4|هَائِلَةْ.}
+LA: {1.1|Zūm} {1.2|byiṭlub} {1.3|infijārāt} {1.4|hāʾile.}
+
+# dbgods_rains_devastation
+EN: {1.1|Xom} {1.2|rains down} {1.3|devastation!}
+AR: {1.1|زُومْ} {1.2|بْيِمْطِرْ} {1.3|دَمَارْ!}
+LA: {1.1|Zūm} {1.2|byimṭir} {1.3|damār!}
+
+# dbgods_sneezes_violently
+EN: {1.1|Xom} {1.2|sneezes} {1.3|violently.}
+AR: {1.1|زُومْ} {1.2|بْيِعْطُسْ} {1.3|بِعُنْفْ.}
+LA: {1.1|Zūm} {1.2|byiʿṭus} {1.3|bi-ʿunf.}
+
+# dbgods_feel_my_power
+EN: {1.1|"Feel} {1.2|my power!"}
+AR: {1.1|«حِسّْ} {1.2|بْقُوَّتِي!»}
+LA: {1.1|“ḥiss} {1.2|b-quwwati!”}
+
+# dbgods_demonstration_destructive_might
+EN: {1.1|Xom} {1.2|gives} {1.3|a demonstration} {1.4|of} {1.6|destructive} {1.5|might.}
+AR: {1.1|زُومْ} {1.2|بْيِفَرْجِيكْ} {1.3|عَرْضْ} {1.4|لِ}{1.5|قُوَّةْ} {1.6|تَخْرِيبِيِّةْ.}
+LA: {1.1|Zūm} {1.2|byifarrjīk} {1.3|ʿarḍ} {1.4|li-}{1.5|quwwe} {1.6|takhrībiyye.}
+
+# dbgods_end_hellfire
+EN: {1.1|"Let it} {1.2|end} {1.3|in} {1.5|hell}{1.4|fire!"}
+AR: {1.1|«خَلِّيهَا} {1.2|تِنْتَهِي} {1.3|بْ}{1.4|نَارْ} {1.5|جَهَنَّمْ!»}
+LA: {1.1|“khallīha} {1.2|tintihi} {1.3|b-}{1.4|nār} {1.5|jahannam!”}
+
+# dbgods_drops_force_battalion
+EN: {1.1|Xom} {1.2|drops down} {1.0|a} {1.4|force} {1.3|battalion!}
+AR: {1.1|زُومْ} {1.2|بْيِنَزِّلْ} {1.3|كَتِيبَةْ} {1.4|قُوَّةْ!}
+LA: {1.1|Zūm} {1.2|byinazzil} {1.3|katībet} {1.4|quwwe!}
+
+# dbgods_calls_force_cavalry
+EN: {1.1|Xom} {1.2|calls in} {1.0|the} {1.4|force} {1.3|cavalry!}
+AR: {1.1|زُومْ} {1.2|بْيِنَادِي} {1.3|فُرْسَانْ} {1.4|الْقُوَّةْ!}
+LA: {1.1|Zūm} {1.2|byinādi} {1.3|fursān} {1.4|il-quwwe!}
+
+# dbgods_force_fireworks
+EN: {1.1|Xom} {1.2|lights up} {1.0|the} {1.5|force} {1.3|fire}{1.4|works!}
+AR: {1.1|زُومْ} {1.2|بْيِوَلِّعْ} {1.3|أَلْعَابْ} {1.4|نَارِيِّةْ} {1.5|تَبَعَةْ} {1.5|الْقُوَّةْ!}
+LA: {1.1|Zūm} {1.2|byiwalliʿ} {1.3|alʿāb} {1.4|nāriyye} {1.5|tabaʿet} {1.5|il-quwwe!}
+
+# dbgods_fire_cart_barrage
+EN: {1.1|Xom} {1.2|launches} {1.0|an} {1.4|entire} {1.6|fire-}{1.5|cart's} {1.3|barrage!}
+AR: {1.1|زُومْ} {1.2|بْيِطْلِقْ} {1.3|وَابِلْ} {1.4|كَامِلْ} {1.5|مِنْ} {1.5|عَرَبَةْ} {1.6|نَارْ!}
+LA: {1.1|Zūm} {1.2|byiṭliq} {1.3|wābil} {1.4|kāmil} {1.5|min} {1.5|ʿarabet} {1.6|nār!}
+
+# dbgods_pipe_organ_chords
+EN: {1.1|Xom} {1.2|manifests} {1.4|dramatic} {1.5|pipe organ} {1.3|chords!}
+AR: {1.1|زُومْ} {1.2|بْيِظْهِرْ} {1.3|نَغَمَاتْ} {1.4|دْرَامَاتِيكِيِّةْ} {1.5|مِنْ} {1.5|أُورْغْ!}
+LA: {1.1|Zūm} {1.2|byiẓhir} {1.3|naghamāt} {1.4|drāmātīkiyye} {1.5|min} {1.5|ʾūrgh!}
+
+# dbgods_oops_not_mean
+EN: {1.1|"Oops,} {1.2|I didn't} {1.3|mean} {1.4|to do} {1.5|that!"}
+AR: {1.1|«أُوبْسْ،} {1.2|مَا} {1.3|قَصَدْتْ} {1.4|أَعْمَلْ} {1.5|هَيْكْ!»}
+LA: {1.1|“ʾūbs,} {1.2|mā} {1.3|qaṣadt} {1.4|ʾaʿmal} {1.5|hēk!”}
+
+# dbgods_how_happen_weird
+EN: {1.1|"How'd} {1.3|that} {1.2|happen?} {1.4|Weird."}
+AR: {1.1|«كِيفْ} {1.2|صَارْ} {1.3|هَادْ؟} {1.4|غَرِيبْ.»}
+LA: {1.1|“kīf} {1.2|ṣār} {1.3|hād?} {1.4|gharīb.”}
+
+# dbgods_repair_your_body
+EN: {1.1|"Let me} {1.2|repair} {1.3|your body."}
+AR: {1.1|«خَلِّينِي} {1.2|أُصَلِّحْ} {1.3|جِسْمَكْ.»}
+LA: {1.1|“khallīni} {1.2|ʾuṣalliḥ} {1.3|jismak.”}
+
+# dbgods_tricks_death
+EN: {1.1|Xom} {1.2|tricks} {1.3|Death} {1.4|into leaving you} {1.5|alone.}
+AR: {1.1|زُومْ} {1.2|بْيِخْدَعْ} {1.3|الْمَوْتْ} {1.4|لِيِتْرُكْ} {1.5|حَالَكْ.}
+LA: {1.1|Zūm} {1.2|byikhdaʿ} {1.3|il-mawt} {1.4|liyitruk} {1.5|ḥālak.}
+
+# dbgods_maniacal_laughter_scares_death
+EN: {1.2|Xom's} {1.3|maniacal} {1.1|laughter} {1.4|scares} {1.5|Death} {1.6|away.}
+AR: {1.1|ضِحْكَةْ} {1.2|زُومْ} {1.3|الْمَجْنُونَةْ} {1.4|بْتْخَوِّفْ} {1.5|الْمَوْتْ} {1.6|وْبْتِطَرِّدُهْ.}
+LA: {1.1|ḍiḥket} {1.2|Zūm} {1.3|il-majnūne} {1.4|btkhawwif} {1.5|il-mawt} {1.6|w-bṭarrdu.}
+
+# dbgods_power_revives_you
+EN: {1.2|Xom's} {1.1|power} {1.3|revives you.}
+AR: {1.1|قُوَّةْ} {1.2|زُومْ} {1.3|بْتْرَجِّعَكْ} {1.3|لِلْحَيَاةْ.}
+LA: {1.1|quwwet} {1.2|Zūm} {1.3|btrajjaʿak} {1.3|lil-ḥayāh.}
+
+# dbgods_brings_back_life
+EN: {1.1|Xom} {1.2|brings you back} {1.3|to life.}
+AR: {1.1|زُومْ} {1.2|بْيِرَجِّعَكْ} {1.3|لِلْحَيَاةْ.}
+LA: {1.1|Zūm} {1.2|byirajjaʿak} {1.3|lil-ḥayāh.}
+
+# dbgods_toy_dont_die
+EN: {1.1|"Toy,} {1.2|don't} {1.3|you die} {1.4|on me} {1.5|yet!"}
+AR: {1.0|«يَا} {1.1|لُعْبَةْ،} {1.5|لِسَّهْ} {1.2|مَا} {1.3|تْمُوتْ} {1.4|عَلَيّْ!»}
+LA: {1.0|“yā} {1.1|luʿbe,} {1.5|lisse} {1.2|mā} {1.3|tmūt} {1.4|ʿalayy!”}
+
+# dbgods_saves_before_mono
+TEMPLATE: Xom saves you before everything goes @mono_colour@.
+EN: {1.1|Xom} {1.2|saves you} {1.3|before} {1.4|everything} {1.5|goes} {1.6|@mono_colour@.}
+AR: {1.1|زُومْ} {1.2|بْيِنْقِذَكْ} {1.3|قَبْلْ} {1.0|مَا} {1.4|كُلّْ} {1.4|شِي} {1.5|يِصِيرْ} {1.6|@mono_colour@.}
+LA: {1.1|Zūm} {1.2|byinqidhak} {1.3|qabl} {1.0|mā} {1.4|kull} {1.4|shī} {1.5|yiṣīr} {1.6|@mono_colour@.}
+
+# dbgods_one_more_life
+TEMPLATE: "One more [life|try|go]."
+EN: {1.1|"One} {1.2|more} {1.3|[life|try|go]."}
+AR: {1.3|«[life|try|go]} {1.1|وَحْدَةْ} {1.2|كَمَانْ.»}
+LA: {1.3|[life|try|go]} {1.1|waḥde} {1.2|kamān.”}
+
+# dbgods_changes_scenery
+EN: {1.1|Xom} {1.2|changes} {1.3|the scenery.}
+AR: {1.1|زُومْ} {1.2|بْيِغَيِّرْ} {1.3|الْمَنْظَرْ.}
+LA: {1.1|Zūm} {1.2|byighayyir} {1.3|il-manẓar.}
+
+# dbgods_tag_youre_it
+EN: {1.1|"Tag,} {1.2|you're} {1.3|it!"}
+AR: {1.1|«لَمَسْتَكْ،} {1.2|إِنْتَ} {1.3|عَلَيْكْ!»}
+LA: {1.1|“lamastak,} {1.2|inta} {1.3|ʿalēk!”}
+
+# dbgods_witness_rise_hero
+TEMPLATE: "Witness the rise of a true [hero|champion]!"
+EN: {1.1|"Witness} {1.2|the rise} {1.0|of a} {1.4|true} {1.3|[hero|champion]!"}
+AR: {1.1|«شُوفْ} {1.2|طُلُوعْ} {1.3|[hero|champion]} {1.4|حَقِيقِيّْ!»}
+LA: {1.1|“shūf} {1.2|ṭulūʿ} {1.3|[hero|champion]} {1.4|ḥaqīqiyy!”}
+
+# dbgods_demands_grand_glory
+EN: {1.1|Xom} {1.2|demands} {1.4|grand} {1.3|glory} {1.5|in combat!}
+AR: {1.1|زُومْ} {1.2|بْيِطَالِبْ} {1.3|بْ}{1.3|مَجْدْ} {1.4|عَظِيمْ} {1.5|بِالْقِتَالْ!}
+LA: {1.1|Zūm} {1.2|byiṭālib} {1.3|b-}{1.3|majd} {1.4|ʿaẓīm} {1.5|bil-qitāl!}
+
+# dbgods_power_briefly_touches
+EN: {1.2|Xom's} {1.1|power} {1.3|very briefly} {1.4|touches upon} {1.5|your surroundings.}
+AR: {1.1|قُوَّةْ} {1.2|زُومْ} {1.3|لِلْحْظَةْ} {1.3|بَسْ} {1.4|بْتِلْمَسْ} {1.5|الْأَشْيَا} {1.5|حَوَالَيْكْ.}
+LA: {1.1|quwwet} {1.2|Zūm} {1.3|lil-laḥẓa} {1.3|bas} {1.4|btilmas} {1.5|il-ashyā} {1.5|ḥawālēk.}
+
+# dbgods_hear_avuncular_cackling
+EN: {1.1|You hear} {1.3|Xom's} {1.4|avuncular} {1.2|cackling.}
+AR: {1.1|بْتِسْمَعْ} {1.2|ضَحِكْ} {1.3|زُومْ} {1.4|الْعَمِّيّْ.}
+LA: {1.1|btismaʿ} {1.2|ḍaḥik} {1.3|Zūm} {1.4|il-ʿammiyy.}
+
+# dbgods_readies_chaos_crusade
+EN: {1.1|Xom} {1.2|readies} {1.0|the} {1.4|chaos} {1.3|crusade!}
+AR: {1.1|زُومْ} {1.2|بْيِجَهِّزْ} {1.3|حَمْلَةْ} {1.4|الْفَوْضَى!}
+LA: {1.1|Zūm} {1.2|byijahhiz} {1.3|ḥamlet} {1.4|il-fawḍa!}
+
+# dbgods_seizes_puppet_strings
+EN: {1.1|Xom} {1.2|seizes} {1.0|a} {1.5|variety} {1.0|of} {1.4|puppet} {1.3|strings.}
+AR: {1.1|زُومْ} {1.2|بْيِمْسِكْ} {1.3|خُيُوطْ} {1.4|دُمَى} {1.5|مُخْتَلِفَةْ.}
+LA: {1.1|Zūm} {1.2|byimsik} {1.3|khuyūṭ} {1.4|duma} {1.5|mukhtalife.}
+
+# dbgods_more_friends_child
+EN: {1.1|"Would you like} {1.3|more} {1.2|friends,} {1.4|my child?"}
+AR: {1.1|«بْتِحِبّْ} {1.2|أَصْحَابْ} {1.3|أَكْتَرْ،} {1.0|يَا} {1.4|وَلَدِي؟»}
+LA: {1.1|“btiḥibb} {1.2|aṣḥāb} {1.3|aktar,} {1.0|yā} {1.4|waladi?”}
+
+# dbgods_hand_pokes_minds
+EN: {1.1|The hand} {1.2|of Xom} {1.3|pokes} {1.5|present} {1.4|minds.}
+AR: {1.1|إِيدْ} {1.2|زُومْ} {1.3|بْتِنْكُشْ} {1.4|الْعُقُولْ} {1.5|الْمَوْجُودَةْ.}
+LA: {1.1|ʾīd} {1.2|Zūm} {1.3|btinkush} {1.4|il-ʿuqūl} {1.5|il-mawjūde.}
+
+# dbgods_shushes_conspicuously
+EN: {1.1|Xom} {1.2|shushes you} {1.3|conspicuously.}
+AR: {1.1|زُومْ} {1.2|بْيِقُولَّكْ} {1.2|«هَسّْ»} {1.3|بِشَكِلْ} {1.3|وَاضِحْ.}
+LA: {1.1|Zūm} {1.2|byiqūllak} {1.2|“hass”} {1.3|bi-shakil} {1.3|wāḍiḥ.}
+
+# dbgods_whispers_shhh
+EN: {1.1|Xom} {1.2|whispers:} {1.3|Shhh!}
+AR: {1.1|زُومْ} {1.2|بْيِهْمِسْ:} {1.3|هَسّْ!}
+LA: {1.1|Zūm} {1.2|byihmis:} {1.3|hass!}
+
+# dbgods_weather_boring
+EN: {1.1|"The weather's} {1.2|been} {1.3|a little too} {1.4|boring} {1.5|around here."}
+AR: {1.1|«الْجَوّْ} {1.2|كَانْ} {1.4|مُمِلّْ} {1.3|زَيَادَةْ} {1.5|هُونْ.»}
+LA: {1.1|“il-jaww} {1.2|kān} {1.4|mumill} {1.3|ziyāde} {1.5|hūn.”}
+
+# dbgods_asks_qazlal_spice
+EN: {1.1|Xom} {1.2|asks} {1.3|Qazlal} {1.4|to spice things up} {1.5|a little.}
+AR: {1.1|زُومْ} {1.2|بْيِطْلُبْ} {1.0|مِنْ} {1.3|قَزْلَالْ} {1.4|يِزِيدْ} {1.4|الْحَمَاسْ} {1.5|شْوَيّْ.}
+LA: {1.1|Zūm} {1.2|byiṭlub} {1.0|min} {1.3|Qazlāl} {1.4|yizīd} {1.4|il-ḥamās} {1.5|shwayy.}
+
+# dbgods_forecast_cloudy
+EN: {1.1|"Forecast:} {1.3|mostly} {1.2|cloudy."}
+AR: {1.1|«النَّشْرَةْ:} {1.2|غَيْمْ} {1.3|بِالْغَالِبْ.»}
+LA: {1.1|“in-nashra:} {1.2|ghaym} {1.3|bil-ghālib.”}
+
+# dbgods_wait_no
+EN: {1.1|"What?} {1.2|Wait,} {1.3|NO!"}
+AR: {1.1|«شُو؟} {1.2|اِسْتَنَّى،} {1.3|لَا!»}
+LA: {1.1|“shū?} {1.2|istanna,} {1.3|lā!”}
+
+# dbgods_interesting
+EN: {1.1|"Hey,} {1.2|things} {1.3|were just} {1.4|getting} {1.5|interesting!"}
+AR: {1.1|«هَيْ،} {1.2|الشَّغْلَاتْ} {1.3|لِسَّهَا} {1.4|بَلَّشَتْ} {1.4|تِصِيرْ} {1.5|مُمْتِعَةْ!»}
+LA: {1.1|“hē,} {1.2|ish-shaghlāt} {1.3|lissahā} {1.4|ballashat} {1.4|tiṣīr} {1.5|mumtiʿe!”}
+
+# dbgods_not_my_plaything
+TEMPLATE: "NOOOOOOO, not my @_xom_plaything_@!"
+EN: {1.1|"NOOOOOOO,} {1.2|not} {1.3|my} {1.4|@_xom_plaything_@!"}
+AR: {1.1|«لَاااااا،} {1.2|مُشْ} {1.4|@_xom_plaything_@} {1.3|تَبَعِي!}
+LA: {1.1|“lāāāāāā,} {1.2|mish} {1.4|@_xom_plaything_@} {1.3|tabaʿi!}
+
+# dbgods_not_here_not_now
+EN: {1.1|"Not} {1.2|here,} {1.3|not} {1.4|now."}
+AR: {1.1|«مُشْ} {1.2|هُونْ،} {1.3|مُشْ} {1.4|هَلَّقْ.»}
+LA: {1.1|“mish} {1.2|hūn,} {1.3|mish} {1.4|hallaʾ.”}
+
+# dbgods_just_one_more_try
+EN: {1.1|"Just} {1.3|one} {1.4|more} {1.2|try."}
+AR: {1.1|«بَسْ} {1.2|مُحَاوَلَةْ} {1.3|وَحْدَةْ} {1.4|كَمَانْ.»}
+LA: {1.1|“bas} {1.2|muḥāwale} {1.3|waḥde} {1.4|kamān.”}
+
+# dbgods_feeling_generous
+EN: {1.1|Xom} {1.2|is feeling} {1.3|generous.}
+AR: {1.1|زُومْ} {1.2|حَاسِسْ} {1.3|بِكَرَمْ.}
+LA: {1.1|Zūm} {1.2|ḥāsis} {1.3|bi-karam.}
+
+# dbgods_hey_my_plaything
+TEMPLATE: "Hey, that's my @_xom_plaything_@!"
+EN: {1.1|"Hey,} {1.2|that's} {1.3|my} {1.4|@_xom_plaything_@!"}
+AR: {1.1|«هَيْ،} {1.2|هَادْ} {1.4|@_xom_plaything_@} {1.3|تَبَعِي!}
+LA: {1.1|“hē,} {1.2|hād} {1.4|@_xom_plaything_@} {1.3|tabaʿi!}
+
+# dbgods_oh_no_you_dont
+EN: {1.1|"Oh,} {1.2|no, you don't!"}
+AR: {1.1|«آهْ،} {1.2|لَا،} {1.2|مَا} {1.2|رَحْ} {1.2|تِعْمَلْهَا!»}
+LA: {1.1|“ʾāh,} {1.2|lā,} {1.2|mā} {1.2|raḥ} {1.2|tiʿmalha!”}
+
+# dbgods_my_plaything_get_own
+TEMPLATE: "That's my @_xom_plaything_@, go get your own!"
+EN: {1.1|"That's} {1.2|my} {1.3|@_xom_plaything_@,} {1.4|go} {1.5|get} {1.6|your} {1.7|own!"}
+AR: {1.1|«هَادْ} {1.3|@_xom_plaything_@} {1.2|تَبَعِي،} {1.4|رُوحْ} {1.5|جِيبْ} {1.7|وَحْدَةْ} {1.6|إِلَكْ!}
+LA: {1.1|“hād} {1.3|@_xom_plaything_@} {1.2|tabaʿi,} {1.4|rūḥ} {1.5|jīb} {1.7|waḥde} {1.6|ʾilak!}
+
+# dbgods_leave_plaything_alone
+TEMPLATE: "Leave my @_xom_plaything_@ alone!"
+EN: {1.1|"Leave} {1.2|my} {1.3|@_xom_plaything_@} {1.4|alone!"}
+AR: {1.1|«خَلِّي} {1.3|@_xom_plaything_@} {1.2|تَبَعِي} {1.4|بْحَالُهْ!}
+LA: {1.1|“khalli} {1.3|@_xom_plaything_@} {1.2|tabaʿi} {1.4|b-ḥālu!}
+
+# dbgods_yawns_loudly
+EN: {1.1|Xom} {1.2|yawns} {1.3|loudly!}
+AR: {1.1|زُومْ} {1.2|بْيِتْثَاوَبْ} {1.3|بِصَوْتْ} {1.3|عَالِي!}
+LA: {1.1|Zūm} {1.2|byitthāwab} {1.3|bi-ṣawt} {1.3|ʿāli!}
+
+# dbgods_boring_life_death
+EN: {1.1|"Boring} {1.2|in life,} {1.3|boring} {1.4|in death..."}
+AR: {1.1|«مُمِلّْ} {1.2|بِالْحَيَاةْ،} {1.3|مُمِلّْ} {1.4|بِالْمَوْتْ...»}
+LA: {1.1|“mumill} {1.2|bil-ḥayāh,} {1.3|mumill} {1.4|bil-mawt...”}
+
+# dbgods_thats_it
+EN: {1.1|"What!?} {1.2|That's} {1.3|it?"}
+AR: {1.1|«شُو؟!} {1.2|هَادْ} {1.3|هُوَّ؟»}
+LA: {1.1|“shū?!} {1.2|hād} {1.3|huwwe?”}
+
+# dbgods_new_plaything
+EN: {1.1|"I guess} {1.2|I need} {1.0|a} {1.4|new} {1.3|plaything} {1.5|now."}
+AR: {1.1|«شَكْلِي} {1.2|بَحْتَاجْ} {1.3|لُعْبَةْ} {1.4|جْدِيدَةْ} {1.5|هَلَّقْ.»}
+LA: {1.1|“shakli} {1.2|baḥtāj} {1.3|luʿbe} {1.4|jdīde} {1.5|hallaʾ.”}
+
+# dbgods_miss_anything
+EN: {1.1|"Huh?} {1.2|Did I miss} {1.3|anything?"}
+AR: {1.1|«هَاهْ؟} {1.2|فَاتْنِي} {1.3|إِشِي؟»}
+LA: {1.1|“hāh?} {1.2|fātni} {1.3|ishi?”}
+
+# dbgods_about_time
+EN: {1.1|"It was} {1.2|about time."}
+AR: {1.1|«كَانْ} {1.1|هَادْ} {1.2|وَقْتُهْ.»}
+LA: {1.1|“kān} {1.1|hād} {1.2|waqtu.”}
+
+# dbgods_toy_broken
+EN: {1.1|"This toy} {1.2|is broken."}
+AR: {1.1|«هَاللُّعْبَةْ} {1.2|خِرْبَانَةْ.»}
+LA: {1.1|“hal-luʿbe} {1.2|khirbāne.”}
+
+# dbgods_fun_games_loses_eye
+EN: {1.1|"It's all} {1.2|fun} {1.3|and games} {1.4|until} {1.5|someone} {1.6|loses} {1.7|an eye."}
+AR: {1.1|«كُلُّهُ} {1.2|لَعِبْ} {1.3|وْمَرَحْ} {1.4|لَحَدْ} {1.0|مَا} {1.5|حَدَا} {1.6|يِخْسَرْ} {1.7|عَيْنْ.»}
+LA: {1.1|“kullu} {1.2|laʿib} {1.3|w-maraḥ} {1.4|la-ḥadd} {1.0|mā} {1.5|ḥada} {1.6|yikhsar} {1.7|ʿēn.”}
+
+# dbgods_not_fun_games_unless_eye
+EN: {1.1|"It's not} {1.2|fun} {1.3|and games} {1.4|unless} {1.5|someone} {1.6|loses} {1.7|an eye."}
+AR: {1.1|«مُشْ} {1.2|لَعِبْ} {1.3|وْمَرَحْ} {1.4|إِلَّا} {1.0|مَا} {1.5|حَدَا} {1.6|يِخْسَرْ} {1.7|عَيْنْ.»}
+LA: {1.1|“mish} {1.2|laʿib} {1.3|w-maraḥ} {1.4|ʾilla} {1.0|mā} {1.5|ḥada} {1.6|yikhsar} {1.7|ʿēn.”}
+
+# dbgods_guffaws
+EN: {1.1|Xom} {1.2|guffaws!}
+AR: {1.1|زُومْ} {1.2|بْيِضْحَكْ} {1.2|بْصَوْتْ} {1.2|عَالِي!}
+LA: {1.1|Zūm} {1.2|byiḍḥak} {1.2|b-ṣawt} {1.2|ʿāli!}
+
+# dbgods_roars_laughter
+EN: {1.1|Xom} {1.2|roars} {1.3|with laughter!}
+AR: {1.1|زُومْ} {1.2|بْيِقَهْقَهْ} {1.3|بِضَحِكْ!}
+LA: {1.1|Zūm} {1.2|byiqahqah} {1.3|bi-ḍaḥik!}
+
+# dbgods_thinks_hilarious
+EN: {1.1|Xom} {1.2|thinks} {1.3|this} {1.4|is hilarious!}
+AR: {1.1|زُومْ} {1.2|بْشُوفْ} {1.0|إِنُّهْ} {1.3|هَادْ} {1.4|مُضْحِكْ} {1.4|كْتِيرْ!}
+LA: {1.1|Zūm} {1.2|bshūf} {1.0|ʾinnu} {1.3|hād} {1.4|muḍḥik} {1.4|ktīr!}
+
+# dbgods_highly_amused
+EN: {1.1|Xom} {1.3|is highly} {1.2|amused!}
+AR: {1.1|زُومْ} {1.2|مِنْبَسِطْ} {1.3|كْثِيرْ!}
+LA: {1.1|Zūm} {1.2|minbasiṭ} {1.3|kthīr!}
+
+# dbgods_cackles_wildly
+EN: {1.1|Xom} {1.2|cackles} {1.3|wildly!}
+AR: {1.1|زُومْ} {1.2|بْيِقَهْقَهْ} {1.3|بْجُنُونْ!}
+LA: {1.1|Zūm} {1.2|byiqahqah} {1.3|b-jnūn!}
+
+# dbgods_laughs_nastily
+EN: {1.1|Xom} {1.2|laughs} {1.3|nastily!}
+AR: {1.1|زُومْ} {1.2|بْيِضْحَكْ} {1.3|بِخُبْثْ!}
+LA: {1.1|Zūm} {1.2|byiḍḥak} {1.3|bi-khubth!}
+
+# dbgods_howls_laughter
+EN: {1.1|Xom} {1.2|howls} {1.3|with laughter!}
+AR: {1.1|زُومْ} {1.2|بْيِعَوِّي} {1.3|مِنْ} {1.3|الضَّحِكْ!}
+LA: {1.1|Zūm} {1.2|byiʿawwi} {1.3|min} {1.3|iḍ-ḍaḥik!}
+
+# dbgods_bursts_laughter
+EN: {1.1|Xom} {1.2|bursts} {1.3|into laughter!}
+AR: {1.1|زُومْ} {1.2|بْيِنْفَجِرْ} {1.3|ضَحِكْ!}
+LA: {1.1|Zūm} {1.2|byinfajir} {1.3|ḍaḥik!}
+
+# dbgods_giggles_madly
+EN: {1.1|Xom} {1.2|giggles} {1.3|madly!}
+AR: {1.1|زُومْ} {1.2|بْيِضْحَكْ} {1.3|بْجُنُونْ!}
+LA: {1.1|Zūm} {1.2|byiḍḥak} {1.3|b-jnūn!}
+
+# dbgods_titters
+EN: {1.1|Xom} {1.2|titters!}
+AR: {1.1|زُومْ} {1.2|بْيِضْحَكْ} {1.2|بِخِفَّةْ!}
+LA: {1.1|Zūm} {1.2|byiḍḥak} {1.2|bi-khiffe!}
+
+# dbgods_chuckles_heartily
+EN: {1.1|Xom} {1.2|chuckles} {1.3|heartily!}
+AR: {1.1|زُومْ} {1.2|بْيِضْحَكْ} {1.3|مِنْ} {1.3|قَلْبُهْ!}
+LA: {1.1|Zūm} {1.2|byiḍḥak} {1.3|min} {1.3|qalbu!}
+
+# dbgods_chortles
+EN: {1.1|Xom} {1.2|chortles!}
+AR: {1.1|زُومْ} {1.2|بْيِضْحَكْ} {1.2|بْشَمَاتَةْ!}
+LA: {1.1|Zūm} {1.2|byiḍḥak} {1.2|b-shamāte!}
+
+// Post-Xom godspeak: recitations, wrath, restoration, and death messages.
+
+# dbgods_amen
+EN: {1.1|"Amen!"}
+AR: {1.1|«آمِينْ!»}
+LA: {1.1|“āmīn!”}
+
+# dbgods_glory_zin
+EN: {1.1|"Glory} {2.1|to Zin!"}
+AR: {1.1|«الْمَجْدْ} {2.1|لِزِينْ!»}
+LA: {1.1|“il-majd} {2.1|li-Zīn!”}
+
+# dbgods_thus_written
+EN: {1.1|"And thus} {2.1|was it written."}
+AR: {1.1|«وَهَيْكْ} {2.1|انْكَتَبْ.»}
+LA: {1.1|“w-hēk} {2.1|inkatab.”}
+
+# dbgods_sayeth_zin
+EN: {1.1|"So} {2.1|sayeth} {3.1|Zin."}
+AR: {1.1|«هَيْكْ} {2.1|بْيِحْكِي} {3.1|زِينْ.»}
+LA: {1.1|“hēk} {2.1|byiḥki} {3.1|Zīn.”}
+
+# dbgods_purity
+EN: {1.1|"Purity} {2.1|be upon} {3.1|you all."}
+AR: {1.1|«الطَّهَارَةْ} {2.1|عَلَيْكُمْ} {3.1|كُلِّكُمْ.»}
+LA: {1.1|“iṭ-ṭahāra} {2.1|ʿalēkum} {3.1|kullkum.”}
+
+# dbgods_blood_sealed
+EN: {1.1|"Written} {2.1|in blood;} {3.1|sealed by} {4.1|your death."}
+AR: {1.1|«مَكْتُوبْ} {2.1|بِالدَّمْ؛} {3.1|مَخْتُومْ} {4.1|بِمَوْتَكْ.»}
+LA: {1.1|“maktūb} {2.1|bid-damm;} {3.1|makhtūm} {4.1|bi-mawtak.”}
+
+# dbgods_zin_mouth
+EN: {1.1|"From} {3.1|Zin}{0.0|'s} {2.1|mouth,} {4.1|by} {5.1|Zin}{0.0|'s} {4.1|hand."}
+AR: {1.1|«مِنْ} {2.1|تِمّْ} {3.1|زِينْ،} {4.1|بْإِيدْ} {5.1|زِينْ.»}
+LA: {1.1|“min} {2.1|timm} {3.1|Zīn,} {4.1|b-ʾīd} {5.1|Zīn.”}
+
+# dbgods_ever_be
+EN: {1.1|"Thus} {2.1|shall it} {3.1|ever be."}
+AR: {1.1|«وَهَيْكْ} {2.1|رَحْ} {2.1|تْضَلّْ} {3.1|دَايْمًا.»}
+LA: {1.1|“w-hēk} {2.1|raḥ} {2.1|tḍall} {3.1|dāyman.”}
+
+# dbgods_fire_pain
+EN: {1.1|"In fire!} {2.1|In pain!"}
+AR: {1.1|«بِالنَّارْ!} {2.1|بِالْوَجَعْ!»}
+LA: {1.1|“bin-nār!} {2.1|bil-wajaʿ!”}
+
+# dbgods_ignis_attack
+EN: {1.1|"Attack,} {2.1|my} {3.1|last} {4.1|stalwart} {2.1|servants!"}
+AR: {1.1|«هَاجِمُوا،} {0.0|يَا} {3.1|آخِرْ} {2.1|خُدَّامِي} {4.1|الثَّابْتِينْ!»}
+LA: {1.1|“hājimu,} {0.0|yā} {3.1|ākhir} {2.1|khuddāmi} {4.1|ith-thābtīn!”}
+
+# dbgods_ignis_wails
+EN: {1.1|Ignis} {2.1|wails} {3.1|with} {4.1|rage,} {5.1|and} {5.1|rains down} {6.1|burning} {6.2|fury!}
+AR: {1.1|إِغْنِيسْ} {2.1|بْيِعَوِّي} {3.1|مِنْ} {4.1|الْغَضَبْ،} {5.1|وْبْيِمْطُرْ} {6.2|غَضَبْ} {6.1|حَارِقْ!}
+LA: {1.1|ʾIgnīs} {2.1|byiʿawwi} {3.1|min} {4.1|il-ghaḍab,} {5.1|w-byimṭur} {6.2|ghaḍab} {6.1|ḥāriq!}
+
+# dbgods_ignis_spirits
+EN: {1.1|Ignis} {2.1|calls forth} {3.1|spirits} {4.1|of fire} {5.1|to unmake you!}
+AR: {1.1|إِغْنِيسْ} {2.1|بْيِسْتَدْعِي} {3.1|أَرْوَاحْ} {4.1|نَارْ} {5.1|لِيِمْحُوكْ!}
+LA: {1.1|ʾIgnīs} {2.1|byistadʿi} {3.1|arwāḥ} {4.1|nār} {5.1|li-yimḥūk!}
+
+# dbgods_ignis_burn
+EN: {1.1|"Burn!} {2.1|Burn} {3.1|until} {4.1|nothing} {5.1|is} {5.1|left!"}
+AR: {1.1|«اِحْتَرِقْ!} {2.1|اِحْتَرِقْ} {3.1|لَحَدْ} {4.1|مَا} {5.1|يِضَلّْ} {4.1|إِشِي!»}
+LA: {1.1|“iḥtariq!} {2.1|iḥtariq} {3.1|la-ḥadd} {4.1|mā} {5.1|yiḍall} {4.1|ishi!”}
+
+# dbgods_ignis_punish
+EN: {1.1|"These} {2.1|will know} {3.1|how to} {4.1|inflict the} {5.1|punishment due} {6.1|to you!"}
+AR: {1.1|«هَدُولْ} {2.1|بْيِعْرَفُوا} {3.1|كِيفْ} {4.1|يِنْزِلُوا} {6.1|فِيكْ} {5.1|عُقُوبَتَكْ!»}
+LA: {1.1|“hadōl} {2.1|byiʿrafu} {3.1|kīf} {4.1|yinzilu} {6.1|fīk} {5.1|ʿuqūbatak!”}
+
+# dbgods_ignis_betrayer
+EN: {1.1|"Betrayer!} {2.1|Apostate!} {3.1|Perish!"}
+AR: {1.1|«خَايِنْ!} {2.1|مُرْتَدّْ!} {3.1|اهْلَكْ!»}
+LA: {1.1|“khāyin!} {2.1|murtadd!} {3.1|ihlak!”}
+
+# dbgods_ignis_cities
+EN: {1.1|"With} {1.1|a thousand} {2.1|fires} {3.1|I burned} {4.1|cities,} {5.1|but} {6.1|these} {7.1|will suffice} {8.1|for you!"}
+AR: {1.1|«بِأَلْفْ} {2.1|نَارْ} {3.1|حَرَقْتْ} {4.1|مُدُنْ،} {5.1|بَسْ} {6.1|هَدُولْ} {7.1|بِكْفُوا} {8.1|لَكْ!»}
+LA: {1.1|“bi-alf} {2.1|nār} {3.1|ḥaraqt} {4.1|mudun,} {5.1|bas} {6.1|hadōl} {7.1|bikfu} {8.1|lak!”}
+
+# dbgods_ignis_tears
+EN: {1.1|"My hands,} {2.1|my teeth,} {3.1|my} {4.1|burning} {3.1|tears:} {5.1|these will} {6.1|never} {7.1|betray me!"}
+AR: {1.1|«إِيدَيّْ،} {2.1|سْنَانِي،} {3.1|دُمُوعِي} {4.1|الْحَارَّةْ:} {5.1|هَدُولْ} {6.1|مَا} {7.1|بِيخُونُونِي} {6.1|أَبَدًا!»}
+LA: {1.1|“ʾīdayy,} {2.1|snāni,} {3.1|dumūʿi} {4.1|il-ḥārre:} {5.1|hadōl} {6.1|mā} {7.1|byikhūnūni} {6.1|abadan!”}
+
+# dbgods_makhleb_kill
+EN: {1.1|"Kill.} {2.1|Kill.} {3.1|Kill!"}
+AR: {1.1|«اِقْتُلْ.} {2.1|اِقْتُلْ.} {3.1|اِقْتُلْ!»}
+LA: {1.1|“iqtul.} {2.1|iqtul.} {3.1|iqtul!”}
+
+# dbgods_makhleb_more
+EN: {1.1|"More.} {2.1|More.} {3.1|More!"}
+AR: {1.1|«أَكْتَرْ.} {2.1|أَكْتَرْ.} {3.1|أَكْتَرْ!»}
+LA: {1.1|“aktar.} {2.1|aktar.} {3.1|aktar!”}
+
+# dbgods_makhleb_another
+EN: {1.1|"Another!} {2.1|And} {3.1|another!} {4.1|And} {5.1|another!"}
+AR: {1.1|«وَاحِدْ} {1.1|كَمَانْ!} {2.1|وْ} {3.1|وَاحِدْ} {3.1|كَمَانْ!} {4.1|وْ} {5.1|وَاحِدْ} {5.1|كَمَانْ!»}
+LA: {1.1|“wāḥid} {1.1|kamān!} {2.1|w-} {3.1|wāḥid} {3.1|kamān!} {4.1|w-} {5.1|wāḥid} {5.1|kamān!”}
+
+# dbgods_makhleb_slaughter
+EN: {1.1|"Slaughter.} {1.1|Them.} {2.1|All!"}
+AR: {1.1|«اِذْبَحْهُمْ.} {2.1|كُلَّهُمْ!»}
+LA: {1.1|“idḥabḥum.} {2.1|kullhum!”}
+
+# dbgods_makhleb_die
+EN: {1.1|"Everything} {2.1|deserves} {3.1|to die!"}
+AR: {1.1|«كُلّْ} {1.1|إِشِي} {2.1|بِيِسْتَاهِلْ} {3.1|يْمُوتْ!»}
+LA: {1.1|“kull} {1.1|ishi} {2.1|byistāhil} {3.1|ymūt!”}
+
+# dbgods_ashenzari_welcome
+EN: {1.1|Ashenzari} {2.1|says:} {3.1|Partake} {4.1|of my vision.} {5.1|Partake} {6.1|of my curse.}
+AR: {1.1|آشِنْزَارِي} {2.1|بْيِحْكِي:} {3.1|شَارِكْ} {4.1|بْرُؤْيَتِي.} {5.1|شَارِكْ} {6.1|بْلَعْنَتِي.}
+LA: {1.1|ʾĀshinzāri} {2.1|byiḥki:} {3.1|shārik} {4.1|b-ruʾyati.} {5.1|shārik} {6.1|b-laʿnati.}
+
+# dbgods_beogh_penance
+EN: {1.1|Beogh} {2.1|says:} {3.1|Do not} {4.1|betray} {5.1|your} {6.1|orcish brethren!}
+AR: {1.1|بِيُوغْ} {2.1|بْيِحْكِي:} {3.1|لَا} {4.1|تْخُونْ} {5.1|إِخْوَانَكْ} {6.1|الْأُورْكْ!}
+LA: {1.1|Biyūgh} {2.1|byiḥki:} {3.1|lā} {4.1|tkhūn} {5.1|ikhwānak} {6.1|il-ʾūrk!}
+
+# dbgods_beogh_welcome
+EN: {1.1|Beogh} {2.1|says:} {3.1|Show} {3.0|the} {4.1|world} {5.1|what} {5.0|it} {6.1|means to} {7.1|be} {8.1|an orc!}
+AR: {1.1|بِيُوغْ} {2.1|بْيِحْكِي:} {3.1|فَرْجِي} {4.1|الدُّنْيَا} {5.1|شُو} {6.1|يَعْنِي} {7.1|تْكُونْ} {8.1|أُورْكْ!}
+LA: {1.1|Biyūgh} {2.1|byiḥki:} {3.1|farji} {4.1|id-dunya} {5.1|shū} {6.1|yaʿni} {7.1|tkūn} {8.1|ʾūrk!}
+
+# dbgods_chei_penance
+EN: {1.1|Cheibriados} {2.1|says:} {3.1|Don't} {4.1|be} {4.2|so} {4.1|hasty!}
+AR: {1.1|شِيبْرِيَادُوسْ} {2.1|بْيِحْكِي:} {3.1|لَا} {4.1|تِسْتَعْجِلْ} {4.2|هَالْقَدّْ!}
+LA: {1.1|Shībriyādūs} {2.1|byiḥki:} {3.1|lā} {4.1|tistaʿjil} {4.2|hal-qadd!}
+
+# dbgods_chei_welcome
+EN: {1.1|Cheibriados} {2.1|says:} {3.1|Take} {4.1|it easy.}
+AR: {1.1|شِيبْرِيَادُوسْ} {2.1|بْيِحْكِي:} {3.1|خُذْهَا} {4.1|بِهَدَاوَةْ.}
+LA: {1.1|Shībriyādūs} {2.1|byiḥki:} {3.1|khudh-hā} {4.1|bi-hadāwe.}
+
+# dbgods_chei_death
+EN: {1.1|Cheibriados} {2.1|appreciates} {0.0|the} {3.1|motionlessness} {4.1|of death.}
+AR: {1.1|شِيبْرِيَادُوسْ} {2.1|بْيِقَدِّرْ} {3.1|جُمُودْ} {4.1|الْمَوْتْ.}
+LA: {1.1|Shībriyādūs} {2.1|byiqaddir} {3.1|jumūd} {4.1|il-mawt.}
+
+# dbgods_dith_welcome
+EN: {1.1|Dithmenos} {2.1|says:} {3.1|Walk} {4.1|in the} {4.2|dark} {4.1|places.}
+AR: {1.1|دِثْمِينُوسْ} {2.1|بْيِحْكِي:} {3.1|اِمْشِي} {4.1|بِالْأَمَاكِنْ} {4.2|الْعَتْمَةْ.}
+LA: {1.1|Dithmīnūs} {2.1|byiḥki:} {3.1|imshi} {4.1|bil-amākin} {4.2|il-ʿatme.}
+
+# dbgods_ely_penance
+EN: {1.1|Elyvilon} {2.1|says:} {3.1|Be} {4.1|more} {5.1|diligent} {6.1|in your ministrations.}
+AR: {1.1|إِلِيفِيلُونْ} {2.1|بْيِحْكِي:} {3.1|خَلِّيكْ} {4.1|أَكْتَرْ} {5.1|مُجْتَهِدْ} {6.1|بْخِدْمَتَكْ.}
+LA: {1.1|ʾIlīfīlūn} {2.1|byiḥki:} {3.1|khallīk} {4.1|aktar} {5.1|mujtahid} {6.1|bi-khidmatak.}
+
+# dbgods_ely_welcome
+EN: {1.1|Elyvilon} {2.1|says:} {3.1|Go forth} {4.1|and aid} {5.1|the weak!}
+AR: {1.1|إِلِيفِيلُونْ} {2.1|بْيِحْكِي:} {3.1|رُوحْ} {4.1|وْسَاعِدْ} {5.1|الضُّعَفَا!}
+LA: {1.1|ʾIlīfīlūn} {2.1|byiḥki:} {3.1|rūḥ} {4.1|w-sāʿid} {5.1|iḍ-ḍuʿafā!}
+
+# dbgods_fedhas_penance
+EN: {1.1|Fedhas} {2.1|protests} {3.1|your encroaching} {4.1|upon} {5.1|nature.}
+AR: {1.1|فِدْهَاسْ} {2.1|بْيِحْتَجّْ} {2.0|عَلَى} {3.1|تَعَدِّيكْ} {4.1|عَلَى} {5.1|الطَّبِيعَةْ.}
+LA: {1.1|Fidhās} {2.1|byiḥtajj} {2.0|ʿala} {3.1|taʿaddīk} {4.1|ʿala} {5.1|iṭ-ṭabīʿa.}
+
+# dbgods_fedhas_welcome
+EN: {1.1|Fedhas} {2.1|says:} {3.1|Spread} {4.1|life} {5.1|and death.}
+AR: {1.1|فِدْهَاسْ} {2.1|بْيِحْكِي:} {3.1|انْشُرْ} {4.1|الْحَيَاةْ} {5.1|وَالْمَوْتْ.}
+LA: {1.1|Fidhās} {2.1|byiḥki:} {3.1|inshur} {4.1|il-ḥayāh} {5.1|w-il-mawt.}
+
+# dbgods_fedhas_death
+EN: {1.1|Fedhas} {2.1|appreciates} {3.1|your contribution} {4.1|to the} {5.1|ecosystem.}
+AR: {1.1|فِدْهَاسْ} {2.1|بْيِقَدِّرْ} {3.1|مُسَاهَمَتَكْ} {4.1|بِالنِّظَامْ} {5.1|الْبِيئِيّْ.}
+LA: {1.1|Fidhās} {2.1|byiqaddir} {3.1|musāhamatak} {4.1|bin-niẓām} {5.1|il-bīʾiyy.}
+
+# dbgods_gozag_welcome
+EN: {1.1|Gozag} {2.1|says:} {3.1|Greed} {4.1|is good.}
+AR: {1.1|غُوزَاغْ} {2.1|بْيِحْكِي:} {3.1|الطَّمَعْ} {4.1|مْنِيحْ.}
+LA: {1.1|Ghūzāgh} {2.1|byiḥki:} {3.1|iṭ-ṭamaʿ} {4.1|mnīḥ.}
+
+# dbgods_hepli_welcome
+EN: {1.1|Hepliaklqana} {2.1|says:} {3.1|Your past} {4.1|becomes} {5.1|your present!}
+AR: {1.1|هِبْلِيَاقْلْقَانَا} {2.1|بْيِحْكِي:} {3.1|مَاضِيكْ} {4.1|بْصِيرْ} {5.1|حَاضِرَكْ!}
+LA: {1.1|Hiblyāqlqānā} {2.1|byiḥki:} {3.1|māḍīk} {4.1|bṣīr} {5.1|ḥāḍarak!}
+
+# dbgods_hepli_death
+EN: {1.1|Hepliaklqana} {2.1|delivers you} {3.1|to your ancestors.}
+AR: {1.1|هِبْلِيَاقْلْقَانَا} {2.1|بْيِسَلِّمَكْ} {3.1|لِأَجْدَادَكْ.}
+LA: {1.1|Hiblyāqlqānā} {2.1|byisallimak} {3.1|li-ajdādak.}
+
+# dbgods_ignis_welcome
+EN: {1.1|The flames of} {2.1|Ignis} {4.1|gently} {3.1|warm you.}
+AR: {1.1|لَهِيبْ} {2.1|إِغْنِيسْ} {3.1|بْيِدَفِّيكْ} {4.1|بِلُطْفْ.}
+LA: {1.1|lahīb} {2.1|ʾIgnīs} {3.1|byidaffīk} {4.1|bi-luṭf.}
+
+# dbgods_ignis_death
+EN: {1.1|Ignis} {2.1|goes out,} {3.1|and joins you} {4.1|in death.}
+AR: {1.1|إِغْنِيسْ} {2.1|بْيِنْطَفِي،} {3.1|وْبْيِلْحَقَكْ} {4.1|بِالْمَوْتْ.}
+LA: {1.1|ʾIgnīs} {2.1|byinṭafi,} {3.1|w-byilḥaqak} {4.1|bil-mawt.}
+
+# dbgods_jiyva_slime
+EN: {1.1|Slime} {2.1|for the} {3.1|Slime God!}
+AR: {1.1|هُلَامْ} {2.1|لِإِلَهْ} {3.1|الْهُلَامْ!}
+LA: {1.1|hulām} {2.1|li-ʾilāh} {3.1|il-hulām!}
+
+# dbgods_jiyva_flesh
+EN: {1.1|Long live} {3.1|the new} {2.1|flesh!}
+AR: {1.1|يَعِيشْ} {2.1|اللَّحْمْ} {3.1|الْجْدِيدْ!}
+LA: {1.1|yaʿīsh} {2.1|il-laḥm} {3.1|il-jdīd!}
+
+# dbgods_jiyva_remains
+EN: {1.1|Jiyva} {2.1|sends a} {3.1|jelly} {4.1|to digest} {5.1|your remains.}
+AR: {1.1|جِيفَا} {2.1|بْتِبْعَتْ} {3.1|هُلَامَةْ} {4.1|تْهَضِمْ} {5.1|بَقَايَاكْ.}
+LA: {1.1|Jīfā} {2.1|btibʿat} {3.1|hulāme} {4.1|thḍim} {5.1|baqāyāk.}
+
+# dbgods_jiyva_equipment
+EN: {1.1|Jiyva} {2.1|sends a} {3.1|jelly} {4.1|to digest} {5.1|your equipment.}
+AR: {1.1|جِيفَا} {2.1|بْتِبْعَتْ} {3.1|هُلَامَةْ} {4.1|تْهَضِمْ} {5.1|عِدَّتَكْ.}
+LA: {1.1|Jīfā} {2.1|btibʿat} {3.1|hulāme} {4.1|thḍim} {5.1|ʿiddatak.}
+
+# dbgods_kiku_welcome
+EN: {1.1|Kikubaaqudgha} {2.1|says:} {3.1|Spread} {6.1|unending} {4.1|ruin} {5.1|and despair!}
+AR: {1.1|كِيكُوبَاكُدْغَا} {2.1|بْيِحْكِي:} {3.1|انْشُرْ} {4.1|خَرَابْ} {5.1|وْيَأْسْ} {6.1|مَا} {6.1|بِيِخْلَصْ!}
+LA: {1.1|Kīkūbākudghā} {2.1|byiḥki:} {3.1|inshur} {4.1|kharāb} {5.1|w-yaʾs} {6.1|mā} {6.1|byikhlaṣ!}
+
+# dbgods_kiku_death
+EN: {1.1|Kikubaaqudgha} {2.1|rasps:} {3.1|You have failed} {4.1|me!} {5.1|Welcome...} {6.1|death!}
+AR: {1.1|كِيكُوبَاكُدْغَا} {2.1|بْيِخَرْخِشْ:} {3.1|خَيَّبْتَ} {4.1|أَمَلِي!} {5.1|أَهْلًا...} {6.0|يَا} {6.1|مَوْتْ!}
+LA: {1.1|Kīkūbākudghā} {2.1|byikharkhish:} {3.1|khayyabta} {4.1|amali!} {5.1|ahlan...} {6.0|yā} {6.1|mawt!}
+
+# dbgods_kiku_oblivion
+EN: {1.1|Kikubaaqudgha} {2.1|rasps:} {3.1|You have failed} {4.1|me!} {5.1|Welcome...} {6.1|oblivion!}
+AR: {1.1|كِيكُوبَاكُدْغَا} {2.1|بْيِخَرْخِشْ:} {3.1|خَيَّبْتَ} {4.1|أَمَلِي!} {5.1|أَهْلًا...} {6.0|يَا} {6.1|عَدَمْ!}
+LA: {1.1|Kīkūbākudghā} {2.1|byikharkhish:} {3.1|khayyabta} {4.1|amali!} {5.1|ahlan...} {6.0|yā} {6.1|ʿadam!}
+
+# dbgods_lugonu_welcome
+EN: {1.1|Lugonu} {2.1|says:} {3.1|Spread} {4.1|carnage} {5.1|and corruption!}
+AR: {1.1|لُوغُونُو} {2.1|بْيِحْكِي:} {3.1|انْشُرْ} {4.1|الْمَذْبَحَةْ} {5.1|وَالْفَسَادْ!}
+LA: {1.1|Lūghūnū} {2.1|byiḥki:} {3.1|inshur} {4.1|il-madhbaḥa} {5.1|w-il-fasād!}
+
+# dbgods_lugonu_newgame
+EN: {1.1|Lugonu} {2.1|says:} {3.1|Depart} {3.2|the Abyss} {4.1|and spread} {5.1|corruption,} {6.1|my} {6.1|servant!}
+AR: {1.1|لُوغُونُو} {2.1|بْيِحْكِي:} {3.1|اطْلَعْ} {3.0|مِنْ} {3.2|الْهَاوِيَةْ} {4.1|وَانْشُرْ} {5.1|الْفَسَادْ،} {0.0|يَا} {6.1|خَادِمِي!}
+LA: {1.1|Lūghūnū} {2.1|byiḥki:} {3.1|iṭlaʿ} {3.0|min} {3.2|il-hāwiye} {4.1|w-inshur} {5.1|il-fasād,} {0.0|yā} {6.1|khādimi!}
+
+# dbgods_makhleb_welcome
+EN: {1.1|Blood} {2.1|and souls} {3.1|for Makhleb!}
+AR: {1.1|دَمْ} {2.1|وْأَرْوَاحْ} {3.1|لِمَخْلِبْ!}
+LA: {1.1|damm} {2.1|w-arwāḥ} {3.1|li-Makhlīb!}
+
+# dbgods_nemelex_welcome
+EN: {1.1|Nemelex} {2.1|Xobeh} {3.1|says:} {4.1|It's all} {5.1|in the cards!}
+AR: {1.1|نِيمِلِكْسْ} {2.1|زُوبِهْ} {3.1|بْيِحْكِي:} {4.1|كُلُّهُ} {5.1|بِالْوَرَقْ!}
+LA: {1.1|Nīmilikṣ} {2.1|Zūbih} {3.1|byiḥki:} {4.1|kullu} {5.1|bil-waraq!}
+
+# dbgods_okawaru_penance
+EN: {1.1|Okawaru} {2.1|says:} {3.1|Regain} {4.1|your honour} {5.1|in battle!}
+AR: {1.1|أُوكَاوَارُو} {2.1|بْيِحْكِي:} {3.1|اسْتَرْجِعْ} {4.1|شَرَفَكْ} {5.1|بِالْقِتَالْ!}
+LA: {1.1|ʾŪkāwārū} {2.1|byiḥki:} {3.1|istarjiʿ} {4.1|sharafak} {5.1|bil-qitāl!}
+
+# dbgods_okawaru_welcome
+EN: {1.1|Okawaru} {2.1|says:} {3.1|Bring me} {4.1|glory} {5.1|in combat!}
+AR: {1.1|أُوكَاوَارُو} {2.1|بْيِحْكِي:} {3.1|جِيبْلِي} {4.1|الْمَجْدْ} {5.1|بِالْقِتَالْ!}
+LA: {1.1|ʾŪkāwārū} {2.1|byiḥki:} {3.1|jībli} {4.1|il-majd} {5.1|bil-qitāl!}
+
+# dbgods_pak_penance1
+EN: {1.1|Pakellas} {2.1|says:} {3.1|That's} {4.1|one approach} {5.1|which won't} {6.1|work} {7.1|here.}
+AR: {1.1|بَاكِلَّاسْ} {2.1|بْيِحْكِي:} {3.1|هَادْ} {4.1|أُسْلُوبْ} {5.1|مَا} {6.1|بْيِزْبَطْ} {7.1|هُونْ.}
+LA: {1.1|Pākillās} {2.1|byiḥki:} {3.1|hād} {4.1|ʾuslūb} {5.1|mā} {6.1|byizbaṭ} {7.1|hūn.}
+
+# dbgods_pak_penance2
+EN: {1.1|Pakellas} {2.1|says:} {4.1|Disappointing} {3.1|results} {5.1|so} {6.1|far.}
+AR: {1.1|بَاكِلَّاسْ} {2.1|بْيِحْكِي:} {3.1|النَّتَايِجْ} {4.1|مُخَيِّبَةْ} {5.1|لَحَدّْ} {6.1|هَلَّقْ.}
+LA: {1.1|Pākillās} {2.1|byiḥki:} {3.1|in-natāyij} {4.1|mukhayybe} {5.1|la-ḥadd} {6.1|hallaʾ.}
+
+# dbgods_pak_penance3
+EN: {1.1|Pakellas} {2.1|says:} {3.1|We may} {4.1|have to} {5.1|discontinue} {6.1|the experiment} {7.1|at} {8.1|this rate.}
+AR: {1.1|بَاكِلَّاسْ} {2.1|بْيِحْكِي:} {3.1|شَكْلُنَا} {4.1|لَازِمْ} {5.1|نْوَقِّفْ} {6.1|التَّجْرِبَةْ} {7.1|عَلَى} {8.1|هَالْمُعَدَّلْ.}
+LA: {1.1|Pākillās} {2.1|byiḥki:} {3.1|shaklna} {4.1|lāzim} {5.1|nwaqqif} {6.1|it-tajribe} {7.1|ʿala} {8.1|hal-muʿaddal.}
+
+# dbgods_pak_penance4
+EN: {1.1|Pakellas} {2.1|says:} {3.1|Do not} {4.1|stand} {5.1|in the way} {6.1|of progress!}
+AR: {1.1|بَاكِلَّاسْ} {2.1|بْيِحْكِي:} {3.1|لَا} {4.1|تْوَقَّفْ} {5.1|بِوَجْهْ} {6.1|التَّقَدُّمْ!}
+LA: {1.1|Pākillās} {2.1|byiḥki:} {3.1|lā} {4.1|twaqqaf} {5.1|bi-wajh} {6.1|it-taqaddum!}
+
+# dbgods_pak_welcome1
+EN: {1.1|Pakellas} {2.1|says:} {3.1|Time to} {4.1|continue} {5.1|the experiment.}
+AR: {1.1|بَاكِلَّاسْ} {2.1|بْيِحْكِي:} {3.1|وَقْتْ} {4.1|نْكَمِّلْ} {5.1|التَّجْرِبَةْ.}
+LA: {1.1|Pākillās} {2.1|byiḥki:} {3.1|waqt} {4.1|nkammil} {5.1|it-tajribe.}
+
+# dbgods_pak_welcome2
+EN: {1.1|Pakellas} {2.1|says:} {3.1|Time} {4.1|to find} {5.1|some} {8.1|more} {7.1|test} {6.1|subjects.}
+AR: {1.1|بَاكِلَّاسْ} {2.1|بْيِحْكِي:} {3.1|وَقْتْ} {4.1|نِلَاقِي} {5.1|شْوَيِّةْ} {6.1|عَيِّنَاتْ} {7.1|تَجْرِيبِيِّةْ} {8.1|كَمَانْ.}
+LA: {1.1|Pākillās} {2.1|byiḥki:} {3.1|waqt} {4.1|nilāqi} {5.1|shwayyet} {6.1|ʿayyināt} {7.1|tajrībiyye} {8.1|kamān.}
+
+# dbgods_pak_welcome3
+EN: {1.1|Pakellas} {2.1|says:} {3.1|Ready} {4.1|to try out} {5.1|some} {7.1|more} {6.1|devices?}
+AR: {1.1|بَاكِلَّاسْ} {2.1|بْيِحْكِي:} {3.1|جَاهِزْ} {4.1|تْجَرِّبْ} {5.1|شْوَيِّةْ} {6.1|أَجْهِزَةْ} {7.1|كَمَانْ؟}
+LA: {1.1|Pākillās} {2.1|byiḥki:} {3.1|jāhiz} {4.1|tjarrib} {5.1|shwayyet} {6.1|ajhize} {7.1|kamān?}
+
+# dbgods_pak_welcome4
+EN: {1.1|Pakellas} {2.1|says:} {3.1|This} {4.1|is producing} {0.0|some} {7.1|very} {6.1|interesting} {5.1|results.}
+AR: {1.1|بَاكِلَّاسْ} {2.1|بْيِحْكِي:} {3.1|هَادْ} {4.1|بْيِطَلِّعْ} {5.1|نَتَايِجْ} {6.1|مُثِيرَةْ} {7.1|كْتِيرْ.}
+LA: {1.1|Pākillās} {2.1|byiḥki:} {3.1|hād} {4.1|byiṭalliʿ} {5.1|natāyij} {6.1|muthīre} {7.1|ktīr.}
+
+# dbgods_pak_welcome5
+EN: {1.1|Pakellas} {2.1|says:} {3.1|What} {4.1|solutions will} {5.1|you} {6.1|come} {7.1|up} {8.1|with next?}
+AR: {1.1|بَاكِلَّاسْ} {2.1|بْيِحْكِي:} {3.1|أَيّْ} {4.1|حُلُولْ} {5.1|رَحْ} {6.1|تِطْلَعْ} {7.1|فِيهَا} {8.1|بَعْدَيْنْ؟}
+LA: {1.1|Pākillās} {2.1|byiḥki:} {3.1|ʾayy} {4.1|ḥulūl} {5.1|raḥ} {6.1|tiṭlaʿ} {7.1|fīha} {8.1|baʿdēn?}
+
+# dbgods_pak_welcome6
+EN: {1.1|Pakellas} {2.1|says:} {3.1|Progress} {4.1|or} {5.1|perish!}
+AR: {1.1|بَاكِلَّاسْ} {2.1|بْيِحْكِي:} {3.1|تَقَدَّمْ} {4.1|وِلَّا} {5.1|اهْلَكْ!}
+LA: {1.1|Pākillās} {2.1|byiḥki:} {3.1|taqaddam} {4.1|willa} {5.1|ihlak!}
+
+# dbgods_pak_welcome7
+EN: {1.1|Pakellas} {2.1|says:} {3.1|No} {4.1|one} {5.1|tells} {6.1|a} {7.1|god} {8.1|not} {9.1|to} {10.1|play god!}
+AR: {1.1|بَاكِلَّاسْ} {2.1|بْيِحْكِي:} {3.1|مَا} {4.1|حَدَا} {5.1|بْيِقُولْ} {6.1|لِـ}{7.1|إِلَهْ} {8.1|مَا} {9.1|يِلْعَبْ} {10.1|دَوْرْ} {10.1|إِلَهْ!}
+LA: {1.1|Pākillās} {2.1|byiḥki:} {3.1|mā} {4.1|ḥada} {5.1|byiqūl} {6.1|li-}{7.1|ʾilāh} {8.1|mā} {9.1|yilʿab} {10.1|dawr} {10.1|ʾilāh!}
+
+# dbgods_pak_welcome8
+EN: {1.1|Pakellas} {2.1|says:} {3.1|They called me} {4.1|mad...} {5.1|well,} {6.1|we'll} {6.2|show them!}
+AR: {1.1|بَاكِلَّاسْ} {2.1|بْيِحْكِي:} {3.1|سَمَّوْنِي} {4.1|مَجْنُونْ...} {5.1|طَيِّبْ،} {6.1|رَحْ} {6.2|نْفَرْجِيهُمْ!}
+LA: {1.1|Pākillās} {2.1|byiḥki:} {3.1|sammōni} {4.1|majnūn...} {5.1|ṭayyib,} {6.1|raḥ} {6.2|nfarjīhum!}
+
+# dbgods_pak_death1
+EN: {1.1|Pakellas} {2.1|says:} {3.1|Back} {4.1|to the drawing board!}
+AR: {1.1|بَاكِلَّاسْ} {2.1|بْيِحْكِي:} {3.1|رُجُوعْ} {4.1|لِلْمُخَطَّطْ!}
+LA: {1.1|Pākillās} {2.1|byiḥki:} {3.1|rujūʿ} {4.1|lil-mukhaṭṭaṭ!}
+
+# dbgods_pak_death2
+EN: {1.1|Pakellas} {2.1|says:} {4.1|Good} {3.1|help} {5.1|is} {0.0|so} {6.1|hard to} {7.1|find} {8.1|these days!}
+AR: {1.1|بَاكِلَّاسْ} {2.1|بْيِحْكِي:} {3.1|الْمُسَاعِدِينْ} {4.1|الْمْنِيحِينْ} {5.1|صَعْبْ} {0.0|كْتِيرْ} {6.1|إِنَّكْ} {7.1|تِلَاقِيهُمْ} {8.1|هَالْأَيَّامْ!}
+LA: {1.1|Pākillās} {2.1|byiḥki:} {3.1|il-msāʿdīn} {4.1|il-mnīḥīn} {5.1|ṣaʿb} {0.0|ktīr} {6.1|innak} {7.1|tilāqīhum} {8.1|hal-ayyām!}
+
+# dbgods_pak_death3
+EN: {1.1|Pakellas} {2.1|says:} {3.1|Time} {4.1|to find} {5.1|a} {6.1|new assistant...}
+AR: {1.1|بَاكِلَّاسْ} {2.1|بْيِحْكِي:} {3.1|وَقْتْ} {4.1|نِلَاقِي} {5.1|مُسَاعِدْ} {6.1|جْدِيدْ...}
+LA: {1.1|Pākillās} {2.1|byiḥki:} {3.1|waqt} {4.1|nilāqi} {5.1|musāʿid} {6.1|jdīd...}
+
+# dbgods_pak_death4
+EN: {1.1|Pakellas} {1.2|says:} {2.1|That's} {3.1|one} {4.1|more} {5.1|possible} {6.1|approach} {7.1|eliminated.}
+AR: {1.1|بَاكِلَّاسْ} {1.2|بْيِحْكِي:} {2.1|هَادْ} {6.1|أُسْلُوبْ} {5.1|مُمْكِنْ} {3.1|وَاحِدْ} {4.1|كَمَانْ} {7.1|انْشَالْ} {7.1|مِنْ} {7.1|الْحِسَابْ.}
+LA: {1.1|Pākillās} {1.2|byiḥki:} {2.1|hād} {6.1|ʾuslūb} {5.1|mumkin} {3.1|wāḥid} {4.1|kamān} {7.1|inshāl} {7.1|min} {7.1|il-ḥisāb.}
+
+# dbgods_pak_death5
+EN: {1.1|Pakellas} {2.1|says:} {3.1|Time} {4.1|to start} {6.1|the next} {5.1|experiment...}
+AR: {1.1|بَاكِلَّاسْ} {2.1|بْيِحْكِي:} {3.1|وَقْتْ} {4.1|نْبَلِّشْ} {5.1|التَّجْرِبَةْ} {6.1|الْجَّايَةْ...}
+LA: {1.1|Pākillās} {2.1|byiḥki:} {3.1|waqt} {4.1|nballish} {5.1|it-tajribe} {6.1|il-jjāye...}
+
+# dbgods_qaz_penance
+EN: {1.1|Qazlal} {2.1|thunders:} {3.1|Do not} {4.1|interfere with} {6.1|the natural} {5.1|order!}
+AR: {1.1|قَزْلَالْ} {2.1|بْيِرْعَدْ:} {3.1|لَا} {4.1|تْتَدَخَّلْ} {5.1|بِالنِّظَامْ} {6.1|الطَّبِيعِيّْ!}
+LA: {1.1|Qazlāl} {2.1|byirʿad:} {3.1|lā} {4.1|ttdākhal} {5.1|bin-niẓām} {6.1|iṭ-ṭabīʿiyy!}
+
+# dbgods_qaz_welcome
+EN: {1.1|Qazlal} {2.1|says: Let} {3.1|the} {4.1|forces of} {5.1|nature} {6.1|tear it} {7.1|all down!}
+AR: {1.1|قَزْلَالْ} {2.1|بْيِحْكِي:} {3.1|خَلِّي} {4.1|قُوَى} {5.1|الطَّبِيعَةْ} {6.1|تْهَدّْ} {7.1|كُلُّهُ!}
+LA: {1.1|Qazlāl} {2.1|byiḥki:} {3.1|khalli} {4.1|quwa} {5.1|iṭ-ṭabīʿa} {6.1|thadd} {7.1|kullu!}
+
+# dbgods_ru_welcome
+EN: {1.1|Ru} {2.1|says:} {3.1|Cut away} {4.0|your} {5.1|false} {4.1|body!}
+AR: {1.1|رُو} {2.1|بْيِحْكِي:} {3.1|اِقْطَعْ} {4.1|جِسْمَكْ} {5.1|الْمْزَيَّفْ!}
+LA: {1.1|Rū} {2.1|byiḥki:} {3.1|iqṭaʿ} {4.1|jismak} {5.1|il-mzayyaf!}
+
+# dbgods_ru_death
+EN: {1.1|Ru} {2.1|respects} {3.1|your} {4.1|ultimate} {3.1|sacrifice.}
+AR: {1.1|رُو} {2.1|بْيِقَدِّرْ} {3.1|تَضْحِيَتَكْ} {4.1|الْأَخِيرَةْ.}
+LA: {1.1|Rū} {2.1|byiqaddir} {3.1|taḍḥiyatak} {4.1|il-akhīre.}
+
+# dbgods_sif_penance
+EN: {1.1|Sif} {2.1|Muna} {3.1|says:} {4.1|Seek} {5.1|out} {8.1|more} {6.1|knowledge} {7.1|and wisdom.}
+AR: {1.1|سِيفْ} {2.1|مُونَا} {3.1|بْتِحْكِي:} {4.1|دَوِّرْ} {5.1|عَلَى} {6.1|مَعْرِفَةْ} {7.1|وَحِكْمَةْ} {8.1|أَكْتَرْ.}
+LA: {1.1|Sīf} {2.1|Mūnā} {3.1|btiḥki:} {4.1|dawwir} {5.1|ʿala} {6.1|maʿrife} {7.1|w-ḥikme} {8.1|aktar.}
+
+# dbgods_sif_welcome
+EN: {1.1|Sif} {2.1|Muna} {3.1|whispers:} {4.1|I} {5.1|know} {6.1|many} {7.1|secrets...}
+AR: {1.1|سِيفْ} {2.1|مُونَا} {3.1|بْتِهْمِسْ:} {4.1|أَنَا} {5.1|بَعْرِفْ} {6.1|أَسْرَارْ} {7.1|كْثِيرَةْ...}
+LA: {1.1|Sīf} {2.1|Mūnā} {3.1|btihmis:} {4.1|ʾana} {5.1|baʿrif} {6.1|asrār} {7.1|kthīre...}
+
+# dbgods_tso_penance
+EN: {1.1|The} {2.1|Shining One} {3.1|says:} {4.1|Being a martyr} {5.1|may} {6.1|wash away} {7.1|your sin!}
+AR: {1.1|الْوَاحِدْ} {2.1|الْمُشْرِقْ} {3.1|بْيِحْكِي:} {4.1|الشَّهَادَةْ} {5.1|مُمْكِنْ} {6.1|تْمْحِي} {7.1|ذَنْبَكْ!}
+LA: {1.1|il-wāḥid} {2.1|il-mushriq} {3.1|byiḥki:} {4.1|ish-shahāde} {5.1|mumkin} {6.1|tmḥi} {7.1|dhanbak!}
+
+# dbgods_tso_welcome
+EN: {1.1|The} {2.1|Shining One} {3.1|says:} {4.1|Lead the} {5.1|forces} {6.1|of light} {7.1|to victory!}
+AR: {1.1|الْوَاحِدْ} {2.1|الْمُشْرِقْ} {3.1|بْيِحْكِي:} {4.1|قُودْ} {5.1|قُوَّاتْ} {6.1|النُّورْ} {7.1|لِلنَّصْرْ!}
+LA: {1.1|il-wāḥid} {2.1|il-mushriq} {3.1|byiḥki:} {4.1|qūd} {5.1|quwwāt} {6.1|in-nūr} {7.1|lin-naṣr!}
+
+# dbgods_trog_penance
+EN: {1.1|Trog} {2.1|rages:} {3.1|Kill them} {4.1|all!}
+AR: {1.1|تْرُوغْ} {2.1|بْيِهَاجْ:} {3.1|اِقْتُلْهُمْ} {4.1|كُلَّهُمْ!}
+LA: {1.1|Trūgh} {2.1|byihāj:} {3.1|iqtulhum} {4.1|kullhum!}
+
+# dbgods_trog_welcome
+EN: {1.1|Trog} {2.1|says:} {3.1|Kill them} {4.1|all!}
+AR: {1.1|تْرُوغْ} {2.1|بْيِحْكِي:} {3.1|اِقْتُلْهُمْ} {4.1|كُلَّهُمْ!}
+LA: {1.1|Trūgh} {2.1|byiḥki:} {3.1|iqtulhum} {4.1|kullhum!}
+
+# dbgods_usk_welcome
+EN: {1.1|Uskayaw} {2.1|says:} {3.1|Surrender} {4.1|yourself} {5.1|to the rhythm!}
+AR: {1.1|أُوسْكَايَوْ} {2.1|بْيِحْكِي:} {3.1|سَلِّمْ} {4.1|نَفْسَكْ} {5.1|لِلْإِيقَاعْ!}
+LA: {1.1|ʾŪskāyāw} {2.1|byiḥki:} {3.1|sallim} {4.1|nafsak} {5.1|lil-ʾīqāʿ!}
+
+# dbgods_usk_death
+EN: {1.1|Your body} {2.1|falls} {3.1|in} {5.1|perfect} {4.1|tune with the rhythm.}
+AR: {1.1|جِسْمَكْ} {2.1|بْيِوْقَعْ} {3.1|عَلَى} {4.1|إِيقَاعْ} {5.1|كَامِلْ.}
+LA: {1.1|jismak} {2.1|byiwqaʿ} {3.1|ʿala} {4.1|ʾīqāʿ} {5.1|kāmil.}
+
+# dbgods_vehumet_welcome
+EN: {1.1|Vehumet} {2.1|says:} {3.1|Let it} {4.1|end} {5.1|in} {6.1|hellfire!}
+AR: {1.1|فِيهُومِتْ} {2.1|بْيِحْكِي:} {3.1|خَلِّيهَا} {4.1|تِنْتَهِي} {5.1|بْنَارْ} {6.1|جَهَنَّمْ!}
+LA: {1.1|Fīhūmit} {2.1|byiḥki:} {3.1|khallīha} {4.1|tintahi} {5.1|b-nār} {6.1|jahannam!}
+
+# dbgods_wu_welcome
+EN: {1.1|The} {2.1|Council says:} {3.1|Follow the} {4.1|path} {5.1|of wisdom} {6.1|and battle!}
+AR: {1.1|الْمَجْلِسْ} {2.1|بْيِحْكِي:} {3.1|اِتْبَعْ} {4.1|طَرِيقْ} {5.1|الْحِكْمَةْ} {6.1|وَالْقِتَالْ!}
+LA: {1.1|il-majlis} {2.1|byiḥki:} {3.1|itbaʿ} {4.1|ṭarīq} {5.1|il-ḥikme} {6.1|w-il-qitāl!}
+
+# dbgods_xom_bored
+EN: {1.1|"I} {2.1|wonder} {3.1|what} {4.1|else} {5.1|is on..."}
+AR: {1.1|«يَا} {2.1|تَرَى} {3.1|شُو} {4.1|كَمَانْ} {5.1|مَعْرُوضْ...»}
+LA: {1.1|“yā} {2.1|tara} {3.1|shū} {4.1|kamān} {5.1|maʿrūḍ...”}
+
+# dbgods_xom_newplay
+EN: {1.1|Xom} {2.1|says:} {3.1|A} {4.1|new plaything!}
+AR: {1.1|زُومْ} {2.1|بْيِحْكِي:} {3.1|لُعْبَةْ} {4.1|جْدِيدَةْ!}
+LA: {1.1|Zūm} {2.1|byiḥki:} {3.1|luʿbe} {4.1|jdīde!}
+
+# dbgods_yred_penance
+EN: {1.1|Yredelemnul} {2.1|says:} {3.1|All} {4.1|are} {5.1|equal} {6.1|in} {7.1|death!} {8.1|Holy} {9.1|martyrdom} {10.1|means} {11.1|nothing!}
+AR: {1.1|يْرِيدِلِمْنُلْ} {2.1|بْيِحْكِي:} {3.1|كُلّْ} {4.1|وَاحِدْ} {5.1|مُتْسَاوِي} {6.1|بِـ}{7.1|الْمَوْتْ!} {8.1|الشَّهَادَةْ} {9.1|الْمُقَدَّسَةْ} {10.1|مَا} {10.1|بْتِعْنِي} {11.1|إِشِي!}
+LA: {1.1|Yrīdilimnul} {2.1|byiḥki:} {3.1|kull} {4.1|wāḥid} {5.1|mtsāwi} {6.1|bi-}{7.1|il-mawt!} {8.1|ish-shahāde} {9.1|il-muqaddase} {10.1|mā} {10.1|btiʿni} {11.1|ishi!}
+
+# dbgods_yred_welcome
+EN: {1.1|Yredelemnul} {2.1|says:} {3.1|Carry} {5.1|the black} {4.1|torch!} {6.1|Rouse} {8.1|the idle} {7.1|dead!}
+AR: {1.1|يْرِيدِلِمْنُلْ} {2.1|بْيِحْكِي:} {3.1|اِحْمِلْ} {4.1|الْمِشْعَلْ} {5.1|الْأَسْوَدْ!} {6.1|صَحِّي} {7.1|الْمَوْتَى} {8.1|الْكَسَالَى!}
+LA: {1.1|Yrīdilimnul} {2.1|byiḥki:} {3.1|iḥmil} {4.1|il-mishʿal} {5.1|il-aswad!} {6.1|ṣaḥḥi} {7.1|il-mawtā} {8.1|il-kasāla!}
+
+# dbgods_yred_corpse
+EN: {1.1|Your body} {2.1|rises} {3.1|from the} {3.2|dead} {4.1|as a} {5.1|mindless} {4.1|zombie.}
+AR: {1.1|جِسْمَكْ} {2.1|بْيِقُومْ} {3.1|مِنْ} {3.2|الْمَوْتْ} {4.1|كْزُومْبِي} {5.1|مَا} {5.1|عِنْدُهْ} {5.1|عَقْلْ.}
+LA: {1.1|jismak} {2.1|byiqūm} {3.1|min} {3.2|il-mawt} {4.1|k-zūmbī} {5.1|mā} {5.1|ʿindu} {5.1|ʿaql.}
+
+# dbgods_yred_undead
+EN: {1.1|You join} {2.1|the legions} {3.1|of the} {4.1|undead} {3.1|harvest.}
+AR: {1.1|بْتِلْحَقْ} {2.1|جُيُوشْ} {3.1|حَصَادْ} {4.1|الْمَوْتَى.}
+LA: {1.1|btilḥaq} {2.1|juyūsh} {3.1|ḥaṣād} {4.1|il-mawtā.}
+
+# dbgods_yred_fire
+EN: {1.1|Your body} {2.1|vanishes} {3.1|in a gout} {4.0|of} {5.1|umbral} {4.1|fire.}
+AR: {1.1|جِسْمَكْ} {2.1|بْيِخْتَفِي} {3.1|بْدَفْقَةْ} {4.1|نَارْ} {5.1|ظِلِّيَّةْ.}
+LA: {1.1|jismak} {2.1|byikhtafi} {3.1|b-dafʿet} {4.1|nār} {5.1|ẓilliyye.}
+
+# dbgods_zin_penance
+EN: {1.1|Zin} {2.1|castigates you} {3.1|for} {4.1|your disobedience} {5.1|of the Law.}
+AR: {1.1|زِينْ} {2.1|بْيِوَبِّخَكْ} {3.1|عَلَى} {4.1|عِصْيَانَكْ} {5.1|لِلْقَانُونْ.}
+LA: {1.1|Zīn} {2.1|byiwabbikhak} {3.1|ʿala} {4.1|ʿiṣyānak} {5.1|lil-qānūn.}
+
+# dbgods_zin_welcome
+EN: {1.1|Zin} {2.1|says:} {3.1|Spread} {4.1|the light,} {5.1|my child.}
+AR: {1.1|زِينْ} {2.1|بْيِحْكِي:} {3.1|انْشُرْ} {4.1|النُّورْ،} {5.0|يَا} {5.1|وَلَدِي.}
+LA: {1.1|Zīn} {2.1|byiḥki:} {3.1|inshur} {4.1|in-nūr,} {5.0|yā} {5.1|waladi.}
+
+# dbgods_zot_found
+EN: {1.1|Zot} {0.0|has} {2.1|found you!}
+AR: {1.1|زُوتْ} {2.1|لَقَاكْ!}
+LA: {1.1|Zūt} {2.1|laqāk!}
+
+# dbgods_zot_unmakes
+EN: {1.1|Zot} {2.1|unmakes you!}
+AR: {1.1|زُوتْ} {2.1|بْيِمْحِيكْ!}
+LA: {1.1|Zūt} {2.1|byimḥīk!}
+
+# dbgods_zot_excises
+EN: {1.1|Zot} {2.1|excises} {2.1|you} {3.1|from} {4.1|existence.}
+AR: {1.1|زُوتْ} {2.1|بْيِشِيلَكْ} {3.1|مِنْ} {4.1|الْوُجُودْ.}
+LA: {1.1|Zūt} {2.1|byishīlak} {3.1|min} {4.1|il-wujūd.}
+
+# dbgods_zot_cease
+EN: {1.1|Zot} {2.1|touches} {2.1|you} {3.1|for a single} {4.1|instant,} {5.1|and you cease} {6.1|to be.}
+AR: {1.1|زُوتْ} {2.1|بْيِلْمَسَكْ} {3.1|لِلَحْظَةْ} {4.1|وَحْدَةْ،} {5.1|وْبْتَبْطَّلْ} {6.1|تْكُونْ.}
+LA: {1.1|Zūt} {2.1|byilmasak} {3.1|lil-laḥẓa} {4.1|waḥde,} {5.1|w-btibaṭṭil} {6.1|tkūn.}
+
+# dbgods_zot_tendrils
+EN: {2.1|Zot}{0.0|'s} {1.1|tendrils} {3.1|burst} {4.1|from} {5.1|within you!}
+AR: {1.1|لَوَامِسْ} {2.1|زُوتْ} {3.1|بْتِنْفَجِرْ} {4.1|مِنْ} {5.1|جُوَّاتَكْ!}
+LA: {1.1|lawāmis} {2.1|Zūt} {3.1|btinfajir} {4.1|min} {5.1|juwwātak!}
+
+# dbgods_zot_reality
+EN: {2.1|Zot}{0.0|'s} {1.1|will} {3.1|forges} {4.1|a} {5.1|new} {4.1|reality,} {6.1|without} {7.1|you} {8.1|in it.}
+AR: {1.1|إِرَادَةْ} {2.1|زُوتْ} {3.1|بْتِصْنَعْ} {4.1|وَاقِعْ} {5.1|جْدِيدْ،} {6.1|مِنْ} {7.1|غَيْرَكْ} {8.1|فِيهْ.}
+LA: {1.1|ʾirādet} {2.1|Zūt} {3.1|btisnaʿ} {4.1|wāqiʿ} {5.1|jdīd,} {6.1|min} {7.1|ghērak} {8.1|fīh.}
+
+# dbgods_zot_snuffs
+EN: {1.1|Zot} {2.1|snuffs you} {3.1|out like} {4.1|a light.}
+AR: {1.1|زُوتْ} {2.1|بْيِطَفِّيكْ} {3.1|زَيّْ} {4.1|ضَوّْ.}
+LA: {1.1|Zūt} {2.1|byiṭaffīk} {3.1|zayy} {4.1|ḍaww.}
+
+# dbgods_zot_mist
+EN: {2.1|Zot}{0.0|'s} {1.1|power} {3.1|takes hold,} {4.1|and you} {4.1|dissolve} {5.1|into a} {6.1|dark} {5.1|mist.}
+AR: {1.1|قُوَّةْ} {2.1|زُوتْ} {3.1|بْتِمْسِكْ} {3.0|فِيكْ،} {4.1|وْبْتِذُوبْ} {5.1|بِضَبَابْ} {6.1|غَامِقْ.}
+LA: {1.1|quwwet} {2.1|Zūt} {3.1|btimsik} {3.0|fīk,} {4.1|w-btidūb} {5.1|bi-ḍabāb} {6.1|ghāmiq.}

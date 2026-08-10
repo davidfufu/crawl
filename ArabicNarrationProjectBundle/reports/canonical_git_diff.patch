@@ -1,0 +1,133 @@
+diff --git a/crawl-ref/docs/options_guide.txt b/crawl-ref/docs/options_guide.txt
+index 96debbbea1..2835ed871e 100644
+--- a/crawl-ref/docs/options_guide.txt
++++ b/crawl-ref/docs/options_guide.txt
+@@ -158,7 +158,9 @@ The contents of this text are:
+                 mouse_input, wiz_mode, explore_mode, char_set, colour,
+                 display_char, feature, mon_glyph, item_glyph,
+                 use_fake_player_cursor, show_player_species,
+-                use_modifier_prefix_keys, language, fake_lang, messaging
++                use_modifier_prefix_keys, language, fake_lang,
++                arabic_narration, arabic_narration_file,
++                arabic_narration_log_missing, messaging
+                 read_persist_options
+ 
+ 5-b     Windows.
+@@ -3176,6 +3178,26 @@ fake_lang = <lang1>[,<lang2>[,...]]
+         Options are: (dwarven|jagerkin|kraut|runes|wide|grunt|butt:<n>)
+         Experiment to find out what they do!
+ 
++arabic_narration = false
++        Displays eligible gameplay narration as three aligned lines: fully
++        vocalized Jordanian Arabic, learner-friendly romanization, and the
++        original English. Matching semantic groups use the same colour on all
++        three lines. The map, player stat panel, prompts, inventory, equipment,
++        and examination text are not changed. This works in console and local
++        Tiles builds. Restart Crawl after changing the narration catalog.
++
++arabic_narration_file = narration/ar-JO.json
++        Selects the editable narration catalog relative to Crawl's dat/
++        directory. See docs/arabic_narration.md for its JSON format. Arabic is
++        written in normal logical Unicode order; Crawl handles the visual
++        shaping needed by its cell-based renderers.
++
++arabic_narration_log_missing = true
++        When arabic_narration is enabled, record each eligible English message
++        not found in the catalog in narration-missing-ar-JO.txt in the save
++        directory. Untranslated messages still appear in the three-line layout
++        with a conspicuous Arabic/romanization marker and the original English.
++
+ messaging = true
+         If set to true, this allows you to receive DGL messages sent
+         by other players. (This setting only applies on the online servers).
+diff --git a/crawl-ref/source/Makefile b/crawl-ref/source/Makefile
+index 0b341fe5d0..6a401d9851 100644
+--- a/crawl-ref/source/Makefile
++++ b/crawl-ref/source/Makefile
+@@ -1574,6 +1574,7 @@ endif
+ 	mkdir -p $(datadir_fp)/dat/database
+ 	mkdir -p $(datadir_fp)/dat/defaults
+ 	mkdir -p $(datadir_fp)/dat/descript
++	mkdir -p $(datadir_fp)/dat/narration
+ 	for LANG in $(LANGUAGES); \
+ 		do mkdir -p $(datadir_fp)/dat/descript/$$LANG; \
+ 	done
+@@ -1592,6 +1593,7 @@ endif
+ 	$(COPY)   dat/clua/*.lua $(datadir_fp)/dat/clua/
+ 	$(COPY_R) dat/database/* $(datadir_fp)/dat/database/
+ 	$(COPY_R) dat/defaults/* $(datadir_fp)/dat/defaults/
++	$(COPY) dat/narration/ar-JO.json $(datadir_fp)/dat/narration/
+ 	$(COPY) dat/descript/*.txt $(datadir_fp)/dat/descript/
+ 	for LANG in $(LANGUAGES); \
+ 		do $(COPY) dat/descript/$$LANG/*.txt $(datadir_fp)/dat/descript/$$LANG; \
+diff --git a/crawl-ref/source/Makefile.obj b/crawl-ref/source/Makefile.obj
+index 704b95290b..214eddb265 100644
+--- a/crawl-ref/source/Makefile.obj
++++ b/crawl-ref/source/Makefile.obj
+@@ -170,6 +170,7 @@ mon-util.o \
+ monster.o \
+ movement.o \
+ mutation.o \
++narration-arabic.o \
+ nearby-danger.o \
+ newgame.o \
+ ng-init.o \
+diff --git a/crawl-ref/source/initfile.cc b/crawl-ref/source/initfile.cc
+index 27ec70201b..5fecb6c33c 100644
+--- a/crawl-ref/source/initfile.cc
++++ b/crawl-ref/source/initfile.cc
+@@ -351,6 +351,10 @@ const vector<GameOption*> game_options::build_options_list()
+             }),
+         new StringGameOption(SIMPLE_NAME(fake_lang), "", false,
+             [this]() { set_fake_langs(fake_lang); }),
++        new BoolGameOption(SIMPLE_NAME(arabic_narration), false),
++        new BoolGameOption(SIMPLE_NAME(arabic_narration_log_missing), true),
++        new StringGameOption(SIMPLE_NAME(arabic_narration_file),
++                             "narration/ar-JO.json", true),
+ 
+ #ifdef DGAMELAUNCH
+         // for DGL builds, determined from server config / command line only
+diff --git a/crawl-ref/source/message.cc b/crawl-ref/source/message.cc
+index fbd2ff1048..10fbdccabb 100644
+--- a/crawl-ref/source/message.cc
++++ b/crawl-ref/source/message.cc
+@@ -21,6 +21,7 @@
+ #include "menu.h"
+ #include "monster.h"
+ #include "mon-util.h"
++#include "narration-arabic.h"
+ #include "notes.h"
+ #include "output.h"
+ #include "religion.h"
+@@ -1585,7 +1586,16 @@ static void _mpr(string text, msg_channel_type channel, int param, bool nojoin,
+         fs.filter_lang();
+     text = fs.to_colour_string();
+ 
+-    message_line msg = message_line(text, channel, param, join);
++    string narrated_text;
++    const bool narrated = render_arabic_narration(text, channel,
++                                                   narrated_text);
++    if (narrated)
++        text = narrated_text;
++
++    // A narration record is already a deliberately arranged three-line unit.
++    // Never merge it with an adjacent short message.
++    message_line msg = message_line(text, channel, param,
++                                    narrated ? false : join);
+     buffer.add(msg);
+ 
+     if (!crawl_state.io_inited)
+diff --git a/crawl-ref/source/options.h b/crawl-ref/source/options.h
+index 4c1d5453af..c053542ccf 100644
+--- a/crawl-ref/source/options.h
++++ b/crawl-ref/source/options.h
+@@ -844,6 +844,9 @@ public:
+     const char*         lang_name;        // Database name of the language.
+     string fake_lang;
+     vector<flang_entry> fake_langs;       // The fake language(s) in use.
++    bool arabic_narration;                // Three-line Arabic message mode.
++    bool arabic_narration_log_missing;    // Log untranslated narration lines.
++    string arabic_narration_file;         // Editable aligned narration catalog.
+     bool has_fake_lang(flang_t flang)
+     {
+         return any_of(begin(fake_langs), end(fake_langs),

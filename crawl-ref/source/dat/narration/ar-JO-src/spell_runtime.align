@@ -1,0 +1,27 @@
+// Static player-facing spell runtime narration not covered by the broader combat catalog.
+// spl-clouds.cc
+
+# spell_runtime_cloud_already_here
+EN: {1.1|There's} {2.1|already} {3.1|a cloud} {4.1|here!}
+AR: {1.1|فِي} {2.1|أَصْلًا} {3.1|سَحَابِة} {4.1|هُونْ!}
+LA: {1.1|fī} {2.1|ʾaṣlan} {3.1|saḥābe} {4.1|hōn!}
+
+# spell_runtime_volatile_blastmotes_flare
+EN: {1.1|A cloud} {2.3|of} {2.2|volatile} {2.1|blastmotes} {3.1|flares up} {4.1|around you!} {5.1|Run!}
+AR: {1.1|سَحَابِة} {2.3|مِنْ} {2.1|بْلَاسْتْمُوتْس} {2.2|مُتَطَايِرِة} {3.1|بْتِلْمَعْ} {4.1|حَوَالَيْكْ!} {5.1|إِهْرُبْ!}
+LA: {1.1|saḥābe} {2.3|min} {2.1|blāstmōts} {2.2|mutaṭāyire} {3.1|btilmaʿ} {4.1|ḥawālēk!} {5.1|ihrub!}
+
+# spell_runtime_blessed_fire_surrounds
+EN: {1.2|Blessed} {1.1|fire} {2.1|suddenly} {3.1|surrounds} {3.2|you!}
+AR: {1.1|نَارْ} {1.2|مُبَارَكَة} {2.1|فَجْأَة} {3.1|بْتِحِيطْ} {3.2|فِيكْ!}
+LA: {1.1|nār} {1.2|mubārake} {2.1|fajʾa} {3.1|btiḥīṭ} {3.2|fīk!}
+
+# spell_runtime_air_toxic_fumes
+EN: {1.1|The air} {2.1|fills with} {3.2|toxic} {3.1|fumes!}
+AR: {1.1|الْهَوَا} {2.1|بْيِتْعَبَّى} {2.1|بِ} {3.1|أَبْخِرَة} {3.2|سَامَّة!}
+LA: {1.1|il-hawa} {2.1|byitʿabba} {2.1|bi} {3.1|ʾabkhire} {3.2|sāmme!}
+
+# spell_runtime_no_space_poison
+EN: {1.1|There's no} {2.2|open} {2.1|space} {3.1|to fill} {4.1|with poison.}
+AR: {1.1|مَا} {1.1|فِي} {2.1|مَكَانْ} {2.2|فَاضِي} {3.1|تْعَبِّيهْ} {4.1|سُمّْ.}
+LA: {1.1|mā} {1.1|fī} {2.1|makān} {2.2|fāḍi} {3.1|tʿabbīh} {4.1|summ.}

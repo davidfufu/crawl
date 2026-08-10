@@ -21,6 +21,7 @@
 #include "menu.h"
 #include "monster.h"
 #include "mon-util.h"
+#include "narration-arabic.h"
 #include "notes.h"
 #include "output.h"
 #include "religion.h"
@@ -1585,7 +1586,16 @@ static void _mpr(string text, msg_channel_type channel, int param, bool nojoin,
         fs.filter_lang();
     text = fs.to_colour_string();
 
-    message_line msg = message_line(text, channel, param, join);
+    string narrated_text;
+    const bool narrated = render_arabic_narration(text, channel,
+                                                   narrated_text);
+    if (narrated)
+        text = narrated_text;
+
+    // A narration record is already a deliberately arranged three-line unit.
+    // Never merge it with an adjacent short message.
+    message_line msg = message_line(text, channel, param,
+                                    narrated ? false : join);
     buffer.add(msg);
 
     if (!crawl_state.io_inited)

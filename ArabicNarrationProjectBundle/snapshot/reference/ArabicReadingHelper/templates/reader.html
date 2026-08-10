@@ -1,0 +1,539 @@
+{% extends "base.html" %}
+
+{% block title %}{{ title }} - Arabic Reading Helper{% endblock %}
+
+{% block header_title %}{{ title }}{% endblock %}
+
+{% block header_controls %}
+{% if chapter_num %}
+<div class="chapter-nav">
+    <div class="nav-buttons">
+        {% if prev_chapter %}
+        <a href="chapter_{{ prev_chapter }}.html" class="nav-btn prev-btn" title="Previous Chapter">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/>
+            </svg>
+            <span class="nav-btn-text">Prev</span>
+        </a>
+        {% else %}
+        <span class="nav-btn prev-btn disabled">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/>
+            </svg>
+            <span class="nav-btn-text">Prev</span>
+        </span>
+        {% endif %}
+    </div>
+
+    <div class="chapter-selector">
+        <select id="chapter-select" onchange="if(this.value) window.location.href=this.value">
+            {% if chapter_list %}
+                {% for ch in chapter_list %}
+                <option value="chapter_{{ ch.num }}.html" {% if ch.num == chapter_num %}selected{% endif %}>
+                    Chapter {{ ch.num }}{% if ch.title %}: {{ ch.title[:30] }}{% if ch.title|length > 30 %}...{% endif %}{% endif %}
+                </option>
+                {% endfor %}
+            {% else %}
+                {% for i in range(1, total_chapters + 1) %}
+                <option value="chapter_{{ i }}.html" {% if i == chapter_num %}selected{% endif %}>
+                    Chapter {{ i }}
+                </option>
+                {% endfor %}
+            {% endif %}
+        </select>
+    </div>
+
+    <div class="chapter-info">
+        <span class="chapter-current">{{ chapter_num }}</span>
+        <span class="chapter-separator">of</span>
+        <span class="chapter-total">{{ total_chapters }}</span>
+    </div>
+
+    <div class="nav-buttons">
+        {% if next_chapter %}
+        <a href="chapter_{{ next_chapter }}.html" class="nav-btn next-btn" title="Next Chapter">
+            <span class="nav-btn-text">Next</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M8.59 16.59L10 18l6-6-6-6-1.41 1.41L13.17 12z"/>
+            </svg>
+        </a>
+        {% else %}
+        <span class="nav-btn next-btn disabled">
+            <span class="nav-btn-text">Next</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M8.59 16.59L10 18l6-6-6-6-1.41 1.41L13.17 12z"/>
+            </svg>
+        </span>
+        {% endif %}
+    </div>
+</div>
+{% endif %}
+<div class="header-controls-row">
+    <div class="layer-toggles">
+        <label><input type="checkbox" id="toggle-arabic" checked> Arabic</label>
+        <label><input type="checkbox" id="toggle-pronunciation" checked> Pronunciation</label>
+        <label><input type="checkbox" id="toggle-romanization" checked> Romanization</label>
+        <label><input type="checkbox" id="toggle-translation" checked> Translation</label>
+        <label><input type="checkbox" id="toggle-arabic-aligned" checked> Arabic (aligned)</label>
+        <label><input type="checkbox" id="toggle-diacritics" checked> Diacritics (tashkeel)</label>
+    </div>
+    <button class="minigame-btn" onclick="window.open('flashcards.html', 'flashcards', 'width=520,height=780')" title="Practice Sun/Moon letters">
+        ☀☾ Sun/Moon Game
+    </button>
+    <button class="minigame-btn diacritics-btn" onclick="window.open('diacritics.html', 'diacritics', 'width=540,height=820')" title="Practice diacritics (tashkeel)">
+        ✦ Diacritics Game
+    </button>
+    <div class="font-selector">
+        <label for="arabic-font">Font:</label>
+        <select id="arabic-font">
+            <optgroup label="Modern (Sans-serif)">
+                <option value="'Cairo', sans-serif">Cairo</option>
+                <option value="'Tajawal', sans-serif">Tajawal</option>
+                <option value="'IBM Plex Sans Arabic', sans-serif">IBM Plex Sans Arabic</option>
+                <option value="'Almarai', sans-serif">Almarai</option>
+                <option value="'Noto Sans Arabic', sans-serif">Noto Sans Arabic</option>
+            </optgroup>
+            <optgroup label="Traditional (Serif)">
+                <option value="'Amiri', serif">Amiri</option>
+                <option value="'Scheherazade New', serif">Scheherazade New</option>
+                <option value="'Noto Naskh Arabic', serif" selected>Noto Naskh Arabic</option>
+                <option value="'Lateef', serif">Lateef</option>
+                <option value="'Reem Kufi', sans-serif">Reem Kufi</option>
+            </optgroup>
+        </select>
+    </div>
+</div>
+{% endblock %}
+
+{% block content %}
+<div class="content-wrapper">
+    <div class="reading-container">
+        {% for segment in segments %}
+        <div class="text-segment" data-segment-id="{{ loop.index0 }}">
+            <div class="layer arabic" dir="rtl" lang="ar">
+                <button class="play-segment-btn" title="Play this line">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M8 5v14l11-7z"/>
+                    </svg>
+                </button>
+                {% for word in segment.words %}
+                <span class="word" data-word-id="{{ loop.index0 }}">{{ word.arabic }}</span>
+                {% endfor %}
+            </div>
+            <div class="layer romanization">
+                {% for word in segment.words %}
+                <span class="word" data-word-id="{{ loop.index0 }}">{{ word.romanization }}</span>
+                {% endfor %}
+            </div>
+            <div class="layer translation">
+                {% for word in segment.words %}
+                <span class="word" data-word-id="{{ loop.index0 }}">{{ word.translation }}</span>
+                {% endfor %}
+            </div>
+            <div class="layer arabic-aligned" lang="ar">
+                {% for word in segment.words %}
+                <span class="word" data-word-id="{{ loop.index0 }}">{{ word.arabic }}</span>
+                {% endfor %}
+            </div>
+            <div class="layer pronunciation">
+                {% for word in segment.words %}
+                <span class="word" data-word-id="{{ loop.index0 }}">{{ word.pronunciation }}</span>
+                {% endfor %}
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+
+    <aside class="side-panel" id="sidePanel">
+        <div class="side-panel-header">
+            <h3>Letter Breakdown</h3>
+            <button class="close-panel" id="closePanelBtn">&times;</button>
+        </div>
+        <div class="side-panel-content">
+            <div class="selected-word" id="selectedWord">
+                <p class="hint">Click on an Arabic word to see its letter breakdown</p>
+            </div>
+            <div class="letter-grid" id="letterGrid"></div>
+        </div>
+    </aside>
+</div>
+{% endblock %}
+
+{% block extra_scripts %}
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    // Arabic letter information database
+    const arabicLetters = {
+        'ا': { name: 'Alif', nameAr: 'أَلِف', sound: 'ā / a / ʾ', type: 'long vowel / glottal stop' },
+        'أ': { name: 'Alif with Hamza', nameAr: 'أَلِف هَمْزَة', sound: 'ʾa', type: 'glottal stop' },
+        'إ': { name: 'Alif with Hamza below', nameAr: 'أَلِف هَمْزَة', sound: 'ʾi', type: 'glottal stop' },
+        'آ': { name: 'Alif Madda', nameAr: 'أَلِف مَدَّة', sound: 'ʾā', type: 'glottal stop + long a' },
+        'ب': { name: 'Ba', nameAr: 'بَاء', sound: 'b', type: 'consonant' },
+        'ت': { name: 'Ta', nameAr: 'تَاء', sound: 't', type: 'consonant' },
+        'ث': { name: 'Tha', nameAr: 'ثَاء', sound: 'th (θ)', type: 'consonant' },
+        'ج': { name: 'Jim', nameAr: 'جِيم', sound: 'j / dʒ', type: 'consonant' },
+        'ح': { name: 'Ha', nameAr: 'حَاء', sound: 'ḥ (ħ)', type: 'consonant (pharyngeal)' },
+        'خ': { name: 'Kha', nameAr: 'خَاء', sound: 'kh (x)', type: 'consonant' },
+        'د': { name: 'Dal', nameAr: 'دَال', sound: 'd', type: 'consonant' },
+        'ذ': { name: 'Dhal', nameAr: 'ذَال', sound: 'dh (ð)', type: 'consonant' },
+        'ر': { name: 'Ra', nameAr: 'رَاء', sound: 'r', type: 'consonant' },
+        'ز': { name: 'Zay', nameAr: 'زَاي', sound: 'z', type: 'consonant' },
+        'س': { name: 'Sin', nameAr: 'سِين', sound: 's', type: 'consonant' },
+        'ش': { name: 'Shin', nameAr: 'شِين', sound: 'sh (ʃ)', type: 'consonant' },
+        'ص': { name: 'Sad', nameAr: 'صَاد', sound: 'ṣ (sˤ)', type: 'emphatic consonant' },
+        'ض': { name: 'Dad', nameAr: 'ضَاد', sound: 'ḍ (dˤ)', type: 'emphatic consonant' },
+        'ط': { name: 'Ta (emphatic)', nameAr: 'طَاء', sound: 'ṭ (tˤ)', type: 'emphatic consonant' },
+        'ظ': { name: 'Dha (emphatic)', nameAr: 'ظَاء', sound: 'ẓ (ðˤ)', type: 'emphatic consonant' },
+        'ع': { name: 'Ayn', nameAr: 'عَيْن', sound: 'ʿ (ʕ)', type: 'consonant (pharyngeal)' },
+        'غ': { name: 'Ghayn', nameAr: 'غَيْن', sound: 'gh (ɣ)', type: 'consonant' },
+        'ف': { name: 'Fa', nameAr: 'فَاء', sound: 'f', type: 'consonant' },
+        'ق': { name: 'Qaf', nameAr: 'قَاف', sound: 'q', type: 'consonant (uvular)' },
+        'ك': { name: 'Kaf', nameAr: 'كَاف', sound: 'k', type: 'consonant' },
+        'ل': { name: 'Lam', nameAr: 'لَام', sound: 'l', type: 'consonant' },
+        'م': { name: 'Mim', nameAr: 'مِيم', sound: 'm', type: 'consonant' },
+        'ن': { name: 'Nun', nameAr: 'نُون', sound: 'n', type: 'consonant' },
+        'ه': { name: 'Ha', nameAr: 'هَاء', sound: 'h', type: 'consonant' },
+        'و': { name: 'Waw', nameAr: 'وَاو', sound: 'w / ū', type: 'consonant / long vowel' },
+        'ي': { name: 'Ya', nameAr: 'يَاء', sound: 'y / ī', type: 'consonant / long vowel' },
+        'ى': { name: 'Alif Maqsura', nameAr: 'أَلِف مَقْصُورَة', sound: 'ā', type: 'long vowel' },
+        'ء': { name: 'Hamza', nameAr: 'هَمْزَة', sound: 'ʾ (ʔ)', type: 'glottal stop' },
+        'ة': { name: 'Ta Marbuta', nameAr: 'تَاء مَرْبُوطَة', sound: 'a / at', type: 'feminine ending' },
+        'ئ': { name: 'Hamza on Ya', nameAr: 'هَمْزَة عَلَى يَاء', sound: 'ʾ', type: 'glottal stop' },
+        'ؤ': { name: 'Hamza on Waw', nameAr: 'هَمْزَة عَلَى وَاو', sound: 'ʾ', type: 'glottal stop' },
+        'ٱ': { name: 'Alif Wasla', nameAr: 'أَلِف وَصْلَة', sound: '(silent)', type: 'connecting alif' },
+        // Diacritics (Tashkeel)
+        'َ': { name: 'Fatha', nameAr: 'فَتْحَة', sound: 'a', type: 'short vowel' },
+        'ُ': { name: 'Damma', nameAr: 'ضَمَّة', sound: 'u', type: 'short vowel' },
+        'ِ': { name: 'Kasra', nameAr: 'كَسْرَة', sound: 'i', type: 'short vowel' },
+        'ْ': { name: 'Sukun', nameAr: 'سُكُون', sound: '(no vowel)', type: 'vowel absence' },
+        'ّ': { name: 'Shadda', nameAr: 'شَدَّة', sound: '(doubles letter)', type: 'gemination' },
+        'ً': { name: 'Fathatan', nameAr: 'فَتْحَتَان', sound: 'an', type: 'nunation' },
+        'ٌ': { name: 'Dammatan', nameAr: 'ضَمَّتَان', sound: 'un', type: 'nunation' },
+        'ٍ': { name: 'Kasratan', nameAr: 'كَسْرَتَان', sound: 'in', type: 'nunation' },
+    };
+
+    // Layer toggle functionality
+    const toggles = {
+        'toggle-arabic': 'arabic',
+        'toggle-pronunciation': 'pronunciation',
+        'toggle-romanization': 'romanization',
+        'toggle-translation': 'translation',
+        'toggle-arabic-aligned': 'arabic-aligned'
+    };
+
+    Object.entries(toggles).forEach(([toggleId, className]) => {
+        const toggle = document.getElementById(toggleId);
+        if (toggle) {
+            toggle.addEventListener('change', function() {
+                const layers = document.querySelectorAll(`.layer.${className}`);
+                layers.forEach(layer => {
+                    layer.style.display = this.checked ? 'block' : 'none';
+                });
+            });
+        }
+    });
+
+    // Diacritics toggle: strip/restore tashkeel on Arabic layers
+    const diacriticsRegex = /[ً-ٰٟۖ-ۭ]/g;
+    function applyDiacritics(show) {
+        document.querySelectorAll('.layer.arabic .word, .layer.arabic-aligned .word').forEach(span => {
+            if (!span.dataset.arabic) {
+                span.dataset.arabic = span.textContent;
+            }
+            const original = span.dataset.arabic;
+            span.textContent = show ? original : original.replace(diacriticsRegex, '');
+        });
+    }
+    const diacToggle = document.getElementById('toggle-diacritics');
+    if (diacToggle) {
+        const saved = localStorage.getItem('showDiacritics');
+        if (saved !== null) diacToggle.checked = saved === 'true';
+        applyDiacritics(diacToggle.checked);
+        diacToggle.addEventListener('change', function() {
+            applyDiacritics(this.checked);
+            localStorage.setItem('showDiacritics', this.checked);
+        });
+    }
+
+    // Light pastel colors for word highlighting
+    const wordColors = [
+        'rgba(255, 182, 193, 0.35)',  // light pink
+        'rgba(173, 216, 230, 0.35)',  // light blue
+        'rgba(144, 238, 144, 0.35)',  // light green
+        'rgba(255, 218, 185, 0.35)',  // peach
+        'rgba(221, 160, 221, 0.35)',  // plum
+        'rgba(176, 224, 230, 0.35)',  // powder blue
+        'rgba(255, 255, 186, 0.35)',  // light yellow
+        'rgba(230, 230, 250, 0.35)',  // lavender
+        'rgba(255, 228, 196, 0.35)',  // bisque
+        'rgba(152, 251, 152, 0.35)',  // pale green
+        'rgba(255, 192, 203, 0.35)',  // pink
+        'rgba(175, 238, 238, 0.35)',  // pale turquoise
+        'rgba(250, 250, 210, 0.35)',  // light goldenrod
+        'rgba(216, 191, 216, 0.35)',  // thistle
+        'rgba(240, 255, 240, 0.35)',  // honeydew
+    ];
+
+    // Apply colors to words based on their word-id within each segment
+    document.querySelectorAll('.text-segment').forEach(segment => {
+        const wordIds = new Set();
+        segment.querySelectorAll('.word').forEach(w => wordIds.add(w.dataset.wordId));
+
+        wordIds.forEach(wordId => {
+            const color = wordColors[parseInt(wordId) % wordColors.length];
+            segment.querySelectorAll(`.word[data-word-id="${wordId}"]`).forEach(w => {
+                w.style.backgroundColor = color;
+            });
+        });
+    });
+
+    // Word hover synchronization
+    document.querySelectorAll('.word').forEach(word => {
+        word.addEventListener('mouseenter', function() {
+            const segment = this.closest('.text-segment');
+            const wordId = this.dataset.wordId;
+
+            segment.querySelectorAll(`.word[data-word-id="${wordId}"]`).forEach(w => {
+                w.classList.add('highlighted');
+            });
+        });
+
+        word.addEventListener('mouseleave', function() {
+            const segment = this.closest('.text-segment');
+            const wordId = this.dataset.wordId;
+
+            segment.querySelectorAll(`.word[data-word-id="${wordId}"]`).forEach(w => {
+                w.classList.remove('highlighted');
+            });
+        });
+    });
+
+    // Side panel functionality
+    const sidePanel = document.getElementById('sidePanel');
+    const selectedWordEl = document.getElementById('selectedWord');
+    const letterGrid = document.getElementById('letterGrid');
+    const closePanelBtn = document.getElementById('closePanelBtn');
+
+    // Close panel button
+    closePanelBtn.addEventListener('click', function() {
+        sidePanel.classList.remove('open');
+    });
+
+    // Play segment buttons - word by word with highlighting
+    document.querySelectorAll('.play-segment-btn').forEach(btn => {
+        btn.addEventListener('click', function(e) {
+            e.stopPropagation(); // Don't trigger word click
+            const segment = this.closest('.text-segment');
+            const playBtn = this;
+
+            // Get all Arabic words in this segment
+            const arabicWords = segment.querySelectorAll('.layer.arabic .word');
+            if (arabicWords.length === 0) return;
+
+            // Visual feedback
+            playBtn.classList.add('playing');
+            segment.classList.add('playing');
+
+            // Cancel any ongoing speech
+            speechSynthesis.cancel();
+
+            // Get Arabic voice
+            const voices = speechSynthesis.getVoices();
+            const arabicVoice = voices.find(v => v.lang.startsWith('ar'));
+
+            let currentIndex = 0;
+
+            function highlightWord(wordId) {
+                // Remove previous highlights
+                segment.querySelectorAll('.word.speaking').forEach(w => {
+                    w.classList.remove('speaking');
+                });
+                // Add highlight to all layers for this word
+                segment.querySelectorAll(`.word[data-word-id="${wordId}"]`).forEach(w => {
+                    w.classList.add('speaking');
+                });
+            }
+
+            function clearHighlights() {
+                segment.querySelectorAll('.word.speaking').forEach(w => {
+                    w.classList.remove('speaking');
+                });
+            }
+
+            function speakNextWord() {
+                if (currentIndex >= arabicWords.length) {
+                    // Done speaking all words
+                    clearHighlights();
+                    playBtn.classList.remove('playing');
+                    segment.classList.remove('playing');
+                    return;
+                }
+
+                const wordEl = arabicWords[currentIndex];
+                const wordId = wordEl.dataset.wordId;
+                const wordText = wordEl.textContent.trim();
+
+                // Highlight current word across all layers
+                highlightWord(wordId);
+
+                // Speak this word
+                const utterance = new SpeechSynthesisUtterance(wordText);
+                utterance.lang = 'ar-SA';
+                utterance.rate = 0.8;
+                if (arabicVoice) utterance.voice = arabicVoice;
+
+                utterance.onend = () => {
+                    currentIndex++;
+                    // Small pause between words
+                    setTimeout(speakNextWord, 150);
+                };
+
+                utterance.onerror = () => {
+                    currentIndex++;
+                    setTimeout(speakNextWord, 150);
+                };
+
+                speechSynthesis.speak(utterance);
+            }
+
+            // Start speaking
+            speakNextWord();
+        });
+    });
+
+    // Click on Arabic words to show letter breakdown
+    document.querySelectorAll('.layer.arabic .word').forEach(word => {
+        word.addEventListener('click', function() {
+            const arabicWord = this.textContent.trim();
+            showLetterBreakdown(arabicWord);
+        });
+    });
+
+    // Text-to-speech function for Arabic
+    function speakArabic(text, letterCard) {
+        // Cancel any ongoing speech
+        speechSynthesis.cancel();
+
+        const utterance = new SpeechSynthesisUtterance(text);
+        utterance.lang = 'ar-SA';
+        utterance.rate = 0.7; // Slower for learning
+
+        // Try to find an Arabic voice
+        const voices = speechSynthesis.getVoices();
+        const arabicVoice = voices.find(v => v.lang.startsWith('ar'));
+        if (arabicVoice) {
+            utterance.voice = arabicVoice;
+        }
+
+        // Visual feedback
+        if (letterCard) {
+            letterCard.classList.add('speaking');
+            utterance.onend = () => letterCard.classList.remove('speaking');
+            utterance.onerror = () => letterCard.classList.remove('speaking');
+        }
+
+        speechSynthesis.speak(utterance);
+    }
+
+    // Load voices (they load asynchronously)
+    speechSynthesis.onvoiceschanged = () => speechSynthesis.getVoices();
+
+    // Font selector functionality
+    const fontSelector = document.getElementById('arabic-font');
+    if (fontSelector) {
+        fontSelector.addEventListener('change', function() {
+            const selectedFont = this.value;
+            // Update all Arabic text in the main content
+            document.querySelectorAll('.layer.arabic, .layer.arabic-aligned').forEach(layer => {
+                layer.style.fontFamily = selectedFont;
+            });
+            // Also update side panel Arabic text
+            document.querySelectorAll('.word-display, .letter-char, .letter-name-ar').forEach(el => {
+                el.style.fontFamily = selectedFont;
+            });
+            // Store preference in localStorage
+            localStorage.setItem('arabicFont', selectedFont);
+        });
+
+        // Restore saved font preference
+        const savedFont = localStorage.getItem('arabicFont');
+        if (savedFont) {
+            fontSelector.value = savedFont;
+            fontSelector.dispatchEvent(new Event('change'));
+        }
+    }
+
+    function showLetterBreakdown(word) {
+        // Open the side panel
+        sidePanel.classList.add('open');
+
+        // Show the selected word with play button
+        selectedWordEl.innerHTML = `
+            <div class="word-display" dir="rtl" lang="ar">${word}</div>
+            <button class="play-word-btn" title="Play pronunciation">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M8 5v14l11-7z"/>
+                </svg>
+                Play Word
+            </button>
+        `;
+
+        // Add click handler for word pronunciation
+        selectedWordEl.querySelector('.play-word-btn').addEventListener('click', () => {
+            speakArabic(word, null);
+        });
+
+        // Break down into letters
+        const letters = [...word];
+        letterGrid.innerHTML = '';
+
+        letters.forEach((letter, index) => {
+            const letterInfo = arabicLetters[letter] || {
+                name: 'Unknown',
+                nameAr: '—',
+                sound: '—',
+                type: '—'
+            };
+
+            const letterCard = document.createElement('div');
+            letterCard.className = 'letter-card';
+            letterCard.dataset.letter = letter;
+            letterCard.innerHTML = `
+                <div class="letter-char" dir="rtl" lang="ar">
+                    ${letter}
+                    <span class="play-icon" title="Click to hear pronunciation">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/>
+                        </svg>
+                    </span>
+                </div>
+                <div class="letter-info">
+                    <div class="letter-name">${letterInfo.name}</div>
+                    <div class="letter-name-ar" dir="rtl">${letterInfo.nameAr}</div>
+                    <div class="letter-sound">Sound: ${letterInfo.sound}</div>
+                    <div class="letter-type">${letterInfo.type}</div>
+                </div>
+            `;
+
+            // Click to pronounce the letter sound (not its name)
+            letterCard.addEventListener('click', () => {
+                let textToSpeak = letter;
+                const isDiacritic = /[ً-ٰٟ]/.test(letter);
+                const longVowelOverrides = { 'ا': 'آ', 'و': 'أُو', 'ي': 'إِي' };
+                if (isDiacritic) {
+                    textToSpeak = 'ا' + letter;
+                } else if (letter in longVowelOverrides) {
+                    textToSpeak = longVowelOverrides[letter];
+                } else if (letterInfo.type === 'consonant' || letterInfo.type.includes('emphatic') || letterInfo.type.includes('pharyngeal') || letterInfo.type.includes('uvular') || letterInfo.type.includes('glottal') || letterInfo.type.includes('feminine')) {
+                    // CVV syllable forces TTS to read sound not letter name
+                    textToSpeak = letter + 'َا';
+                }
+                speakArabic(textToSpeak, letterCard);
+            });
+
+            letterGrid.appendChild(letterCard);
+        });
+    }
+});
+</script>
+{% endblock %}

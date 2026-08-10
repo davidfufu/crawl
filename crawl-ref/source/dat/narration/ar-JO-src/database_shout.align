@@ -1,0 +1,91 @@
+// Full unseen monster-shout narration from database/shout.txt.
+
+# dbshout_hear_shout
+EN: {1.1|You hear} {2.1|a shout!}
+AR: {1.1|بْتِسْمَعْ} {2.1|صِيحَة!}
+LA: {1.1|btismaʿ} {2.1|ṣīḥa!}
+
+# dbshout_hear_bark
+EN: {1.1|You hear} {2.1|a bark!}
+AR: {1.1|بْتِسْمَعْ} {2.1|نُبَاحْ!}
+LA: {1.1|btismaʿ} {2.1|nubāḥ!}
+
+# dbshout_hear_howl
+EN: {1.1|You hear} {2.1|a howl!}
+AR: {1.1|بْتِسْمَعْ} {2.1|عُوَاءْ!}
+LA: {1.1|btismaʿ} {2.1|ʿuwāʾ!}
+
+# dbshout_hear_two_shouts
+EN: {1.1|You hear} {2.1|two shouts!}
+AR: {1.1|بْتِسْمَعْ} {2.1|صِيحَتَيْنْ!}
+LA: {1.1|btismaʿ} {2.1|ṣīḥatēn!}
+
+# dbshout_hear_roar
+EN: {1.1|You hear} {2.1|a roar!}
+AR: {1.1|بْتِسْمَعْ} {2.1|زَمْجَرَة!}
+LA: {1.1|btismaʿ} {2.1|zamjare!}
+
+# dbshout_hear_shriek
+EN: {1.1|You hear} {2.0|a} {2.2|hideous} {2.1|shriek!}
+AR: {1.1|بْتِسْمَعْ} {2.1|صَرْخَة} {2.2|بَشِعَة!}
+LA: {1.1|btismaʿ} {2.1|ṣarkhe} {2.2|bashīʿa!}
+
+# dbshout_hear_bellow
+EN: {1.1|You hear} {2.1|a bellow!}
+AR: {1.1|بْتِسْمَعْ} {2.1|خُوَارْ!}
+LA: {1.1|btismaʿ} {2.1|khuwār!}
+
+# dbshout_hear_bleat
+EN: {1.1|You hear} {2.1|a bleat!}
+AR: {1.1|بْتِسْمَعْ} {2.1|ثُغَاءْ!}
+LA: {1.1|btismaʿ} {2.1|thughāʾ!}
+
+# dbshout_hear_trumpeting
+EN: {1.1|You hear} {2.1|a trumpeting!}
+AR: {1.1|بْتِسْمَعْ} {2.1|صَوْتْ} {2.1|بُوقْ!}
+LA: {1.1|btismaʿ} {2.1|ṣawt} {2.1|būq!}
+
+# dbshout_hear_screech
+EN: {1.1|You hear} {2.1|a screech!}
+AR: {1.1|بْتِسْمَعْ} {2.1|صَرِيرْ!}
+LA: {1.1|btismaʿ} {2.1|ṣarīr!}
+
+# dbshout_hear_angry_buzz
+EN: {1.1|You hear} {2.0|an} {2.3|angry} {2.2|buzzing} {2.1|noise.}
+AR: {1.1|بْتِسْمَعْ} {2.1|صَوْتْ} {2.2|طَنِينْ} {2.3|غَاضِبْ.}
+LA: {1.1|btismaʿ} {2.1|ṣawt} {2.2|ṭanīn} {2.3|ghāḍib.}
+
+# dbshout_hear_chilling_moan
+EN: {1.1|You hear} {2.0|a} {2.2|chilling} {2.1|moan.}
+AR: {1.1|بْتِسْمَعْ} {2.1|أَنِينْ} {2.2|مُرْعِبْ.}
+LA: {1.1|btismaʿ} {2.1|ʾanīn} {2.2|murʿib.}
+
+# dbshout_hear_gurgling
+EN: {1.1|You hear} {2.0|a} {2.3|horrible} {2.2|gurgling} {2.1|sound!}
+AR: {1.1|بْتِسْمَعْ} {2.1|صَوْتْ} {2.2|غَرْغَرَة} {2.3|بَشِعْ!}
+LA: {1.1|btismaʿ} {2.1|ṣawt} {2.2|gharghara} {2.3|bashīʿ!}
+
+# dbshout_hear_croak
+EN: {1.1|You hear} {2.1|a croak.}
+AR: {1.1|بْتِسْمَعْ} {2.1|نَقِيقْ.}
+LA: {1.1|btismaʿ} {2.1|naqīq.}
+
+# dbshout_hear_angry_growl
+EN: {1.1|You hear} {2.0|an} {2.2|angry} {2.1|growl.}
+AR: {1.1|بْتِسْمَعْ} {2.1|هَدِيرْ} {2.2|غَاضِبْ.}
+LA: {1.1|btismaʿ} {2.1|hadīr} {2.2|ghāḍib.}
+
+# dbshout_hear_angry_hiss
+EN: {1.1|You hear} {2.0|an} {2.2|angry} {2.1|hiss.}
+AR: {1.1|بْتِسْمَعْ} {2.1|فَحِيسْ} {2.2|غَاضِبْ.}
+LA: {1.1|btismaʿ} {2.1|faḥīs} {2.2|ghāḍib.}
+
+# dbshout_hear_skittering
+EN: {1.1|You hear} {2.0|a} {2.2|skittering} {2.1|sound.}
+AR: {1.1|بْتِسْمَعْ} {2.1|صَوْتْ} {2.2|خَرْبَشَة.}
+LA: {1.1|btismaʿ} {2.1|ṣawt} {2.2|kharbashe.}
+
+# dbshout_hear_faint_skittering
+EN: {1.1|You hear} {2.0|a} {2.3|faint} {2.2|skittering} {2.1|sound.}
+AR: {1.1|بْتِسْمَعْ} {2.1|صَوْتْ} {2.2|خَرْبَشَة} {2.3|خَافِتْ.}
+LA: {1.1|btismaʿ} {2.1|ṣawt} {2.2|kharbashe} {2.3|khāfit.}

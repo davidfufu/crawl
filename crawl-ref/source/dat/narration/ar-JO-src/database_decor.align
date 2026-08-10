@@ -1,0 +1,103 @@
+// Fountains and other full player-facing decoration narration.
+
+# dbdecor_stare_drinking_fountain
+EN: {1.1|You} {1.2|briefly} {1.1|stare} {1.6|at the} {1.4|drinking} {1.3|fountain} {1.5|and sigh.}
+AR: {1.1|بْتِطَلِّعْ} {1.2|لَحْظَة} {1.6|عَ}{1.3|نَافُورَةْ} {1.4|الشُّرُبْ} {1.5|وْبْتِتْنَهَّدْ.}
+LA: {1.1|btiṭalliʿ} {1.2|laḥẓa} {1.6|ʿa-}{1.3|nafūra} {1.4|ish-shurub} {1.5|w-btitnahhad.}
+
+# dbdecor_fountain_crackles_underneath
+EN: {1.1|The fountain} {1.2|crackles} {1.3|underneath you.}
+AR: {1.1|النَّافُورَة} {1.2|بْتِفَرْقِعْ} {1.3|تَحْتَكْ.}
+LA: {1.1|in-nafūra} {1.2|btifarqiʿ} {1.3|taḥtak.}
+
+# dbdecor_small_sip_refreshing
+EN: {1.1|You take} {1.0|a} {1.3|small} {1.2|sip} {1.4|from} {1.5|the fountain.} {2.1|Refreshing.}
+AR: {1.1|بْتَاخُذْ} {1.2|رَشْفَة} {1.3|صَغِيرَة} {1.4|مِنَ} {1.5|النَّافُورَة.} {2.1|مُنْعِشَة.}
+LA: {1.1|btākhudh} {1.2|rashfe} {1.3|ṣaghīre} {1.4|min} {1.5|in-nafūra.} {2.1|munʿishe.}
+
+# dbdecor_small_shocks_surge
+EN: {1.2|Small} {1.1|shocks} {1.3|surge} {1.4|through} {1.5|the fountain.}
+AR: {1.1|صَدَمَاتْ} {1.2|صَغِيرَة} {1.3|بْتِمُرّْ} {1.4|جُوَّا} {1.5|النَّافُورَة.}
+LA: {1.1|ṣadamāt} {1.2|ṣaghīre} {1.3|btimurr} {1.4|juwwa} {1.5|in-nafūra.}
+
+# dbdecor_reflection_flickers
+EN: {1.1|Your reflection} {1.2|flickers} {1.3|strangely} {1.4|in the water.}
+AR: {1.1|اِنْعِكَاسَكْ} {1.2|بْيِرْفْرِفْ} {1.3|بِغَرَابَة} {1.4|بِالْمَيّْ.}
+LA: {1.1|inʿikāsak} {1.2|byirifrif} {1.3|bi-gharābe} {1.4|bil-mayy.}
+
+# dbdecor_fountain_ripples_presence
+EN: {1.1|The fountain} {1.3|briefly} {1.2|ripples} {1.4|from your} {1.6|approaching} {1.5|presence.}
+AR: {1.1|النَّافُورَة} {1.2|بْتِتْمَوَّجْ} {1.3|لَحْظَة} {1.4|مِنْ} {1.5|وُجُودَكْ} {1.6|الْقَرِيبْ.}
+LA: {1.1|in-nafūra} {1.2|btitmawwaj} {1.3|laḥẓa} {1.4|min} {1.5|wujūdak} {1.6|il-qarīb.}
+
+# dbdecor_feel_fleetingly_lighter
+EN: {1.1|You feel} {1.3|fleetingly} {1.2|lighter.}
+AR: {1.1|بْتِحِسّْ} {1.0|حَالَكْ} {1.2|أَخَفّْ} {1.3|لَحْظَة.}
+LA: {1.1|btiḥiss} {1.0|ḥālak} {1.2|akhaff} {1.3|laḥẓa.}
+
+# dbdecor_fleeting_jolt_bravery
+EN: {1.1|You feel} {1.0|a} {1.3|fleeting} {1.2|jolt} {1.4|of bravery.}
+AR: {1.1|بْتِحِسّْ} {1.2|بِدَفْعَة} {1.3|لَحْظِيَّة} {1.4|شَجَاعَة.}
+LA: {1.1|btiḥiss} {1.2|bi-dafʿa} {1.3|laḥẓiyye} {1.4|shajāʿa.}
+
+# dbdecor_nauseous_moment
+EN: {1.1|You feel} {1.2|nauseous} {1.3|for a moment.}
+AR: {1.1|بْتِحِسّْ} {1.0|حَالَكْ} {1.2|غَثْيَانْ} {1.3|لَحْظَة.}
+LA: {1.1|btiḥiss} {1.0|ḥālak} {1.2|ghathyān} {1.3|laḥẓa.}
+
+# dbdecor_emotions_twist
+EN: {1.1|Your emotions} {1.3|uncomfortably} {1.2|twist.}
+AR: {1.1|مَشَاعِرَكْ} {1.2|بْتِلْتَوِي} {1.3|بِإِزْعَاجْ.}
+LA: {1.1|mashāʿirak} {1.2|btiltawi} {1.3|bi-izʿāj.}
+
+# dbdecor_mosquitoes_swarm
+EN: {1.2|Miniscule} {1.1|mosquitoes} {1.3|swarm} {1.5|blood-}{1.4|drunk} {1.6|across the} {1.8|fountain's} {1.7|surface.}
+AR: {1.1|بَعُوضَاتْ} {1.2|صَغِيرَة} {1.3|بْتِحُومْ} {1.4|سَكْرَانَة} {1.5|بِالدَّمّْ} {1.6|عَ}{1.7|سَطْحْ} {1.8|النَّافُورَة.}
+LA: {1.1|baʿūḍāt} {1.2|ṣaghīre} {1.3|btiḥūm} {1.4|sakrāne} {1.5|bid-damm} {1.6|ʿa-}{1.7|saṭḥ} {1.8|in-nafūra.}
+
+# dbdecor_blood_fountain_sobs
+EN: {1.1|The fountain} {1.2|of blood} {1.3|pulses} {1.4|in} {1.5|murmuring} {1.4|sobs.}
+AR: {1.1|نَافُورَةْ} {1.2|الدَّمّْ} {1.3|بْتِنْبُضْ} {1.4|بِنْتِحَابْ} {1.5|هَامِسْ.}
+LA: {1.1|nafūrit} {1.2|id-damm} {1.3|btinbuḍ} {1.4|bi-intiḥāb} {1.5|hāmis.}
+
+# dbdecor_blood_fountain_gushes
+EN: {1.2|The blood} {1.1|fountain} {1.3|gushes} {1.4|with blood,} {2.1|as} {2.3|blood} {2.2|fountains} {2.5|often} {2.4|do.}
+AR: {1.1|نَافُورَةْ} {1.2|الدَّمّْ} {1.3|بْتِتَدَفَّقْ} {1.4|بِالدَّمّْ،} {2.1|زَيّْ} {2.1|مَا} {2.4|بْتِعْمَلْ} {2.2|نَوَافِيرْ} {2.3|الدَّمّْ} {2.5|عَادَة.}
+LA: {1.1|nafūrit} {1.2|id-damm} {1.3|btitadaffaq} {1.4|bid-damm,} {2.1|zayy} {2.1|mā} {2.4|btiʿmal} {2.2|nawāfīr} {2.3|id-damm} {2.5|ʿāde.}
+
+# dbdecor_fountain_eyes_blankly
+EN: {1.2|The fountain's} {1.1|eyes} {1.3|stare} {1.4|blankly} {1.5|through you.}
+AR: {1.1|عُيُونْ} {1.2|النَّافُورَة} {1.3|بْتِطَلِّعْ} {1.4|بِفَرَاغْ} {1.5|مِنْ} {1.5|خِلَالَكْ.}
+LA: {1.1|ʿyūn} {1.2|in-nafūra} {1.3|btiṭalliʿ} {1.4|bi-farāgh} {1.5|min} {1.5|khilālak.}
+
+# dbdecor_fountain_eyes_directions
+EN: {1.2|The fountain's} {1.1|eyes} {1.3|stare} {1.4|idly} {1.5|in all} {1.6|directions.}
+AR: {1.1|عُيُونْ} {1.2|النَّافُورَة} {1.3|بْتِطَلِّعْ} {1.4|بِلَا} {1.4|اهْتِمَامْ} {1.5|بِكُلّْ} {1.6|اِتِّجَاهَاتْ.}
+LA: {1.1|ʿyūn} {1.2|in-nafūra} {1.3|btiṭalliʿ} {1.4|bilā} {1.4|ihtimām} {1.5|bi-kull} {1.6|ittijāhāt.}
+
+# dbdecor_fountain_eyes_nothing
+EN: {1.2|The fountain's} {1.1|eyes} {1.3|stare} {1.4|into nothing.}
+AR: {1.1|عُيُونْ} {1.2|النَّافُورَة} {1.3|بْتِطَلِّعْ} {1.4|بِالْفَرَاغْ.}
+LA: {1.1|ʿyūn} {1.2|in-nafūra} {1.3|btiṭalliʿ} {1.4|bil-farāgh.}
+
+# dbdecor_scry_rejected
+EN: {1.1|You attempt} {1.2|to scry} {1.3|through} {1.4|the fountain,} {2.1|but} {2.3|the Dungeon's} {2.2|magics} {2.4|reject you.}
+AR: {1.1|بْتِحَاوِلْ} {1.2|تِسْتَشْرِفْ} {1.3|مِنْ} {1.3|خِلَالْ} {1.4|النَّافُورَة،} {2.1|بَسّْ} {2.2|سِحِرْ} {2.3|الزَّنْزَانَة} {2.4|بْيِرْفُضَكْ.}
+LA: {1.1|btiḥāwil} {1.2|tistashrif} {1.3|min} {1.3|khilāl} {1.4|in-nafūra,} {2.1|bass} {2.2|siḥir} {2.3|iz-zanzāne} {2.4|byirfuḍak.}
+
+# dbdecor_dungeon_past_visions
+EN: {1.1|You catch} {1.3|brief} {1.2|visions} {1.4|of} {1.6|the Dungeon's} {1.5|past} {1.7|in the} {1.9|fountain's} {1.8|reflection.}
+AR: {1.1|بْتِلْمَحْ} {1.2|رُؤَى} {1.3|قَصِيرَة} {1.4|مِنْ} {1.5|مَاضِي} {1.6|الزَّنْزَانَة} {1.7|بِ}{1.8|انْعِكَاسْ} {1.9|النَّافُورَة.}
+LA: {1.1|btilmaḥ} {1.2|ruʾa} {1.3|qaṣīre} {1.4|min} {1.5|māḍi} {1.6|iz-zanzāne} {1.7|bi-}{1.8|inʿikās} {1.9|in-nafūra.}
+
+# dbdecor_proud_orc_reflection
+EN: {1.1|You look} {1.2|at your reflection} {1.3|in the fountain} {1.4|and see} {1.0|a} {1.6|proud} {1.5|orc.}
+AR: {1.1|بْتِطَلِّعْ} {1.2|عَانْعِكَاسَكْ} {1.3|بِالنَّافُورَة} {1.4|وْبْتِشُوفْ} {1.5|أُورْكْ} {1.6|فَخُورْ.}
+LA: {1.1|btiṭalliʿ} {1.2|ʿa-inʿikāsak} {1.3|bin-nafūra} {1.4|w-btishūf} {1.5|ʾūrk} {1.6|fakhūr.}
+
+// Standalone graffiti sayings only; composition fragments and name generators are excluded.
+
+# dbdecor_graffiti_plog_life
+EN: {1.1|all} {1.2|life} {1.3|begins} {1.4|with "Plog"} {1.5|and ends} {1.6|with "Plog"}
+AR: {1.1|كُلّْ} {1.2|الْحَيَاة} {1.3|بْتِبْلَشْ} {1.4|بِـ«بْلُوغْ»} {1.5|وْبْتِنْتِهِي} {1.6|بِـ«بْلُوغْ»}
+LA: {1.1|kull} {1.2|il-ḥayāh} {1.3|btiblash} {1.4|bi-“Blūgh”} {1.5|w-btintihi} {1.6|bi-“Blūgh”}

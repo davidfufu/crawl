@@ -170,6 +170,7 @@ mon-util.o \
 monster.o \
 movement.o \
 mutation.o \
+narration-arabic.o \
 nearby-danger.o \
 newgame.o \
 ng-init.o \

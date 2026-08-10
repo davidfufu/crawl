@@ -158,7 +158,9 @@ The contents of this text are:
                 mouse_input, wiz_mode, explore_mode, char_set, colour,
                 display_char, feature, mon_glyph, item_glyph,
                 use_fake_player_cursor, show_player_species,
-                use_modifier_prefix_keys, language, fake_lang, messaging
+                use_modifier_prefix_keys, language, fake_lang,
+                arabic_narration, arabic_narration_file,
+                arabic_narration_log_missing, messaging
                 read_persist_options
 
 5-b     Windows.
@@ -3175,6 +3177,26 @@ fake_lang = <lang1>[,<lang2>[,...]]
 
         Options are: (dwarven|jagerkin|kraut|runes|wide|grunt|butt:<n>)
         Experiment to find out what they do!
+
+arabic_narration = false
+        Displays eligible gameplay narration as three aligned lines: fully
+        vocalized Jordanian Arabic, learner-friendly romanization, and the
+        original English. Matching semantic groups use the same colour on all
+        three lines. The map, player stat panel, prompts, inventory, equipment,
+        and examination text are not changed. This works in console and local
+        Tiles builds. Restart Crawl after changing the narration catalog.
+
+arabic_narration_file = narration/ar-JO.json
+        Selects the editable narration catalog relative to Crawl's dat/
+        directory. See docs/arabic_narration.md for its JSON format. Arabic is
+        written in normal logical Unicode order; Crawl handles the visual
+        shaping needed by its cell-based renderers.
+
+arabic_narration_log_missing = true
+        When arabic_narration is enabled, record each eligible English message
+        not found in the catalog in narration-missing-ar-JO.txt in the save
+        directory. Untranslated messages still appear in the three-line layout
+        with a conspicuous Arabic/romanization marker and the original English.
 
 messaging = true
         If set to true, this allows you to receive DGL messages sent

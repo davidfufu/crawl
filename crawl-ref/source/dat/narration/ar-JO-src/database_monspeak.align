@@ -1,0 +1,42 @@
+// Safe, fully static player-facing narration from dat/database/monspeak.txt.
+// Entries involving dynamic monster, foe, player-name, or Lua values are excluded.
+
+# dbmonspeak_earth_trembles
+EN: {1.1|The earth} {2.1|trembles} {3.1|for a moment.}
+AR: {1.1|الْأَرْضْ} {2.1|بْتِهْتَزّْ} {3.1|لِشْوَيّ.}
+LA: {1.1|il-ʾarḍ} {2.1|btihtazz} {3.1|lishwayy.}
+
+# dbmonspeak_demonic_laughter
+EN: {1.1|You hear} {2.1|demonic} {2.2|laughter.}
+AR: {1.1|بْتِسْمَعْ} {2.2|ضَحِكْ} {2.1|شَيْطَانِيّ.}
+LA: {1.1|btismaʿ} {2.2|ḍaḥik} {2.1|shayṭāniyy.}
+
+# dbmonspeak_blorkula_prismatic_mist
+EN: {1.0|A} {1.1|faint} {2.2|prismatic} {2.1|mist} {3.1|rises} {4.1|from} {4.3|Blorkula's} {4.4|broken} {4.2|form} {5.1|and then} {5.2|dissipates.}
+AR: {2.1|ضَبَابْ} {1.1|خَافِتْ} {2.2|مُوَشَّحْ} {2.2|بِأَلْوَانْ} {2.2|الطَّيْفْ} {3.1|بْيِطْلَعْ} {4.1|مِنْ} {4.2|شَكْلْ} {4.3|بْلُورْكُولا} {4.4|الْمُتَحَطِّمْ} {5.1|وبَعْدَيْنْ} {5.2|بْيِتْلَاشَى.}
+LA: {2.1|ḍabāb} {1.1|khāfit} {2.2|muwashshaḥ} {2.2|biʾalwān} {2.2|iṭ-ṭayf} {3.1|byiṭlaʿ} {4.1|min} {4.2|shakl} {4.3|Blūrkūla} {4.4|il-mutaḥaṭṭim} {5.1|w-baʿdēn} {5.2|byitlāsha.}
+
+# dbmonspeak_dowan_despair_wail
+EN: {1.1|You hear} {2.1|a distant} {2.2|wail} {3.1|of despair.}
+AR: {1.1|بْتِسْمَعْ} {2.2|عُوَاءْ} {3.1|يَائِسْ} {2.1|مِنْ} {2.1|بَعِيدْ.}
+LA: {1.1|btismaʿ} {2.2|ʿuwāʾ} {3.1|yāʾis} {2.1|min} {2.1|baʿīd.}
+
+# dbmonspeak_duvessa_rage_scream
+EN: {1.1|You hear} {2.1|a distant} {2.2|scream} {3.1|of rage.}
+AR: {1.1|بْتِسْمَعْ} {2.2|صَرْخَة} {3.1|غَضَبْ} {2.1|مِنْ} {2.1|بَعِيدْ.}
+LA: {1.1|btismaʿ} {2.2|ṣarkhe} {3.1|ghaḍab} {2.1|min} {2.1|baʿīd.}
+
+# dbmonspeak_natasha_echoing_roar
+EN: {1.1|You hear} {2.0|a} {2.1|faint} {2.3|echoing} {2.2|roar} {3.1|filled with} {4.1|hate} {4.2|and sorrow!}
+AR: {1.1|بْتِسْمَعْ} {2.2|زَئِيرْ} {2.1|خَافِتْ} {2.3|مْرَدَّدْ،} {3.1|مَلْيَانْ} {4.1|كُرْهْ} {4.2|وحُزْنْ!}
+LA: {1.1|btismaʿ} {2.2|zaʾīr} {2.1|khāfit} {2.3|mraddad,} {3.1|malyān} {4.1|kurh} {4.2|w-ḥuzn!}
+
+# dbmonspeak_death_cob_corny_joke
+EN: {1.0|The} {1.2|death} {1.1|cob} {2.1|makes} {3.0|a} {3.2|corny} {3.1|joke.}
+AR: {1.1|كُوزْ} {1.2|الْمَوْتْ} {2.1|بْيِعْمَلْ} {3.1|نُكْتِة} {3.2|بَايْخَة.}
+LA: {1.1|kūz} {1.2|il-mawt} {2.1|byiʿmal} {3.1|nukte} {3.2|bāykhe.}
+
+# dbmonspeak_peace_washes_over_you
+EN: {1.1|A sense} {1.2|of peace} {2.1|washes over you.}
+AR: {1.1|إِحْسَاسْ} {1.2|بِالسَّلَامْ} {2.1|بْيِغْمُرَكْ.}
+LA: {1.1|iḥsās} {1.2|bis-salām} {2.1|byighmurak.}

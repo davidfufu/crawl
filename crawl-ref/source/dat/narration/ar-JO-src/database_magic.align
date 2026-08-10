@@ -1,0 +1,2359 @@
+// dat/database/miscast.txt — conjuration miscasts
+
+// dat/database/monspell.txt — selected spell announcements
+
+# dbmagic_monspell_glitters
+TEMPLATE: @The_monster@ glitters.
+EN: {1.1|@The_monster@} {2.1|glitters.}
+AR: {1.1|@The_monster@} {2.1|بْيِلْمَعْ.}
+LA: {1.1|@The_monster@} {2.1|byilmaʿ.}
+
+# dbmagic_monspell_glows_yellow
+TEMPLATE: @The_monster@ glows yellow.
+EN: {1.1|@The_monster@} {2.1|glows} {3.1|yellow.}
+AR: {1.1|@The_monster@} {2.1|بْيِلْمَعْ} {3.1|أَصْفَرْ.}
+LA: {1.1|@The_monster@} {2.1|byilmaʿ} {3.1|ʾaṣfar.}
+
+# dbmagic_monspell_glows_red
+TEMPLATE: @The_monster@ glows red.
+EN: {1.1|@The_monster@} {2.1|glows} {3.1|red.}
+AR: {1.1|@The_monster@} {2.1|بْيِلْمَعْ} {3.1|أَحْمَرْ.}
+LA: {1.1|@The_monster@} {2.1|byilmaʿ} {3.1|ʾaḥmar.}
+
+# dbmagic_monspell_glows_magenta
+TEMPLATE: @The_monster@ glows bright magenta.
+EN: {1.1|@The_monster@} {2.1|glows} {3.1|bright} {4.1|magenta.}
+AR: {1.1|@The_monster@} {2.1|بْيِلْمَعْ} {3.1|فَاقِعْ} {4.1|فُوشِي.}
+LA: {1.1|@The_monster@} {2.1|byilmaʿ} {3.1|fāqiʿ} {4.1|fūshi.}
+
+# dbmagic_monspell_glows_purple
+TEMPLATE: @The_monster@ glows deep purple.
+EN: {1.1|@The_monster@} {2.1|glows} {3.1|deep} {4.1|purple.}
+AR: {1.1|@The_monster@} {2.1|بْيِلْمَعْ} {3.1|غَامِقْ} {4.1|بَنَفْسَجِي.}
+LA: {1.1|@The_monster@} {2.1|byilmaʿ} {3.1|ghāmiq} {4.1|banafsaji.}
+
+# dbmagic_monspell_frost_glitter
+TEMPLATE: @The_monster@ glitters with frost.
+EN: {1.1|@The_monster@} {2.1|glitters} {3.1|with} {3.2|frost.}
+AR: {1.1|@The_monster@} {2.1|بْيِلْمَعْ} {3.1|بِـ} {3.2|الصَّقِيعْ.}
+LA: {1.1|@The_monster@} {2.1|byilmaʿ} {3.1|bi-} {3.2|ṣ-ṣaqīʿ.}
+
+# dbmagic_monspell_swirls_blizzard
+TEMPLATE: @The_monster@ swirls like a blizzard.
+EN: {1.1|@The_monster@} {2.1|swirls} {3.1|like} {3.0|a} {3.2|blizzard.}
+AR: {1.1|@The_monster@} {2.1|بْيِلُفّْ} {3.1|مِثْلْ} {3.2|عَاصْفِة} {3.2|ثَلْجْ.}
+LA: {1.1|@The_monster@} {2.1|byiluff} {3.1|mithl} {3.2|ʿāṣfet} {3.2|thalj.}
+
+# dbmagic_monspell_eyes_glow
+TEMPLATE: @The_monster_possessive@ eyes glow briefly.
+EN: {1.1|@The_monster_possessive@} {2.1|eyes} {3.1|glow} {4.1|briefly.}
+AR: {1.1|@The_monster_possessive@} {2.1|عُيُونُه} {3.1|بْتِلْمَعْ} {4.1|لِشْوَيّْ.}
+LA: {1.1|@The_monster_possessive@} {2.1|ʿuyūnu} {3.1|btilmaʿ} {4.1|li-shwayy.}
+
+# dbmagic_monspell_violent_whirl
+TEMPLATE: You hear a violent whirl.
+EN: {1.1|You hear} {2.0|a} {2.2|violent} {2.1|whirl.}
+AR: {1.1|بْتِسْمَعْ} {2.1|دَوَّامِة} {2.2|عَنِيفِة.}
+LA: {1.1|btismaʿ} {2.1|dawwāme} {2.2|ʿanīfe.}
+
+# dbmagic_monspell_deafening_rattle
+TEMPLATE: You hear a deafening rattling sound!
+EN: {1.1|You hear} {2.0|a} {2.2|deafening} {2.3|rattling} {2.1|sound!}
+AR: {1.1|بْتِسْمَعْ} {2.1|صَوْتْ} {2.3|خَشْخَشِة} {2.2|بْيِصَمِّمْ!}
+LA: {1.1|btismaʿ} {2.1|ṣawt} {2.3|khashkhashe} {2.2|byiṣammim!}
+# dbmagic_conjuration_sparks_player
+TEMPLATE: Sparks fly from your @hands@
+EN: {1.1|Sparks} {2.1|fly} {3.1|from} {3.2|your} {3.3|@hands@}
+AR: {1.1|شَرَرْ} {2.1|بْيِطِيرْ} {3.1|مِنْ} {3.3|@hands@} {3.2|تَبَعُونَكْ}
+LA: {1.1|sharar} {2.1|byiṭīr} {3.1|min} {3.3|@hands@} {3.2|tabaʿūnak}
+
+# dbmagic_conjuration_strange_surge
+EN: {1.0|A} {1.3|strange} {1.1|surge} {1.2|of} {1.2|energy} {2.1|strikes you} {3.1|from} {3.2|nowhere}
+AR: {1.1|دَفْعِة} {1.2|طَاقِة} {1.3|غَرِيبِة} {2.1|بْتِضْرَبَكْ} {3.1|مِنْ} {3.2|وَلَا} {3.2|مَكَانْ}
+LA: {1.1|dafʿet} {1.2|ṭāqe} {1.3|gharībe} {2.1|btiḍrabak} {3.1|min} {3.2|wala} {3.2|makān}
+
+# dbmagic_conjuration_violent_wave
+EN: {1.0|A} {1.1|wave} {1.2|of} {1.3|violent} {1.2|energy} {2.1|washes through} {2.2|your body}
+AR: {1.1|مَوْجِة} {1.2|طَاقِة} {1.3|عَنِيفِة} {2.1|بْتِغْمُرْ} {2.2|جِسْمَكْ}
+LA: {1.1|mawje} {1.2|ṭāqe} {1.3|ʿanīfe} {2.1|btighmur} {2.2|jismak}
+
+# dbmagic_conjuration_energy_rips
+EN: {1.1|Energy} {2.1|rips through} {3.1|your body}
+AR: {1.1|الطَّاقِة} {2.1|بْتِشُقّْ} {3.1|جِسْمَكْ}
+LA: {1.1|iṭ-ṭāqe} {2.1|btishuqq} {3.1|jismak}
+
+# dbmagic_conjuration_violent_explosion_player
+EN: {1.1|You are caught} {2.1|in} {2.0|a} {2.2|violent} {2.1|explosion}
+AR: {1.1|بْتِنْحَاصَرْ} {2.1|بِانْفِجَارْ} {2.2|عَنِيفْ}
+LA: {1.1|btinḥāṣar} {2.1|bi-nfijār} {2.2|ʿanīf}
+
+# dbmagic_conjuration_magical_blast_player
+EN: {1.1|You are blasted} {2.1|with} {2.2|magical} {2.1|energy}
+AR: {1.1|بْتِنْضَرَبْ} {2.1|بِطَاقِة} {2.2|سِحْرِيِّة}
+LA: {1.1|btinḍarab} {2.1|bi-ṭāqe} {2.2|siḥriyye}
+
+# dbmagic_conjuration_sparks_monster
+TEMPLATE: Sparks fly from @the_monster_possessive@ @hands@
+EN: {1.1|Sparks} {2.1|fly} {3.1|from} {3.2|@the_monster_possessive@} {3.3|@hands@}
+AR: {1.1|شَرَرْ} {2.1|بْيِطِيرْ} {3.1|مِنْ} {3.3|@hands@} {3.2|@the_monster_possessive@}
+LA: {1.1|sharar} {2.1|byiṭīr} {3.1|min} {3.3|@hands@} {3.2|@the_monster_possessive@}
+
+# dbmagic_conjuration_flash_monster
+TEMPLATE: @The_monster@ emits a flash of light
+EN: {1.1|@The_monster@} {2.1|emits} {3.0|a} {3.1|flash} {3.2|of light}
+AR: {1.1|@The_monster@} {2.1|بْيِطْلِقْ} {3.1|وَمْضِة} {3.2|ضَوْ}
+LA: {1.1|@The_monster@} {2.1|byiṭliq} {3.1|wamḍet} {3.2|ḍaw}
+
+# dbmagic_conjuration_lurches_monster
+TEMPLATE: @The_monster@ lurches violently
+EN: {1.1|@The_monster@} {2.1|lurches} {2.2|violently}
+AR: {1.1|@The_monster@} {2.1|بْيِتَرَنْحْ} {2.2|بِعُنْفْ}
+LA: {1.1|@The_monster@} {2.1|byitaranḥ} {2.2|bi-ʿunf}
+
+# dbmagic_conjuration_jerks_monster
+TEMPLATE: @The_monster@ jerks violently
+EN: {1.1|@The_monster@} {2.1|jerks} {2.2|violently}
+AR: {1.1|@The_monster@} {2.1|بْيِنْتَفِضْ} {2.2|بِعُنْفْ}
+LA: {1.1|@The_monster@} {2.1|byintafiḍ} {2.2|bi-ʿunf}
+
+# dbmagic_conjuration_violent_explosion_monster
+TEMPLATE: @The_monster@ is caught in a violent explosion
+EN: {1.1|@The_monster@} {2.1|is caught} {3.1|in} {3.0|a} {3.2|violent} {3.1|explosion}
+AR: {1.1|@The_monster@} {2.1|بْيِنْحَاصَرْ} {3.1|بِانْفِجَارْ} {3.2|عَنِيفْ}
+LA: {1.1|@The_monster@} {2.1|byinḥāṣar} {3.1|bi-nfijār} {3.2|ʿanīf}
+
+# dbmagic_conjuration_magical_blast_monster
+TEMPLATE: @The_monster@ is blasted with magical energy
+EN: {1.1|@The_monster@} {2.1|is blasted} {3.1|with} {3.2|magical} {3.1|energy}
+AR: {1.1|@The_monster@} {2.1|بْيِنْضَرَبْ} {3.1|بِطَاقِة} {3.2|سِحْرِيِّة}
+LA: {1.1|@The_monster@} {2.1|byinḍarab} {3.1|bi-ṭāqe} {3.2|siḥriyye}
+
+# dbmagic_conjuration_unseen_explosion
+EN: {1.0|A} {1.2|violent} {1.1|explosion} {2.1|happens} {3.1|from} {3.2|out of thin air}
+AR: {1.1|انْفِجَارْ} {1.2|عَنِيفْ} {2.1|بْيِصِيرْ} {3.1|مِنْ} {3.2|وَلَا} {3.2|مَكَانْ}
+LA: {1.1|infijār} {1.2|ʿanīf} {2.1|byiṣīr} {3.1|min} {3.2|wala} {3.2|makān}
+
+# dbmagic_conjuration_sudden_magical_explosion
+EN: {1.1|There is} {2.0|a} {2.2|sudden} {2.1|explosion} {2.3|of} {2.4|magical} {2.3|energy}
+AR: {1.1|فِي} {2.1|انْفِجَارْ} {2.2|مُفَاجِئْ} {2.3|طَاقِة} {2.4|سِحْرِيِّة}
+LA: {1.1|fī} {2.1|infijār} {2.2|mufājiʾ} {2.3|ṭāqe} {2.4|siḥriyye}
+
+// dat/database/miscast.txt — hexes miscasts
+
+# dbmagic_hexes_multicoloured_eyes
+EN: {1.2|Multicoloured} {1.1|lights} {2.1|dance} {3.1|before} {3.2|your eyes}
+AR: {1.1|أَضْوَا} {1.2|مْلَوَّنِة} {2.1|بْتِرْقُصْ} {3.1|قُدَّامْ} {3.2|عَيْنَيْكْ}
+LA: {1.1|ʾaḍwa} {1.2|mlawwne} {2.1|btirquṣ} {3.1|quddām} {3.2|ʿēnēk}
+
+# dbmagic_hexes_bit_tired
+EN: {1.1|You feel} {2.0|a} {2.2|bit} {2.1|tired}
+AR: {1.1|بْتِحِسّْ} {2.0|حَالَكْ} {2.1|تَعْبَانْ} {2.2|شْوَيّْ}
+LA: {1.1|btiḥiss} {2.0|ḥālak} {2.1|taʿbān} {2.2|shwayy}
+
+# dbmagic_hexes_light_dims_player
+EN: {1.1|The light} {1.2|around you} {2.1|dims} {2.2|momentarily}
+AR: {1.1|الضَّوْ} {1.2|حَوَالَيْكْ} {2.1|بْيِخَفّْ} {2.2|لِثَانْيِة}
+LA: {1.1|iḍ-ḍaw} {1.2|ḥawālēk} {2.1|byikhiff} {2.2|li-thāniye}
+
+# dbmagic_hexes_indistinct_dissonance
+EN: {1.1|You hear} {2.0|an} {2.2|indistinct} {2.1|dissonance} {3.1|whispering} {4.1|inside} {4.2|your mind}
+AR: {1.1|بْتِسْمَعْ} {2.1|نَشَازْ} {2.2|مَشْ} {2.2|وَاضِحْ} {3.1|بْيِهْمِسْ} {4.1|جُوَّا} {4.2|عَقْلَكْ}
+LA: {1.1|btismaʿ} {2.1|nashāz} {2.2|mash} {2.2|wāḍiḥ} {3.1|byihmis} {4.1|juwwa} {4.2|ʿaqlak}
+
+# dbmagic_hexes_strange_surge
+EN: {1.1|You feel} {2.0|a} {2.3|strange} {2.1|surge} {2.2|of} {2.2|energy}
+AR: {1.1|بْتِحِسّْ} {2.1|بِدَفْعِة} {2.2|طَاقِة} {2.3|غَرِيبِة}
+LA: {1.1|btiḥiss} {2.1|bi-dafʿet} {2.2|ṭāqe} {2.3|gharībe}
+
+# dbmagic_hexes_colour_waves_player
+TEMPLATE: Waves of @any_colour@ light ripple over your body
+EN: {1.1|Waves} {1.2|of} {1.3|@any_colour@} {1.2|light} {2.1|ripple} {3.1|over} {3.2|your body}
+AR: {1.1|مَوْجَاتْ} {1.2|ضَوْ} {1.3|@any_colour@} {2.1|بْتِتْمَوَّجْ} {3.1|فَوْقْ} {3.2|جِسْمَكْ}
+LA: {1.1|mawjāt} {1.2|ḍaw} {1.3|@any_colour@} {2.1|btitmawwaj} {3.1|fōq} {3.2|jismak}
+
+# dbmagic_hexes_enfeebled
+EN: {1.1|You feel} {2.1|enfeebled}
+AR: {1.1|بْتِحِسّْ} {2.0|حَالَكْ} {2.1|ضَعِيفْ}
+LA: {1.1|btiḥiss} {2.0|ḥālak} {2.1|ḍaʿīf}
+
+# dbmagic_hexes_magic_surges_player
+EN: {1.1|Magic} {2.1|surges} {2.2|out} {3.1|from} {3.2|your body}
+AR: {1.1|السِّحِرْ} {2.1|بْيِنْدَفِعْ} {2.2|لَبَرَّا} {3.1|مِنْ} {3.2|جِسْمَكْ}
+LA: {1.1|is-siḥir} {2.1|byindafiʿ} {2.2|la-barra} {3.1|min} {3.2|jismak}
+
+# dbmagic_hexes_multicoloured_monster
+TEMPLATE: Multicoloured lights dance around @the_monster@
+EN: {1.2|Multicoloured} {1.1|lights} {2.1|dance} {3.1|around} {3.2|@the_monster@}
+AR: {1.1|أَضْوَا} {1.2|مْلَوَّنِة} {2.1|بْتِرْقُصْ} {3.1|حَوَالَيْنْ} {3.2|@the_monster@}
+LA: {1.1|ʾaḍwa} {1.2|mlawwne} {2.1|btirquṣ} {3.1|ḥawālēn} {3.2|@the_monster@}
+
+# dbmagic_hexes_sleepy_monster
+TEMPLATE: @The_monster@ looks sleepy for a second
+EN: {1.1|@The_monster@} {2.1|looks} {2.2|sleepy} {3.1|for a second}
+AR: {1.1|@The_monster@} {2.1|بْيِبَيِّنْ} {2.2|نَعْسَانْ} {3.1|لِثَانْيِة}
+LA: {1.1|@The_monster@} {2.1|byibayyin} {2.2|naʿsān} {3.1|li-thāniye}
+
+# dbmagic_hexes_light_dims_monster
+TEMPLATE: The light around @the_monster@ dims momentarily
+EN: {1.1|The light} {1.2|around} {1.3|@the_monster@} {2.1|dims} {2.2|momentarily}
+AR: {1.1|الضَّوْ} {1.2|حَوَالَيْنْ} {1.3|@the_monster@} {2.1|بْيِخَفّْ} {2.2|لِثَانْيِة}
+LA: {1.1|iḍ-ḍaw} {1.2|ḥawālēn} {1.3|@the_monster@} {2.1|byikhiff} {2.2|li-thāniye}
+
+# dbmagic_hexes_twitches_monster
+TEMPLATE: @The_monster@ twitches
+EN: {1.1|@The_monster@} {2.1|twitches}
+AR: {1.1|@The_monster@} {2.1|بْيِنْتَفِضْ}
+LA: {1.1|@The_monster@} {2.1|byintafiḍ}
+
+# dbmagic_hexes_body_glows_monster
+TEMPLATE: @The_monster_possessive@ body glows momentarily
+EN: {1.2|@The_monster_possessive@} {1.1|body} {2.1|glows} {2.2|momentarily}
+AR: {1.1|جِسِمْ} {1.2|@The_monster_possessive@} {2.1|بْيِضَوِّي} {2.2|لِثَانْيِة}
+LA: {1.1|jisim} {1.2|@The_monster_possessive@} {2.1|byiḍawwi} {2.2|li-thāniye}
+
+# dbmagic_hexes_colour_waves_monster
+TEMPLATE: Waves of @any_colour@ light ripple over @the_monster_possessive@ body
+EN: {1.1|Waves} {1.2|of} {1.3|@any_colour@} {1.2|light} {2.1|ripple} {3.1|over} {3.3|@the_monster_possessive@} {3.2|body}
+AR: {1.1|مَوْجَاتْ} {1.2|ضَوْ} {1.3|@any_colour@} {2.1|بْتِتْمَوَّجْ} {3.1|فَوْقْ} {3.2|جِسِمْ} {3.3|@the_monster_possessive@}
+LA: {1.1|mawjāt} {1.2|ḍaw} {1.3|@any_colour@} {2.1|btitmawwaj} {3.1|fōq} {3.2|jisim} {3.3|@the_monster_possessive@}
+
+# dbmagic_hexes_magic_surges_monster
+TEMPLATE: Magic surges out from @the_monster@
+EN: {1.1|Magic} {2.1|surges} {2.2|out} {3.1|from} {3.2|@the_monster@}
+AR: {1.1|السِّحِرْ} {2.1|بْيِنْدَفِعْ} {2.2|لَبَرَّا} {3.1|مِنْ} {3.2|@the_monster@}
+LA: {1.1|is-siḥir} {2.1|byindafiʿ} {2.2|la-barra} {3.1|min} {3.2|@the_monster@}
+
+# dbmagic_hexes_multicoloured_air
+EN: {1.2|Multicoloured} {1.1|lights} {2.1|dance} {3.1|in the air}
+AR: {1.1|أَضْوَا} {1.2|مْلَوَّنِة} {2.1|بْتِرْقُصْ} {3.1|بِالْهَوَا}
+LA: {1.1|ʾaḍwa} {1.2|mlawwne} {2.1|btirquṣ} {3.1|bil-hawa}
+
+# dbmagic_hexes_patch_dims
+EN: {1.0|A} {1.1|patch} {1.2|of light} {2.1|dims} {2.2|momentarily}
+AR: {1.1|رُقْعِة} {1.2|ضَوْ} {2.1|بْتِخَفّْ} {2.2|لِثَانْيِة}
+LA: {1.1|ruqʿet} {1.2|ḍaw} {2.1|btikhiff} {2.2|li-thāniye}
+
+# dbmagic_hexes_magic_surges_unseen
+EN: {1.1|Magic} {2.1|surges} {2.2|out} {3.1|from} {3.2|thin air}
+AR: {1.1|السِّحِرْ} {2.1|بْيِنْدَفِعْ} {2.2|لَبَرَّا} {3.1|مِنْ} {3.2|وَلَا} {3.2|مَكَانْ}
+LA: {1.1|is-siḥir} {2.1|byindafiʿ} {2.2|la-barra} {3.1|min} {3.2|wala} {3.2|makān}
+
+// dat/database/miscast.txt — summoning miscasts
+
+# dbmagic_summoning_fistful_eyes
+EN: {1.0|A} {1.1|fistful} {1.2|of eyes} {2.1|flickers} {3.1|past your view}
+AR: {1.1|حَفْنِة} {1.2|عْيُونْ} {2.1|بْتِلْمَعْ} {3.1|قُدَّامَكْ}
+LA: {1.1|ḥafnet} {1.2|ʿyūn} {2.1|btilmaʿ} {3.1|quddāmak}
+
+# dbmagic_summoning_distant_voices
+EN: {1.2|Distant} {1.1|voices} {2.1|call out} {3.1|in} {3.2|your mind}
+AR: {1.1|أَصْوَاتْ} {1.2|بْعِيدِة} {2.1|بْتِنَادِي} {3.1|جُوَّا} {3.2|عَقْلَكْ}
+LA: {1.1|ʾaṣwāt} {1.2|bʿīde} {2.1|btinādi} {3.1|juwwa} {3.2|ʿaqlak}
+
+# dbmagic_summoning_something_forms
+EN: {1.1|Something} {2.1|forms} {3.1|from} {3.2|out of thin air}
+AR: {1.1|إِشِي} {2.1|بْيِتْكَوَّنْ} {3.1|مِنْ} {3.2|وَلَا} {3.2|مَكَانْ}
+LA: {1.1|ishi} {2.1|byitkawwan} {3.1|min} {3.2|wala} {3.2|makān}
+
+# dbmagic_summoning_chorus_moans
+EN: {1.0|A} {1.1|chorus} {1.2|of moans} {2.1|calls out} {3.1|in} {3.2|your mind}
+AR: {1.1|جَوْقِة} {1.2|أَنِينْ} {2.1|بْتِنَادِي} {3.1|جُوَّا} {3.2|عَقْلَكْ}
+LA: {1.1|jawqet} {1.2|ʾanīn} {2.1|btinādi} {3.1|juwwa} {3.2|ʿaqlak}
+
+# dbmagic_summoning_desperate_hands_player
+EN: {1.2|Desperate} {1.1|hands} {2.1|claw out} {3.1|at you}
+AR: {1.1|إِيدِينْ} {1.2|يَائِسِة} {2.1|بْتِخْمِشْ} {3.1|نَاحْيِتَكْ}
+LA: {1.1|ʾīdēn} {1.2|yāʾse} {2.1|btikhmish} {3.1|nāḥytak}
+
+# dbmagic_summoning_desperate_hands_monster
+TEMPLATE: Desperate hands claw out at @the_monster@
+EN: {1.2|Desperate} {1.1|hands} {2.1|claw out} {3.1|at} {3.2|@the_monster@}
+AR: {1.1|إِيدِينْ} {1.2|يَائِسِة} {2.1|بْتِخْمِشْ} {3.1|نَاحْيِة} {3.2|@the_monster@}
+LA: {1.1|ʾīdēn} {1.2|yāʾse} {2.1|btikhmish} {3.1|nāḥyet} {3.2|@the_monster@}
+
+# dbmagic_summoning_desperate_hands_random
+EN: {1.2|Desperate} {1.1|hands} {2.1|claw out} {3.1|at random}
+AR: {1.1|إِيدِينْ} {1.2|يَائِسِة} {2.1|بْتِخْمِشْ} {3.1|بِعَشْوَائِيِّة}
+LA: {1.1|ʾīdēn} {1.2|yāʾse} {2.1|btikhmish} {3.1|bi-ʿashwāʾiyye}
+
+// dat/database/miscast.txt — necromancy miscasts
+
+# dbmagic_necromancy_strange_distant_voices
+EN: {1.1|You hear} {2.2|strange} {2.3|and distant} {2.1|voices}
+AR: {1.1|بْتِسْمَعْ} {2.1|أَصْوَاتْ} {2.2|غَرِيبِة} {2.3|وبْعِيدِة}
+LA: {1.1|btismaʿ} {2.1|ʾaṣwāt} {2.2|gharībe} {2.3|w-bʿīde}
+
+# dbmagic_necromancy_world_dims
+EN: {1.1|The world} {1.2|around you} {2.1|seems to dim} {2.2|momentarily}
+AR: {1.1|الدُّنْيَا} {1.2|حَوَالَيْكْ} {2.1|بْتِعْتِمْ} {2.2|لِثَانْيِة}
+LA: {1.1|id-dunya} {1.2|ḥawālēk} {2.1|btiʿtim} {2.2|li-thāniye}
+
+# dbmagic_necromancy_walked_grave_player
+EN: {1.1|You feel} {2.1|as though} {2.2|something} {2.3|walked} {3.1|over} {3.2|your grave}
+AR: {1.1|بْتِحِسّْ} {2.1|كَأَنُّه} {2.2|إِشِي} {2.3|مِشِي} {3.1|فَوْقْ} {3.2|قَبْرَكْ}
+LA: {1.1|btiḥiss} {2.1|kaʾannu} {2.2|ishi} {2.3|mishi} {3.1|fōq} {3.2|qabrak}
+
+# dbmagic_necromancy_malignant_aura
+EN: {1.1|You sense} {2.0|a} {2.2|malignant} {2.1|aura}
+AR: {1.1|بْتِحِسّْ} {2.1|بِهَالِة} {2.2|خَبِيثِة}
+LA: {1.1|btiḥiss} {2.1|bi-hāle} {2.2|khabīthe}
+
+# dbmagic_necromancy_very_uncomfortable
+EN: {1.1|You feel} {2.2|very} {2.1|uncomfortable}
+AR: {1.1|بْتِحِسّْ} {2.0|حَالَكْ} {2.1|مَشْ} {2.1|مُرْتَاحْ} {2.2|أَبَدًا}
+LA: {1.1|btiḥiss} {2.0|ḥālak} {2.1|mash} {2.1|murtāḥ} {2.2|ʾabadan}
+
+# dbmagic_necromancy_pain_shoots
+EN: {1.1|Pain} {2.1|shoots through} {3.1|your body}
+AR: {1.1|وَجَعْ} {2.1|بْيِسْرِي} {3.1|بِجِسْمَكْ}
+LA: {1.1|wajaʿ} {2.1|byisri} {3.1|bi-jismak}
+
+# dbmagic_necromancy_horribly_lethargic
+EN: {1.1|You feel} {2.2|horribly} {2.1|lethargic}
+AR: {1.1|بْتِحِسّْ} {2.0|حَالَكْ} {2.1|خَامِلْ} {2.2|بِفَظَاعِة}
+LA: {1.1|btiḥiss} {2.0|ḥālak} {2.1|khāmil} {2.2|bi-faẓāʿe}
+
+# dbmagic_necromancy_flesh_rots
+EN: {1.1|Your flesh} {2.1|rots} {2.2|away}
+AR: {1.1|لَحْمَكْ} {2.1|بْيِعْفَنْ} {2.2|وبْيِتْلَاشَى}
+LA: {1.1|laḥmak} {2.1|byiʿfan} {2.2|w-byitlāsha}
+
+# dbmagic_necromancy_shadows_player
+EN: {1.2|Flickering} {1.1|shadows} {2.1|surround} {2.2|you}
+AR: {1.1|ظْلَالْ} {1.2|بْتِوَمِضْ} {2.1|بْتِحِيطْ} {2.2|فِيكْ}
+LA: {1.1|ẓlāl} {1.2|btiwmiḍ} {2.1|btiḥīṭ} {2.2|fīk}
+
+# dbmagic_necromancy_negative_energy_player
+EN: {1.1|You are engulfed} {2.1|in} {2.2|negative} {2.1|energy}
+AR: {1.1|بْتِنْغَمَرْ} {2.1|بِطَاقِة} {2.2|سَلْبِيِّة}
+LA: {1.1|btinghamar} {2.1|bi-ṭāqe} {2.2|salbiyye}
+
+# dbmagic_necromancy_convulse_player
+EN: {1.1|You convulse} {1.2|helplessly} {2.1|as} {2.2|pain} {2.3|tears through} {2.4|your body}
+AR: {1.1|بْتِتْشَنَّجْ} {1.2|بِعَجْزْ} {2.1|لَمَّا} {2.2|الْوَجَعْ} {2.3|بْيِمَزِّقْ} {2.4|جِسْمَكْ}
+LA: {1.1|btitshannaj} {1.2|bi-ʿajz} {2.1|lamma} {2.2|il-wajaʿ} {2.3|byimazziq} {2.4|jismak}
+
+# dbmagic_necromancy_twitches_monster
+TEMPLATE: @The_monster@ twitches violently
+EN: {1.1|@The_monster@} {2.1|twitches} {2.2|violently}
+AR: {1.1|@The_monster@} {2.1|بْيِنْتَفِضْ} {2.2|بِعُنْفْ}
+LA: {1.1|@The_monster@} {2.1|byintafiḍ} {2.2|bi-ʿunf}
+
+# dbmagic_necromancy_pauses_distraught
+TEMPLATE: @The_monster@ pauses, visibly distraught
+EN: {1.1|@The_monster@} {2.1|pauses,} {3.2|visibly} {3.1|distraught}
+AR: {1.1|@The_monster@} {2.1|بْيُوقَفْ،} {3.2|ومْبَيِّنْ} {3.1|مْتْضَايِقْ}
+LA: {1.1|@The_monster@} {2.1|byūqaf,} {3.2|w-mbayyin} {3.1|mṭḍāyiq}
+
+# dbmagic_necromancy_dims_monster
+TEMPLATE: @The_monster@ seems to dim momentarily
+EN: {1.1|@The_monster@} {2.1|seems to dim} {2.2|momentarily}
+AR: {1.1|@The_monster@} {2.1|بْيِعْتِمْ} {2.2|لِثَانْيِة}
+LA: {1.1|@The_monster@} {2.1|byiʿtim} {2.2|li-thāniye}
+
+# dbmagic_necromancy_walked_grave_monster
+TEMPLATE: @The_monster@ looks as though something walked over @possessive@ grave
+EN: {1.1|@The_monster@} {2.1|looks} {3.1|as though} {3.2|something} {3.3|walked} {4.1|over} {4.2|@possessive@} {4.3|grave}
+AR: {1.1|@The_monster@} {2.1|بْيِبَيِّنْ} {3.1|كَأَنُّه} {3.2|إِشِي} {3.3|مِشِي} {4.1|فَوْقْ} {4.3|قَبِرْ} {4.2|@possessive@}
+LA: {1.1|@The_monster@} {2.1|byibayyin} {3.1|kaʾannu} {3.2|ishi} {3.3|mishi} {4.1|fōq} {4.3|qabir} {4.2|@possessive@}
+
+# dbmagic_necromancy_black_tinge_monster
+TEMPLATE: @The_monster@ is briefly tinged with black
+EN: {1.1|@The_monster@} {2.1|is} {2.2|briefly} {2.1|tinged} {3.1|with} {3.2|black}
+AR: {1.1|@The_monster@} {2.1|بْيِصِيرْ} {2.2|لِثَانْيِة} {3.1|عَلَيْهْ} {3.2|سَوَادْ}
+LA: {1.1|@The_monster@} {2.1|byiṣīr} {2.2|li-thāniye} {3.1|ʿalēh} {3.2|sawād}
+
+# dbmagic_necromancy_scowls_monster
+TEMPLATE: @The_monster@ scowls horribly
+EN: {1.1|@The_monster@} {2.1|scowls} {2.2|horribly}
+AR: {1.1|@The_monster@} {2.1|بْيِكْشِّرْ} {2.2|بِبَشَاعِة}
+LA: {1.1|@The_monster@} {2.1|byikashshir} {2.2|bi-bashāʿe}
+
+# dbmagic_necromancy_convulses_pain_monster
+TEMPLATE: @The_monster@ convulses with pain
+EN: {1.1|@The_monster@} {2.1|convulses} {3.1|with} {3.2|pain}
+AR: {1.1|@The_monster@} {2.1|بْيِتْشَنَّجْ} {3.1|مِنِ} {3.2|الْوَجَعْ}
+LA: {1.1|@The_monster@} {2.1|byitshannaj} {3.1|min} {3.2|il-wajaʿ}
+
+# dbmagic_necromancy_listless_monster
+TEMPLATE: @The_monster@ looks incredibly listless
+EN: {1.1|@The_monster@} {2.1|looks} {3.2|incredibly} {3.1|listless}
+AR: {1.1|@The_monster@} {2.1|بْيِبَيِّنْ} {3.1|خَامِلْ} {3.2|بِشَكِلْ} {3.2|مَشْ} {3.2|مَعْقُولْ}
+LA: {1.1|@The_monster@} {2.1|byibayyin} {3.1|khāmil} {3.2|bi-shakil} {3.2|mash} {3.2|maʿqūl}
+
+# dbmagic_necromancy_rots_monster
+TEMPLATE: @The_monster@ rots away
+EN: {1.1|@The_monster@} {2.1|rots} {2.2|away}
+AR: {1.1|@The_monster@} {2.1|بْيِعْفَنْ} {2.2|وبْيِتْلَاشَى}
+LA: {1.1|@The_monster@} {2.1|byiʿfan} {2.2|w-byitlāsha}
+
+# dbmagic_necromancy_shadows_monster
+TEMPLATE: Flickering shadows surround @the_monster@
+EN: {1.2|Flickering} {1.1|shadows} {2.1|surround} {2.2|@the_monster@}
+AR: {1.1|ظْلَالْ} {1.2|بْتِوَمِضْ} {2.1|بْتِحِيطْ} {2.2|@the_monster@}
+LA: {1.1|ẓlāl} {1.2|btiwmiḍ} {2.1|btiḥīṭ} {2.2|@the_monster@}
+
+# dbmagic_necromancy_negative_energy_monster
+TEMPLATE: @The_monster@ is engulfed in negative energy
+EN: {1.1|@The_monster@} {2.1|is engulfed} {3.1|in} {3.2|negative} {3.1|energy}
+AR: {1.1|@The_monster@} {2.1|بْيِنْغَمَرْ} {3.1|بِطَاقِة} {3.2|سَلْبِيِّة}
+LA: {1.1|@The_monster@} {2.1|byinghamar} {3.1|bi-ṭāqe} {3.2|salbiyye}
+
+# dbmagic_necromancy_convulses_helpless_monster
+TEMPLATE: @The_monster@ convulses helplessly with pain
+EN: {1.1|@The_monster@} {2.1|convulses} {2.2|helplessly} {3.1|with} {3.2|pain}
+AR: {1.1|@The_monster@} {2.1|بْيِتْشَنَّجْ} {2.2|بِعَجْزْ} {3.1|مِنِ} {3.2|الْوَجَعْ}
+LA: {1.1|@The_monster@} {2.1|byitshannaj} {2.2|bi-ʿajz} {3.1|min} {3.2|il-wajaʿ}
+
+# dbmagic_necromancy_frightened_monster
+TEMPLATE: @The_monster@ seems frightened for a moment
+EN: {1.1|@The_monster@} {2.1|seems} {2.2|frightened} {3.1|for a moment}
+AR: {1.1|@The_monster@} {2.1|بْيِبَيِّنْ} {2.2|خَايِفْ} {3.1|لَلَحْظِة}
+LA: {1.1|@The_monster@} {2.1|byibayyin} {2.2|khāyif} {3.1|la-laḥẓe}
+
+# dbmagic_necromancy_black_air
+EN: {1.1|The air} {2.1|has} {2.0|a} {2.2|black} {2.2|tinge} {3.1|for a moment}
+AR: {1.1|الْهَوَا} {2.1|بْيِصِيرْ} {2.1|فِيهْ} {2.2|سَوَادْ} {3.1|لَلَحْظِة}
+LA: {1.1|il-hawa} {2.1|byiṣīr} {2.1|fīh} {2.2|sawād} {3.1|la-laḥẓe}
+
+# dbmagic_necromancy_shadows_thin_air
+EN: {1.1|Shadows} {2.1|flicker} {3.1|in} {3.2|the thin air}
+AR: {1.1|ظْلَالْ} {2.1|بْتِوَمِضْ} {3.1|بِالْهَوَا} {3.2|الْفَاضِي}
+LA: {1.1|ẓlāl} {2.1|btiwmiḍ} {3.1|bil-hawa} {3.2|il-fāḍi}
+
+// dat/database/miscast.txt — translocation miscasts
+
+# dbmagic_translocation_glimpse_head
+EN: {1.1|You catch a glimpse} {2.0|of} {2.1|the back} {2.0|of} {2.2|your own head}
+AR: {1.1|بْتِلْمَحْ} {2.1|قَفَا} {2.2|رَاسَكْ}
+LA: {1.1|btilmaḥ} {2.1|qafa} {2.2|rāsak}
+
+# dbmagic_translocation_wrenching_sensation
+EN: {1.1|You feel} {2.0|a} {2.2|wrenching} {2.1|sensation}
+AR: {1.1|بْتِحِسّْ} {2.1|بِإِحْسَاسْ} {2.2|بْيِلْوِيكْ}
+LA: {1.1|btiḥiss} {2.1|bi-ʾiḥsās} {2.2|byilwīk}
+
+# dbmagic_translocation_off_balance_player
+EN: {1.1|You feel} {2.1|off-balance} {3.1|for a moment}
+AR: {1.1|بْتِحِسّْ} {2.0|حَالَكْ} {2.1|فَاقِدْ} {2.1|تَوَازُنَكْ} {3.1|لَلَحْظِة}
+LA: {1.1|btiḥiss} {2.0|ḥālak} {2.1|fāqid} {2.1|tawāzunak} {3.1|la-laḥẓe}
+
+# dbmagic_translocation_floor_ceiling_switch
+EN: {1.1|The floor} {1.2|and} {1.2|the ceiling} {2.2|briefly} {2.1|switch} {2.3|places}
+AR: {1.1|الْأَرْضْ} {1.2|والسَّقِفْ} {2.1|بْيِبَدِّلُوا} {2.3|مَحَلَّاتْهُمْ} {2.2|لِثَانْيِة}
+LA: {1.1|il-ʾarḍ} {1.2|wis-saqif} {2.1|byibaddlu} {2.3|maḥallāthum} {2.2|li-thāniye}
+
+# dbmagic_translocation_spin_player
+EN: {1.1|You spin} {2.1|around}
+AR: {1.1|بْتِلُفّْ} {2.1|حَوَالَيْنْ} {2.0|حَالَكْ}
+LA: {1.1|btiluff} {2.1|ḥawālēn} {2.0|ḥālak}
+
+# dbmagic_translocation_world_distorted
+EN: {1.1|The world} {2.1|appears} {2.2|momentarily} {2.3|distorted}
+AR: {1.1|الدُّنْيَا} {2.1|بْتِبَيِّنْ} {2.3|مْشَوَّهِة} {2.2|لِثَانْيِة}
+LA: {1.1|id-dunya} {2.1|btibayyin} {2.3|mshawwahe} {2.2|li-thāniye}
+
+# dbmagic_translocation_distortion_field_player
+EN: {1.1|You are caught} {2.1|in} {2.0|a} {2.1|field} {2.0|of} {2.3|spatial} {2.2|distortion}
+AR: {1.1|بْتِنْحَاصَرْ} {2.1|بِمَجَالْ} {2.2|تَشَوُّهْ} {2.3|مَكَانِي}
+LA: {1.1|btinḥāṣar} {2.1|bi-majāl} {2.2|tshawwuh} {2.3|makāni}
+
+# dbmagic_translocation_space_twists_itself
+EN: {1.1|Space} {2.1|twists} {3.1|in upon itself}
+AR: {1.1|الْفَضَا} {2.1|بْيِلْتَوِي} {3.1|عَحَالُه}
+LA: {1.1|il-faḍa} {2.1|byiltawi} {3.1|ʿa-ḥālu}
+
+# dbmagic_translocation_space_choice_player
+TEMPLATE: Space [bends|warps] [crazily |]around you
+EN: {1.1|Space} {2.1|[bends\|warps]} {2.2|[crazily \|]}{3.1|around you}
+AR: {1.1|الْفَضَا} {2.1|[bends\|warps]} {2.2|[crazily \|]}{3.1|حَوَالَيْكْ}
+LA: {1.1|il-faḍa} {2.1|[bends\|warps]} {2.2|[crazily \|]}{3.1|ḥawālēk}
+
+# dbmagic_translocation_jerks_monster
+TEMPLATE: @The_monster@ jerks violently for a moment
+EN: {1.1|@The_monster@} {2.1|jerks} {2.2|violently} {3.1|for a moment}
+AR: {1.1|@The_monster@} {2.1|بْيِنْتَفِضْ} {2.2|بِعُنْفْ} {3.1|لَلَحْظِة}
+LA: {1.1|@The_monster@} {2.1|byintafiḍ} {2.2|bi-ʿunf} {3.1|la-laḥẓe}
+
+# dbmagic_translocation_off_balance_monster
+TEMPLATE: @The_monster@ looks off-balance for a moment
+EN: {1.1|@The_monster@} {2.1|looks} {2.2|off-balance} {3.1|for a moment}
+AR: {1.1|@The_monster@} {2.1|بْيِبَيِّنْ} {2.2|فَاقِدْ} {2.2|تَوَازُنُه} {3.1|لَلَحْظِة}
+LA: {1.1|@The_monster@} {2.1|byibayyin} {2.2|fāqid} {2.2|tawāzunu} {3.1|la-laḥẓe}
+
+# dbmagic_translocation_spins_monster
+TEMPLATE: @The_monster@ spins around
+EN: {1.1|@The_monster@} {2.1|spins} {2.2|around}
+AR: {1.1|@The_monster@} {2.1|بْيِلُفّْ} {2.2|حَوَالَيْنْ} {2.0|حَالُه}
+LA: {1.1|@The_monster@} {2.1|byiluff} {2.2|ḥawālēn} {2.0|ḥālu}
+
+# dbmagic_translocation_distorted_monster
+TEMPLATE: @The_monster@ appears momentarily distorted
+EN: {1.1|@The_monster@} {2.1|appears} {2.2|momentarily} {2.3|distorted}
+AR: {1.1|@The_monster@} {2.1|بْيِبَيِّنْ} {2.3|مْشَوَّهْ} {2.2|لِثَانْيِة}
+LA: {1.1|@The_monster@} {2.1|byibayyin} {2.3|mshawwah} {2.2|li-thāniye}
+
+# dbmagic_translocation_features_rearrange
+TEMPLATE: @The_monster_possessive@ features rearrange themselves for a while
+EN: {1.2|@The_monster_possessive@} {1.1|features} {2.1|rearrange} {2.2|themselves} {3.1|for a while}
+AR: {1.1|مَلَامِحْ} {1.2|@The_monster_possessive@} {2.1|بْتِتْرَتَّبْ} {2.2|لِحَالْهَا} {3.1|شْوَيّْ}
+LA: {1.1|malāmiḥ} {1.2|@The_monster_possessive@} {2.1|btitratab} {2.2|li-ḥālhaa} {3.1|shwayy}
+
+# dbmagic_translocation_distortion_field_monster
+TEMPLATE: @The_monster@ is caught in a field of spatial distortion
+EN: {1.1|@The_monster@} {2.1|is caught} {3.1|in} {3.0|a} {3.1|field} {3.0|of} {3.3|spatial} {3.2|distortion}
+AR: {1.1|@The_monster@} {2.1|بْيِنْحَاصَرْ} {3.1|بِمَجَالْ} {3.2|تَشَوُّهْ} {3.3|مَكَانِي}
+LA: {1.1|@The_monster@} {2.1|byinḥāṣar} {3.1|bi-majāl} {3.2|tshawwuh} {3.3|makāni}
+
+# dbmagic_translocation_space_choice_monster
+TEMPLATE: Space [bends|warps] [crazily |]around @the_monster@
+EN: {1.1|Space} {2.1|[bends\|warps]} {2.2|[crazily \|]}{3.1|around} {3.2|@the_monster@}
+AR: {1.1|الْفَضَا} {2.1|[bends\|warps]} {2.2|[crazily \|]}{3.1|حَوَالَيْنْ} {3.2|@the_monster@}
+LA: {1.1|il-faḍa} {2.1|[bends\|warps]} {2.2|[crazily \|]}{3.1|ḥawālēn} {3.2|@the_monster@}
+
+# dbmagic_translocation_space_something
+EN: {1.1|The space} {1.2|around} {1.3|something} {2.1|warps} {2.2|impossibly}
+AR: {1.1|الْفَضَا} {1.2|حَوَالَيْنْ} {1.3|إِشِي} {2.1|بْيِتْشَوَّهْ} {2.2|بِشَكِلْ} {2.2|مُسْتَحِيلْ}
+LA: {1.1|il-faḍa} {1.2|ḥawālēn} {1.3|ishi} {2.1|byitshawwah} {2.2|bi-shakil} {2.2|mustaḥīl}
+
+# dbmagic_translocation_empty_space_piece
+EN: {1.0|A} {1.1|piece} {1.2|of} {1.3|empty} {1.2|space} {2.1|twists} {2.2|and distorts}
+AR: {1.1|قِطْعِة} {1.2|فَضَا} {1.3|فَاضْيِة} {2.1|بْتِلْتَوِي} {2.2|وبْتِتْشَوَّهْ}
+LA: {1.1|qiṭʿet} {1.2|faḍa} {1.3|fāḍye} {2.1|btiltawi} {2.2|w-btitshawwah}
+
+# dbmagic_translocation_rift_opens
+EN: {1.0|A} {1.1|rift} {2.2|temporarily} {2.1|opens} {3.1|in} {3.1|the fabric} {3.0|of} {3.2|space}
+AR: {1.1|شَقّْ} {2.1|بْيِنْفَتِحْ} {2.2|لِشْوَيّْ} {3.1|بِنَسِيجْ} {3.2|الْفَضَا}
+LA: {1.1|shaqq} {2.1|byinfatiḥ} {2.2|li-shwayy} {3.1|bi-nasīj} {3.2|il-faḍa}
+
+// dat/database/miscast.txt — fire miscasts
+
+# dbmagic_fire_cinders_player
+TEMPLATE: [Cinders|Ashes] fly from your @hands@
+EN: {1.1|[Cinders\|Ashes]} {2.1|fly} {3.1|from} {3.2|your} {3.3|@hands@}
+AR: {1.1|[Cinders\|Ashes]} {2.1|بْتِطِيرْ} {3.1|مِنْ} {3.3|@hands@} {3.2|تَبَعُونَكْ}
+LA: {1.1|[Cinders\|Ashes]} {2.1|btiṭīr} {3.1|min} {3.3|@hands@} {3.2|tabaʿūnak}
+
+# dbmagic_fire_air_burns_player
+EN: {1.1|The air} {1.2|around you} {2.1|burns} {3.1|with energy}
+AR: {1.1|الْهَوَا} {1.2|حَوَالَيْكْ} {2.1|بْيِلْتَهِبْ} {3.1|بِطَاقِة}
+LA: {1.1|il-hawa} {1.2|ḥawālēk} {2.1|byiltahib} {3.1|bi-ṭāqe}
+
+# dbmagic_fire_heat_runs_player
+EN: {1.1|Heat} {2.1|runs through} {3.1|your body}
+AR: {1.1|الْحَرَارِة} {2.1|بْتِسْرِي} {3.1|بِجِسْمَكْ}
+LA: {1.1|il-ḥarāre} {2.1|btisri} {3.1|bi-jismak}
+
+# dbmagic_fire_uncomfortably_hot
+EN: {1.1|You feel} {2.2|uncomfortably} {2.1|hot}
+AR: {1.1|بْتِحِسّْ} {2.0|حَالَكْ} {2.1|حَرّْ} {2.2|ومَشْ} {2.2|مُرْتَاحْ}
+LA: {1.1|btiḥiss} {2.0|ḥālak} {2.1|ḥarr} {2.2|w-mash} {2.2|murtāḥ}
+
+# dbmagic_fire_whirls_player
+TEMPLATE: Fire whirls out from your @hands@
+EN: {1.1|Fire} {2.1|whirls} {2.2|out} {3.1|from} {3.2|your} {3.3|@hands@}
+AR: {1.1|نَارْ} {2.1|بْتِلُفّْ} {2.2|وبْتِطْلَعْ} {3.1|مِنْ} {3.3|@hands@} {3.2|تَبَعُونَكْ}
+LA: {1.1|nār} {2.1|btiluff} {2.2|w-btiṭlaʿ} {3.1|min} {3.3|@hands@} {3.2|tabaʿūnak}
+
+# dbmagic_fire_sears_flesh
+EN: {1.1|Flames} {2.1|sear} {3.1|your flesh}
+AR: {1.1|اللَّهَبْ} {2.1|بْيِحْرِقْ} {3.1|لَحْمَكْ}
+LA: {1.1|il-lahab} {2.1|byiḥriq} {3.1|laḥmak}
+
+# dbmagic_fire_blasted_player
+TEMPLATE: You are blasted with [searing |][fire|flames]
+EN: {1.1|You are blasted} {2.1|with} {2.3|[searing \|]}{2.2|[fire\|flames]}
+AR: {1.1|بْتِنْضَرَبْ} {2.1|مِنْ} {2.2|[fire\|flames]} {2.3|[searing \|]}
+LA: {1.1|btinḍarab} {2.1|min} {2.2|[fire\|flames]} {2.3|[searing \|]}
+
+# dbmagic_fire_fiery_explosion_player
+EN: {1.1|You are caught} {2.1|in} {2.0|a} {2.2|fiery} {2.1|explosion}
+AR: {1.1|بْتِنْحَاصَرْ} {2.1|بِانْفِجَارْ} {2.2|نَارِي}
+LA: {1.1|btinḥāṣar} {2.1|bi-nfijār} {2.2|nāri}
+
+# dbmagic_fire_sudden_explosion
+EN: {1.1|There is} {2.0|a} {2.2|sudden} {2.3|and} {2.3|violent} {2.1|explosion} {2.4|of flames}
+AR: {1.1|فِي} {2.1|انْفِجَارْ} {2.4|لَهَبْ} {2.2|مُفَاجِئْ} {2.3|وعَنِيفْ}
+LA: {1.1|fī} {2.1|infijār} {2.4|lahab} {2.2|mufājiʾ} {2.3|w-ʿanīf}
+
+# dbmagic_fire_cinders_monster
+TEMPLATE: [Cinders|Ashes] fly from @the_monster_possessive@ @hands@
+EN: {1.1|[Cinders\|Ashes]} {2.1|fly} {3.1|from} {3.2|@the_monster_possessive@} {3.3|@hands@}
+AR: {1.1|[Cinders\|Ashes]} {2.1|بْتِطِيرْ} {3.1|مِنْ} {3.3|@hands@} {3.2|@the_monster_possessive@}
+LA: {1.1|[Cinders\|Ashes]} {2.1|btiṭīr} {3.1|min} {3.3|@hands@} {3.2|@the_monster_possessive@}
+
+# dbmagic_fire_air_burns_monster
+TEMPLATE: The air around @the_monster@ burns with energy
+EN: {1.1|The air} {1.2|around} {1.3|@the_monster@} {2.1|burns} {3.1|with energy}
+AR: {1.1|الْهَوَا} {1.2|حَوَالَيْنْ} {1.3|@the_monster@} {2.1|بْيِلْتَهِبْ} {3.1|بِطَاقِة}
+LA: {1.1|il-hawa} {1.2|ḥawālēn} {1.3|@the_monster@} {2.1|byiltahib} {3.1|bi-ṭāqe}
+
+# dbmagic_fire_dim_flames_monster
+TEMPLATE: Dim flames ripple over @the_monster_possessive@ body
+EN: {1.2|Dim} {1.1|flames} {2.1|ripple} {3.1|over} {3.3|@the_monster_possessive@} {3.2|body}
+AR: {1.1|لَهَبْ} {1.2|خَافِتْ} {2.1|بْيِتْمَوَّجْ} {3.1|فَوْقْ} {3.2|جِسِمْ} {3.3|@the_monster_possessive@}
+LA: {1.1|lahab} {1.2|khāfit} {2.1|byitmawwaj} {3.1|fōq} {3.2|jisim} {3.3|@the_monster_possessive@}
+
+# dbmagic_fire_whirls_monster
+TEMPLATE: Fire whirls out @the_monster_possessive@ @hands@
+EN: {1.1|Fire} {2.1|whirls} {2.2|out} {3.2|@the_monster_possessive@} {3.1|@hands@}
+AR: {1.1|نَارْ} {2.1|بْتِلُفّْ} {2.2|وبْتِطْلَعْ} {3.0|مِنْ} {3.1|@hands@} {3.2|@the_monster_possessive@}
+LA: {1.1|nār} {2.1|btiluff} {2.2|w-btiṭlaʿ} {3.0|min} {3.1|@hands@} {3.2|@the_monster_possessive@}
+
+# dbmagic_fire_sears_monster
+TEMPLATE: Flames sear @the_monster@
+EN: {1.1|Flames} {2.1|sear} {3.1|@the_monster@}
+AR: {1.1|اللَّهَبْ} {2.1|بْيِحْرِقْ} {3.1|@the_monster@}
+LA: {1.1|il-lahab} {2.1|byiḥriq} {3.1|@the_monster@}
+
+# dbmagic_fire_blasted_monster
+TEMPLATE: @The_monster@ is blasted with [searing |][fire|flames]
+EN: {1.1|@The_monster@} {2.1|is blasted} {3.1|with} {3.3|[searing \|]}{3.2|[fire\|flames]}
+AR: {1.1|@The_monster@} {2.1|بْيِنْضَرَبْ} {3.1|مِنْ} {3.2|[fire\|flames]} {3.3|[searing \|]}
+LA: {1.1|@The_monster@} {2.1|byinḍarab} {3.1|min} {3.2|[fire\|flames]} {3.3|[searing \|]}
+
+# dbmagic_fire_fiery_explosion_monster
+TEMPLATE: @The_monster@ is caught in a fiery explosion
+EN: {1.1|@The_monster@} {2.1|is caught} {3.1|in} {3.0|a} {3.2|fiery} {3.1|explosion}
+AR: {1.1|@The_monster@} {2.1|بْيِنْحَاصَرْ} {3.1|بِانْفِجَارْ} {3.2|نَارِي}
+LA: {1.1|@The_monster@} {2.1|byinḥāṣar} {3.1|bi-nfijār} {3.2|nāri}
+
+# dbmagic_fire_whirls_unseen
+EN: {1.1|Fire} {2.1|whirls} {2.2|out} {3.1|of} {3.2|nowhere}
+AR: {1.1|نَارْ} {2.1|بْتِلُفّْ} {2.2|وبْتِطْلَعْ} {3.1|مِنْ} {3.2|وَلَا} {3.2|مَكَانْ}
+LA: {1.1|nār} {2.1|btiluff} {2.2|w-btiṭlaʿ} {3.1|min} {3.2|wala} {3.2|makān}
+
+# dbmagic_fire_flame_thin_air
+EN: {1.0|A} {1.1|flame} {2.2|briefly} {2.1|burns} {3.1|in} {3.2|thin air}
+AR: {1.1|شُعْلِة} {2.1|بْتِحْرَقْ} {2.2|لِثَانْيِة} {3.1|بِالْهَوَا} {3.2|الْفَاضِي}
+LA: {1.1|shuʿle} {2.1|btiḥraq} {2.2|li-thāniye} {3.1|bil-hawa} {3.2|il-fāḍi}
+
+# dbmagic_fire_explodes_unseen
+EN: {1.1|Fire} {2.1|explodes} {3.1|from} {3.2|out of thin air}
+AR: {1.1|نَارْ} {2.1|بْتِنْفَجِرْ} {3.1|مِنْ} {3.2|وَلَا} {3.2|مَكَانْ}
+LA: {1.1|nār} {2.1|btinfajir} {3.1|min} {3.2|wala} {3.2|makān}
+
+# dbmagic_fire_large_flame_unseen
+EN: {1.0|A} {1.2|large} {1.1|flame} {2.1|burns} {2.2|hotly} {3.1|for a moment} {4.1|in} {4.2|the thin air}
+AR: {1.1|شُعْلِة} {1.2|كْبِيرِة} {2.1|بْتِحْرَقْ} {2.2|بِحَرَارِة} {3.1|لَلَحْظِة} {4.1|بِالْهَوَا} {4.2|الْفَاضِي}
+LA: {1.1|shuʿle} {1.2|kbīre} {2.1|btiḥraq} {2.2|bi-ḥarāre} {3.1|la-laḥẓe} {4.1|bil-hawa} {4.2|il-fāḍi}
+
+// dat/database/miscast.txt — ice miscasts (player alternatives through record 112)
+
+# dbmagic_ice_shiver_player
+EN: {1.1|You shiver} {2.1|with} {2.2|cold}
+AR: {1.1|بْتِرْتِجِفْ} {2.1|مِنِ} {2.2|الْبَرْدْ}
+LA: {1.1|btirtijif} {2.1|min} {2.2|il-bard}
+
+# dbmagic_ice_chill_runs_player
+EN: {1.0|A} {1.1|chill} {2.1|runs through} {3.1|your body}
+AR: {1.1|قَشْعَرِيرِة} {2.1|بْتِسْرِي} {3.1|بِجِسْمَكْ}
+LA: {1.1|qashʿarīre} {2.1|btisri} {3.1|bi-jismak}
+
+# dbmagic_ice_hands_numb
+TEMPLATE: Your @hands@ feel@hand_conj@ numb with cold
+EN: {1.1|Your} {1.2|@hands@} {2.1|feel}{2.0|@hand_conj@} {2.2|numb} {3.1|with} {3.2|cold}
+AR: {1.2|@hands@}{2.0|@hand_conj@} {1.1|تَبَعُونَكْ} {2.1|بْيِصِيبْهَا} {2.2|خَدَرْ} {3.1|مِنِ} {3.2|الْبَرْدْ}
+LA: {1.2|@hands@}{2.0|@hand_conj@} {1.1|tabaʿūnak} {2.1|byiṣībha} {2.2|khadar} {3.1|min} {3.2|il-bard}
+
+# dbmagic_ice_cold_degree
+TEMPLATE: You feel [a little bit|uncomfortably|extremely] cold
+EN: {1.1|You feel} {2.2|[a little bit\|uncomfortably\|extremely]} {2.1|cold}
+AR: {1.1|بْتِحِسّْ} {2.0|حَالَكْ} {2.1|بَرْدَانْ} {2.2|[a little bit\|uncomfortably\|extremely]}
+LA: {1.1|btiḥiss} {2.0|ḥālak} {2.1|bardān} {2.2|[a little bit\|uncomfortably\|extremely]}
+
+# dbmagic_ice_covers_body
+TEMPLATE: [Ice|Frost] covers your body
+EN: {1.1|[Ice\|Frost]} {2.1|covers} {3.1|your body}
+AR: {1.1|[Ice\|Frost]} {2.1|بْيِغَطِّي} {3.1|جِسْمَكْ}
+LA: {1.1|[Ice\|Frost]} {2.1|byighaṭṭi} {3.1|jismak}
+
+# dbmagic_ice_encased_player
+TEMPLATE: You are encased in [ice|frost]
+EN: {1.1|You are encased} {2.1|in} {2.2|[ice\|frost]}
+AR: {1.1|بْتِنْحَاصَرْ} {2.1|جُوَّا} {2.2|[ice\|frost]}
+LA: {1.1|btinḥāṣar} {2.1|juwwa} {2.2|[ice\|frost]}
+
+# dbmagic_ice_thin_layer_player
+TEMPLATE: You are covered in a thin layer of [ice|frost]
+EN: {1.1|You are covered} {2.1|in} {2.0|a} {2.2|thin} {2.1|layer} {2.3|of} {2.4|[ice\|frost]}
+AR: {1.1|بْتِنْغَطَّى} {2.1|بِطَبَقِة} {2.2|رْقِيقِة} {2.3|مِنْ} {2.4|[ice\|frost]}
+LA: {1.1|btinghaṭṭa} {2.1|bi-ṭabaqe} {2.2|rqīqe} {2.3|min} {2.4|[ice\|frost]}
+
+# dbmagic_ice_heat_drained_player
+EN: {1.1|Heat} {2.1|is drained} {3.1|from} {3.2|your body}
+AR: {1.1|الْحَرَارِة} {2.1|بْتِنْسَحَبْ} {3.1|مِنْ} {3.2|جِسْمَكْ}
+LA: {1.1|il-ḥarāre} {2.1|btinsaḥab} {3.1|min} {3.2|jismak}
+
+# dbmagic_ice_explosion_player
+EN: {1.1|You are caught} {2.1|in} {2.0|an} {2.2|explosion} {2.3|of ice} {2.4|and frost}
+AR: {1.1|بْتِنْحَاصَرْ} {2.1|جُوَّا} {2.2|انْفِجَارْ} {2.3|جَلِيدْ} {2.4|وصَقِيعْ}
+LA: {1.1|btinḥāṣar} {2.1|juwwa} {2.2|infijār} {2.3|jalīd} {2.4|w-ṣaqīʿ}
+
+# dbmagic_ice_shivers_cold_monster
+TEMPLATE: @The_monster@ shivers with cold
+EN: {1.1|@The_monster@} {2.1|shivers} {3.1|with} {3.2|cold}
+AR: {1.1|@The_monster@} {2.1|بْيِرْتِجِفْ} {3.1|مِنِ} {3.2|الْبَرْدْ}
+LA: {1.1|@The_monster@} {2.1|byirtijif} {3.1|min} {3.2|il-bard}
+
+# dbmagic_ice_frost_covers_monster
+TEMPLATE: Frost covers @the_monster_possessive@ body
+EN: {1.1|Frost} {2.1|covers} {3.2|@the_monster_possessive@} {3.1|body}
+AR: {1.1|الصَّقِيعْ} {2.1|بْيِغَطِّي} {3.1|جِسِمْ} {3.2|@the_monster_possessive@}
+LA: {1.1|iṣ-ṣaqīʿ} {2.1|byighaṭṭi} {3.1|jisim} {3.2|@the_monster_possessive@}
+
+# dbmagic_ice_shivers_monster
+TEMPLATE: @The_monster@ shivers
+EN: {1.1|@The_monster@} {2.1|shivers}
+AR: {1.1|@The_monster@} {2.1|بْيِرْتِجِفْ}
+LA: {1.1|@The_monster@} {2.1|byirtijif}
+
+# dbmagic_ice_thin_layer_monster
+TEMPLATE: @The_monster@ is covered in a thin layer of [ice|frost]
+EN: {1.1|@The_monster@} {2.1|is covered} {3.1|in} {3.0|a} {3.2|thin} {3.1|layer} {3.3|of} {3.4|[ice\|frost]}
+AR: {1.1|@The_monster@} {2.1|بْيِنْغَطَّى} {3.1|بِطَبَقِة} {3.2|رْقِيقِة} {3.3|مِنْ} {3.4|[ice\|frost]}
+LA: {1.1|@The_monster@} {2.1|byinghaṭṭa} {3.1|bi-ṭabaqe} {3.2|rqīqe} {3.3|min} {3.4|[ice\|frost]}
+
+# dbmagic_ice_heat_drained_monster
+TEMPLATE: Heat is drained from @the_monster@
+EN: {1.1|Heat} {2.1|is drained} {3.1|from} {3.2|@the_monster@}
+AR: {1.1|الْحَرَارِة} {2.1|بْتِنْسَحَبْ} {3.1|مِنْ} {3.2|@the_monster@}
+LA: {1.1|il-ḥarāre} {2.1|btinsaḥab} {3.1|min} {3.2|@the_monster@}
+
+# dbmagic_ice_explosion_monster
+TEMPLATE: @The_monster@ is caught in an explosion of ice and frost
+EN: {1.1|@The_monster@} {2.1|is caught} {3.1|in} {3.0|an} {3.2|explosion} {3.3|of ice} {3.4|and frost}
+AR: {1.1|@The_monster@} {2.1|بْيِنْحَاصَرْ} {3.1|جُوَّا} {3.2|انْفِجَارْ} {3.3|جَلِيدْ} {3.4|وصَقِيعْ}
+LA: {1.1|@The_monster@} {2.1|byinḥāṣar} {3.1|juwwa} {3.2|infijār} {3.3|jalīd} {3.4|w-ṣaqīʿ}
+
+# dbmagic_ice_encased_monster
+TEMPLATE: @The_monster@ is encased in [ice|frost]
+EN: {1.1|@The_monster@} {2.1|is encased} {3.1|in} {3.2|[ice\|frost]}
+AR: {1.1|@The_monster@} {2.1|بْيِنْحَاصَرْ} {3.1|جُوَّا} {3.2|[ice\|frost]}
+LA: {1.1|@The_monster@} {2.1|byinḥāṣar} {3.1|juwwa} {3.2|[ice\|frost]}
+
+# dbmagic_ice_condensation_wisps
+EN: {1.1|Wisps} {1.2|of condensation} {2.1|drift} {3.1|in the air}
+AR: {1.1|خُيُوطْ} {1.2|تَكَاثُفْ} {2.1|بْتِعُومْ} {3.1|بِالْهَوَا}
+LA: {1.1|khuyūṭ} {1.2|takāthuf} {2.1|btiʿūm} {3.1|bil-hawa}
+
+# dbmagic_ice_frost_explode_unseen
+EN: {1.1|Ice} {1.2|and frost} {2.1|explode} {3.1|from} {3.2|out of thin air}
+AR: {1.1|جَلِيدْ} {1.2|وصَقِيعْ} {2.1|بْيِنْفَجْرُوا} {3.1|مِنْ} {3.2|وَلَا} {3.2|مَكَانْ}
+LA: {1.1|jalīd} {1.2|w-ṣaqīʿ} {2.1|byinfajru} {3.1|min} {3.2|wala} {3.2|makān}
+
+# dbmagic_ice_unseen_figure_encased
+TEMPLATE: An unseen figure is encased in [ice|frost]
+EN: {1.0|An} {1.2|unseen} {1.1|figure} {2.1|is encased} {3.1|in} {3.2|[ice\|frost]}
+AR: {1.1|شَكِلْ} {1.2|مَشْ} {1.2|مَبَيِّنْ} {2.1|بْيِنْحَاصَرْ} {3.1|جُوَّا} {3.2|[ice\|frost]}
+LA: {1.1|shakil} {1.2|mash} {1.2|mbayyin} {2.1|byinḥāṣar} {3.1|juwwa} {3.2|[ice\|frost]}
+
+// dat/database/miscast.txt — air miscasts
+
+# dbmagic_air_sparks_player
+EN: {1.1|Sparks} {1.2|of electricity} {2.1|dance} {3.1|around you}
+AR: {1.1|شَرَرْ} {1.2|كَهْرَبَا} {2.1|بْيِرْقُصْ} {3.1|حَوَالَيْكْ}
+LA: {1.1|sharar} {1.2|kahraba} {2.1|byirquṣ} {3.1|ḥawālēk}
+
+# dbmagic_air_crackles_player
+EN: {1.1|The air} {1.2|around you} {2.1|crackles} {3.1|with energy}
+AR: {1.1|الْهَوَا} {1.2|حَوَالَيْكْ} {2.1|بْيِطَقْطِقْ} {3.1|بِطَاقِة}
+LA: {1.1|il-hawa} {1.2|ḥawālēk} {2.1|byiṭaqṭiq} {3.1|bi-ṭāqe}
+
+# dbmagic_air_blasted_player
+EN: {1.1|You are blasted} {2.1|with air}
+AR: {1.1|بْتِنْضَرَبْ} {2.1|بِالْهَوَا}
+LA: {1.1|btinḍarab} {2.1|bil-hawa}
+
+# dbmagic_air_shower_sparks
+EN: {1.1|There is} {2.0|a} {2.2|short,} {2.3|sharp} {2.1|shower} {2.4|of sparks}
+AR: {1.1|فِي} {2.1|زَخِّة} {2.4|شَرَرْ} {2.2|قَصِيرِة} {2.3|وحَادِّة}
+LA: {1.1|fī} {2.1|zakhkhet} {2.4|sharar} {2.2|qaṣīre} {2.3|w-ḥādde}
+
+# dbmagic_air_wind_player
+EN: {1.1|The wind} {2.1|whips} {3.1|around you}
+AR: {1.1|الرِّيحْ} {2.1|بْتِعْصِفْ} {3.1|حَوَالَيْكْ}
+LA: {1.1|ir-rīḥ} {2.1|btiʿṣif} {3.1|ḥawālēk}
+
+# dbmagic_air_electric_shock
+EN: {1.1|You feel} {2.0|a} {2.2|sudden} {2.3|electric} {2.1|shock}
+AR: {1.1|بْتِحِسّْ} {2.1|بِصَدْمِة} {2.3|كَهْرَبَائِيِّة} {2.2|مُفَاجِئِة}
+LA: {1.1|btiḥiss} {2.1|bi-ṣadme} {2.3|kahrabāʾiyye} {2.2|mufājiʾe}
+
+# dbmagic_air_electricity_courses
+EN: {1.1|Electricity} {2.1|courses through} {3.1|your body}
+AR: {1.1|الْكَهْرَبَا} {2.1|بْتِسْرِي} {3.1|بِجِسْمَكْ}
+LA: {1.1|il-kahraba} {2.1|btisri} {3.1|bi-jismak}
+
+# dbmagic_air_discharge_explosion_player
+EN: {1.1|You are caught} {2.1|in} {2.0|an} {2.2|explosion} {2.0|of} {2.4|electrical} {2.3|discharges}
+AR: {1.1|بْتِنْحَاصَرْ} {2.1|جُوَّا} {2.2|انْفِجَارْ} {2.3|تَفْرِيغَاتْ} {2.4|كَهْرَبَائِيِّة}
+LA: {1.1|btinḥāṣar} {2.1|juwwa} {2.2|infijār} {2.3|tafrīghāt} {2.4|kahrabāʾiyye}
+
+# dbmagic_air_bobs_monster
+TEMPLATE: @The_monster@ bobs in the air for a moment
+EN: {1.1|@The_monster@} {2.1|bobs} {3.1|in the air} {4.1|for a moment}
+AR: {1.1|@The_monster@} {2.1|بْيِطْلَعْ} {2.1|وبْيِنْزَلْ} {3.1|بِالْهَوَا} {4.1|لَلَحْظِة}
+LA: {1.1|@The_monster@} {2.1|byiṭlaʿ} {2.1|w-byinzal} {3.1|bil-hawa} {4.1|la-laḥẓe}
+
+# dbmagic_air_sparks_between_hands
+TEMPLATE: Sparks of electricity dance between @the_monster_possessive@ @hands@
+EN: {1.1|Sparks} {1.2|of electricity} {2.1|dance} {3.1|between} {3.2|@the_monster_possessive@} {3.3|@hands@}
+AR: {1.1|شَرَرْ} {1.2|كَهْرَبَا} {2.1|بْيِرْقُصْ} {3.1|بَيْنْ} {3.3|@hands@} {3.2|@the_monster_possessive@}
+LA: {1.1|sharar} {1.2|kahraba} {2.1|byirquṣ} {3.1|bēn} {3.3|@hands@} {3.2|@the_monster_possessive@}
+
+# dbmagic_air_crackles_monster
+TEMPLATE: The air around @the_monster@ crackles with energy
+EN: {1.1|The air} {1.2|around} {1.3|@the_monster@} {2.1|crackles} {3.1|with energy}
+AR: {1.1|الْهَوَا} {1.2|حَوَالَيْنْ} {1.3|@the_monster@} {2.1|بْيِطَقْطِقْ} {3.1|بِطَاقِة}
+LA: {1.1|il-hawa} {1.2|ḥawālēn} {1.3|@the_monster@} {2.1|byiṭaqṭiq} {3.1|bi-ṭāqe}
+
+# dbmagic_air_blasted_monster
+TEMPLATE: @The_monster@ is blasted with air
+EN: {1.1|@The_monster@} {2.1|is blasted} {3.1|with air}
+AR: {1.1|@The_monster@} {2.1|بْيِنْضَرَبْ} {3.1|بِالْهَوَا}
+LA: {1.1|@The_monster@} {2.1|byinḍarab} {3.1|bil-hawa}
+
+# dbmagic_air_sparks_shower_monster
+TEMPLATE: @The_monster@ is briefly showered in sparks
+EN: {1.1|@The_monster@} {2.1|is} {2.2|briefly} {2.1|showered} {3.1|in sparks}
+AR: {1.1|@The_monster@} {2.1|بْيِنْغَمَرْ} {2.2|لِثَانْيِة} {3.1|بِالشَّرَرْ}
+LA: {1.1|@The_monster@} {2.1|byingamar} {2.2|li-thāniye} {3.1|bish-sharar}
+
+# dbmagic_air_wind_monster
+TEMPLATE: The wind whips around @the_monster@
+EN: {1.1|The wind} {2.1|whips} {3.1|around} {3.2|@the_monster@}
+AR: {1.1|الرِّيحْ} {2.1|بْتِعْصِفْ} {3.1|حَوَالَيْنْ} {3.2|@the_monster@}
+LA: {1.1|ir-rīḥ} {2.1|btiʿṣif} {3.1|ḥawālēn} {3.2|@the_monster@}
+
+# dbmagic_air_jolted_monster
+TEMPLATE: @The_monster@ is jolted
+EN: {1.1|@The_monster@} {2.1|is jolted}
+AR: {1.1|@The_monster@} {2.1|بْيِنْصَعِقْ}
+LA: {1.1|@The_monster@} {2.1|byinṣaʿiq}
+
+# dbmagic_air_discharge_explosion_monster
+TEMPLATE: @The_monster@ is caught in an explosion of electrical discharges
+EN: {1.1|@The_monster@} {2.1|is caught} {3.1|in} {3.0|an} {3.2|explosion} {3.0|of} {3.4|electrical} {3.3|discharges}
+AR: {1.1|@The_monster@} {2.1|بْيِنْحَاصَرْ} {3.1|جُوَّا} {3.2|انْفِجَارْ} {3.3|تَفْرِيغَاتْ} {3.4|كَهْرَبَائِيِّة}
+LA: {1.1|@The_monster@} {2.1|byinḥāṣar} {3.1|juwwa} {3.2|infijār} {3.3|tafrīghāt} {3.4|kahrabāʾiyye}
+
+# dbmagic_air_twisting_strike
+TEMPLATE: @The_monster@ is struck by twisting air
+EN: {1.1|@The_monster@} {2.1|is struck} {3.1|by} {3.2|twisting} {3.3|air}
+AR: {1.1|@The_monster@} {2.1|بْيِنْضَرَبْ} {3.1|مِنْ} {3.3|هَوَا} {3.2|مِلْتَفّْ}
+LA: {1.1|@The_monster@} {2.1|byinḍarab} {3.1|min} {3.3|hawa} {3.2|miltaff}
+
+# dbmagic_air_wind_unseen
+EN: {1.1|The wind} {2.1|whips up} {3.1|out of nowhere}
+AR: {1.1|الرِّيحْ} {2.1|بْتِعْصِفْ} {3.1|مِنْ} {3.1|وَلَا} {3.1|مَكَانْ}
+LA: {1.1|ir-rīḥ} {2.1|btiʿṣif} {3.1|min} {3.1|wala} {3.1|makān}
+
+# dbmagic_air_invisible_sparkles
+EN: {1.1|Something} {1.2|invisible} {2.1|sparkles} {3.1|with electricity}
+AR: {1.1|إِشِي} {1.2|مَشْ} {1.2|مَبَيِّنْ} {2.1|بْيِلْمَعْ} {3.1|بِالْكَهْرَبَا}
+LA: {1.1|ishi} {1.2|mash} {1.2|mbayyin} {2.1|byilmaʿ} {3.1|bil-kahraba}
+
+# dbmagic_air_crackles_something
+EN: {1.1|The air} {1.2|around} {1.3|something} {2.1|crackles} {3.1|with energy}
+AR: {1.1|الْهَوَا} {1.2|حَوَالَيْنْ} {1.3|إِشِي} {2.1|بْيِطَقْطِقْ} {3.1|بِطَاقِة}
+LA: {1.1|il-hawa} {1.2|ḥawālēn} {1.3|ishi} {2.1|byiṭaqṭiq} {3.1|bi-ṭāqe}
+
+# dbmagic_air_discharges_unseen
+EN: {1.2|Electrical} {1.1|discharges} {2.1|explode} {3.1|from} {3.2|out of thin air}
+AR: {1.1|تَفْرِيغَاتْ} {1.2|كَهْرَبَائِيِّة} {2.1|بْتِنْفَجِرْ} {3.1|مِنْ} {3.2|وَلَا} {3.2|مَكَانْ}
+LA: {1.1|tafrīghāt} {1.2|kahrabāʾiyye} {2.1|btinfajir} {3.1|min} {3.2|wala} {3.2|makān}
+
+# dbmagic_air_twists_spot
+EN: {1.1|The air} {2.2|madly} {2.1|twists} {3.1|around} {3.0|a} {3.2|spot}
+AR: {1.1|الْهَوَا} {2.1|بْيِلْتَوِي} {2.2|بِجُنُونْ} {3.1|حَوَالَيْنْ} {3.2|نُقْطِة}
+LA: {1.1|il-hawa} {2.1|byiltawi} {2.2|bi-junūn} {3.1|ḥawālēn} {3.2|nuqṭe}
+
+// dat/database/miscast.txt — earth miscasts
+
+# dbmagic_earth_pours_player
+TEMPLATE: [Sand|Gravel] pours from your @hands@
+EN: {1.1|[Sand\|Gravel]} {2.1|pours} {3.1|from} {3.2|your} {3.3|@hands@}
+AR: {1.1|[Sand\|Gravel]} {2.1|بْيِنْسَكِبْ} {3.1|مِنْ} {3.3|@hands@} {3.2|تَبَعُونَكْ}
+LA: {1.1|[Sand\|Gravel]} {2.1|byinsakib} {3.1|min} {3.3|@hands@} {3.2|tabaʿūnak}
+
+# dbmagic_earth_surge_ground
+EN: {1.1|You feel} {2.0|a} {2.1|surge} {2.2|of energy} {3.1|from} {3.2|the ground}
+AR: {1.1|بْتِحِسّْ} {2.1|بِدَفْعِة} {2.2|طَاقِة} {3.1|مِنِ} {3.2|الْأَرْضْ}
+LA: {1.1|btiḥiss} {2.1|bi-dafʿet} {2.2|ṭāqe} {3.1|min} {3.2|il-ʾarḍ}
+
+# dbmagic_earth_floor_choice
+TEMPLATE: The floor [shifts|shudders|quakes|rumbles] beneath you alarmingly
+EN: {1.1|The floor} {2.1|[shifts\|shudders\|quakes\|rumbles]} {3.1|beneath you} {4.1|alarmingly}
+AR: {1.1|الْأَرْضْ} {2.1|[shifts\|shudders\|quakes\|rumbles]} {3.1|تَحْتَكْ} {4.1|بِشَكِلْ} {4.1|مُخِيفْ}
+LA: {1.1|il-ʾarḍ} {2.1|[shifts\|shudders\|quakes\|rumbles]} {3.1|taḥtak} {4.1|bi-shakil} {4.1|mukhīf}
+
+# dbmagic_earth_flying_rocks_player
+EN: {1.1|You are hit} {2.1|by} {2.2|flying} {2.3|rocks}
+AR: {1.1|بْتِنْضَرَبْ} {2.1|مِنْ} {2.3|حْجَارِة} {2.2|طَايْرِة}
+LA: {1.1|btinḍarab} {2.1|min} {2.3|ḥjāre} {2.2|ṭāyre}
+
+# dbmagic_earth_sand_blast_player
+EN: {1.1|You are blasted} {2.1|with sand}
+AR: {1.1|بْتِنْضَرَبْ} {2.1|بِالرَّمِلْ}
+LA: {1.1|btinḍarab} {2.1|bir-ramil}
+
+# dbmagic_earth_rocks_fall_player
+EN: {1.1|Rocks} {2.1|fall} {3.1|onto you} {4.1|out of nowhere}
+AR: {1.1|حْجَارِة} {2.1|بْتُوقَعْ} {3.1|عَلَيْكْ} {4.1|مِنْ} {4.1|وَلَا} {4.1|مَكَانْ}
+LA: {1.1|ḥjāre} {2.1|btūqaʿ} {3.1|ʿalēk} {4.1|min} {4.1|wala} {4.1|makān}
+
+# dbmagic_earth_shrapnel_player
+EN: {1.1|You are caught} {2.1|in} {2.0|an} {2.2|explosion} {2.0|of} {2.4|flying} {2.3|shrapnel}
+AR: {1.1|بْتِنْحَاصَرْ} {2.1|جُوَّا} {2.2|انْفِجَارْ} {2.3|شَظَايَا} {2.4|طَايْرِة}
+LA: {1.1|btinḥāṣar} {2.1|juwwa} {2.2|infijār} {2.3|shaẓāya} {2.4|ṭāyre}
+
+# dbmagic_earth_pours_monster
+TEMPLATE: [Sand|Gravel] pours from @the_monster_possessive@ @hands@
+EN: {1.1|[Sand\|Gravel]} {2.1|pours} {3.1|from} {3.2|@the_monster_possessive@} {3.3|@hands@}
+AR: {1.1|[Sand\|Gravel]} {2.1|بْيِنْسَكِبْ} {3.1|مِنْ} {3.3|@hands@} {3.2|@the_monster_possessive@}
+LA: {1.1|[Sand\|Gravel]} {2.1|byinsakib} {3.1|min} {3.3|@hands@} {3.2|@the_monster_possessive@}
+
+# dbmagic_earth_flying_rocks_monster
+TEMPLATE: @The_monster@ is hit by flying rocks
+EN: {1.1|@The_monster@} {2.1|is hit} {3.1|by} {3.2|flying} {3.3|rocks}
+AR: {1.1|@The_monster@} {2.1|بْيِنْضَرَبْ} {3.1|مِنْ} {3.3|حْجَارِة} {3.2|طَايْرِة}
+LA: {1.1|@The_monster@} {2.1|byinḍarab} {3.1|min} {3.3|ḥjāre} {3.2|ṭāyre}
+
+# dbmagic_earth_sand_blast_monster
+TEMPLATE: @The_monster@ is blasted with sand
+EN: {1.1|@The_monster@} {2.1|is blasted} {3.1|with sand}
+AR: {1.1|@The_monster@} {2.1|بْيِنْضَرَبْ} {3.1|بِالرَّمِلْ}
+LA: {1.1|@The_monster@} {2.1|byinḍarab} {3.1|bir-ramil}
+
+# dbmagic_earth_rocks_fall_monster
+TEMPLATE: Rocks fall onto @the_monster@ out of nowhere
+EN: {1.1|Rocks} {2.1|fall} {3.1|onto} {3.2|@the_monster@} {4.1|out of nowhere}
+AR: {1.1|حْجَارِة} {2.1|بْتُوقَعْ} {3.1|عَلَى} {3.2|@the_monster@} {4.1|مِنْ} {4.1|وَلَا} {4.1|مَكَانْ}
+LA: {1.1|ḥjāre} {2.1|btūqaʿ} {3.1|ʿala} {3.2|@the_monster@} {4.1|min} {4.1|wala} {4.1|makān}
+
+# dbmagic_earth_shrapnel_monster
+TEMPLATE: @The_monster@ is caught in an explosion of flying shrapnel
+EN: {1.1|@The_monster@} {2.1|is caught} {3.1|in} {3.0|an} {3.2|explosion} {3.0|of} {3.4|flying} {3.3|shrapnel}
+AR: {1.1|@The_monster@} {2.1|بْيِنْحَاصَرْ} {3.1|جُوَّا} {3.2|انْفِجَارْ} {3.3|شَظَايَا} {3.4|طَايْرِة}
+LA: {1.1|@The_monster@} {2.1|byinḥāṣar} {3.1|juwwa} {3.2|infijār} {3.3|shaẓāya} {3.4|ṭāyre}
+
+# dbmagic_earth_rocks_appear_unseen
+EN: {1.2|Flying} {1.1|rocks} {2.1|appear} {3.1|out of thin air}
+AR: {1.1|حْجَارِة} {1.2|طَايْرِة} {2.1|بْتِظْهَرْ} {3.1|مِنْ} {3.1|وَلَا} {3.1|مَكَانْ}
+LA: {1.1|ḥjāre} {1.2|ṭāyre} {2.1|btiẓhar} {3.1|min} {3.1|wala} {3.1|makān}
+
+# dbmagic_earth_mini_sandstorm
+EN: {1.0|A} {1.2|miniature} {1.1|sandstorm} {2.2|briefly} {2.1|appears}
+AR: {1.1|عَاصْفِة} {1.1|رَمْلِيِّة} {1.2|صْغِيرِة} {2.1|بْتِظْهَرْ} {2.2|لِثَانْيِة}
+LA: {1.1|ʿāṣfe} {1.1|ramliyye} {1.2|ṣghīre} {2.1|btiẓhar} {2.2|li-thāniye}
+
+# dbmagic_earth_rocks_fall_unseen
+EN: {1.1|Rocks} {2.1|fall} {3.1|out of nowhere}
+AR: {1.1|حْجَارِة} {2.1|بْتُوقَعْ} {3.1|مِنْ} {3.1|وَلَا} {3.1|مَكَانْ}
+LA: {1.1|ḥjāre} {2.1|btūqaʿ} {3.1|min} {3.1|wala} {3.1|makān}
+
+# dbmagic_earth_shrapnel_unseen
+EN: {1.2|Flying} {1.1|shrapnel} {2.1|explodes} {3.1|from} {3.2|thin air}
+AR: {1.1|شَظَايَا} {1.2|طَايْرِة} {2.1|بْتِنْفَجِرْ} {3.1|مِنْ} {3.2|وَلَا} {3.2|مَكَانْ}
+LA: {1.1|shaẓāya} {1.2|ṭāyre} {2.1|btinfajir} {3.1|min} {3.2|wala} {3.2|makān}
+
+// dat/database/miscast.txt — alchemy miscasts
+
+# dbmagic_alchemy_toxic_fumes_player
+EN: {1.1|You are engulfed} {2.1|in} {2.2|toxic} {2.1|fumes}
+AR: {1.1|بْتِنْغَمَرْ} {2.1|بِأَبْخِرِة} {2.2|سَامِّة}
+LA: {1.1|btinghamar} {2.1|bi-ʾabkhire} {2.2|sāmme}
+
+# dbmagic_alchemy_cinnabar_flash
+EN: {1.1|There is} {2.0|a} {2.1|flash} {2.2|of cinnabar}
+AR: {1.1|فِي} {2.1|وَمْضِة} {2.2|زِنْجَفْرْ}
+LA: {1.1|fī} {2.1|wamḍet} {2.2|zinjafr}
+
+# dbmagic_alchemy_material_flows_player
+TEMPLATE: [Mercury|Quicksilver|Fool's gold|Saltpeter|Sulphur|Liquid metal] flows from your @hands@
+EN: {1.1|[Mercury\|Quicksilver\|Fool's gold\|Saltpeter\|Sulphur\|Liquid metal]} {2.1|flows} {3.1|from} {3.2|your} {3.3|@hands@}
+AR: {1.1|[Mercury\|Quicksilver\|Fool's gold\|Saltpeter\|Sulphur\|Liquid metal]} {2.1|بْيِسِيلْ} {3.1|مِنْ} {3.3|@hands@} {3.2|تَبَعُونَكْ}
+LA: {1.1|[Mercury\|Quicksilver\|Fool's gold\|Saltpeter\|Sulphur\|Liquid metal]} {2.1|byisīl} {3.1|min} {3.3|@hands@} {3.2|tabaʿūnak}
+
+# dbmagic_alchemy_body_turns_material
+TEMPLATE: Parts of your body briefly turn [golden|silvery|metallic|leaden|crystalline]
+EN: {1.1|Parts} {1.2|of} {1.3|your body} {2.2|briefly} {2.1|turn} {2.3|[golden\|silvery\|metallic\|leaden\|crystalline]}
+AR: {1.1|أَجْزَا} {1.2|مِنْ} {1.3|جِسْمَكْ} {2.1|بْتِصِيرْ} {2.3|[golden\|silvery\|metallic\|leaden\|crystalline]} {2.2|لِثَانْيِة}
+LA: {1.1|ʾajzā} {1.2|min} {1.3|jismak} {2.1|btiṣīr} {2.3|[golden\|silvery\|metallic\|leaden\|crystalline]} {2.2|li-thāniye}
+
+# dbmagic_alchemy_smoke_player
+TEMPLATE: You are overcome by clouds of @any_colour@ smoke
+EN: {1.1|You are overcome} {2.1|by} {2.2|clouds} {2.3|of} {2.4|@any_colour@} {2.3|smoke}
+AR: {1.1|بْتِنْغَمَرْ} {2.1|مِنْ} {2.2|غُيُومْ} {2.3|دُخَانْ} {2.4|@any_colour@}
+LA: {1.1|btinghamar} {2.1|min} {2.2|ghuyūm} {2.3|dukhān} {2.4|@any_colour@}
+
+# dbmagic_alchemy_mouth_colour
+TEMPLATE: The inside of your mouth momentarily tastes like @any_colour@
+EN: {1.1|The inside} {1.2|of your mouth} {2.2|momentarily} {2.1|tastes like} {2.3|@any_colour@}
+AR: {1.1|جُوَّا} {1.2|ثُمَّكْ} {2.1|بْيِطْعَمْ} {2.3|زَيّْ} {2.3|@any_colour@} {2.2|لِثَانْيِة}
+LA: {1.1|juwwa} {1.2|thummak} {2.1|byiṭʿam} {2.3|zayy} {2.3|@any_colour@} {2.2|li-thāniye}
+
+# dbmagic_alchemy_skin_pattern_player
+TEMPLATE: Your skin changes to @any_colour_pattern@
+EN: {1.1|Your skin} {2.1|changes} {3.1|to} {3.2|@any_colour_pattern@}
+AR: {1.1|جِلْدَكْ} {2.1|بْيِتْغَيَّرْ} {3.1|لِـ} {3.2|@any_colour_pattern@}
+LA: {1.1|jildak} {2.1|byitghayyar} {3.1|li-} {3.2|@any_colour_pattern@}
+
+# dbmagic_alchemy_dust_player
+TEMPLATE: You are surrounded by clouds of @any_glowing_colour@ dust
+EN: {1.1|You are surrounded} {2.1|by} {2.2|clouds} {2.3|of} {2.4|@any_glowing_colour@} {2.3|dust}
+AR: {1.1|بْتِنْحَاطْ} {2.1|مِنْ} {2.2|غُيُومْ} {2.3|غُبَارْ} {2.4|@any_glowing_colour@}
+LA: {1.1|btinḥāṭ} {2.1|min} {2.2|ghuyūm} {2.3|ghubār} {2.4|@any_glowing_colour@}
+
+# dbmagic_alchemy_toxic_fumes_monster
+TEMPLATE: @The_monster@ is engulfed in toxic fumes
+EN: {1.1|@The_monster@} {2.1|is engulfed} {3.1|in} {3.2|toxic} {3.1|fumes}
+AR: {1.1|@The_monster@} {2.1|بْيِنْغَمَرْ} {3.1|بِأَبْخِرِة} {3.2|سَامِّة}
+LA: {1.1|@The_monster@} {2.1|byinghamar} {3.1|bi-ʾabkhire} {3.2|sāmme}
+
+# dbmagic_alchemy_dust_choice_monster
+TEMPLATE: @The_monster@ is [blasted|coated] with [cinnabar|sulphur] dust
+EN: {1.1|@The_monster@} {2.0|is} {2.1|[blasted\|coated]} {3.1|with} {3.2|[cinnabar\|sulphur]} {3.3|dust}
+AR: {1.1|@The_monster@} {2.1|[blasted\|coated]} {3.1|مَعْ} {3.3|غُبَارْ} {3.2|[cinnabar\|sulphur]}
+LA: {1.1|@The_monster@} {2.1|[blasted\|coated]} {3.1|maʿ} {3.3|ghubār} {3.2|[cinnabar\|sulphur]}
+
+# dbmagic_alchemy_salt_monster
+TEMPLATE: @The_monster@ is coated in salt
+EN: {1.1|@The_monster@} {2.1|is coated} {3.1|in salt}
+AR: {1.1|@The_monster@} {2.1|بْيِنْغَطَّى} {3.1|بِالْمِلْحْ}
+LA: {1.1|@The_monster@} {2.1|byinghaṭṭa} {3.1|bil-milḥ}
+
+# dbmagic_alchemy_coughs_monster
+TEMPLATE: @The_monster@ starts coughing violently
+EN: {1.1|@The_monster@} {2.1|starts} {2.2|coughing} {2.3|violently}
+AR: {1.1|@The_monster@} {2.1|بْيِبَلِّشْ} {2.2|يِكُحّْ} {2.3|بِعُنْفْ}
+LA: {1.1|@The_monster@} {2.1|byiballish} {2.2|yikuḥḥ} {2.3|bi-ʿunf}
+
+# dbmagic_alchemy_sick_monster
+TEMPLATE: @The_monster@ looks incredibly sick
+EN: {1.1|@The_monster@} {2.1|looks} {3.2|incredibly} {3.1|sick}
+AR: {1.1|@The_monster@} {2.1|بْيِبَيِّنْ} {3.1|مَرِيضْ} {3.2|بِشَكِلْ} {3.2|مَشْ} {3.2|مَعْقُولْ}
+LA: {1.1|@The_monster@} {2.1|byibayyin} {3.1|marīḍ} {3.2|bi-shakil} {3.2|mash} {3.2|maʿqūl}
+
+# dbmagic_alchemy_smoke_monster
+TEMPLATE: @The_monster@ is overcome by clouds of @any_colour@ smoke
+EN: {1.1|@The_monster@} {2.1|is overcome} {3.1|by} {3.2|clouds} {3.3|of} {3.4|@any_colour@} {3.3|smoke}
+AR: {1.1|@The_monster@} {2.1|بْيِنْغَمَرْ} {3.1|مِنْ} {3.2|غُيُومْ} {3.3|دُخَانْ} {3.4|@any_colour@}
+LA: {1.1|@The_monster@} {2.1|byinghamar} {3.1|min} {3.2|ghuyūm} {3.3|dukhān} {3.4|@any_colour@}
+
+# dbmagic_alchemy_skin_pattern_monster
+TEMPLATE: @The_monster_possessive@ skin changes to @any_colour_pattern@
+EN: {1.2|@The_monster_possessive@} {1.1|skin} {2.1|changes} {3.1|to} {3.2|@any_colour_pattern@}
+AR: {1.1|جِلِدْ} {1.2|@The_monster_possessive@} {2.1|بْيِتْغَيَّرْ} {3.1|لِـ} {3.2|@any_colour_pattern@}
+LA: {1.1|jilid} {1.2|@The_monster_possessive@} {2.1|byitghayyar} {3.1|li-} {3.2|@any_colour_pattern@}
+
+# dbmagic_alchemy_dust_monster
+TEMPLATE: @The_monster@ is surrounded by clouds of @any_glowing_colour@ dust
+EN: {1.1|@The_monster@} {2.1|is surrounded} {3.1|by} {3.2|clouds} {3.3|of} {3.4|@any_glowing_colour@} {3.3|dust}
+AR: {1.1|@The_monster@} {2.1|بْيِنْحَاطْ} {3.1|مِنْ} {3.2|غُيُومْ} {3.3|غُبَارْ} {3.4|@any_glowing_colour@}
+LA: {1.1|@The_monster@} {2.1|byinḥāṭ} {3.1|min} {3.2|ghuyūm} {3.3|ghubār} {3.4|@any_glowing_colour@}
+
+# dbmagic_alchemy_green_air
+EN: {1.1|The air} {2.1|has} {2.0|a} {2.2|green} {2.2|tinge} {3.1|for a moment}
+AR: {1.1|الْهَوَا} {2.1|بْيِصِيرْ} {2.1|فِيهْ} {2.2|خُضْرِة} {3.1|لَلَحْظِة}
+LA: {1.1|il-hawa} {2.1|byiṣīr} {2.1|fīh} {2.2|khuḍre} {3.1|la-laḥẓe}
+
+# dbmagic_alchemy_sulphurous_heat
+EN: {1.2|Sulphurous} {1.1|heat} {2.1|explodes} {3.1|from} {3.2|thin air}
+AR: {1.1|حَرَارِة} {1.2|كِبْرِيتِيِّة} {2.1|بْتِنْفَجِرْ} {3.1|مِنْ} {3.2|وَلَا} {3.2|مَكَانْ}
+LA: {1.1|ḥarāre} {1.2|kibrītiyye} {2.1|btinfajir} {3.1|min} {3.2|wala} {3.2|makān}
+
+# dbmagic_alchemy_unseen_salt
+EN: {1.0|An} {1.2|unseen} {1.1|figure} {2.1|is coated} {3.1|in salt}
+AR: {1.1|شَكِلْ} {1.2|مَشْ} {1.2|مَبَيِّنْ} {2.1|بْيِنْغَطَّى} {3.1|بِالْمِلْحْ}
+LA: {1.1|shakil} {1.2|mash} {1.2|mbayyin} {2.1|byinghaṭṭa} {3.1|bil-milḥ}
+
+// dat/database/miscast.txt — forgecraft miscasts
+
+# dbmagic_forgecraft_integrity_player
+EN: {1.1|You lose} {2.2|structural} {2.1|integrity}
+AR: {1.1|بْتِفْقَدْ} {2.1|تَمَاسُكْكْ} {2.2|الْهَيْكَلِي}
+LA: {1.1|btifqad} {2.1|tamāsukak} {2.2|il-haykali}
+
+# dbmagic_forgecraft_deconstruct_player
+EN: {1.1|You feel} {1.2|yourself} {2.1|deconstruct} {2.2|slightly}
+AR: {1.1|بْتِحِسّْ} {1.2|حَالَكْ} {2.1|بْتِتْفَكَّكْ} {2.2|شْوَيّْ}
+LA: {1.1|btiḥiss} {1.2|ḥālak} {2.1|btitfakkak} {2.2|shwayy}
+
+# dbmagic_forgecraft_sound_choice
+TEMPLATE: A [buzzing|clanking|creaking|whirring] sound echoes in your mind
+EN: {1.0|A} {1.2|[buzzing\|clanking\|creaking\|whirring]} {1.1|sound} {2.1|echoes} {3.1|in} {3.2|your mind}
+AR: {1.1|صَوْتْ} {1.2|[buzzing\|clanking\|creaking\|whirring]} {2.1|بْيِرِنّْ} {3.1|جُوَّا} {3.2|عَقْلَكْ}
+LA: {1.1|ṣawt} {1.2|[buzzing\|clanking\|creaking\|whirring]} {2.1|byirinn} {3.1|juwwa} {3.2|ʿaqlak}
+
+# dbmagic_forgecraft_odds_ends_player
+EN: {1.1|Metal} {1.2|odds and ends} {2.1|fall} {3.1|onto you} {4.1|out of nowhere}
+AR: {1.1|قِطَعْ} {1.2|مَعْدَنِيِّة} {1.2|مُتَنَوِّعِة} {2.1|بْتُوقَعْ} {3.1|عَلَيْكْ} {4.1|مِنْ} {4.1|وَلَا} {4.1|مَكَانْ}
+LA: {1.1|qiṭaʿ} {1.2|maʿdaniyye} {1.2|mutanawwiʿe} {2.1|btūqaʿ} {3.1|ʿalēk} {4.1|min} {4.1|wala} {4.1|makān}
+
+# dbmagic_forgecraft_shards_player
+EN: {1.1|You are covered} {2.1|in} {2.2|metallic} {2.3|shards}
+AR: {1.1|بْتِنْغَطَّى} {2.1|مِنْ} {2.3|شَظَايَا} {2.2|مَعْدَنِيِّة}
+LA: {1.1|btinghaṭṭa} {2.1|min} {2.3|shaẓāya} {2.2|maʿdaniyye}
+
+# dbmagic_forgecraft_debris_player
+EN: {1.1|You are caught} {2.1|in} {2.0|an} {2.2|explosion} {2.3|of} {2.4|metallic} {2.3|debris}
+AR: {1.1|بْتِنْحَاصَرْ} {2.1|جُوَّا} {2.2|انْفِجَارْ} {2.3|حُطَامْ} {2.4|مَعْدَنِي}
+LA: {1.1|btinḥāṣar} {2.1|juwwa} {2.2|infijār} {2.3|ḥuṭām} {2.4|maʿdani}
+
+# dbmagic_forgecraft_integrity_monster
+TEMPLATE: @The_monster@ loses structural integrity
+EN: {1.1|@The_monster@} {2.1|loses} {3.2|structural} {3.1|integrity}
+AR: {1.1|@The_monster@} {2.1|بْيِفْقَدْ} {3.1|تَمَاسُكُه} {3.2|الْهَيْكَلِي}
+LA: {1.1|@The_monster@} {2.1|byifqad} {3.1|tamāsuku} {3.2|il-haykali}
+
+# dbmagic_forgecraft_odds_ends_monster
+TEMPLATE: Metal odds and ends fall onto @the_monster@ out of nowhere
+EN: {1.1|Metal} {1.2|odds and ends} {2.1|fall} {3.1|onto} {3.2|@the_monster@} {4.1|out of nowhere}
+AR: {1.1|قِطَعْ} {1.2|مَعْدَنِيِّة} {1.2|مُتَنَوِّعِة} {2.1|بْتُوقَعْ} {3.1|عَلَى} {3.2|@the_monster@} {4.1|مِنْ} {4.1|وَلَا} {4.1|مَكَانْ}
+LA: {1.1|qiṭaʿ} {1.2|maʿdaniyye} {1.2|mutanawwiʿe} {2.1|btūqaʿ} {3.1|ʿala} {3.2|@the_monster@} {4.1|min} {4.1|wala} {4.1|makān}
+
+# dbmagic_forgecraft_shards_monster
+TEMPLATE: @The_monster@ is covered in metallic shards
+EN: {1.1|@The_monster@} {2.1|is covered} {3.1|in} {3.2|metallic} {3.3|shards}
+AR: {1.1|@The_monster@} {2.1|بْيِنْغَطَّى} {3.1|مِنْ} {3.3|شَظَايَا} {3.2|مَعْدَنِيِّة}
+LA: {1.1|@The_monster@} {2.1|byinghaṭṭa} {3.1|min} {3.3|shaẓāya} {3.2|maʿdaniyye}
+
+# dbmagic_forgecraft_debris_monster
+TEMPLATE: @The_monster@ is caught in an explosion of metallic debris
+EN: {1.1|@The_monster@} {2.1|is caught} {3.1|in} {3.0|an} {3.2|explosion} {3.3|of} {3.4|metallic} {3.3|debris}
+AR: {1.1|@The_monster@} {2.1|بْيِنْحَاصَرْ} {3.1|جُوَّا} {3.2|انْفِجَارْ} {3.3|حُطَامْ} {3.4|مَعْدَنِي}
+LA: {1.1|@The_monster@} {2.1|byinḥāṣar} {3.1|juwwa} {3.2|infijār} {3.3|ḥuṭām} {3.4|maʿdani}
+
+# dbmagic_forgecraft_odds_ends_rain
+EN: {1.1|Metal} {1.2|odds and ends} {2.1|rain} {3.1|from} {3.2|above}
+AR: {1.1|قِطَعْ} {1.2|مَعْدَنِيِّة} {1.2|مُتَنَوِّعِة} {2.1|بْتِنْهَمِرْ} {3.1|مِنْ} {3.2|فَوْقْ}
+LA: {1.1|qiṭaʿ} {1.2|maʿdaniyye} {1.2|mutanawwiʿe} {2.1|btinhamir} {3.1|min} {3.2|fōq}
+
+# dbmagic_forgecraft_unseen_shards
+EN: {1.0|An} {1.2|unseen} {1.1|figure} {2.1|is covered} {3.1|in} {3.2|metallic} {3.3|shards}
+AR: {1.1|شَكِلْ} {1.2|مَشْ} {1.2|مَبَيِّنْ} {2.1|بْيِنْغَطَّى} {3.1|مِنْ} {3.3|شَظَايَا} {3.2|مَعْدَنِيِّة}
+LA: {1.1|shakil} {1.2|mash} {1.2|mbayyin} {2.1|byinghaṭṭa} {3.1|min} {3.3|shaẓāya} {3.2|maʿdaniyye}
+
+# dbmagic_forgecraft_debris_unseen
+EN: {1.2|Metallic} {1.1|debris} {2.1|explodes} {3.1|from} {3.2|thin air}
+AR: {1.1|حُطَامْ} {1.2|مَعْدَنِي} {2.1|بْيِنْفَجِرْ} {3.1|مِنْ} {3.2|وَلَا} {3.2|مَكَانْ}
+LA: {1.1|ḥuṭām} {1.2|maʿdani} {2.1|byinfajir} {3.1|min} {3.2|wala} {3.2|makān}
+
+// dat/database/monspell.txt — individual spell announcements
+
+# monspell_airstrike_wind
+EN: {1.1|You hear} {2.2|blowing} {2.1|wind.}
+AR: {1.1|بْتِسْمَعْ} {2.0|صَوْتْ} {2.1|هَوَا} {2.2|بْيِهُبّْ.}
+LA: {1.1|btismaʿ} {2.0|ṣawt} {2.1|hawa} {2.2|byihubb.}
+
+# monspell_blinkbolt_monster
+TEMPLATE: @The_monster@ bursts into living lightning!
+EN: {1.1|@The_monster@} {2.1|bursts into} {3.2|living} {3.1|lightning!}
+AR: {1.1|@The_monster@} {2.1|بْيِنْفَجِرْ} {3.1|كَهْرَبَا} {3.2|حَيَّة!}
+LA: {1.1|@The_monster@} {2.1|byinfajir} {3.1|kahraba} {3.2|ḥayye!}
+
+# monspell_blinkbolt_unseen
+EN: {1.2|Living} {1.1|lightning} {2.1|bursts} {2.2|into view!}
+AR: {1.1|كَهْرَبَا} {1.2|حَيَّة} {2.1|بْتِظْهَرْ} {2.2|قُدَّامَكْ!}
+LA: {1.1|kahraba} {1.2|ḥayye} {2.1|btiẓhar} {2.2|quddāmak!}
+
+# monspell_call_lost_souls
+TEMPLATE: @The_monster@ beckons forth restless souls!
+EN: {1.1|@The_monster@} {2.1|beckons forth} {3.2|restless} {3.1|souls!}
+AR: {1.1|@The_monster@} {2.1|بْيِسْتَدْعِي} {3.1|أَرْوَاحْ} {3.2|مَا} {3.2|بْتِرْتَاحْ!}
+LA: {1.1|@The_monster@} {2.1|byistadʿi} {3.1|ʾarwāḥ} {3.2|ma} {3.2|btirtāḥ!}
+
+# monspell_call_chaos_monster
+TEMPLATE: @The_monster@ calls on the powers of chaos!
+EN: {1.1|@The_monster@} {2.1|calls on} {3.1|the powers} {3.2|of chaos!}
+AR: {1.1|@The_monster@} {2.1|بْيِسْتَدْعِي} {3.1|قُوَى} {3.2|الْفَوْضَى!}
+LA: {1.1|@The_monster@} {2.1|byistadʿi} {3.1|quwa} {3.2|il-fawḍa!}
+
+# monspell_cantrip_nothing
+TEMPLATE: @The_monster@ casts a cantrip, but nothing happens.
+EN: {1.1|@The_monster@} {2.1|casts} {2.0|a} {2.2|cantrip,} {3.1|but} {3.2|nothing} {3.3|happens.}
+AR: {1.1|@The_monster@} {2.1|بْيِعْمَلْ} {2.2|تَعْوِيذِة} {2.2|صْغِيرِة،} {3.1|بَسْ} {3.2|مَا} {3.3|بِصِيرْ} {3.2|إِشِي.}
+LA: {1.1|@The_monster@} {2.1|byiʿmal} {2.2|taʿwīdhe} {2.2|ṣghīre,} {3.1|bass} {3.2|ma} {3.3|bṣīr} {3.2|ishi.}
+
+# monspell_cantrip_forgets
+TEMPLATE: @The_monster@ begins to cast a cantrip, but forgets the words!
+EN: {1.1|@The_monster@} {2.1|begins to} {2.2|cast} {2.0|a} {2.3|cantrip,} {3.1|but} {3.2|forgets} {3.3|the words!}
+AR: {1.1|@The_monster@} {2.1|بْيِبَلِّشْ} {2.2|يِعْمَلْ} {2.3|تَعْوِيذِة} {2.3|صْغِيرِة،} {3.1|بَسْ} {3.2|بْيِنْسَى} {3.3|الْكَلِمَاتْ!}
+LA: {1.1|@The_monster@} {2.1|byiballish} {2.2|yiʿmal} {2.3|taʿwīdhe} {2.3|ṣghīre,} {3.1|bass} {3.2|bynsa} {3.3|il-kalimāt!}
+
+# monspell_cantrip_miscast
+TEMPLATE: @The_monster@ miscasts a cantrip.
+EN: {1.1|@The_monster@} {2.1|miscasts} {3.1|a cantrip.}
+AR: {1.1|@The_monster@} {2.1|بْيِغْلَطْ} {3.1|بِتَعْوِيذِة} {3.1|صْغِيرِة.}
+LA: {1.1|@The_monster@} {2.1|byighlaṭ} {3.1|bi-taʿwīdhe} {3.1|ṣghīre.}
+
+# monspell_cantrip_braver
+TEMPLATE: @The_monster@ looks braver for a moment.
+EN: {1.1|@The_monster@} {2.1|looks} {2.2|braver} {3.1|for a moment.}
+AR: {1.1|@The_monster@} {2.1|بْيِبَيِّنْ} {2.2|أَشْجَعْ} {3.1|لَلَحْظِة.}
+LA: {1.1|@The_monster@} {2.1|byibayyin} {2.2|ʾashjaʿ} {3.1|la-laḥẓe.}
+
+# monspell_cantrip_encouraged
+TEMPLATE: @The_monster@ looks encouraged for a moment.
+EN: {1.1|@The_monster@} {2.1|looks} {2.2|encouraged} {3.1|for a moment.}
+AR: {1.1|@The_monster@} {2.1|بْيِبَيِّنْ} {2.2|مْتَشَجِّعْ} {3.1|لَلَحْظِة.}
+LA: {1.1|@The_monster@} {2.1|byibayyin} {2.2|mtshajjiʿ} {3.1|la-laḥẓe.}
+
+# monspell_cantrip_satisfied
+TEMPLATE: @The_monster@ looks satisfied for a moment.
+EN: {1.1|@The_monster@} {2.1|looks} {2.2|satisfied} {3.1|for a moment.}
+AR: {1.1|@The_monster@} {2.1|بْيِبَيِّنْ} {2.2|مْبْسُوطْ} {3.1|لَلَحْظِة.}
+LA: {1.1|@The_monster@} {2.1|byibayyin} {2.2|mbsūṭ} {3.1|la-laḥẓe.}
+
+# monspell_conjure_living_spells
+TEMPLATE: @The_monster@ erupts in a flurry of living spells!
+EN: {1.1|@The_monster@} {2.1|erupts} {3.1|in a flurry} {3.0|of} {3.3|living} {3.2|spells!}
+AR: {1.1|@The_monster@} {2.1|بْيِنْفَجِرْ} {3.1|بْزَخِّة} {3.2|تَعَاوِيذْ} {3.3|حَيَّة!}
+LA: {1.1|@The_monster@} {2.1|byinfajir} {3.1|b-zakhkhe} {3.2|taʿāwīdh} {3.3|ḥayye!}
+
+# monspell_creeping_frost
+TEMPLATE: @The_monster@ calls freezing cold from the walls.
+EN: {1.1|@The_monster@} {2.1|calls} {3.2|freezing} {3.1|cold} {4.1|from} {4.2|the walls.}
+AR: {1.1|@The_monster@} {2.1|بْيِنَادِي} {3.1|بَرْدْ} {3.2|بْيِجَمِّدْ} {4.1|مِنِ} {4.2|الْحِيطَانْ.}
+LA: {1.1|@The_monster@} {2.1|byinādi} {3.1|bard} {3.2|byijammid} {4.1|min} {4.2|il-ḥīṭān.}
+
+# monspell_druids_call
+TEMPLATE: @The_monster@ calls out to the beasts of the wild!
+EN: {1.1|@The_monster@} {2.1|calls out} {3.1|to the beasts} {3.2|of the wild!}
+AR: {1.1|@The_monster@} {2.1|بْيِنَادِي} {3.1|وُحُوشْ} {3.2|الْبَرِّيَّة!}
+LA: {1.1|@The_monster@} {2.1|byinādi} {3.1|wuḥūsh} {3.2|il-barriyye!}
+
+# monspell_grasping_roots
+TEMPLATE: @The_monster@ reaches out to the roots within the earth.
+EN: {1.1|@The_monster@} {2.1|reaches} {2.2|out} {3.1|to the roots} {3.2|within} {3.3|the earth.}
+AR: {1.1|@The_monster@} {2.1|بْيِمُدّْ} {2.2|إِيدُه} {3.1|لِلْجُذُورْ} {3.2|جُوَّا} {3.3|الْأَرْضْ.}
+LA: {1.1|@The_monster@} {2.1|byimudd} {2.2|ʾīdu} {3.1|lil-judhūr} {3.2|juwwa} {3.3|il-ʾarḍ.}
+
+# monspell_hellfire_court
+TEMPLATE: @The_monster@ calls forth @possessive@ servants.
+EN: {1.1|@The_monster@} {2.1|calls forth} {3.1|@possessive@} {3.2|servants.}
+AR: {1.1|@The_monster@} {2.1|بْيِسْتَدْعِي} {3.2|خَدَمْ} {3.1|@possessive@.}
+LA: {1.1|@The_monster@} {2.1|byistadʿi} {3.2|khadam} {3.1|@possessive@.}
+
+# monspell_hoarfrost_bullet
+TEMPLATE: @The_monster@ fires a salvo of icy shards.
+EN: {1.1|@The_monster@} {2.1|fires} {3.1|a salvo} {3.0|of} {3.3|icy} {3.2|shards.}
+AR: {1.1|@The_monster@} {2.1|بْيِطْلِقْ} {3.1|دَفْعِة} {3.2|شَظَايَا} {3.3|جَلِيدْ.}
+LA: {1.1|@The_monster@} {2.1|byiṭliq} {3.1|dafʿet} {3.2|shaẓāya} {3.3|jalīd.}
+
+# monspell_holy_flames
+TEMPLATE: @The_monster@ calls forth blessed flames!
+EN: {1.1|@The_monster@} {2.1|calls forth} {3.2|blessed} {3.1|flames!}
+AR: {1.1|@The_monster@} {2.1|بْيِسْتَدْعِي} {3.1|لَهَبْ} {3.2|مْبَارَكْ!}
+LA: {1.1|@The_monster@} {2.1|byistadʿi} {3.1|lahab} {3.2|mbārak!}
+
+# monspell_holy_flames_unseen
+EN: {1.2|Blessed} {1.1|flames} {2.1|are called forth!}
+AR: {1.1|لَهَبْ} {1.2|مْبَارَكْ} {2.1|بْيِنِدْعَى!}
+LA: {1.1|lahab} {1.2|mbārak} {2.1|bynidʿa!}
+
+# monspell_launch_bomblet
+TEMPLATE: @The_monster@ launches a bomblet.
+EN: {1.1|@The_monster@} {2.1|launches} {3.1|a bomblet.}
+AR: {1.1|@The_monster@} {2.1|بْيِطْلِقْ} {3.1|قُنْبُلِة} {3.1|صْغِيرِة.}
+LA: {1.1|@The_monster@} {2.1|byiṭliq} {3.1|qunbule} {3.1|ṣghīre.}
+
+# monspell_mara_weaves
+TEMPLATE: @The_monster@ weaves an illusion.
+EN: {1.1|@The_monster@} {2.1|weaves} {3.1|an illusion.}
+AR: {1.1|@The_monster@} {2.1|بْيِحِيكْ} {3.1|وَهْمْ.}
+LA: {1.1|@The_monster@} {2.1|byiḥīk} {3.1|wahm.}
+
+# monspell_mara_shimmers
+TEMPLATE: @The_monster@ shimmers.
+EN: {1.1|@The_monster@} {2.1|shimmers.}
+AR: {1.1|@The_monster@} {2.1|بْيِلْمَعْ.}
+LA: {1.1|@The_monster@} {2.1|byilmaʿ.}
+
+# monspell_mara_unseen_weaves
+EN: {1.1|Something} {2.1|weaves} {3.1|an illusion!}
+AR: {1.1|إِشِي} {2.1|بْيِحِيكْ} {3.1|وَهْمْ!}
+LA: {1.1|ishi} {2.1|byiḥīk} {3.1|wahm!}
+
+# monspell_orb_spider
+TEMPLATE: @The_monster@ weaves a glowing orb of energy.
+EN: {1.1|@The_monster@} {2.1|weaves} {3.2|a glowing} {3.1|orb} {3.3|of energy.}
+AR: {1.1|@The_monster@} {2.1|بْيِحِيكْ} {3.1|كُرِة} {3.2|مْضَوِّيِة} {3.3|طَاقِة.}
+LA: {1.1|@The_monster@} {2.1|byiḥīk} {3.1|kure} {3.2|mḍawwye} {3.3|ṭāqe.}
+
+# monspell_orb_glowing
+TEMPLATE: @The_monster@ conjures a glowing orb.
+EN: {1.1|@The_monster@} {2.1|conjures} {3.2|a glowing} {3.1|orb.}
+AR: {1.1|@The_monster@} {2.1|بْيِسْتَحْضِرْ} {3.1|كُرِة} {3.2|مْضَوِّيِة.}
+LA: {1.1|@The_monster@} {2.1|byistaḥḍir} {3.1|kure} {3.2|mḍawwye.}
+
+# monspell_orb_pure_magic
+TEMPLATE: @The_monster@ conjures an orb of pure magic.
+EN: {1.1|@The_monster@} {2.1|conjures} {3.1|an orb} {3.0|of} {3.3|pure} {3.2|magic.}
+AR: {1.1|@The_monster@} {2.1|بْيِسْتَحْضِرْ} {3.1|كُرِة} {3.2|سِحِرْ} {3.3|خَالِصْ.}
+LA: {1.1|@The_monster@} {2.1|byistaḥḍir} {3.1|kure} {3.2|siḥir} {3.3|khāliṣ.}
+
+# monspell_orb_destructive_ball
+TEMPLATE: @The_monster@ launches a ball of destructive magic.
+EN: {1.1|@The_monster@} {2.1|launches} {3.1|a ball} {3.0|of} {3.3|destructive} {3.2|magic.}
+AR: {1.1|@The_monster@} {2.1|بْيِطْلِقْ} {3.1|كُرِة} {3.2|سِحِرْ} {3.3|مُدَمِّرْ.}
+LA: {1.1|@The_monster@} {2.1|byiṭliq} {3.1|kure} {3.2|siḥir} {3.3|mudammir.}
+
+# monspell_pyroclastic_surge
+TEMPLATE: @The_monster@ calls gouts of flame from the lava!
+EN: {1.1|@The_monster@} {2.1|calls} {3.1|gouts} {3.2|of flame} {4.1|from} {4.2|the lava!}
+AR: {1.1|@The_monster@} {2.1|بْيِنَادِي} {3.1|دَفَعَاتْ} {3.2|لَهَبْ} {4.1|مِنِ} {4.2|الْحَمَمْ!}
+LA: {1.1|@The_monster@} {2.1|byinādi} {3.1|dafaʿāt} {3.2|lahab} {4.1|min} {4.2|il-ḥamam!}
+
+# monspell_symbol_torment
+TEMPLATE: @The_monster@ calls on the powers of darkness!
+EN: {1.1|@The_monster@} {2.1|calls on} {3.1|the powers} {3.2|of darkness!}
+AR: {1.1|@The_monster@} {2.1|بْيِسْتَدْعِي} {3.1|قُوَى} {3.2|الظَّلَامْ!}
+LA: {1.1|@The_monster@} {2.1|byistadʿi} {3.1|quwa} {3.2|iẓ-ẓalām!}
+
+# monspell_shezas_dance_weapons
+TEMPLATE: @The_monster@ sends weapons flying into battle!
+EN: {1.1|@The_monster@} {2.1|sends} {3.1|weapons} {3.2|flying} {3.3|into battle!}
+AR: {1.1|@The_monster@} {2.1|بْيِبْعَتْ} {3.1|أَسْلِحِة} {3.2|طَايْرِة} {3.3|لِلْمَعْرَكَة!}
+LA: {1.1|@The_monster@} {2.1|byibʿat} {3.1|ʾasliḥe} {3.2|ṭāyre} {3.3|lil-maʿrake!}
+
+# monspell_shezas_dance_air
+TEMPLATE: @The_monster@ gestures, and weapons take to the air!
+EN: {1.1|@The_monster@} {2.1|gestures,} {3.1|and weapons} {3.2|take} {3.3|to the air!}
+AR: {1.1|@The_monster@} {2.1|بْيِأَشِّرْ،} {3.1|والْأَسْلِحِة} {3.2|بْتِطِيرْ} {3.3|بِالْهَوَا!}
+LA: {1.1|@The_monster@} {2.1|byiʾashshir,} {3.1|w-il-ʾasliḥe} {3.2|btitīr} {3.3|bil-hawa!}
+
+# monspell_sticks_to_snakes
+TEMPLATE: @The_monster@ drops twin branches, and they both wriggle to life!
+EN: {1.1|@The_monster@} {2.1|drops} {3.2|twin} {3.1|branches,} {4.1|and they both} {4.2|wriggle to life!}
+AR: {1.1|@The_monster@} {2.1|بْيِوَقِّعْ} {3.1|غُصْنَيْنْ} {3.2|تَوْأَمْ،} {4.1|وبِصِيرُوا} {4.2|يِتْلَوَّوْا} {4.2|حَيِّينْ!}
+LA: {1.1|@The_monster@} {2.1|byiwaqqiʿ} {3.1|ghuṣnēn} {3.2|tawʾam,} {4.1|w-biṣīru} {4.2|yitlawwawu} {4.2|ḥayyīn!}
+
+# monspell_word_recall
+TEMPLATE: @The_monster@ begins to recite a word of recall!
+EN: {1.1|@The_monster@} {2.1|begins to} {2.2|recite} {3.1|a word} {3.2|of recall!}
+AR: {1.1|@The_monster@} {2.1|بْيِبَلِّشْ} {2.2|يِرَدِّدْ} {3.1|كَلْمِة} {3.2|اسْتِدْعَا!}
+LA: {1.1|@The_monster@} {2.1|byiballish} {2.2|yiraddid} {3.1|kalmet} {3.2|istidʿā!}
+
+// dat/database/monspell.txt — natural spell announcements
+
+# monspell_unseen_breath_roar
+EN: {1.1|You hear} {2.1|a roar.}
+AR: {1.1|بْتِسْمَعْ} {2.1|زَئِيرْ.}
+LA: {1.1|btismaʿ} {2.1|zaʾīr.}
+
+# monspell_unseen_spit_sound
+EN: {1.1|You hear} {2.0|a} {2.2|spitting} {2.1|sound.}
+AR: {1.1|بْتِسْمَعْ} {2.1|صَوْتْ} {2.2|بَصْقْ.}
+LA: {1.1|btismaʿ} {2.1|ṣawt} {2.2|baṣq.}
+
+# monspell_spits_acid
+TEMPLATE: @The_monster@ spits acid @at@ @target@.
+EN: {1.1|@The_monster@} {2.1|spits} {2.2|acid} {3.1|@at@} {3.2|@target@.}
+AR: {1.1|@The_monster@} {2.1|بْيِبْصُقْ} {2.2|حِمْضْ} {3.1|@at@} {3.2|@target@.}
+LA: {1.1|@The_monster@} {2.1|byibṣuʾ} {2.2|ḥimḍ} {3.1|@at@} {3.2|@target@.}
+
+# monspell_battlecry_roar
+TEMPLATE: @The_monster@ roars a battlecry!
+EN: {1.1|@The_monster@} {2.1|roars} {3.0|a} {3.2|battle}{3.1|cry!}
+AR: {1.1|@The_monster@} {2.1|بْيِزْأَرْ} {3.1|صَيْحِة} {3.2|مَعْرَكَة!}
+LA: {1.1|@The_monster@} {2.1|byizʾar} {3.1|ṣēḥet} {3.2|maʿrake!}
+
+# monspell_breathes_beam
+TEMPLATE: @The_monster@ breathes @beam@ @at@ @target@.
+EN: {1.1|@The_monster@} {2.1|breathes} {2.2|@beam@} {3.1|@at@} {3.2|@target@.}
+AR: {1.1|@The_monster@} {2.1|بْيِنْفُخْ} {2.2|@beam@} {3.1|@at@} {3.2|@target@.}
+LA: {1.1|@The_monster@} {2.1|byinfukh} {2.2|@beam@} {3.1|@at@} {3.2|@target@.}
+
+# monspell_electrical_bolt
+TEMPLATE: @The_monster@ shoots out a bolt of @beam@ @at@ @target@!
+EN: {1.1|@The_monster@} {2.1|shoots out} {3.1|a bolt} {3.2|of} {3.3|@beam@} {4.1|@at@} {4.2|@target@!}
+AR: {1.1|@The_monster@} {2.1|بْيِطْلِقْ} {3.1|صَاعِقِة} {3.2|مِنْ} {3.3|@beam@} {4.1|@at@} {4.2|@target@!}
+LA: {1.1|@The_monster@} {2.1|byiṭliq} {3.1|ṣāʿiqe} {3.2|min} {3.3|@beam@} {4.1|@at@} {4.2|@target@!}
+
+# monspell_ensnare_webbing
+TEMPLATE: @The_monster@ expels a string of sticky webbing.
+EN: {1.1|@The_monster@} {2.1|expels} {3.1|a string} {3.0|of} {3.3|sticky} {3.2|webbing.}
+AR: {1.1|@The_monster@} {2.1|بْيِطَلِّعْ} {3.1|خَيْطْ} {3.2|شَبَكِة} {3.3|لَازِقِة.}
+LA: {1.1|@The_monster@} {2.1|byiṭalliʿ} {3.1|khēṭ} {3.2|shabake} {3.3|lāzqe.}
+
+# monspell_ensnare_unseen_webbing
+EN: {1.1|A string} {1.2|of sticky webbing} {2.1|shoots out} {3.1|from thin air.}
+AR: {1.1|خَيْطْ} {1.2|شَبَكِة} {1.2|لَازِقِة} {2.1|بْيِطْلَعْ} {3.1|مِنْ} {3.1|وَلَا} {3.1|مَكَانْ.}
+LA: {1.1|khēṭ} {1.2|shabake} {1.2|lāzqe} {2.1|byiṭlaʿ} {3.1|min} {3.1|wala} {3.1|makān.}
+
+# monspell_freeze_target
+TEMPLATE: @The_monster@ freezes @target@.
+EN: {1.1|@The_monster@} {2.1|freezes} {3.1|@target@.}
+AR: {1.1|@The_monster@} {2.1|بْيِجَمِّدْ} {3.1|@target@.}
+LA: {1.1|@The_monster@} {2.1|byijammid} {3.1|@target@.}
+
+# monspell_petrifying_cloud
+TEMPLATE: @The_monster@ breathes a plume of calcifying dust @at@ @target@.
+EN: {1.1|@The_monster@} {2.1|breathes} {3.1|a plume} {3.2|of calcifying dust} {4.1|@at@} {4.2|@target@.}
+AR: {1.1|@The_monster@} {2.1|بْيِنْفُخْ} {3.1|عَمُودْ} {3.2|غُبَارْ} {3.2|بْيِحَجِّرْ} {4.1|@at@} {4.2|@target@.}
+LA: {1.1|@The_monster@} {2.1|byinfukh} {3.1|ʿamūd} {3.2|ghubār} {3.2|byiḥajjir} {4.1|@at@} {4.2|@target@.}
+
+# monspell_slug_dart
+TEMPLATE: @The_monster@ launches a dart @at@ @target@.
+EN: {1.1|@The_monster@} {2.1|launches} {3.1|a dart} {4.1|@at@} {4.2|@target@.}
+AR: {1.1|@The_monster@} {2.1|بْيِطْلِقْ} {3.1|سَهْمْ صْغِيرْ} {4.1|@at@} {4.2|@target@.}
+LA: {1.1|@The_monster@} {2.1|byiṭliq} {3.1|sahm ṣghīr} {4.1|@at@} {4.2|@target@.}
+
+# monspell_spits_lava
+TEMPLATE: @The_monster@ spits lava @at@ @target@.
+EN: {1.1|@The_monster@} {2.1|spits} {2.2|lava} {3.1|@at@} {3.2|@target@.}
+AR: {1.1|@The_monster@} {2.1|بْيِبْصُقْ} {2.2|حَمَمْ} {3.1|@at@} {3.2|@target@.}
+LA: {1.1|@The_monster@} {2.1|byibṣuʾ} {2.2|ḥamam} {3.1|@at@} {3.2|@target@.}
+
+# monspell_spits_poison
+TEMPLATE: @The_monster@ spits poison @at@ @target@.
+EN: {1.1|@The_monster@} {2.1|spits} {2.2|poison} {3.1|@at@} {3.2|@target@.}
+AR: {1.1|@The_monster@} {2.1|بْيِبْصُقْ} {2.2|سَمّْ} {3.1|@at@} {3.2|@target@.}
+LA: {1.1|@The_monster@} {2.1|byibṣuʾ} {2.2|samm} {3.1|@at@} {3.2|@target@.}
+
+# monspell_splinterspray
+TEMPLATE: @The_monster@ hurls a spray of @beam@ @at@ @target@.
+EN: {1.1|@The_monster@} {2.1|hurls} {3.1|a spray} {3.2|of} {3.3|@beam@} {4.1|@at@} {4.2|@target@.}
+AR: {1.1|@The_monster@} {2.1|بْيِرْمِي} {3.1|رَشَّة} {3.2|مِنْ} {3.3|@beam@} {4.1|@at@} {4.2|@target@.}
+LA: {1.1|@The_monster@} {2.1|byirmi} {3.1|rashe} {3.2|min} {3.3|@beam@} {4.1|@at@} {4.2|@target@.}
+
+# monspell_paralysis_gaze
+TEMPLATE: @The_monster@ gazes piercingly through @target@!
+EN: {1.1|@The_monster@} {2.1|gazes} {2.2|piercingly} {3.1|through} {3.2|@target@!}
+AR: {1.1|@The_monster@} {2.1|بْيِطَلَّعْ} {2.2|بْحِدَّة} {3.1|مِنْ} {3.2|خِلَالْ} {3.2|@target@!}
+LA: {1.1|@The_monster@} {2.1|byiṭallaʿ} {2.2|b-ḥidde} {3.1|min} {3.2|khilāl} {3.2|@target@!}
+
+# monspell_volley_thorns
+TEMPLATE: @The_monster@ fires a volley of thorns @at@ @target@.
+EN: {1.1|@The_monster@} {2.1|fires} {3.1|a volley} {3.2|of thorns} {4.1|@at@} {4.2|@target@.}
+AR: {1.1|@The_monster@} {2.1|بْيِطْلِقْ} {3.1|دَفْعِة} {3.2|شَوْكْ} {4.1|@at@} {4.2|@target@.}
+LA: {1.1|@The_monster@} {2.1|byiṭliq} {3.1|dafʿet} {3.2|shawk} {4.1|@at@} {4.2|@target@.}
+
+# monspell_warning_cry
+TEMPLATE: @The_monster@ howls a warning cry!
+EN: {1.1|@The_monster@} {2.1|howls} {3.0|a} {3.2|warning} {3.1|cry!}
+AR: {1.1|@The_monster@} {2.1|بْيِعَوِّي} {3.1|صَيْحِة} {3.2|تَحْذِيرْ!}
+LA: {1.1|@The_monster@} {2.1|byiʿawwi} {3.1|ṣēḥet} {3.2|taḥdhīr!}
+
+# monspell_warning_cry_unseen
+EN: {1.1|You hear} {2.2|a loud} {2.1|warning cry!}
+AR: {1.1|بْتِسْمَعْ} {2.1|صَيْحِة} {2.1|تَحْذِيرْ} {2.2|عَالِيِة!}
+LA: {1.1|btismaʿ} {2.1|ṣēḥet} {2.1|taḥdhīr} {2.2|ʿālye!}
+
+# monspell_weakening_gaze
+TEMPLATE: @The_monster@ gazes fiercely through @target@!
+EN: {1.1|@The_monster@} {2.1|gazes} {2.2|fiercely} {3.1|through} {3.2|@target@!}
+AR: {1.1|@The_monster@} {2.1|بْيِطَلَّعْ} {2.2|بْشِرَاسِة} {3.1|مِنْ} {3.2|خِلَالْ} {3.2|@target@!}
+LA: {1.1|@The_monster@} {2.1|byiṭallaʿ} {2.2|b-sharāse} {3.1|min} {3.2|khilāl} {3.2|@target@!}
+
+# monspell_woodweal
+TEMPLATE: @The_monster@ touches a tree and draws upon its vitality.
+EN: {1.1|@The_monster@} {2.1|touches} {2.2|a tree} {3.1|and draws upon} {3.2|its vitality.}
+AR: {1.1|@The_monster@} {2.1|بْيِلْمَسْ} {2.2|شَجَرِة} {3.1|وبْيِسْتَمِدّْ} {3.2|حَيَوِيَّتْهَا.}
+LA: {1.1|@The_monster@} {2.1|byilmas} {2.2|shajare} {3.1|w-byistamidd} {3.2|ḥayawiyyetha.}
+
+# monspell_seismic_stomp
+TEMPLATE: @The_monster@ stomps @possessive@ heavy feet.
+EN: {1.1|@The_monster@} {2.1|stomps} {3.1|@possessive@} {3.2|heavy feet.}
+AR: {1.1|@The_monster@} {2.1|بْيِدْعَسْ} {3.2|إِجْرَيْنْ} {3.2|ثْقَالْ} {3.1|@possessive@.}
+LA: {1.1|@The_monster@} {2.1|byidʿas} {3.2|ijrēn} {3.2|thqāl} {3.1|@possessive@.}
+
+# monspell_hurl_torchlight
+TEMPLATE: @The_monster@ raises the black torch.
+EN: {1.1|@The_monster@} {2.1|raises} {3.0|the} {3.2|black} {3.1|torch.}
+AR: {1.1|@The_monster@} {2.1|بْيِرْفَعْ} {3.1|الْمِشْعَلْ} {3.2|الْأَسْوَدْ.}
+LA: {1.1|@The_monster@} {2.1|byirfaʿ} {3.1|il-mishʿal} {3.2|il-ʾaswad.}
+
+# monspell_landbreaker
+TEMPLATE: @The_monster@ fractures the ground with @possessive@ footsteps.
+EN: {1.1|@The_monster@} {2.1|fractures} {3.1|the ground} {4.1|with} {4.2|@possessive@ footsteps.}
+AR: {1.1|@The_monster@} {2.1|بْيِشَقِّقْ} {3.1|الْأَرْضْ} {4.1|بِخُطْوَاتْ} {4.2|@possessive@.}
+LA: {1.1|@The_monster@} {2.1|byishaqqiq} {3.1|il-ʾarḍ} {4.1|bi-khuṭwāt} {4.2|@possessive@.}
+
+// dat/database/monspell.txt — unique monster announcements
+
+# monspell_arachne_webbing_unseen
+EN: {1.1|A stream} {1.2|of webbing} {2.1|shoots out} {3.1|from thin air.}
+AR: {1.1|سَيْلْ} {1.2|شَبَكِة} {2.1|بْيِطْلَعْ} {3.1|مِنْ} {3.1|وَلَا} {3.1|مَكَانْ.}
+LA: {1.1|sēl} {1.2|shabake} {2.1|byiṭlaʿ} {3.1|min} {3.1|wala} {3.1|makān.}
+
+# monspell_blizzard_crackles
+TEMPLATE: @The_monster@ crackles with melancholic malice.
+EN: {1.1|@The_monster@} {2.1|crackles} {3.1|with} {3.2|melancholic malice.}
+AR: {1.1|@The_monster@} {2.1|بْيِطَقْطِقْ} {3.1|بِخُبْثْ} {3.2|حَزِينْ.}
+LA: {1.1|@The_monster@} {2.1|byiṭaqṭiq} {3.1|bi-khubth} {3.2|ḥazīn.}
+
+# monspell_blizzard_roars
+TEMPLATE: @The_monster@ roars with sorrowful spite.
+EN: {1.1|@The_monster@} {2.1|roars} {3.1|with} {3.2|sorrowful spite.}
+AR: {1.1|@The_monster@} {2.1|بْيِزْأَرْ} {3.1|بِحِقْدْ} {3.2|حَزِينْ.}
+LA: {1.1|@The_monster@} {2.1|byizʾar} {3.1|bi-ḥiqd} {3.2|ḥazīn.}
+
+# monspell_bombardier_fluid
+TEMPLATE: @The_monster@ sprays incendiary fluid @at@ @target@.
+EN: {1.1|@The_monster@} {2.1|sprays} {2.2|incendiary fluid} {3.1|@at@} {3.2|@target@.}
+AR: {1.1|@The_monster@} {2.1|بْيِرُشّْ} {2.2|سَائِلْ} {2.2|بْيِوَلِّعْ} {3.1|@at@} {3.2|@target@.}
+LA: {1.1|@The_monster@} {2.1|byirushsh} {2.2|sāʾil} {2.2|byiwalliʿ} {3.1|@at@} {3.2|@target@.}
+
+# monspell_brain_worm_throbs
+TEMPLATE: @The_monster_possessive@ bulging head throbs.
+EN: {1.1|@The_monster_possessive@} {1.2|bulging head} {2.1|throbs.}
+AR: {1.2|رَاسْ} {1.2|مْنَفِّخْ} {1.1|@The_monster_possessive@} {2.1|بْيِنْبُضْ.}
+LA: {1.2|rās} {1.2|mnaffakh} {1.1|@The_monster_possessive@} {2.1|bynbuḍ.}
+
+# monspell_brain_worm_pulsates
+TEMPLATE: @The_monster_possessive@ throbbing head pulsates.
+EN: {1.1|@The_monster_possessive@} {1.2|throbbing head} {2.1|pulsates.}
+AR: {1.2|رَاسْ} {1.2|بْيِنْبُضْ} {1.1|@The_monster_possessive@} {2.1|بْيِرْتَجّْ.}
+LA: {1.2|rās} {1.2|bynbuḍ} {1.1|@The_monster_possessive@} {2.1|byirtajj.}
+
+# monspell_cherub_hymn
+TEMPLATE: @The_monster@ sings a powerful hymn!
+EN: {1.1|@The_monster@} {2.1|sings} {3.2|a powerful} {3.1|hymn!}
+AR: {1.1|@The_monster@} {2.1|بْيِغَنِّي} {3.1|تَرْنِيمِة} {3.2|قَوِيِّة!}
+LA: {1.1|@The_monster@} {2.1|byighanni} {3.1|tarnīme} {3.2|qawiyye!}
+
+# monspell_cognitogaunt_glimmers
+TEMPLATE: @The_monster@ glimmers violently.
+EN: {1.1|@The_monster@} {2.1|glimmers} {2.2|violently.}
+AR: {1.1|@The_monster@} {2.1|بْيِلْمَعْ} {2.2|بِعُنْفْ.}
+LA: {1.1|@The_monster@} {2.1|byilmaʿ} {2.2|bi-ʿunf.}
+
+# monspell_clockroach_sand
+TEMPLATE: @The_monster@ sprays sand from its hourglass @at@ @target@.
+EN: {1.1|@The_monster@} {2.1|sprays} {2.2|sand} {3.1|from its hourglass} {4.1|@at@} {4.2|@target@.}
+AR: {1.1|@The_monster@} {2.1|بْيِرُشّْ} {2.2|رَمِلْ} {3.1|مِنْ} {3.1|سَاعَة} {3.1|رَمْلِيِّة} {3.1|تَبَعْتُه} {4.1|@at@} {4.2|@target@.}
+LA: {1.1|@The_monster@} {2.1|byirushsh} {2.2|ramil} {3.1|min} {3.1|sāʿa} {3.1|ramliyye} {3.1|tabaʿtu} {4.1|@at@} {4.2|@target@.}
+
+# monspell_culicivora_chitters
+TEMPLATE: @The_monster@ chitters @at@ @target@.
+EN: {1.1|@The_monster@} {2.1|chitters} {3.1|@at@} {3.2|@target@.}
+AR: {1.1|@The_monster@} {2.1|بْيِزَقْزِقْ} {3.1|@at@} {3.2|@target@.}
+LA: {1.1|@The_monster@} {2.1|byizaqziq} {3.1|@at@} {3.2|@target@.}
+
+# monspell_curse_skull_rattles
+TEMPLATE: @The_monster@ rattles @possessive@ jaw.
+EN: {1.1|@The_monster@} {2.1|rattles} {3.1|@possessive@} {3.2|jaw.}
+AR: {1.1|@The_monster@} {2.1|بْيِطَقْطِقْ} {3.2|فَكّْ} {3.1|@possessive@.}
+LA: {1.1|@The_monster@} {2.1|byiṭaqṭiq} {3.2|fakk} {3.1|@possessive@.}
+
+# monspell_curse_skull_silent
+TEMPLATE: @The_monster@ rattles @possessive@ jaw silently.
+EN: {1.1|@The_monster@} {2.1|rattles} {3.1|@possessive@} {3.2|jaw} {4.1|silently.}
+AR: {1.1|@The_monster@} {2.1|بْيِطَقْطِقْ} {3.2|فَكّْ} {3.1|@possessive@} {4.1|بْدُونْ} {4.1|صَوْتْ.}
+LA: {1.1|@The_monster@} {2.1|byiṭaqṭiq} {3.2|fakk} {3.1|@possessive@} {4.1|bdūn} {4.1|ṣawt.}
+
+# monspell_curse_skull_unseen
+EN: {1.1|You hear} {2.1|the clattering} {2.2|of teeth.}
+AR: {1.1|بْتِسْمَعْ} {2.1|طَقْطَقِة} {2.2|سْنَانْ.}
+LA: {1.1|btismaʿ} {2.1|ṭaqṭaqet} {2.2|snān.}
+
+# monspell_dryad_vitality
+TEMPLATE: @The_monster@ draws upon the vitality of nature.
+EN: {1.1|@The_monster@} {2.1|draws upon} {3.1|the vitality} {3.2|of nature.}
+AR: {1.1|@The_monster@} {2.1|بْيِسْتَمِدّْ} {3.1|حَيَوِيَّة} {3.2|الطَّبِيعَة.}
+LA: {1.1|@The_monster@} {2.1|byistamidd} {3.1|ḥayawiyyet} {3.2|iṭ-ṭabīʿa.}
+
+# monspell_dryad_forest
+TEMPLATE: @The_monster@ calls out to the forest.
+EN: {1.1|@The_monster@} {2.1|calls out} {3.1|to the forest.}
+AR: {1.1|@The_monster@} {2.1|بْيِنَادِي} {3.1|الْغَابِة.}
+LA: {1.1|@The_monster@} {2.1|byinādi} {3.1|il-ghābe.}
+
+# monspell_water_torrent
+TEMPLATE: A torrent of water rises up through @the_monster@!
+EN: {1.1|A torrent} {1.2|of water} {2.1|rises up} {3.1|through} {3.2|@the_monster@!}
+AR: {1.1|سَيْلْ} {1.2|مَيّْ} {2.1|بْيِطْلَعْ} {3.1|مِنْ خِلَالْ} {3.2|@the_monster@!}
+LA: {1.1|sēl} {1.2|mayy} {2.1|byiṭlaʿ} {3.1|min khilāl} {3.2|@the_monster@!}
+
+# monspell_water_spirits
+TEMPLATE: Water spirits pour forth from @the_monster@!
+EN: {1.2|Water} {1.1|spirits} {2.1|pour forth} {3.1|from} {3.2|@the_monster@!}
+AR: {1.1|أَرْوَاحْ} {1.2|مَيّْ} {2.1|بْتِنْسَكِبْ} {3.1|مِنْ} {3.2|@the_monster@!}
+LA: {1.1|ʾarwāḥ} {1.2|mayy} {2.1|btinsakib} {3.1|min} {3.2|@the_monster@!}
+
+# monspell_formless_jellyfish
+TEMPLATE: @The_monster@ shimmers eerily.
+EN: {1.1|@The_monster@} {2.1|shimmers} {2.2|eerily.}
+AR: {1.1|@The_monster@} {2.1|بْيِلْمَعْ} {2.2|بِشَكِلْ} {2.2|مْرِيبْ.}
+LA: {1.1|@The_monster@} {2.1|byilmaʿ} {2.2|bi-shakil} {2.2|mrīb.}
+
+# monspell_fravashi_champion
+TEMPLATE: @The_monster@ beckons forth its champion.
+EN: {1.1|@The_monster@} {2.1|beckons forth} {3.1|its champion.}
+AR: {1.1|@The_monster@} {2.1|بْيِسْتَدْعِي} {3.1|بَطَلُه.}
+LA: {1.1|@The_monster@} {2.1|byistadʿi} {3.1|baṭalu.}
+
+# monspell_ghost_moth_looks
+TEMPLATE: @The_monster@ looks around.
+EN: {1.1|@The_monster@} {2.1|looks} {2.2|around.}
+AR: {1.1|@The_monster@} {2.1|بْيِطَلَّعْ} {2.2|حَوَالَيْه.}
+LA: {1.1|@The_monster@} {2.1|byiṭallaʿ} {2.2|ḥawālēh.}
+
+# monspell_glowing_brain_pulsates
+TEMPLATE: @The_monster@ pulsates.
+EN: {1.1|@The_monster@} {2.1|pulsates.}
+AR: {1.1|@The_monster@} {2.1|بْيِنْبُضْ.}
+LA: {1.1|@The_monster@} {2.1|bynbuḍ.}
+
+# monspell_golden_eye_blinks
+TEMPLATE: @The_monster@ blinks @at@ @target@.
+EN: {1.1|@The_monster@} {2.1|blinks} {3.1|@at@} {3.2|@target@.}
+AR: {1.1|@The_monster@} {2.1|بْيِرْمِشْ} {3.1|@at@} {3.2|@target@.}
+LA: {1.1|@The_monster@} {2.1|byirmish} {3.1|@at@} {3.2|@target@.}
+
+# monspell_hippogriff_flaps
+TEMPLATE: @The_monster@ flaps @possessive@ wings @at@ @target@.
+EN: {1.1|@The_monster@} {2.1|flaps} {3.1|@possessive@} {3.2|wings} {4.1|@at@} {4.2|@target@.}
+AR: {1.1|@The_monster@} {2.1|بْيِرْفْرِفْ} {3.2|جْنَاحَاتْ} {3.1|@possessive@} {4.1|@at@} {4.2|@target@.}
+LA: {1.1|@The_monster@} {2.1|byirfrif} {3.2|jnāḥāt} {3.1|@possessive@} {4.1|@at@} {4.2|@target@.}
+
+# monspell_hippogriff_warning
+TEMPLATE: @The_monster@ screeches a warning cry!
+EN: {1.1|@The_monster@} {2.1|screeches} {3.0|a} {3.2|warning} {3.1|cry!}
+AR: {1.1|@The_monster@} {2.1|بْيِصْرُخْ} {3.1|صَيْحِة} {3.2|تَحْذِيرْ!}
+LA: {1.1|@The_monster@} {2.1|byiṣrukh} {3.1|ṣēḥet} {3.2|taḥdhīr!}
+
+# monspell_howler_unseen
+EN: {1.1|You hear} {2.1|a tremendous} {2.2|hooting and howling!}
+AR: {1.1|بْتِسْمَعْ} {2.1|صَوْتْ} {2.1|ضَخِمْ} {2.2|هُوتَة} {2.2|وعَوِي!}
+LA: {1.1|btismaʿ} {2.1|ṣawt} {2.1|ḍakhm} {2.2|hūte} {2.2|w-ʿawi!}
+
+# monspell_howler_warning
+TEMPLATE: @The_monster@ hoots and howls with incredible vigour!
+EN: {1.1|@The_monster@} {2.1|hoots} {2.2|and howls} {3.1|with} {3.2|incredible vigour!}
+AR: {1.1|@The_monster@} {2.1|بْيِهُوتْ} {2.2|وبْيِعَوِّي} {3.1|بِقُوَّة} {3.2|مُذْهِلِة!}
+LA: {1.1|@The_monster@} {2.1|byihūt} {2.2|w-byiʿawwi} {3.1|bi-quwwe} {3.2|mudhhile!}
+
+# monspell_thunderhulk_energies
+TEMPLATE: Strange energies crackle from @the_monster_possessive@ apparatus.
+EN: {1.2|Strange} {1.1|energies} {2.1|crackle} {3.1|from} {3.2|@the_monster_possessive@} {3.3|apparatus.}
+AR: {1.1|طَاقَاتْ} {1.2|غَرِيبِة} {2.1|بْتِطَقْطِقْ} {3.1|مِنْ} {3.3|جِهَازْ} {3.2|@the_monster_possessive@.}
+LA: {1.1|ṭāqāt} {1.2|gharībe} {2.1|btiṭaqṭiq} {3.1|min} {3.3|jihāz} {3.2|@the_monster_possessive@.}
+
+# monspell_kobold_cannon
+TEMPLATE: @The_monster@ blasts @possessive@ cannon @at@ @target@.
+EN: {1.1|@The_monster@} {2.1|blasts} {3.1|@possessive@} {3.2|cannon} {4.1|@at@} {4.2|@target@.}
+AR: {1.1|@The_monster@} {2.1|بْيِضْرَبْ} {3.2|مَدْفَعْ} {3.1|@possessive@} {4.1|@at@} {4.2|@target@.}
+LA: {1.1|@The_monster@} {2.1|byiḍrab} {3.2|madfaʿ} {3.1|@possessive@} {4.1|@at@} {4.2|@target@.}
+
+# monspell_fleshcrafter_cackles
+TEMPLATE: @The_monster@ cackles and gestures.
+EN: {1.1|@The_monster@} {2.1|cackles} {3.1|and gestures.}
+AR: {1.1|@The_monster@} {2.1|بْيِقَهْقَهْ} {3.1|وبْيِأَشِّرْ.}
+LA: {1.1|@The_monster@} {2.1|byiqahqah} {3.1|w-byiʾashshir.}
+
+# monspell_fleshcrafter_chants
+TEMPLATE: @The_monster@ chants and writhes.
+EN: {1.1|@The_monster@} {2.1|chants} {3.1|and writhes.}
+AR: {1.1|@The_monster@} {2.1|بْيِرَدِّدْ} {3.1|وبْيِتْلَوَّى.}
+LA: {1.1|@The_monster@} {2.1|byiraddid} {3.1|w-byitlawwa.}
+
+# monspell_laughing_skull_cackles
+TEMPLATE: @The_monster@ cackles spitefully.
+EN: {1.1|@The_monster@} {2.1|cackles} {2.2|spitefully.}
+AR: {1.1|@The_monster@} {2.1|بْيِقَهْقَهْ} {2.2|بْحِقْدْ.}
+LA: {1.1|@The_monster@} {2.1|byiqahqah} {2.2|b-ḥiqd.}
+
+# monspell_laughing_skull_gibbers
+TEMPLATE: @The_monster@ gibbers with scorn.
+EN: {1.1|@The_monster@} {2.1|gibbers} {3.1|with scorn.}
+AR: {1.1|@The_monster@} {2.1|بْيِهَذْرِي} {3.1|بِاسْتِهْزَا.}
+LA: {1.1|@The_monster@} {2.1|byihadhri} {3.1|bi-stihzā.}
+
+# monspell_laughing_skull_laughter
+TEMPLATE: @The_monster@ lets out a vicious peal of laughter.
+EN: {1.1|@The_monster@} {2.1|lets out} {3.2|a vicious} {3.1|peal of laughter.}
+AR: {1.1|@The_monster@} {2.1|بْيِطَلِّعْ} {3.1|قَهْقَهِة} {3.2|شِرْسِة.}
+LA: {1.1|@The_monster@} {2.1|byiṭalliʿ} {3.1|qahqahet} {3.2|shirse.}
+
+# monspell_laughing_skull_silent
+TEMPLATE: @The_monster@ mockingly cackles in silence.
+EN: {1.1|@The_monster@} {2.2|mockingly} {2.1|cackles} {3.1|in silence.}
+AR: {1.1|@The_monster@} {2.1|بْيِقَهْقَهْ} {2.2|بِاسْتِهْزَا} {3.1|بْدُونْ} {3.1|صَوْتْ.}
+LA: {1.1|@The_monster@} {2.1|byiqahqah} {2.2|bi-stihzā} {3.1|bdūn} {3.1|ṣawt.}
+
+# monspell_laughing_skull_rattles
+TEMPLATE: @The_monster@ violently rattles with glee.
+EN: {1.1|@The_monster@} {2.2|violently} {2.1|rattles} {3.1|with glee.}
+AR: {1.1|@The_monster@} {2.1|بْيِطَقْطِقْ} {2.2|بِعُنْفْ} {3.1|بِفَرَحْ.}
+LA: {1.1|@The_monster@} {2.1|byiṭaqṭiq} {2.2|bi-ʿunf} {3.1|bi-faraḥ.}
+
+# monspell_laughing_skull_unseen_cackling
+EN: {1.1|You hear} {2.2|spiteful} {2.1|cackling.}
+AR: {1.1|بْتِسْمَعْ} {2.1|قَهْقَهِة} {2.2|حَاقْدِة.}
+LA: {1.1|btismaʿ} {2.1|qahqahet} {2.2|ḥāqde.}
+
+# monspell_laughing_skull_unseen_gibbering
+EN: {1.1|You hear} {2.2|scornful} {2.1|gibbering.}
+AR: {1.1|بْتِسْمَعْ} {2.1|هَذْرَة} {2.2|مُحْتَقِرِة.}
+LA: {1.1|btismaʿ} {2.1|hadra} {2.2|muḥtaqire.}
+
+# monspell_wretched_star_pulse
+TEMPLATE: @The_monster@ pulses with an eldritch light!
+EN: {1.1|@The_monster@} {2.1|pulses} {3.1|with} {3.2|an eldritch light!}
+AR: {1.1|@The_monster@} {2.1|بْيِنْبُضْ} {3.1|بِضَوْ} {3.2|غَرِيبْ!}
+LA: {1.1|@The_monster@} {2.1|bynbuḍ} {3.1|bi-ḍaw} {3.2|gharīb!}
+
+# monspell_wretched_star_glows
+TEMPLATE: @The_monster@ glows turbulently.
+EN: {1.1|@The_monster@} {2.1|glows} {2.2|turbulently.}
+AR: {1.1|@The_monster@} {2.1|بْيِضَوِّي} {2.2|بِهَيَجَانْ.}
+LA: {1.1|@The_monster@} {2.1|byiḍawwi} {2.2|bi-hayajān.}
+
+# monspell_bloodprince_reaches
+TEMPLATE: @The_monster@ reaches out @possessive@ hand.
+EN: {1.1|@The_monster@} {2.1|reaches out} {3.1|@possessive@} {3.2|hand.}
+AR: {1.1|@The_monster@} {2.1|بْيِمُدّْ} {3.2|إِيدْ} {3.1|@possessive@.}
+LA: {1.1|@The_monster@} {2.1|byimudd} {3.2|ʾīd} {3.1|@possessive@.}
+
+# monspell_bloodprince_snaps
+TEMPLATE: @The_monster@ snaps @possessive@ fingers.
+EN: {1.1|@The_monster@} {2.1|snaps} {3.1|@possessive@} {3.2|fingers.}
+AR: {1.1|@The_monster@} {2.1|بْيِطَقْطِقْ} {3.2|أَصَابِعْ} {3.1|@possessive@.}
+LA: {1.1|@The_monster@} {2.1|byiṭaqṭiq} {3.2|ʾaṣābiʿ} {3.1|@possessive@.}
+
+# monspell_bloodprince_unfurls
+TEMPLATE: @The_monster@ unfurls @possessive@ wings.
+EN: {1.1|@The_monster@} {2.1|unfurls} {3.1|@possessive@} {3.2|wings.}
+AR: {1.1|@The_monster@} {2.1|بْيِفْرُدْ} {3.2|جْنَاحَاتْ} {3.1|@possessive@.}
+LA: {1.1|@The_monster@} {2.1|byifrud} {3.2|jnāḥāt} {3.1|@possessive@.}
+
+# monspell_bloodprince_spreads
+TEMPLATE: @The_monster@ spreads @possessive@ arms wide.
+EN: {1.1|@The_monster@} {2.1|spreads} {3.1|@possessive@} {3.2|arms} {3.3|wide.}
+AR: {1.1|@The_monster@} {2.1|بْيِفْرُدْ} {3.2|ذْرَاعَاتْ} {3.1|@possessive@} {3.3|عَآخِرْهُمْ.}
+LA: {1.1|@The_monster@} {2.1|byifrud} {3.2|dhrāʿāt} {3.1|@possessive@} {3.3|ʿa-ʾākhirhum.}
+
+# monspell_bloodprince_compels
+TEMPLATE: @The_monster@ compels the dead to obey.
+EN: {1.1|@The_monster@} {2.1|compels} {3.1|the dead} {3.2|to obey.}
+AR: {1.1|@The_monster@} {2.1|بْيِجْبُرْ} {3.1|الْمَوْتَى} {3.2|يِطِيعُوا.}
+LA: {1.1|@The_monster@} {2.1|byijbur} {3.1|il-mawta} {3.2|yiṭīʿu.}
+
+# monspell_bloodprince_kneel
+TEMPLATE: @The_monster@ whispers, "Kneel."
+EN: {1.1|@The_monster@} {2.1|whispers,} {3.1|"Kneel."}
+AR: {1.1|@The_monster@} {2.1|بْيِهْمِسْ،} {3.1|"ارْكَعْ."}
+LA: {1.1|@The_monster@} {2.1|byihmis,} {3.1|"irkaʿ."}
+
+# monspell_manifold_assault
+TEMPLATE: @The_monster@ seems to occupy many places at once.
+EN: {1.1|@The_monster@} {2.1|seems to occupy} {3.1|many places} {3.2|at once.}
+AR: {1.1|@The_monster@} {2.1|بْيِبَيِّنْ} {2.1|إِنُّه} {3.1|بِمَحَلَّاتْ} {3.1|كْثِيرْ} {3.2|بِنَفْسْ} {3.2|الْوَقْتْ.}
+LA: {1.1|@The_monster@} {2.1|byibayyin} {2.1|ʾinnu} {3.1|bi-maḥallāt} {3.1|kthīr} {3.2|bi-nafs} {3.2|il-waqt.}
+
+# monspell_nascent_plasmodium_acid
+TEMPLATE: @The_monster@ squirts acid @at@ @target@.
+EN: {1.1|@The_monster@} {2.1|squirts} {2.2|acid} {3.1|@at@} {3.2|@target@.}
+AR: {1.1|@The_monster@} {2.1|بْيِرُشّْ} {2.2|حِمْضْ} {3.1|@at@} {3.2|@target@.}
+LA: {1.1|@The_monster@} {2.1|byirushsh} {2.2|ḥimḍ} {3.1|@at@} {3.2|@target@.}
+
+# monspell_dragon_roars
+TEMPLATE: @The_monster@ roars!
+EN: {1.1|@The_monster@} {2.1|roars!}
+AR: {1.1|@The_monster@} {2.1|بْيِزْأَرْ!}
+LA: {1.1|@The_monster@} {2.1|byizʾar!}
+
+# monspell_floating_eye_gazes
+TEMPLATE: @The_monster@ gazes @at@ @target@.
+EN: {1.1|@The_monster@} {2.1|gazes} {3.1|@at@} {3.2|@target@.}
+AR: {1.1|@The_monster@} {2.1|بْيِطَلَّعْ} {3.1|@at@} {3.2|@target@.}
+LA: {1.1|@The_monster@} {2.1|byiṭallaʿ} {3.1|@at@} {3.2|@target@.}
+
+# monspell_floating_eye_unseen
+TEMPLATE: You feel something staring at you. @player_only@
+EN: {1.1|You feel} {2.1|something} {2.2|staring at you.} {3.1|@player_only@}
+AR: {1.1|بْتِحِسّْ} {2.1|إِنُّه} {2.1|فِي} {2.2|إِشِي} {2.2|بْيِطَلَّعْ} {2.2|عَلَيْكْ.} {3.1|@player_only@}
+LA: {1.1|btiḥiss} {2.1|ʾinnu} {2.1|fī} {2.2|ishi} {2.2|byiṭallaʿ} {2.2|ʿalēk.} {3.1|@player_only@}
+
+// dat/database/monspell.txt — generic caster announcements
+
+# monspell_wizard_unseen_words
+EN: {1.1|You hear} {2.0|some} {2.3|strange,} {2.2|mumbled} {2.1|words.}
+AR: {1.1|بْتِسْمَعْ} {2.1|كَلِمَاتْ} {2.3|غَرِيبِة،} {2.2|مْتَمْتَمِة.}
+LA: {1.1|btismaʿ} {2.1|kalimāt} {2.3|gharībe,} {2.2|mtamtame.}
+
+# monspell_wizard_gestures_target
+TEMPLATE: @The_monster@ gestures @at@ @target@.
+EN: {1.1|@The_monster@} {2.1|gestures} {3.1|@at@} {3.2|@target@.}
+AR: {1.1|@The_monster@} {2.1|بْيِأَشِّرْ} {3.1|@at@} {3.2|@target@.}
+LA: {1.1|@The_monster@} {2.1|byiʾashshir} {3.1|@at@} {3.2|@target@.}
+
+# monspell_wizard_gestures
+TEMPLATE: @The_monster@ gestures.
+EN: {1.1|@The_monster@} {2.1|gestures.}
+AR: {1.1|@The_monster@} {2.1|بْيِأَشِّرْ.}
+LA: {1.1|@The_monster@} {2.1|byiʾashshir.}
+
+# monspell_beam_catchall
+TEMPLATE: @The_monster@ throws @beam@ @at@ @target@.
+EN: {1.1|@The_monster@} {2.1|throws} {2.2|@beam@} {3.1|@at@} {3.2|@target@.}
+AR: {1.1|@The_monster@} {2.1|بْيِرْمِي} {2.2|@beam@} {3.1|@at@} {3.2|@target@.}
+LA: {1.1|@The_monster@} {2.1|byirmi} {2.2|@beam@} {3.1|@at@} {3.2|@target@.}
+
+// dat/database/monspell.txt — continued individual spell announcements
+
+# monspell_airstrike_circles
+TEMPLATE: @The_monster@ waves @possessive@ @arms@ in wide circles.
+EN: {1.1|@The_monster@} {2.1|waves} {3.1|@possessive@} {3.2|@arms@} {4.1|in} {4.3|wide} {4.2|circles.}
+AR: {1.1|@The_monster@} {2.1|بْيِلَوِّحْ} {3.2|بِ@arms@} {3.1|@possessive@} {4.1|بِ} {4.2|دَوَايِرْ} {4.3|وَاسْعِة.}
+LA: {1.1|@The_monster@} {2.1|byilawwiḥ} {3.2|bi-@arms@} {3.1|@possessive@} {4.1|bi-} {4.2|dawāyir} {4.3|wāsʿe.}
+
+# monspell_call_down_lightning_apparatus
+TEMPLATE: Electricity crackles from @the_monster_possessive@ apparatus.
+EN: {1.1|Electricity} {2.1|crackles} {3.1|from} {3.2|@the_monster_possessive@} {3.3|apparatus.}
+AR: {1.1|كَهْرَبَا} {2.1|بْتِطَقْطِقْ} {3.1|مِنْ} {3.3|جِهَازْ} {3.2|@the_monster_possessive@.}
+LA: {1.1|kahraba} {2.1|btiṭaqṭiq} {3.1|min} {3.3|jihāz} {3.2|@the_monster_possessive@.}
+
+# monspell_divine_armament
+TEMPLATE: @The_monster@ beseeches @My_God@ to grant them a weapon.
+EN: {1.1|@The_monster@} {2.1|beseeches} {3.1|@My_God@} {4.1|to grant them} {4.2|a weapon.}
+AR: {1.1|@The_monster@} {2.1|بْيِتْرَجَّى} {3.1|@My_God@} {4.1|يِعْطِيهُمْ} {4.2|سِلَاحْ.}
+LA: {1.1|@The_monster@} {2.1|byitrajja} {3.1|@My_God@} {4.1|yiʿṭīhum} {4.2|silāḥ.}
+
+# monspell_eruption
+TEMPLATE: @The_monster@ rends the earth beneath @target@!
+EN: {1.1|@The_monster@} {2.1|rends} {3.1|the earth} {4.1|beneath} {4.2|@target@!}
+AR: {1.1|@The_monster@} {2.1|بْيِشُقّْ} {3.1|الْأَرْضْ} {4.1|مِنْ} {4.1|تَحْتْ} {4.2|@target@!}
+LA: {1.1|@The_monster@} {2.1|byishuqq} {3.1|il-ʾarḍ} {4.1|min} {4.1|taḥt} {4.2|@target@!}
+
+# monspell_grasping_roots_runs
+TEMPLATE: @The_monster@ runs its roots beneath @target@!
+EN: {1.1|@The_monster@} {2.1|runs} {3.1|its roots} {4.1|beneath} {4.2|@target@!}
+AR: {1.1|@The_monster@} {2.1|بْيِمُدّْ} {3.1|جُذُورُه} {4.1|مِنْ} {4.1|تَحْتْ} {4.2|@target@!}
+LA: {1.1|@The_monster@} {2.1|byimudd} {3.1|judhūru} {4.1|min} {4.1|taḥt} {4.2|@target@!}
+
+# monspell_harpoon_shot
+TEMPLATE: @The_monster@ fires a harpoon shot @at@ @target@.
+EN: {1.1|@The_monster@} {2.1|fires} {3.0|a} {3.2|harpoon} {3.1|shot} {4.1|@at@} {4.2|@target@.}
+AR: {1.1|@The_monster@} {2.1|بْيِطْلِقْ} {3.1|طَلْقِة} {3.2|حَرْبُونْ} {4.1|@at@} {4.2|@target@.}
+LA: {1.1|@The_monster@} {2.1|byiṭliq} {3.1|ṭalqet} {3.2|ḥarbūn} {4.1|@at@} {4.2|@target@.}
+
+# monspell_hellfire_mortar
+TEMPLATE: @The_monster@ blasts a torrent of magma @at@ @target@.
+EN: {1.1|@The_monster@} {2.1|blasts} {3.1|a torrent} {3.2|of magma} {4.1|@at@} {4.2|@target@.}
+AR: {1.1|@The_monster@} {2.1|بْيِطْلِقْ} {3.1|سَيْلْ} {3.2|حَمَمْ} {4.1|@at@} {4.2|@target@.}
+LA: {1.1|@The_monster@} {2.1|byiṭliq} {3.1|sēl} {3.2|ḥamam} {4.1|@at@} {4.2|@target@.}
+
+# monspell_hoarfrost_bullet_finale
+TEMPLATE: @The_monster@ launches the last of @reflexive@ @at@ @target@ with a shrill rumble.
+EN: {1.1|@The_monster@} {2.1|launches} {3.1|the last of} {3.2|@reflexive@} {4.1|@at@} {4.2|@target@} {5.1|with} {5.3|a shrill} {5.2|rumble.}
+AR: {1.1|@The_monster@} {2.1|بْيِطْلِقْ} {3.1|آخِرْ} {3.2|إِشِي} {3.2|مِنْ} {3.2|@reflexive@} {4.1|@at@} {4.2|@target@} {5.1|بِ} {5.2|دَوِيّْ} {5.3|حَادّْ.}
+LA: {1.1|@The_monster@} {2.1|byiṭliq} {3.1|ʾākhir} {3.2|ishi} {3.2|min} {3.2|@reflexive@} {4.1|@at@} {4.2|@target@} {5.1|bi-} {5.2|dawiyy} {5.3|ḥādd.}
+
+# monspell_major_destruction
+TEMPLATE: @The_monster@ conjures a destructive force in the name of @possessive_God@!
+EN: {1.1|@The_monster@} {2.1|conjures} {3.0|a} {3.2|destructive} {3.1|force} {4.1|in the name of} {4.2|@possessive_God@!}
+AR: {1.1|@The_monster@} {2.1|بْيِسْتَحْضِرْ} {3.1|قُوَّة} {3.2|مُدَمِّرِة} {4.1|بِاسْمْ} {4.2|@possessive_God@!}
+LA: {1.1|@The_monster@} {2.1|byistaḥḍir} {3.1|quwwe} {3.2|mudammire} {4.1|bi-sm} {4.2|@possessive_God@!}
+
+# monspell_phantom_blitz
+TEMPLATE: @The_monster@ weaves a phantasmal image and fires it @at@ @target@.
+EN: {1.1|@The_monster@} {2.1|weaves} {3.0|a} {3.2|phantasmal} {3.1|image} {4.1|and fires it} {5.1|@at@} {5.2|@target@.}
+AR: {1.1|@The_monster@} {2.1|بْيِحِيكْ} {3.1|صُورِة} {3.2|خَيَالِيِّة} {4.1|وبْيِطْلِقْهَا} {5.1|@at@} {5.2|@target@.}
+LA: {1.1|@The_monster@} {2.1|byiḥīk} {3.1|ṣūre} {3.2|khayāliyye} {4.1|w-byiṭliqha} {5.1|@at@} {5.2|@target@.}
+
+# monspell_phantom_blitz_unseen
+TEMPLATE: @The_something@ weaves a phantasmal image and casts it forth!
+EN: {1.1|@The_something@} {2.1|weaves} {3.0|a} {3.2|phantasmal} {3.1|image} {4.1|and casts it forth!}
+AR: {1.1|@The_something@} {2.1|بْيِحِيكْ} {3.1|صُورِة} {3.2|خَيَالِيِّة} {4.1|وبْيِطْلِقْهَا!}
+LA: {1.1|@The_something@} {2.1|byiḥīk} {3.1|ṣūre} {3.2|khayāliyye} {4.1|w-byiṭliqha!}
+
+# monspell_shadow_shot
+TEMPLATE: @The_monster@ fires @at@ @target@.
+EN: {1.1|@The_monster@} {2.1|fires} {3.1|@at@} {3.2|@target@.}
+AR: {1.1|@The_monster@} {2.1|بْيِطْلِقْ} {3.1|@at@} {3.2|@target@.}
+LA: {1.1|@The_monster@} {2.1|byiṭliq} {3.1|@at@} {3.2|@target@.}
+
+# monspell_siphon_essence
+TEMPLATE: @The_monster@ draws nearby souls into @reflexive@!
+EN: {1.1|@The_monster@} {2.1|draws} {3.2|nearby} {3.1|souls} {4.1|into} {4.2|@reflexive@!}
+AR: {1.1|@The_monster@} {2.1|بْيِسْحَبْ} {3.1|أَرْوَاحْ} {3.2|قَرِيبِة} {4.1|لِجُوَّا} {4.2|@reflexive@!}
+LA: {1.1|@The_monster@} {2.1|byisḥab} {3.1|ʾarwāḥ} {3.2|qarībe} {4.1|li-jūwa} {4.2|@reflexive@!}
+
+# monspell_sojourning_bolt
+TEMPLATE: @The_monster@ breathes a rupture in space-time @at@ @target@.
+EN: {1.1|@The_monster@} {2.1|breathes} {3.1|a rupture} {3.2|in space-time} {4.1|@at@} {4.2|@target@.}
+AR: {1.1|@The_monster@} {2.1|بْيِطْلَعْ} {3.1|شَقّْ} {3.2|بِالزَّمَانْ} {3.2|والْمَكَانْ} {4.1|@at@} {4.2|@target@.}
+LA: {1.1|@The_monster@} {2.1|byiṭlaʿ} {3.1|shaqq} {3.2|biz-zamān} {3.2|w-il-makān} {4.1|@at@} {4.2|@target@.}
+
+# monspell_sticky_flame
+TEMPLATE: @The_monster@ sprays @target@ with liquid fire.
+EN: {1.1|@The_monster@} {2.1|sprays} {3.1|@target@} {4.1|with} {4.3|liquid} {4.2|fire.}
+AR: {1.1|@The_monster@} {2.1|بْيِرُشّْ} {3.1|@target@} {4.1|بِ} {4.2|نَارْ} {4.3|سَايْلَة.}
+LA: {1.1|@The_monster@} {2.1|byirushsh} {3.1|@target@} {4.1|bi-} {4.2|nār} {4.3|sāyle.}
+
+# monspell_stunning_burst
+TEMPLATE: @The_monster@ fires a burst of electricity @at@ @target@.
+EN: {1.1|@The_monster@} {2.1|fires} {3.1|a burst} {3.2|of electricity} {4.1|@at@} {4.2|@target@.}
+AR: {1.1|@The_monster@} {2.1|بْيِطْلِقْ} {3.1|دَفْعِة} {3.2|كَهْرَبَا} {4.1|@at@} {4.2|@target@.}
+LA: {1.1|@The_monster@} {2.1|byiṭliq} {3.1|dafʿe} {3.2|kahraba} {4.1|@at@} {4.2|@target@.}
+
+# monspell_throw_bolas
+TEMPLATE: @The_monster@ hurls a bolas @at@ @target@.
+EN: {1.1|@The_monster@} {2.1|hurls} {3.1|a bolas} {4.1|@at@} {4.2|@target@.}
+AR: {1.1|@The_monster@} {2.1|بْيِرْمِي} {3.1|بُولَا} {4.1|@at@} {4.2|@target@.}
+LA: {1.1|@The_monster@} {2.1|byirmi} {3.1|būlā} {4.1|@at@} {4.2|@target@.}
+
+# monspell_throw_klown_pie
+TEMPLATE: @The_monster@ pies @target@ viciously!
+EN: {1.1|@The_monster@} {2.1|pies} {3.1|@target@} {4.1|viciously!}
+AR: {1.1|@The_monster@} {2.1|بْيِرْمِي} {2.1|فْطِيرِة} {3.1|عَ@target@} {4.1|بِوَحْشِيِّة!}
+LA: {1.1|@The_monster@} {2.1|byirmi} {2.1|fṭīre} {3.1|ʿa-@target@} {4.1|bi-waḥshiyye!}
+
+# monspell_vhis_electrolunge
+TEMPLATE: @The_monster@ charges forward with an electric crackle.
+EN: {1.1|@The_monster@} {2.1|charges} {2.2|forward} {3.1|with} {3.0|an} {3.3|electric} {3.2|crackle.}
+AR: {1.1|@The_monster@} {2.1|بْيِنْدَفِعْ} {2.2|لَقُدَّامْ} {3.1|بِ} {3.2|طَقْطَقَة} {3.3|كَهْرَبَا.}
+LA: {1.1|@The_monster@} {2.1|byindafiʿ} {2.2|la-quddām} {3.1|bi-} {3.2|ṭaqṭaqet} {3.3|kahraba.}
+
+# monspell_wind_blast
+TEMPLATE: @The_monster@ conjures a fierce blast of wind!
+EN: {1.1|@The_monster@} {2.1|conjures} {3.0|a} {3.3|fierce} {3.1|blast} {3.2|of wind!}
+AR: {1.1|@The_monster@} {2.1|بْيِسْتَحْضِرْ} {3.1|هَبَّة} {3.3|قَوِيِّة} {3.2|هَوَا!}
+LA: {1.1|@The_monster@} {2.1|byistaḥḍir} {3.1|habbe} {3.3|qawiyye} {3.2|hawa!}
+
+// dat/database/monspell.txt — continued individual monster announcements
+
+# monspell_geryon_winds_horn
+TEMPLATE: @The_monster@ winds a great silver horn.
+EN: {1.1|@The_monster@} {2.1|winds} {3.1|a great} {3.2|silver horn.}
+AR: {1.1|@The_monster@} {2.1|بْيِنْفُخْ} {3.1|بِبُوقْ} {3.1|كْبِيرْ} {3.2|فِضِّي.}
+LA: {1.1|@The_monster@} {2.1|bynfukh} {3.1|bi-būq} {3.1|kbīr} {3.2|fiḍḍi.}
+
+# monspell_geryon_unseen_sound
+EN: {1.1|You hear} {2.1|a weird and} {2.2|mournful sound.}
+AR: {1.1|بْتِسْمَعْ} {2.1|صَوْتْ} {2.1|غَرِيبْ} {2.2|وحَزِينْ.}
+LA: {1.1|btismaʿ} {2.1|ṣawt} {2.1|gharīb} {2.2|w-ḥazīn.}
+
+# monspell_jeremiah_twisted_cry
+TEMPLATE: @The_monster@ lets out a twisted cry.
+EN: {1.1|@The_monster@} {2.1|lets out} {3.0|a} {3.2|twisted} {3.1|cry.}
+AR: {1.1|@The_monster@} {2.1|بْيِطَلِّعْ} {3.1|صَرْخِة} {3.2|مُلْتَوِيِّة.}
+LA: {1.1|@The_monster@} {2.1|byiṭalliʿ} {3.1|ṣarkhet} {3.2|miltawiyye.}
+
+# monspell_jeremiah_slurred_invocation
+TEMPLATE: @The_monster@ mumbles a slurred invocation.
+EN: {1.1|@The_monster@} {2.1|mumbles} {3.1|a slurred} {3.2|invocation.}
+AR: {1.1|@The_monster@} {2.1|بْيِتَمْتِمْ} {3.2|تَعْوِيذِة} {3.1|مْتَلَعْثِمِة.}
+LA: {1.1|@The_monster@} {2.1|byitamtim} {3.2|taʿwīdhe} {3.1|mtalaʿthme.}
+
+# monspell_jeremiah_fearful_master
+TEMPLATE: @The_monster@ cries, "Fearful master, protect me!"
+EN: {1.1|@The_monster@} {2.1|cries,} {3.1|"Fearful master,} {3.2|protect me!"}
+AR: {1.1|@The_monster@} {2.1|بْيِصْرُخْ،} {3.1|"يَا} {3.1|سَيِّدِي} {3.1|الْمُخِيفْ،} {3.2|احْمِينِي!"}
+LA: {1.1|@The_monster@} {2.1|byiṣrukh,} {3.1|"yā} {3.1|sayyidi} {3.1|il-mukhīf,} {3.2|iḥmīni!"}
+
+# monspell_jeremiah_dreadful_one
+TEMPLATE: @The_monster@ shouts, "O dreadful one, destroy my foe!"
+EN: {1.1|@The_monster@} {2.1|shouts,} {3.1|"O dreadful one,} {3.2|destroy my foe!"}
+AR: {1.1|@The_monster@} {2.1|بْيِصِيحْ،} {3.1|"يَا} {3.1|مُرْعِبْ،} {3.2|دَمِّرْ} {3.2|عَدُوِّي!"}
+LA: {1.1|@The_monster@} {2.1|byiṣīḥ,} {3.1|"yā} {3.1|murʿib,} {3.2|dammir} {3.2|ʿaduwwi!"}
+
+# monspell_nergalle_spectres
+TEMPLATE: @The_monster@ cries out, "Spectres! Fight for the home you helped make!"
+EN: {1.1|@The_monster@} {2.1|cries out,} {3.1|"Spectres!} {3.2|Fight for} {3.3|the home you helped make!"}
+AR: {1.1|@The_monster@} {2.1|بْيِنَادِي،} {3.1|"أَشْبَاحْ!} {3.2|حَارِبُوا} {3.2|عَشَانْ} {3.3|الْبَيْتْ} {3.3|اللِّي} {3.3|سَاعَدْتُوا} {3.3|تِعْمَلُوه!"}
+LA: {1.1|@The_monster@} {2.1|bynādi,} {3.1|"ʾashbāḥ!} {3.2|ḥārbu} {3.2|ʿashān} {3.3|il-bēt} {3.3|illi} {3.3|sāʿadtu} {3.3|tiʿmalūh!"}
+
+# monspell_norris_beyond_life
+TEMPLATE: @The_monster@ invokes the aid of something beyond life against @target@.
+EN: {1.1|@The_monster@} {2.1|invokes} {3.1|the aid} {3.2|of something beyond life} {4.1|against} {4.2|@target@.}
+AR: {1.1|@The_monster@} {2.1|بْيِطْلُبْ} {3.1|مُسَاعَدِة} {3.2|إِشِي} {3.2|مِنْ} {3.2|بَعْدْ} {3.2|الْحَيَاةْ} {4.1|ضِدّْ} {4.2|@target@.}
+LA: {1.1|@The_monster@} {2.1|byiṭlub} {3.1|musāʿadet} {3.2|ishi} {3.2|min} {3.2|baʿd} {3.2|il-ḥayāh} {4.1|ḍidd} {4.2|@target@.}
+
+# monspell_norris_past_death
+TEMPLATE: @The_monster@ calmly calls forth the wrath of something past death upon @target@.
+EN: {1.1|@The_monster@} {2.2|calmly} {2.1|calls forth} {3.1|the wrath} {3.2|of something past death} {4.1|upon} {4.2|@target@.}
+AR: {1.1|@The_monster@} {2.1|بْيِسْتَدْعِي} {2.2|بْهُدُو} {3.1|غَضَبْ} {3.2|إِشِي} {3.2|مِنْ} {3.2|بَعْدْ} {3.2|الْمَوْتْ} {4.1|عَ} {4.2|@target@.}
+LA: {1.1|@The_monster@} {2.1|byistadʿi} {2.2|b-hudū} {3.1|ghaḍab} {3.2|ishi} {3.2|min} {3.2|baʿd} {3.2|il-mawt} {4.1|ʿa} {4.2|@target@.}
+
+# monspell_norris_universe_peace
+TEMPLATE: @The_monster@ prays to the universe for peace to reach @target@.
+EN: {1.1|@The_monster@} {2.1|prays} {3.1|to the universe} {4.1|for peace} {4.2|to reach} {4.3|@target@.}
+AR: {1.1|@The_monster@} {2.1|بْيِصَلِّي} {3.1|لِلْكَوْنْ} {4.1|عَشَانْ} {4.1|السَّلَامْ} {4.2|يُوصَلْ} {4.3|لِ@target@.}
+LA: {1.1|@The_monster@} {2.1|bṣalli} {3.1|lil-kawn} {4.1|ʿashān} {4.1|is-salām} {4.2|yūṣal} {4.3|li-@target@.}
+
+# monspell_norris_numinous_gaze
+TEMPLATE: Something numinous underneath @the_monster_possessive@ waves suddenly gazes at @target@.
+EN: {1.1|Something} {1.2|numinous} {2.1|underneath} {2.2|@the_monster_possessive@} {2.3|waves} {3.2|suddenly} {3.1|gazes} {4.1|at} {4.2|@target@.}
+AR: {1.1|إِشِي} {1.2|غَامِضْ} {2.1|تَحْتْ} {2.3|أَمْوَاجْ} {2.2|@the_monster_possessive@} {3.1|بْيِطَلَّعْ} {3.2|فَجْأَة} {4.1|عَ} {4.2|@target@.}
+LA: {1.1|ishi} {1.2|ghāmiḍ} {2.1|taḥt} {2.3|ʾamwāj} {2.2|@the_monster_possessive@} {3.1|byiṭallaʿ} {3.2|fajʾa} {4.1|ʿa} {4.2|@target@.}
+
+# monspell_norris_eyes_visions
+TEMPLATE: @The_monster_possessive@ eyes shimmer, overwhelming @target@ with visions from beyond.
+EN: {1.1|@The_monster_possessive@} {1.2|eyes} {2.1|shimmer,} {3.1|overwhelming} {3.2|@target@} {4.1|with} {4.2|visions} {4.3|from beyond.}
+AR: {1.2|عُيُونْ} {1.1|@The_monster_possessive@} {2.1|بْتِلْمَعْ،} {3.1|وبْتِغْمُرْ} {3.2|@target@} {4.1|بِ} {4.2|رُؤَى} {4.3|مِنْ} {4.3|الْمَجْهُولْ.}
+LA: {1.2|ʿyūn} {1.1|@The_monster_possessive@} {2.1|btilmaʿ,} {3.1|w-btighmur} {3.2|@target@} {4.1|bi-} {4.2|ruʾa} {4.3|min} {4.3|il-majhūl.}
+
+# monspell_rupert_silent_rage
+TEMPLATE: @The_monster@ flies into a rage!
+EN: {1.1|@The_monster@} {2.1|flies into} {2.2|a rage!}
+AR: {1.1|@The_monster@} {2.1|بْيِفُوتْ} {2.2|بِنَوْبِة} {2.2|غَضَبْ!}
+LA: {1.1|@The_monster@} {2.1|byifūt} {2.2|bi-nawbet} {2.2|ghaḍab!}
+
+# monspell_rupert_roars_rage
+TEMPLATE: @The_monster@ roars madly and goes into a rage!
+EN: {1.1|@The_monster@} {2.1|roars} {2.2|madly} {3.1|and goes into} {3.2|a rage!}
+AR: {1.1|@The_monster@} {2.1|بْيِزْأَرْ} {2.2|بِجُنُونْ} {3.1|وبْيِفُوتْ} {3.2|بِنَوْبِة} {3.2|غَضَبْ!}
+LA: {1.1|@The_monster@} {2.1|byizʾar} {2.2|bi-junūn} {3.1|w-byifūt} {3.2|bi-nawbet} {3.2|ghaḍab!}
+
+# monspell_rupert_roars_target
+TEMPLATE: @The_monster@ roars wildly @at@ @target@.
+EN: {1.1|@The_monster@} {2.1|roars} {2.2|wildly} {3.1|@at@} {3.2|@target@.}
+AR: {1.1|@The_monster@} {2.1|بْيِزْأَرْ} {2.2|بِجُنُونْ} {3.1|@at@} {3.2|@target@.}
+LA: {1.1|@The_monster@} {2.1|byizʾar} {2.2|bi-junūn} {3.1|@at@} {3.2|@target@.}
+
+# monspell_rupert_yells_target
+TEMPLATE: @The_monster@ yells loudly @at@ @target@.
+EN: {1.1|@The_monster@} {2.1|yells} {2.2|loudly} {3.1|@at@} {3.2|@target@.}
+AR: {1.1|@The_monster@} {2.1|بْيِصِيحْ} {2.2|بِصَوْتْ} {2.2|عَالِي} {3.1|@at@} {3.2|@target@.}
+LA: {1.1|@The_monster@} {2.1|byiṣīḥ} {2.2|bi-ṣawt} {2.2|ʿāli} {3.1|@at@} {3.2|@target@.}
+
+# monspell_vv_unseen_rocks
+EN: {1.1|You hear} {2.1|the sound} {2.2|of rock striking rock.}
+AR: {1.1|بْتِسْمَعْ} {2.1|صَوْتْ} {2.2|حَجَرْ} {2.2|بْيِخْبِطْ} {2.2|بِحَجَرْ.}
+LA: {1.1|btismaʿ} {2.1|ṣawt} {2.2|ḥajar} {2.2|byikhbiṭ} {2.2|bi-ḥajar.}
+
+# monspell_cassandra_doomsaying
+TEMPLATE: @The_monster@ says, "I have seen your future, @player_name@! Turn back before you are forced to see it for yourself!"
+EN: {1.1|@The_monster@} {2.1|says,} {3.1|"I have seen} {3.2|your future,} {3.3|@player_name@!} {4.1|Turn back} {5.1|before} {6.1|you are forced} {7.1|to see it} {7.2|for yourself!"}
+AR: {1.1|@The_monster@} {2.1|بْيِحْكِي،} {3.1|"شُفْتْ} {3.2|مُسْتَقْبَلَكْ،} {3.3|@player_name@!} {4.1|إِرْجَعْ} {5.1|قَبِلْ} {6.1|مَا} {6.1|تِنْجَبَرْ} {7.1|تْشُوفُه} {7.2|بْحَالَكْ!"}
+LA: {1.1|@The_monster@} {2.1|byiḥki,} {3.1|"shuft} {3.2|mustaqbalak,} {3.3|@player_name@!} {4.1|irjaʿ} {5.1|qabil} {6.1|ma} {6.1|tinjabar} {7.1|tshūfu} {7.2|b-ḥālak!"}
+
+# monspell_dissolution_gurgles_absent_god
+TEMPLATE: @The_monster@ gurgles to an absent god.
+EN: {1.1|@The_monster@} {2.1|gurgles} {3.1|to} {3.0|an} {3.2|absent} {3.3|god.}
+AR: {1.1|@The_monster@} {2.1|بْيِقَرْقِرْ} {3.1|لِـ} {3.3|إِلَهْ} {3.2|مَشْ} {3.2|مَوْجُودْ.}
+LA: {1.1|@The_monster@} {2.1|byiqarqir} {3.1|li-} {3.3|ʾilāh} {3.2|mash} {3.2|mawjūd.}
+
+# monspell_dissolution_jiggles
+TEMPLATE: @The_monster@ jiggles mournfully.
+EN: {1.1|@The_monster@} {2.1|jiggles} {3.1|mournfully.}
+AR: {1.1|@The_monster@} {2.1|بْيِتْهَزّْ} {3.1|بِحُزْنْ.}
+LA: {1.1|@The_monster@} {2.1|byithazz} {3.1|bi-ḥuzn.}
+
+# monspell_dissolution_wobbles
+TEMPLATE: @The_monster@ wobbles aimlessly.
+EN: {1.1|@The_monster@} {2.1|wobbles} {3.1|aimlessly.}
+AR: {1.1|@The_monster@} {2.1|بْيِتْمَايَلْ} {3.1|بِلَا} {3.1|هَدَفْ.}
+LA: {1.1|@The_monster@} {2.1|byitmayal} {3.1|bila} {3.1|hadaf.}
+
+# monspell_dissolution_sorrow
+TEMPLATE: @The_monster@ says, "Become one with my sorrow!"
+EN: {1.1|@The_monster@} {2.1|says,} {3.1|"Become one} {3.2|with my sorrow!"}
+AR: {1.1|@The_monster@} {2.1|بْيِحْكِي،} {3.1|"صِيرْ} {3.1|وَاحِدْ} {3.2|مَعْ} {3.2|حُزْنِي!"}
+LA: {1.1|@The_monster@} {2.1|byiḥki,} {3.1|"ṣīr} {3.1|wāḥid} {3.2|maʿ} {3.2|ḥuzni!"}
+
+# monspell_dissolution_forsaken
+TEMPLATE: @The_monster@ asks, "Why have you forsaken me @My_God@?"
+EN: {1.1|@The_monster@} {2.1|asks,} {3.1|"Why} {4.1|have you forsaken me} {4.2|@My_God@?"}
+AR: {1.1|@The_monster@} {2.1|بْيِسْأَلْ،} {3.1|"لِيشْ} {4.1|تْرَكْتْنِي} {4.2|@My_God@؟"}
+LA: {1.1|@The_monster@} {2.1|byisʾal,} {3.1|lēsh} {4.1|traktni} {4.2|@My_God@?"}
+
+# monspell_dissolution_gurgles_slimes
+TEMPLATE: @The_monster@ gurgles deeply, a call to fellow slimes.
+EN: {1.1|@The_monster@} {2.1|gurgles} {2.2|deeply,} {3.1|a call} {3.2|to fellow slimes.}
+AR: {1.1|@The_monster@} {2.1|بْيِقَرْقِرْ} {2.2|بِعُمْقْ،} {3.1|نِدَا} {3.2|لِلْهُلَامِيَّاتْ} {3.2|التَّانْيِة.}
+LA: {1.1|@The_monster@} {2.1|byiqarqir} {2.2|bi-ʿumq,} {3.1|nida} {3.2|lil-hulāmiyyāt} {3.2|it-tāniyye.}
+
+# monspell_dissolution_god_sees
+TEMPLATE: @The_monster@ says, "@My_God@ sees all!"
+EN: {1.1|@The_monster@} {2.1|says,} {3.1|"@My_God@} {3.2|sees all!"}
+AR: {1.1|@The_monster@} {2.1|بْيِحْكِي،} {3.1|"@My_God@} {3.2|بْيِشُوفْ} {3.2|كُلْ} {3.2|إِشِي!"}
+LA: {1.1|@The_monster@} {2.1|byiḥki,} {3.1|"@My_God@} {3.2|byishūf} {3.2|kul} {3.2|ishi!"}
+
+# monspell_dissolution_gurgles_deeply
+TEMPLATE: @The_monster@ gurgles deeply.
+EN: {1.1|@The_monster@} {2.1|gurgles} {2.2|deeply.}
+AR: {1.1|@The_monster@} {2.1|بْيِقَرْقِرْ} {2.2|بِعُمْقْ.}
+LA: {1.1|@The_monster@} {2.1|byiqarqir} {2.2|bi-ʿumq.}
+
+# monspell_frances_mutters
+TEMPLATE: @The_monster@ mutters in a terrible tongue.
+EN: {1.1|@The_monster@} {2.1|mutters} {3.1|in} {3.0|a} {3.2|terrible tongue.}
+AR: {1.1|@The_monster@} {2.1|بْيِتْمَتْمِتْ} {3.1|بِ} {3.2|لُغَة} {3.2|مُرْعِبِة.}
+LA: {1.1|@The_monster@} {2.1|byitmatmit} {3.1|bi-} {3.2|lugha} {3.2|murʿibe.}
+
+# monspell_frances_whispers
+TEMPLATE: @The_monster@ whispers indecipherable words.
+EN: {1.1|@The_monster@} {2.1|whispers} {3.2|indecipherable} {3.1|words.}
+AR: {1.1|@The_monster@} {2.1|بْيِهْمِسْ} {3.1|كَلِمَاتْ} {3.2|مَشْ} {3.2|مَفْهُومِة.}
+LA: {1.1|@The_monster@} {2.1|byihmis} {3.1|kalimāt} {3.2|mash} {3.2|maf-hūme.}
+
+# monspell_frances_chants
+TEMPLATE: @The_monster@ chants phrases taken from a devil's mouth.
+EN: {1.1|@The_monster@} {2.1|chants} {3.1|phrases} {3.2|taken from} {3.0|a} {3.3|devil's mouth.}
+AR: {1.1|@The_monster@} {2.1|بْيِرَدِّدْ} {3.1|عِبَارَاتْ} {3.2|مَأْخُوذِة} {3.2|مِنْ} {3.3|تَمْ} {3.3|شَيْطَانْ.}
+LA: {1.1|@The_monster@} {2.1|byiraddid} {3.1|ʿibārāt} {3.2|maʾkhūdhe} {3.2|min} {3.3|tamm} {3.3|shayṭān.}
+
+# monspell_frances_screams
+TEMPLATE: @The_monster@ screams a word of power!
+EN: {1.1|@The_monster@} {2.1|screams} {3.1|a word} {3.2|of power!}
+AR: {1.1|@The_monster@} {2.1|بْيِصْرُخْ} {3.1|بِكَلْمِة} {3.2|قُوَّة!}
+LA: {1.1|@The_monster@} {2.1|byiṣrukh} {3.1|bi-kalme} {3.2|quwwe!}
+
+# monspell_gastronok_bubbles
+TEMPLATE: @The_monster@ bubbles merrily.
+EN: {1.1|@The_monster@} {2.1|bubbles} {3.1|merrily.}
+AR: {1.1|@The_monster@} {2.1|بْيِفُقَّعْ} {3.1|بْفَرَحْ.}
+LA: {1.1|@The_monster@} {2.1|byifaqqaʿ} {3.1|b-faraḥ.}
+
+# monspell_gastronok_you_wobble
+EN: {1.1|You wobble.}
+AR: {1.1|بْتِتْمَايَلْ.}
+LA: {1.1|btitmayal.}
+
+# monspell_gastronok_green_cast
+EN: {1.1|You take on} {2.0|a} {2.1|slight green cast.}
+AR: {1.1|بْيِصِيرْ} {1.1|لَوْنَكْ} {2.1|أَخْضَرْ} {2.1|خَفِيفْ.}
+LA: {1.1|byiṣīr} {1.1|lōnak} {2.1|ʾakhḍar} {2.1|khafīf.}
+
+# monspell_gastronok_sluggish
+EN: {1.1|You feel} {2.1|briefly sluggish.}
+AR: {1.1|بْتِحِسّْ} {2.1|بْخُمُولْ} {2.1|لِشْوَيّْ.}
+LA: {1.1|btiḥiss} {2.1|bi-khumūl} {2.1|li-shwayy.}
+
+# monspell_gastronok_aversion_salt
+EN: {1.1|You feel} {2.1|a sudden, passing aversion} {3.1|to salt.}
+AR: {1.1|بْتِحِسّْ} {2.1|بِنُفُورْ} {2.1|مُفَاجِئْ} {3.1|مِنِ} {3.1|الْمِلْحْ} {2.1|لِشْوَيّْ.}
+LA: {1.1|btiḥiss} {2.1|bi-nufūr} {2.1|mufājiʾ} {3.1|min} {3.1|il-milḥ} {2.1|li-shwayy.}
+
+# monspell_gastronok_looks_chanting
+TEMPLATE: @The_monster@ looks @at@ @target@ while chanting.
+EN: {1.1|@The_monster@} {2.1|looks} {2.2|@at@} {2.3|@target@} {3.1|while chanting.}
+AR: {1.1|@The_monster@} {2.1|بْيِطَلَّعْ} {2.2|@at@} {2.3|@target@} {3.1|وْهُوَّ} {3.1|بْيِرَدِّدْ.}
+LA: {1.1|@The_monster@} {2.1|byiṭallaʿ} {2.2|@at@} {2.3|@target@} {3.1|w-huwwe} {3.1|byiraddid.}
+
+# monspell_gastronok_looks_mumbles
+TEMPLATE: @The_monster@ looks @at@ @target@ and mumbles some strange words.
+EN: {1.1|@The_monster@} {2.1|looks} {2.2|@at@} {2.3|@target@} {3.1|and mumbles} {4.0|some} {4.2|strange} {4.1|words.}
+AR: {1.1|@The_monster@} {2.1|بْيِطَلَّعْ} {2.2|@at@} {2.3|@target@} {3.1|وبْيِتْمَتْمِتْ} {4.1|كَلِمَاتْ} {4.2|غَرِيبِة.}
+LA: {1.1|@The_monster@} {2.1|byiṭallaʿ} {2.2|@at@} {2.3|@target@} {3.1|w-byitmatmit} {4.1|kalimāt} {4.2|gharībe.}
+
+# monspell_gastronok_casts_target
+TEMPLATE: @The_monster@ casts a spell @at@ @target@.
+EN: {1.1|@The_monster@} {2.1|casts} {3.0|a} {3.1|spell} {4.1|@at@} {4.2|@target@.}
+AR: {1.1|@The_monster@} {2.1|بْيِعْمَلْ} {3.1|تَعْوِيذِة} {4.1|@at@} {4.2|@target@.}
+LA: {1.1|@The_monster@} {2.1|byiʿmal} {3.1|taʿwīdhe} {4.1|@at@} {4.2|@target@.}
+
+# monspell_gastronok_eyestalks_mumble
+TEMPLATE: @The_monster_possessive@ eyestalks quiver as @subjective@ mumbles some strange words.
+EN: {1.1|@The_monster_possessive@} {1.2|eyestalks} {2.1|quiver} {3.1|as} {3.2|@subjective@} {3.3|mumbles} {4.1|some strange words.}
+AR: {1.2|عُيُونْ} {1.1|@The_monster_possessive@} {1.2|الْبَارْزِة} {2.1|بْتِرْتَجِفْ} {3.1|لَمَّا} {3.2|@subjective@} {3.3|بْيِتْمَتْمِتْ} {4.1|كَلِمَاتْ} {4.1|غَرِيبِة.}
+LA: {1.2|ʿyūn} {1.1|@The_monster_possessive@} {1.2|il-bārze} {2.1|btirtajif} {3.1|lamma} {3.2|@subjective@} {3.3|byitmatmit} {4.1|kalimāt} {4.1|gharībe.}
+
+# monspell_gastronok_chants_wobbling
+TEMPLATE: @The_monster@ chants a spell, wobbling all the while.
+EN: {1.1|@The_monster@} {2.1|chants} {3.0|a} {3.1|spell,} {4.1|wobbling} {4.2|all the while.}
+AR: {1.1|@The_monster@} {2.1|بْيِرَدِّدْ} {3.1|تَعْوِيذِة،} {4.1|وبْيِتْمَايَلْ} {4.2|طُولْ} {4.2|الْوَقْتْ.}
+LA: {1.1|@The_monster@} {2.1|byiraddid} {3.1|taʿwīdhe,} {4.1|w-byitmayal} {4.2|ṭūl} {4.2|il-waqt.}
+
+# monspell_gastronok_mumbles
+TEMPLATE: @The_monster@ mumbles some strange words.
+EN: {1.1|@The_monster@} {2.1|mumbles} {3.0|some} {3.2|strange} {3.1|words.}
+AR: {1.1|@The_monster@} {2.1|بْيِتْمَتْمِتْ} {3.1|كَلِمَاتْ} {3.2|غَرِيبِة.}
+LA: {1.1|@The_monster@} {2.1|byitmatmit} {3.1|kalimāt} {3.2|gharībe.}
+
+# monspell_gastronok_casts
+TEMPLATE: @The_monster@ casts a spell.
+EN: {1.1|@The_monster@} {2.1|casts} {3.0|a} {3.1|spell.}
+AR: {1.1|@The_monster@} {2.1|بْيِعْمَلْ} {3.1|تَعْوِيذِة.}
+LA: {1.1|@The_monster@} {2.1|byiʿmal} {3.1|taʿwīdhe.}
+
+# monspell_wiglaf_blood_mountain
+TEMPLATE: @The_monster@ shouts @at@ @foe@, "Taste the blood o the mountain!"
+EN: {1.1|@The_monster@} {2.1|shouts} {2.2|@at@} {2.3|@foe@,} {3.1|"Taste} {3.2|the blood} {3.3|o the mountain!"}
+AR: {1.1|@The_monster@} {2.1|بْيِصِيحْ} {2.2|@at@} {2.3|@foe@،} {3.1|"ذُوقْ} {3.2|دَمْ} {3.3|الْجَبَلْ!"}
+LA: {1.1|@The_monster@} {2.1|byiṣīḥ} {2.2|@at@} {2.3|@foe@,} {3.1|"dhūq} {3.2|damm} {3.3|il-jabal!"}
+
+# monspell_xtahua_roars
+TEMPLATE: @The_monster@ roars overwhelmingly @at@ @target@!
+EN: {1.1|@The_monster@} {2.1|roars} {2.2|overwhelmingly} {3.1|@at@} {3.2|@target@!}
+AR: {1.1|@The_monster@} {2.1|بْيِزْأَرْ} {2.2|بْشِدِّة} {3.1|@at@} {3.2|@target@!}
+LA: {1.1|@The_monster@} {2.1|byizʾar} {2.2|bi-shidde} {3.1|@at@} {3.2|@target@!}
+
+# monspell_xtahua_thunders
+TEMPLATE: @The_monster@ thunders ferociously @at@ @target@!
+EN: {1.1|@The_monster@} {2.1|thunders} {2.2|ferociously} {3.1|@at@} {3.2|@target@!}
+AR: {1.1|@The_monster@} {2.1|بْيِدَوِّي} {2.2|بِوَحْشِيِّة} {3.1|@at@} {3.2|@target@!}
+LA: {1.1|@The_monster@} {2.1|byidawwi} {2.2|bi-waḥshiyye} {3.1|@at@} {3.2|@target@!}
+
+# monspell_abyssal_acolyte_blessing
+TEMPLATE: @The_monster@ calls down @possessive_God@'s blessing.
+EN: {1.1|@The_monster@} {2.1|calls down} {3.1|@possessive_God@'s} {3.2|blessing.}
+AR: {1.1|@The_monster@} {2.1|بْيِنَادِي} {3.1|بِبَرَكَة} {3.1|@possessive_God@} {3.2|لَتَنْزَلْ.}
+LA: {1.1|@The_monster@} {2.1|byinādi} {3.1|bi-baraket} {3.1|@possessive_God@} {3.2|la-tinzal.}
+
+# monspell_abyssal_acolyte_rending
+TEMPLATE: @The_monster@ invokes a beneficient rending in the name of @possessive_God@.
+EN: {1.1|@The_monster@} {2.1|invokes} {3.0|a} {3.2|beneficient} {3.1|rending} {4.1|in the name of} {4.2|@possessive_God@.}
+AR: {1.1|@The_monster@} {2.1|بْيِسْتَدْعِي} {3.1|تَمْزِيقْ} {3.2|مُبَارَكْ} {4.1|بِاسْمْ} {4.2|@possessive_God@.}
+LA: {1.1|@The_monster@} {2.1|byistadʿi} {3.1|tamzīq} {3.2|mubārak} {4.1|bi-sm} {4.2|@possessive_God@.}
+
+# monspell_abyssal_acolyte_unseen_prayers
+TEMPLATE: You hear some strange prayers to @possessive_God@.
+EN: {1.1|You hear} {2.0|some} {2.2|strange} {2.1|prayers} {3.1|to} {3.2|@possessive_God@.}
+AR: {1.1|بْتِسْمَعْ} {2.1|صَلَوَاتْ} {2.2|غَرِيبِة} {3.1|لِ} {3.2|@possessive_God@.}
+LA: {1.1|btismaʿ} {2.1|ṣalawāt} {2.2|gharībe} {3.1|li-} {3.2|@possessive_God@.}
+
+# monspell_abyssal_acolyte_shimmers
+TEMPLATE: @The_monster@ fiercely shimmers while chanting indecipherable hymns.
+EN: {1.1|@The_monster@} {2.1|fiercely shimmers} {3.1|while chanting} {4.1|indecipherable hymns.}
+AR: {1.1|@The_monster@} {2.1|بْيِلْمَعْ} {2.1|بْقُوَّة} {3.1|وْهُوَّ} {3.1|بْيِرَدِّدْ} {4.1|تَرَاتِيلْ} {4.1|مَشْ} {4.1|مَفْهُومِة.}
+LA: {1.1|@The_monster@} {2.1|byilmaʿ} {2.1|bi-quwwe} {3.1|w-huwwe} {3.1|byiraddid} {4.1|tarātīl} {4.1|mash} {4.1|maf-hūme.}
+
+# monspell_abyssal_acolyte_dimensions
+TEMPLATE: @The_monster@ mumbles a few prayers and slips further between dimensions.
+EN: {1.1|@The_monster@} {2.1|mumbles} {3.1|a few prayers} {4.1|and slips} {5.1|further} {6.1|between dimensions.}
+AR: {1.1|@The_monster@} {2.1|بْيِتْمَتْمِتْ} {3.1|بِكَمْ} {3.1|صَلَاة} {4.1|وبْيِزْلَقْ} {5.1|أَبْعَدْ} {6.1|بَيْنْ} {6.1|الْأَبْعَادْ.}
+LA: {1.1|@The_monster@} {2.1|byitmatmit} {3.1|bi-kam} {3.1|ṣalāh} {4.1|w-byizlaq} {5.1|ʾabʿad} {6.1|bēn} {6.1|il-ʾabʿād.}
+
+# monspell_bes_kemwar_writhes
+TEMPLATE: @The_monster@ writhes about, and something writhes within @target@.
+EN: {1.1|@The_monster@} {2.1|writhes about,} {3.1|and} {3.2|something} {3.3|writhes} {4.1|within} {4.2|@target@.}
+AR: {1.1|@The_monster@} {2.1|بْيِتْلَوَّى،} {3.1|وَ} {3.2|إِشِي} {3.3|بْيِتْلَوَّى} {4.1|جُوَّا} {4.2|@target@.}
+LA: {1.1|@The_monster@} {2.1|byitlawwa} {3.1|wa} {3.2|ishi} {3.3|byitlawwa} {4.1|juwwa} {4.2|@target@.}
+
+# monspell_blizzard_demon_lashes_icy
+TEMPLATE: @The_monster@ lashes out with icy intensity.
+EN: {1.1|@The_monster@} {2.1|lashes out} {3.1|with} {3.2|icy intensity.}
+AR: {1.1|@The_monster@} {2.1|بْيِهْجُمِ} {3.1|بِ} {3.2|قُوَّة} {3.2|جَلِيدِيِّة.}
+LA: {1.1|@The_monster@} {2.1|byihjum} {3.1|bi-} {3.2|quwwe} {3.2|jalīdiyye.}
+
+# monspell_blizzard_demon_frozen_lightning
+TEMPLATE: @The_monster@ gestures with frozen lightning.
+EN: {1.1|@The_monster@} {2.1|gestures} {3.1|with} {3.2|frozen lightning.}
+AR: {1.1|@The_monster@} {2.1|بْيِشِيرْ} {3.1|بِ} {3.2|بَرْقْ} {3.2|مُتَجَمِّدْ.}
+LA: {1.1|@The_monster@} {2.1|byishīr} {3.1|bi-} {3.2|barq} {3.2|mutajammid.}
+
+# monspell_blizzard_demon_writhing_circles
+TEMPLATE: @The_monster@ waves @possessive@ @arms@ in writhing circles.
+EN: {1.1|@The_monster@} {2.1|waves} {2.2|@possessive@} {2.3|@arms@} {3.1|in} {3.2|writhing circles.}
+AR: {1.1|@The_monster@} {2.1|بْيِحَرِّكْ} {2.3|@arms@} {2.2|@possessive@} {3.1|بِدَوَائِرْ} {3.2|مْتِلْوِيِّة.}
+LA: {1.1|@The_monster@} {2.1|byiḥarrik} {2.3|@arms@} {2.2|@possessive@} {3.1|bi-dawāʾir} {3.2|mtlawiyye.}
+
+# monspell_bone_dragon_breathes_sorrows
+TEMPLATE: @The_monster@ breathes [collective despair|endless sorrows] @at@ @target@.
+EN: {1.1|@The_monster@} {2.1|breathes} {3.1|[collective despair|endless sorrows]} {4.1|@at@} {4.2|@target@.}
+AR: {1.1|@The_monster@} {2.1|بْيِنْفُثْ} {3.1|[collective despair|endless sorrows]} {4.1|@at@} {4.2|@target@.}
+LA: {1.1|@The_monster@} {2.1|bynfuth} {3.1|[collective despair|endless sorrows]} {4.1|@at@} {4.2|@target@.}
+
+# monspell_burial_acolyte_funeral_chant
+TEMPLATE: @The_monster@ [drones|recites] a funeral chant.
+EN: {1.1|@The_monster@} {2.1|[drones|recites]} {3.0|a} {3.1|funeral chant.}
+AR: {1.1|@The_monster@} {2.1|[drones|recites]} {3.1|تَرْتِيلْ} {3.1|جِنَازِي.}
+LA: {1.1|@The_monster@} {2.1|[drones|recites]} {3.1|tartīl} {3.1|jināzi.}
+
+# monspell_chonchon_chants_flapping
+TEMPLATE: @The_monster@ chants while flapping @possessive@ wings @at@ @target@.
+EN: {1.1|@The_monster@} {2.1|chants} {3.1|while} {3.2|flapping} {3.3|@possessive@} {3.4|wings} {4.1|@at@} {4.2|@target@.}
+AR: {1.1|@The_monster@} {2.1|بْيِرَدِّدْ} {3.1|وْهُوَّ} {3.2|بْيِرْفْرِفْ} {3.4|بْجْنَاحَاتْ} {3.3|@possessive@} {4.1|@at@} {4.2|@target@.}
+LA: {1.1|@The_monster@} {2.1|byiraddid} {3.1|w-huwwe} {3.2|byirfarif} {3.4|b-jnāḥāt} {3.3|@possessive@} {4.1|@at@} {4.2|@target@.}
+
+# monspell_chonchon_screeches
+TEMPLATE: @The_monster@ screeches @at@ @target@ while spinning and swirling.
+EN: {1.1|@The_monster@} {2.1|screeches} {3.1|@at@} {3.2|@target@} {4.1|while} {4.2|spinning} {4.3|and swirling.}
+AR: {1.1|@The_monster@} {2.1|بْيِصْرُخْ} {3.1|@at@} {3.2|@target@} {4.1|وْهُوَّ} {4.2|بْيِلُفّْ} {4.3|وبْيِدُورْ.}
+LA: {1.1|@The_monster@} {2.1|byiṣrukh} {3.1|@at@} {3.2|@target@} {4.1|w-huwwe} {4.2|byiluff} {4.3|w-byidūr.}
+
+# monspell_crystal_echidna_flicks_quills
+TEMPLATE: @The_monster@ flicks its quills @at@ @target@.
+EN: {1.1|@The_monster@} {2.1|flicks} {3.1|its quills} {4.1|@at@} {4.2|@target@.}
+AR: {1.1|@The_monster@} {2.1|بْيِنْفُضْ} {3.1|شَوْكُه} {4.1|@at@} {4.2|@target@.}
+LA: {1.1|@The_monster@} {2.1|bynfuḍ} {3.1|shawk-u} {4.1|@at@} {4.2|@target@.}
+
+# monspell_crystal_guardian_fires_shard
+TEMPLATE: @The_monster@ fires a shard of @reflexive@ @at@ @target@.
+EN: {1.1|@The_monster@} {2.1|fires} {3.0|a} {3.1|shard} {3.2|of} {3.3|@reflexive@} {4.1|@at@} {4.2|@target@.}
+AR: {1.1|@The_monster@} {2.1|بْيِطْلِقْ} {3.1|شَظِيِّة} {3.2|مِنْ} {3.3|@reflexive@} {4.1|@at@} {4.2|@target@.}
+LA: {1.1|@The_monster@} {2.1|byiṭliq} {3.1|shadhiyye} {3.2|min} {3.3|@reflexive@} {4.1|@at@} {4.2|@target@.}
+
+// Additional unique messages from dat/database/monspell.txt.
+# monspell_curse_skull_teeth_clatter
+TEMPLATE: You hear the clattering of teeth.
+EN: {1.1|You hear} {2.1|the clattering} {3.1|of teeth.}
+AR: {1.1|بْتِسْمَعْ} {2.1|خَبْطَة} {3.1|سْنَانْ.}
+LA: {1.1|btismaʿ} {2.1|khabṭet} {3.1|snān.}
+
+# monspell_eidolon_stares_piercingly
+TEMPLATE: @The_monster@ stares piercingly @at@ @target@.
+EN: {1.1|@The_monster@} {2.1|stares} {2.2|piercingly} {3.1|@at@} {3.2|@target@.}
+AR: {1.1|@The_monster@} {2.1|بْيِحَدِّقْ} {2.2|بِحِدَّة} {3.1|@at@} {3.2|@target@.}
+LA: {1.1|@The_monster@} {2.1|byiḥaddiq} {2.2|bi-ḥidde} {3.1|@at@} {3.2|@target@.}
+
+# monspell_electric_golem_hurls_beam
+TEMPLATE: @The_monster@ hurls @beam@ @at@ @target@.
+EN: {1.1|@The_monster@} {2.1|hurls} {3.1|@beam@} {4.1|@at@} {4.2|@target@.}
+AR: {1.1|@The_monster@} {2.1|بْيِرْمِي} {3.1|@beam@} {4.1|@at@} {4.2|@target@.}
+LA: {1.1|@The_monster@} {2.1|byirmi} {3.1|@beam@} {4.1|@at@} {4.2|@target@.}
+
+# monspell_eye_of_draining_smirk_gaze
+TEMPLATE: @The_monster@ smirks and gazes @at@ @target@.
+EN: {1.1|@The_monster@} {2.1|smirks} {3.1|and} {3.2|gazes} {4.1|@at@} {4.2|@target@.}
+AR: {1.1|@The_monster@} {2.1|بْيِبْتَسِمْ} {2.1|بِسُخْرِيِّة} {3.1|وَ} {3.2|بْيِطَالِعْ} {4.1|@at@} {4.2|@target@.}
+LA: {1.1|@The_monster@} {2.1|byibtasim} {2.1|bi-sukhriyye} {3.1|wa} {3.2|byiṭāliʿ} {4.1|@at@} {4.2|@target@.}
+
+# monspell_flayed_ghost_stares_malice
+TEMPLATE: @The_monster@ stares @at@ @foe@ with tortured malice.
+EN: {1.1|@The_monster@} {2.1|stares} {3.1|@at@} {3.2|@foe@} {4.1|with tortured malice.}
+AR: {1.1|@The_monster@} {2.1|بْيِحَدِّقْ} {3.1|@at@} {3.2|@foe@} {4.1|بِحِقْدْ} {4.1|مُعَذَّبْ.}
+LA: {1.1|@The_monster@} {2.1|byiḥaddiq} {3.1|@at@} {3.2|@foe@} {4.1|bi-ḥiqd} {4.1|muʿadhdhab.}
+
+# monspell_flayed_ghost_suffered
+TEMPLATE: @The_monster@ cries, "Suffer as I suffered!"
+EN: {1.1|@The_monster@} {2.1|cries,} {3.1|"Suffer as I suffered!"}
+AR: {1.1|@The_monster@} {2.1|بْيِصْرُخْ،} {3.1|"تْعَذَّبْ} {3.1|زَيِّي!"}
+LA: {1.1|@The_monster@} {2.1|byiṣrukh,} {3.1|"tʿadhdhab} {3.1|zayyi!"}
+
+# monspell_flayed_ghost_felt
+TEMPLATE: @The_monster@ cries, "Feel what I felt!"
+EN: {1.1|@The_monster@} {2.1|cries,} {3.1|"Feel what I felt!"}
+AR: {1.1|@The_monster@} {2.1|بْيِصْرُخْ،} {3.1|"حِسّْ} {3.1|إِشْ} {3.1|حَسِّيتْ!"}
+LA: {1.1|@The_monster@} {2.1|byiṣrukh,} {3.1|"ḥiss} {3.1|ish} {3.1|ḥassēt!"}
+
+# monspell_flayed_ghost_moans_silently
+TEMPLATE: @The_monster@ moans in silent anguish.
+EN: {1.1|@The_monster@} {2.1|moans} {3.1|in} {3.3|silent} {3.2|anguish.}
+AR: {1.1|@The_monster@} {2.1|بْيِئِنّْ} {3.1|بِ} {3.2|أَلَمْ} {3.3|صَامِتْ.}
+LA: {1.1|@The_monster@} {2.1|byiʾinn} {3.1|bi-} {3.2|ʾalam} {3.3|ṣāmit.}
+
+# monspell_gargoyle_hurls_beam
+TEMPLATE: @The_monster@ hurls a @beam@ @at@ @target@.
+EN: {1.1|@The_monster@} {2.1|hurls} {3.1|a @beam@} {4.1|@at@} {4.2|@target@.}
+AR: {1.1|@The_monster@} {2.1|بْيِرْمِي} {3.1|@beam@} {4.1|@at@} {4.2|@target@.}
+LA: {1.1|@The_monster@} {2.1|byirmi} {3.1|@beam@} {4.1|@at@} {4.2|@target@.}
+
+# monspell_ghost_moth_stares
+TEMPLATE: @The_monster@ stares @at@ @target@.
+EN: {1.1|@The_monster@} {2.1|stares} {3.1|@at@} {3.2|@target@.}
+AR: {1.1|@The_monster@} {2.1|بْيِحَدِّقْ} {3.1|@at@} {3.2|@target@.}
+LA: {1.1|@The_monster@} {2.1|byiḥaddiq} {3.1|@at@} {3.2|@target@.}
+
+# monspell_ghost_moth_watched
+TEMPLATE: You feel you are being watched by something. @player_only@
+EN: {1.1|You feel} {2.1|you are} {2.2|being watched} {3.1|by} {3.2|something.} {4.1|@player_only@}
+AR: {1.1|بْتِحِسّْ} {2.1|إِنَّكْ} {2.2|مْرَاقَبْ} {3.1|مِنْ} {3.2|إِشِي.} {4.1|@player_only@}
+LA: {1.1|btiḥiss} {2.1|ʾinnak} {2.2|mrāqab} {3.1|min} {3.2|ishi.} {4.1|@player_only@}
+
+# monspell_guardian_serpent_coils
+TEMPLATE: @The_monster@ coils @reflexive@ and waves @possessive@ upper body @at@ @target@.
+EN: {1.1|@The_monster@} {2.1|coils} {2.2|@reflexive@} {3.1|and waves} {4.1|@possessive@ upper body} {5.1|@at@} {5.2|@target@.}
+AR: {1.1|@The_monster@} {2.1|بْيِلُفّْ} {2.2|@reflexive@} {3.1|وبْيِحَرِّكْ} {4.1|جِسِمْ} {4.1|@possessive@} {4.1|الْفَوْقَانِي} {5.1|@at@} {5.2|@target@.}
+LA: {1.1|@The_monster@} {2.1|byiluff} {2.2|@reflexive@} {3.1|w-byiḥarrik} {4.1|jisim} {4.1|@possessive@} {4.1|il-fōqāni} {5.1|@at@} {5.2|@target@.}
+
+# monspell_guardian_serpent_gestures_tail
+TEMPLATE: @The_monster@ gestures with @possessive@ tail @at@ @target@.
+EN: {1.1|@The_monster@} {2.1|gestures} {3.1|with @possessive@ tail} {4.1|@at@} {4.2|@target@.}
+AR: {1.1|@The_monster@} {2.1|بْيِشِيرْ} {3.1|بِذَيْلْ} {3.1|@possessive@} {4.1|@at@} {4.2|@target@.}
+LA: {1.1|@The_monster@} {2.1|byishīr} {3.1|bi-dhēl} {3.1|@possessive@} {4.1|@at@} {4.2|@target@.}
+
+# monspell_guardian_serpent_weaves_patterns
+TEMPLATE: @The_monster@ weaves intricate patterns with the tip of @possessive@ tongue.
+EN: {1.1|@The_monster@} {2.1|weaves} {3.2|intricate} {3.1|patterns} {4.1|with the tip of @possessive@ tongue.}
+AR: {1.1|@The_monster@} {2.1|بْيِرْسُمْ} {3.1|نَقْشَاتْ} {3.2|مُعَقَّدِة} {4.1|بِطَرَفْ} {4.1|لْسَانْ} {4.1|@possessive@.}
+LA: {1.1|@The_monster@} {2.1|byirsum} {3.1|naqshāt} {3.2|muʿaqqade} {4.1|bi-ṭaraf} {4.1|lsān} {4.1|@possessive@.}

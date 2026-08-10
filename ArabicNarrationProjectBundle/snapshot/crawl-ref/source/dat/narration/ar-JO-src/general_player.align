@@ -1,0 +1,1658 @@
+// General player-facing narration and progression messages.
+// Hand-authored from the general gameplay sources listed in the batch brief.
+
+// timed-effects.cc
+
+# general_wild_energy_release
+EN: {1.1|Your body} {1.2|shudders} {2.3|with the} {2.2|violent} {2.1|release} {3.0|of} {3.2|wild} {3.1|energies!}
+AR: {1.1|جِسْمَكْ} {1.2|بْيِرْتِجّْ} {2.3|مَعَ} {2.1|انْطِلَاقْ} {2.2|عَنِيفْ} {3.1|لِطَاقَاتْ} {3.2|جَامْحَة!}
+LA: {1.1|jismak} {1.2|byirtijj} {2.3|maʿ} {2.1|inṭilāq} {2.2|ʿanīf} {3.1|li-ṭāqāt} {3.2|jāmḥa!}
+
+# general_zin_calms_wild_energy
+EN: {1.1|Your body} {1.3|momentarily} {1.2|shudders} {2.4|from a} {2.1|surge} {2.0|of} {2.3|wild} {2.2|energies} {3.1|until} {3.2|Zin's} {3.3|power} {3.4|calms it.}
+AR: {1.1|جِسْمَكْ} {1.2|بْيِرْتِجّْ} {1.3|لَحْظَة} {2.4|مِنْ} {2.1|دَفْعَة} {2.2|طَاقَاتْ} {2.3|جَامْحَة،} {3.1|لَحَدّْ} {3.0|مَا} {3.3|قُوَّة} {3.2|زِينْ} {3.4|بْتْهَدِّيهْ.}
+LA: {1.1|jismak} {1.2|byirtijj} {1.3|laḥẓa} {2.4|min} {2.1|dafʿa} {2.2|ṭāqāt} {2.3|jāmḥa,} {3.1|la-ḥadd} {3.0|mā} {3.3|quwwit} {3.2|Zīn} {3.4|bthaddīh.}
+
+# general_genetic_drift
+EN: {1.1|You feel} {2.0|a} {2.2|genetic} {2.1|drift.}
+AR: {1.1|بْتِحِسّْ} {2.1|بِتَغَيُّرْ} {2.2|وِرَاثِيّ.}
+LA: {1.1|btiḥiss} {2.1|bi-taghayyur} {2.2|wirāthi.}
+
+# general_death_comes
+EN: {1.1|Death} {1.2|has come for you....}
+AR: {1.1|الْمَوْتْ} {1.2|إِجَاكْ....}
+LA: {1.1|il-mawt} {1.2|ijāk....}
+
+# general_deep_rumble
+EN: {1.1|You hear} {2.2|a deep} {2.1|rumble.}
+AR: {1.1|بْتِسْمَعْ} {2.1|دَوِيّْ} {2.2|عَمِيقْ.}
+LA: {1.1|btismaʿ} {2.1|dawiyy} {2.2|ʿamīq.}
+
+# general_ground_shudders
+EN: {1.1|You feel} {2.1|the ground} {2.2|shudder.}
+AR: {1.1|بْتِحِسّْ} {2.1|الْأَرْضْ} {2.2|بْتِرْتِجّْ.}
+LA: {1.1|btiḥiss} {2.1|il-arḍ} {2.2|btirtijj.}
+
+# general_memory_flames_quiet
+EN: {1.1|Your flames} {1.2|quiet} {2.4|as} {2.1|the last} {2.2|of your memories} {2.3|are burnt away.}
+AR: {1.1|لَهِيبَكْ} {1.2|بْيِهْدَا} {2.4|لَمَّا} {2.1|آخِرْ} {2.2|ذِكْرَيَاتَكْ} {2.3|بْتِنْحَرِقْ.}
+LA: {1.1|lahībak} {1.2|byihda} {2.4|lamma} {2.1|ākhir} {2.2|dhikrayātak} {2.3|btinḥariq.}
+
+# general_runic_seals_fade
+EN: {1.0|The} {1.2|runic} {1.1|seals} {1.3|fade away.}
+AR: {1.1|الْأَخْتَامْ} {1.2|الرُّمُوزِيَّة} {1.3|بْتِخْتِفِي.}
+LA: {1.1|il-akhtām} {1.2|ir-rumūziyye} {1.3|btikhtifi.}
+
+# general_runic_seal_fades
+EN: {1.0|The} {1.2|runic} {1.1|seal} {1.3|fades away.}
+AR: {1.1|الْخَتِمْ} {1.2|الرُّمُوزِيّ} {1.3|بْيِخْتِفِي.}
+LA: {1.1|il-khatim} {1.2|ir-rumūzi} {1.3|byikhtifi.}
+
+# general_binding_sigils_disappear
+EN: {1.3|Your} {1.2|binding} {1.1|sigils} {1.4|disappear.}
+AR: {1.1|رُمُوزْ} {1.2|الرَّبْطْ} {1.3|تَبَعَتَكْ} {1.4|بْتِخْتِفِي.}
+LA: {1.1|rumūz} {1.2|ir-rabṭ} {1.3|tabaʿtak} {1.4|btikhtifi.}
+
+# general_binding_sigil_disappears
+EN: {1.3|Your} {1.2|binding} {1.1|sigil} {1.4|disappears.}
+AR: {1.1|رَمْزْ} {1.2|الرَّبْطْ} {1.3|تَبَعَكْ} {1.4|بْيِخْتِفِي.}
+LA: {1.1|ramz} {1.2|ir-rabṭ} {1.3|tabaʿak} {1.4|byikhtifi.}
+
+# general_spike_launcher_falls_apart
+EN: {1.0|The} {1.2|spike} {1.1|launcher} {1.3|falls apart.}
+AR: {1.1|قَاذِفْ} {1.2|الشَّوْكْ} {1.3|بْيِتْفَكَّكْ.}
+LA: {1.1|qādhif} {1.2|ish-shawk} {1.3|byitfakkak.}
+
+// player-act.cc and nearby-danger.cc
+
+# general_unstable_fumble
+EN: {1.1|Your} {1.2|unstable} {1.1|footing} {2.1|causes you} {2.2|to fumble} {2.3|your attack.}
+AR: {1.1|وَقْفِتَكْ} {1.2|مَشْ} {1.2|ثَابْتَة} {2.1|بْتْخَلِّيكْ} {2.2|تْخَرْبِطْ} {2.3|هَجْمِتَكْ.}
+LA: {1.1|waqfitak} {1.2|mish} {1.2|thābte} {2.1|btkhallīk} {2.2|tkharbiṭ} {2.3|hajmitak.}
+
+# general_berserk_red_film
+EN: {1.0|A} {1.2|red} {1.1|film} {2.1|seems to} {2.2|cover} {2.3|your vision} {3.1|as} {3.2|you go berserk!}
+AR: {1.1|غِشَاوَة} {1.2|حَمْرَا} {2.1|كَأَنَّهَا} {2.2|بْتْغَطِّي} {2.3|نَظَرَكْ} {3.1|لَمَّا} {3.2|بْتِهْيَجْ!}
+LA: {1.1|ghishāwe} {1.2|ḥamra} {2.1|kaʾannaha} {2.2|btghaṭṭi} {2.3|naẓarak} {3.1|lamma} {3.2|btihyaj!}
+
+# general_finesse_ends
+EN: {1.1|Your finesse} {1.2|ends} {1.3|abruptly.}
+AR: {1.1|بَرَاعْتَكْ} {1.2|بْتِنْتِهِي} {1.3|فَجْأَة.}
+LA: {1.1|barāʿtak} {1.2|btintihi} {1.3|fajʾa.}
+
+# general_anger_overwhelms_terror
+EN: {1.1|Your anger} {1.2|overwhelms} {1.3|your terror!}
+AR: {1.1|غَضَبَكْ} {1.2|بْيِغْلِبْ} {1.3|رُعْبَكْ!}
+LA: {1.1|ghaḍabak} {1.2|byighlib} {1.3|ruʿbak!}
+
+# general_moving_faster
+EN: {1.1|You feel} {1.2|yourself} {1.3|moving} {1.4|faster!}
+AR: {1.1|بْتِحِسّْ} {1.2|حَالَكْ} {1.3|بْتِتْحَرَّكْ} {1.4|أَسْرَعْ!}
+LA: {1.1|btiḥiss} {1.2|ḥālak} {1.3|btitḥarrak} {1.4|asraʿ!}
+
+# general_feel_mighty
+EN: {1.1|You feel} {1.2|mighty!}
+AR: {1.1|بْتِحِسّْ} {1.0|حَالَكْ} {1.2|جَبَّارْ!}
+LA: {1.1|btiḥiss} {1.0|ḥālak} {1.2|jabbār!}
+
+# general_too_frail_to_live
+EN: {1.1|You are} {1.3|too} {1.2|frail} {2.1|to} {2.2|live.}
+AR: {1.1|إِنْتَ} {1.2|ضَعِيفْ} {1.3|كْثِيرْ} {2.1|وْمَا} {2.1|بْتِقْدَرْ} {2.2|تْعِيشْ.}
+LA: {1.1|inta} {1.2|ḍaʿīf} {1.3|kthīr} {2.1|w-mā} {2.1|btiqdar} {2.2|tʿīsh.}
+
+# general_rejoin_living
+EN: {1.1|You rejoin} {1.0|the} {1.2|land} {1.0|of the} {1.3|living...}
+AR: {1.1|بْتِرْجَعْ} {1.2|لِعَالَمْ} {1.3|الْأَحْيَا...}
+LA: {1.1|btirjaʿ} {1.2|li-ʿālam} {1.3|il-aḥya...}
+
+// abyss.cc
+
+# general_abyssal_rune_memory_fades
+EN: {1.1|Your memory} {2.0|of the} {2.2|abyssal} {2.1|rune} {3.1|fades away.}
+AR: {1.1|ذِكْرَاكْ} {2.1|لِلرَّمْزْ} {2.2|الْهَاوِيّ} {3.1|بْتِخْتِفِي.}
+LA: {1.1|dhikrāk} {2.1|lir-ramz} {2.2|il-hāwi} {3.1|btikhtifi.}
+
+# general_abyss_matter_shimmers
+EN: {1.0|The} {1.2|abyssal} {1.1|matter} {1.3|surrounding you} {2.1|shimmers} {2.2|strangely.}
+AR: {1.1|مَادَّة} {1.2|الْهَاوِيَة} {1.3|حَوَالَيْكْ} {2.1|بْتِلْمَعْ} {2.2|بِغَرَابَة.}
+LA: {1.1|māddat} {1.2|il-hāwiye} {1.3|ḥawālēk} {2.1|btilmaʿ} {2.2|bi-gharābe.}
+
+# general_detect_abyssal_rune
+EN: {1.1|You detect} {1.0|the} {1.2|abyssal} {1.3|rune!}
+AR: {1.1|بْتِكْتَشِفْ} {1.3|الرَّمْزْ} {1.2|الْهَاوِيّ!}
+LA: {1.1|btiktashif} {1.3|ir-ramz} {1.2|il-hāwi!}
+
+# general_banished_abyss_region
+EN: {1.1|You are banished} {2.0|to a} {2.2|different} {2.1|region} {3.1|of the Abyss.}
+AR: {1.1|بْتِنْفَى} {2.1|لِمِنْطَقَة} {2.2|غَيْرْ} {3.1|بِالْهَاوِيَة.}
+LA: {1.1|btinfa} {2.1|li-minṭaqa} {2.2|ghēr} {3.1|bil-hāwiye.}
+
+# general_cast_into_abyss
+EN: {1.1|You are cast} {1.2|into the Abyss!}
+AR: {1.1|بْتِنْرَمَى} {1.2|بِالْهَاوِيَة!}
+LA: {1.1|btinrama} {1.2|bil-hāwiye!}
+
+# general_cast_deeper_abyss
+EN: {1.1|You are cast} {1.2|deeper} {1.3|into the Abyss!}
+AR: {1.1|بْتِنْرَمَى} {1.2|أَعْمَقْ} {1.3|بِالْهَاوِيَة!}
+LA: {1.1|btinrama} {1.2|aʿmaq} {1.3|bil-hāwiye!}
+
+# general_abyss_bends
+EN: {1.1|The Abyss} {1.2|bends} {1.3|around you!}
+AR: {1.1|الْهَاوِيَة} {1.2|بْتِلْتَوِي} {1.3|حَوَالَيْكْ!}
+LA: {1.1|il-hāwiye} {1.2|btiltawi} {1.3|ḥawālēk!}
+
+# general_pulled_abyss_region
+EN: {1.1|You are pulled} {1.2|suddenly} {2.0|into a} {2.2|different} {2.1|region} {3.1|of the Abyss!}
+AR: {1.2|فَجْأَة} {1.1|بْتِنْسَحَبْ} {2.1|لِمِنْطَقَة} {2.2|غَيْرْ} {3.1|بِالْهَاوِيَة!}
+LA: {1.2|fajʾa} {1.1|btinsaḥab} {2.1|li-minṭaqa} {2.2|ghēr} {3.1|bil-hāwiye!}
+
+# general_place_already_evil
+EN: {1.1|This place} {1.3|is} {1.2|already} {1.3|infused} {2.1|with evil} {2.2|and corruption.}
+AR: {1.1|هَالْمَكَانْ} {1.3|مَشْبَعْ} {1.2|أَصْلًا} {2.1|بِالشَّرّْ} {2.2|وَالْفَسَادْ.}
+LA: {1.1|hal-makān} {1.3|mashbaʿ} {1.2|aṣlan} {2.1|bish-sharr} {2.2|wil-fasād.}
+
+// zot.cc and orb.cc
+
+# general_zot_loses_track_death
+EN: {1.1|As} {1.2|you die,} {2.1|Zot} {2.2|loses} {2.3|track of you.}
+AR: {1.1|لَمَّا} {1.2|بْتْمُوتْ،} {2.1|زُوتْ} {2.2|بْيِضَيِّعْ} {2.3|أَثَرَكْ.}
+LA: {1.1|lamma} {1.2|btmūt,} {2.1|Zōt} {2.2|byiḍayyiʿ} {2.3|atharak.}
+
+# general_zot_loses_track_level
+EN: {1.1|As} {1.2|you enter} {1.0|the} {1.4|new} {1.3|level,} {2.1|Zot} {2.2|loses} {2.3|track of you.}
+AR: {1.1|لَمَّا} {1.2|بْتْفُوتْ} {1.3|عَالطَّابِقْ} {1.4|الْجْدِيدْ،} {2.1|زُوتْ} {2.2|بْيِضَيِّعْ} {2.3|أَثَرَكْ.}
+LA: {1.1|lamma} {1.2|btfūt} {1.3|ʿaṭ-ṭābiq} {1.4|il-jdīd,} {2.1|Zōt} {2.2|byiḍayyiʿ} {2.3|atharak.}
+
+# general_zot_power_touches
+EN: {1.2|Zot's} {1.1|power} {1.3|touches on you...}
+AR: {1.1|قُوَّة} {1.2|زُوتْ} {1.3|بْتِلْمَسَكْ...}
+LA: {1.1|quwwit} {1.2|Zōt} {1.3|btilmasak...}
+
+# general_zot_senses_linger
+EN: {1.1|You have lingered} {1.2|too long.} {2.1|Zot} {2.2|senses} {2.3|you.} {3.1|Dive} {3.2|deeper} {3.3|or} {3.4|flee} {3.5|this branch} {3.6|before} {3.7|you suffer!}
+AR: {1.1|طَوَّلْتْ} {1.2|كْثِيرْ.} {2.1|زُوتْ} {2.2|حَسّْ} {2.3|فِيكْ.} {3.1|اِنْزَلْ} {3.2|أَعْمَقْ} {3.3|أَوْ} {3.4|اِهْرَبْ} {3.0|مِنْ} {3.5|هَالْفَرْعْ} {3.6|قَبْلْ} {3.0|مَا} {3.7|تِتْعَذَّبْ!}
+LA: {1.1|ṭawwalt} {1.2|kthīr.} {2.1|Zōt} {2.2|ḥass} {2.3|fīk.} {3.1|inzal} {3.2|aʿmaq} {3.3|aw} {3.4|ihrab} {3.0|min} {3.5|hal-farʿ} {3.6|qabl} {3.0|mā} {3.7|titʿadhdhab!}
+
+# general_zot_draws_nearer
+EN: {1.1|Zot} {1.2|draws} {1.3|nearer.} {2.1|Dive} {2.2|deeper} {2.3|or} {2.4|flee} {2.5|this branch} {2.6|before} {2.7|you suffer!}
+AR: {1.1|زُوتْ} {1.2|قَرَّبْ} {1.3|أَكْثَرْ.} {2.1|اِنْزَلْ} {2.2|أَعْمَقْ} {2.3|أَوْ} {2.4|اِهْرَبْ} {2.0|مِنْ} {2.5|هَالْفَرْعْ} {2.6|قَبْلْ} {2.0|مَا} {2.7|تِتْعَذَّبْ!}
+LA: {1.1|Zōt} {1.2|qarrab} {1.3|akthar.} {2.1|inzal} {2.2|aʿmaq} {2.3|aw} {2.4|ihrab} {2.0|min} {2.5|hal-farʿ} {2.6|qabl} {2.0|mā} {2.7|titʿadhdhab!}
+
+# general_zot_nearly_found
+EN: {1.1|Zot} {1.2|has nearly} {1.3|found you.} {2.1|Suffering} {2.2|is imminent.} {3.1|Descend} {3.2|or} {3.3|flee} {3.4|this branch!}
+AR: {1.1|زُوتْ} {1.2|قَرَّبْ} {1.3|يِلَاقِيكْ.} {2.1|الْعَذَابْ} {2.2|قَرِيبْ.} {3.1|اِنْزَلْ} {3.2|أَوْ} {3.3|اِهْرَبْ} {3.0|مِنْ} {3.4|هَالْفَرْعْ!}
+LA: {1.1|Zōt} {1.2|qarrab} {1.3|yilāqīk.} {2.1|il-ʿadhāb} {2.2|qarīb.} {3.1|inzal} {3.2|aw} {3.3|ihrab} {3.0|min} {3.4|hal-farʿ!}
+
+# general_orb_agonising_shriek
+EN: {1.1|The Orb} {1.2|lets out} {2.2|an agonising} {2.1|shriek!}
+AR: {1.1|الْكُرَة} {1.2|بْتِطْلَعْ} {2.1|صَرْخَة} {2.2|مُؤْلِمَة!}
+LA: {1.1|il-kura} {1.2|btiṭlaʿ} {2.1|ṣarkha} {2.2|muʾlime!}
+
+# general_orb_furious_light
+EN: {1.1|The Orb} {1.2|lets out} {2.0|a} {2.3|furious} {2.1|burst} {2.0|of} {2.2|light!}
+AR: {1.1|الْكُرَة} {1.2|بْتِطْلَعْ} {2.1|دَفْعَة} {2.2|ضَوّْ} {2.3|غَاضْبَة!}
+LA: {1.1|il-kura} {1.2|btiṭlaʿ} {2.1|dafʿat} {2.2|ḍaww} {2.3|ghāḍbe!}
+
+# general_pan_lords_not_amused
+EN: {1.1|The lords} {1.2|of Pandemonium} {2.0|are} {2.1|not} {2.2|amused.} {3.1|Beware!}
+AR: {1.1|سَادَة} {1.2|بَانْدِيمُونْيُومْ} {2.1|مَشْ} {2.2|مَبْسُوطِينْ.} {3.1|دِيرْ} {3.1|بَالَكْ!}
+LA: {1.1|sādit} {1.2|Pandemonium} {2.1|mish} {2.2|mabsūṭīn.} {3.1|dīr} {3.1|bālak!}
+
+// cloud.cc, areas.cc, behold.cc, terrain.cc, fearmonger.cc
+
+# general_forest_fire_spreads
+EN: {1.0|The} {1.2|forest} {1.1|fire} {1.3|spreads!}
+AR: {1.1|حَرِيقْ} {1.2|الْغَابَة} {1.3|بْيِنْتِشِرْ!}
+LA: {1.1|ḥarīq} {1.2|il-ghābe} {1.3|byintishir!}
+
+# general_rain_waist_deep
+EN: {1.1|The rain} {1.2|has left you} {2.1|waist-deep} {2.2|in water!}
+AR: {1.1|الْمَطَرْ} {1.2|غَمَرَكْ} {2.1|لِخَصْرَكْ} {2.2|بِالْمَيّْ!}
+LA: {1.1|il-maṭar} {1.2|ghamarak} {2.1|li-khaṣrak} {2.2|bil-mayy!}
+
+# general_choke_stench
+EN: {1.1|You choke} {2.2|on the} {2.1|stench!}
+AR: {1.1|بْتِشْرَقْ} {2.2|مِنَ} {2.1|النِّتَانَة!}
+LA: {1.1|btishraq} {2.2|min} {2.1|in-nitāne!}
+
+# general_mutagenic_energy_flows
+EN: {1.0|The} {1.2|mutagenic} {1.1|energy} {1.3|flows} {1.4|into you.}
+AR: {1.1|الطَّاقَة} {1.2|الْمُطَفِّرَة} {1.3|بْتِتْدَفَّقْ} {1.4|فِيكْ.}
+LA: {1.1|iṭ-ṭāqa} {1.2|il-muṭaffira} {1.3|btitdaffaq} {1.4|fīk.}
+
+# general_feel_dizzy
+EN: {1.1|You feel} {1.2|dizzy.}
+AR: {1.1|بْتِحِسّْ} {1.0|حَالَكْ} {1.2|دَايِخْ.}
+LA: {1.1|btiḥiss} {1.0|ḥālak} {1.2|dāyikh.}
+
+# general_air_resumes
+EN: {1.1|The air} {1.2|resumes} {1.0|its} {1.4|normal} {1.3|movements.}
+AR: {1.1|الْهَوَا} {1.2|بْيِرْجَعْ} {1.3|يِتْحَرَّكْ} {1.4|طَبِيعِيّ.}
+LA: {1.1|il-hawa} {1.2|byirjaʿ} {1.3|yitḥarrak} {1.4|ṭabīʿi.}
+
+# general_sanctuary_shrinks
+EN: {1.1|The sanctuary} {1.2|starts} {1.3|shrinking.}
+AR: {1.1|الْمَلَاذْ} {1.2|بْيِبْلَشْ} {1.3|يِصْغَرْ.}
+LA: {1.1|il-malādh} {1.2|byiblash} {1.3|yiṣghar.}
+
+# general_sanctuary_disappears
+EN: {1.1|The sanctuary} {1.2|disappears.}
+AR: {1.1|الْمَلَاذْ} {1.2|بْيِخْتِفِي.}
+LA: {1.1|il-malādh} {1.2|byikhtifi.}
+
+# general_zin_sweeps_cloud
+EN: {1.0|By} {1.2|Zin's} {1.1|power,} {2.2|the foul} {2.1|cloud} {3.1|within} {3.0|the} {3.2|sanctuary} {4.1|is swept away.}
+AR: {1.1|بِقُوَّة} {1.2|زِينْ،} {2.1|الْغَيْمَة} {2.2|الْخَبِيثَة} {3.1|جُوَّا} {3.2|الْمَلَاذْ} {4.1|بْتِنْجَرِفْ.}
+LA: {1.1|bi-quwwit} {1.2|Zīn,} {2.1|il-ghayme} {2.2|il-khabīthe} {3.1|juwwa} {3.2|il-malādh} {4.1|btinjarif.}
+
+# general_zin_sweeps_fumes
+EN: {1.0|By} {1.2|Zin's} {1.1|power,} {2.1|all} {2.3|foul} {2.2|fumes} {3.1|within} {3.0|the} {3.2|sanctuary} {4.1|are swept away.}
+AR: {1.1|بِقُوَّة} {1.2|زِينْ،} {2.1|كُلّْ} {2.2|الْأَبْخِرَة} {2.3|الْخَبِيثَة} {3.1|جُوَّا} {3.2|الْمَلَاذْ} {4.1|بْتِنْجَرِفْ.}
+LA: {1.1|bi-quwwit} {1.2|Zīn,} {2.1|kull} {2.2|il-abkhira} {2.3|il-khabīthe} {3.1|juwwa} {3.2|il-malādh} {4.1|btinjarif.}
+
+# general_zin_clears_blood
+EN: {1.0|By} {1.2|Zin's} {1.1|power,} {2.1|all} {2.2|blood} {3.1|is cleared} {3.2|from} {3.0|the} {3.3|sanctuary.}
+AR: {1.1|بِقُوَّة} {1.2|زِينْ،} {2.1|كُلّْ} {2.2|الدَّمّْ} {3.1|بْيِنْشَالْ} {3.2|مِنَ} {3.3|الْمَلَاذْ.}
+LA: {1.1|bi-quwwit} {1.2|Zīn,} {2.1|kull} {2.2|id-damm} {3.1|byinshāl} {3.2|min} {3.3|il-malādh.}
+
+# general_monsters_scatter
+EN: {1.1|The monsters} {1.2|scatter} {1.0|in} {1.3|all} {1.4|directions!}
+AR: {1.1|الْوُحُوشْ} {1.2|بْتِتْفَرَّقْ} {1.3|بِكُلّْ} {1.4|الِاتِّجَاهَاتْ!}
+LA: {1.1|il-wuḥūsh} {1.2|btitfarraq} {1.3|bi-kull} {1.4|il-ittijāhāt!}
+
+# general_silence_clears_mind
+EN: {1.1|The silence} {1.2|clears} {1.3|your mind.}
+AR: {1.1|السُّكُوتْ} {1.2|بْصَفِّي} {1.3|ذِهْنَكْ.}
+LA: {1.1|is-sukūt} {1.2|bṣaffi} {1.3|dhihnak.}
+
+# general_no_longer_mesmerised
+EN: {1.1|You are no longer} {1.2|mesmerised.}
+AR: {1.1|مَا} {1.1|عِدْتْ} {1.2|مَفْتُونْ.}
+LA: {1.1|mā} {1.1|ʿidt} {1.2|maftūn.}
+
+# general_sizzling_splash
+EN: {1.1|You hear} {2.2|a sizzling} {2.1|splash.}
+AR: {1.1|بْتِسْمَعْ} {2.1|طَرْطَشَة} {2.2|بْتِفُورْ.}
+LA: {1.1|btismaʿ} {2.1|ṭarṭashe} {2.2|btifūr.}
+
+# general_golubria_closes
+EN: {1.1|Your passage} {1.2|of Golubria} {2.1|closes} {2.2|with a snap!}
+AR: {1.1|مَمَرّْ} {1.2|غُولُوبْرِيَا} {2.1|بْيِتْسَكَّرْ} {2.2|بِطَقَّة!}
+LA: {1.1|mamarr} {1.2|Ghūlūbriya} {2.1|byitsakkar} {2.2|bi-ṭaqqa!}
+
+# general_snapping_sound
+EN: {1.1|You hear} {2.0|a} {2.2|snapping} {2.1|sound.}
+AR: {1.1|بْتِسْمَعْ} {2.1|صَوْتْ} {2.2|طَقَّة.}
+LA: {1.1|btismaʿ} {2.1|ṣawt} {2.2|ṭaqqa.}
+
+# general_exit_collapses
+EN: {1.1|The exit} {1.2|collapses.}
+AR: {1.1|الْمَخْرَجْ} {1.2|بْيِنْهَارْ.}
+LA: {1.1|il-makhraj} {1.2|byinhār.}
+
+# general_no_longer_terrified
+EN: {1.1|You are no longer} {1.2|terrified.}
+AR: {1.1|مَا} {1.1|عِدْتْ} {1.2|مَرْعُوبْ.}
+LA: {1.1|mā} {1.1|ʿidt} {1.2|marʿūb.}
+
+// duration-data.h
+
+# general_more_conspicuous
+EN: {1.1|You feel} {1.3|more} {1.2|conspicuous.}
+AR: {1.1|بْتِحِسّْ} {1.0|حَالَكْ} {1.2|مَكْشُوفْ} {1.3|أَكْثَرْ.}
+LA: {1.1|btiḥiss} {1.0|ḥālak} {1.2|makshūf} {1.3|akthar.}
+
+# general_flicker_into_view
+EN: {1.1|You flicker} {1.2|back} {1.3|into view.}
+AR: {1.1|بْتِلْمَعْ} {1.2|وْبِتْرَجَعْ} {1.3|تِظْهَرْ.}
+LA: {1.1|btilmaʿ} {1.2|w-btirjaʿ} {1.3|tiẓhar.}
+
+# general_sprites_lose_interest
+EN: {1.1|The sprites} {1.2|lose} {1.3|interest} {1.4|in your situation.}
+AR: {1.1|الْجِنِّيَّاتْ} {1.2|بْيِبَطِّلُوا} {1.3|مُهْتَمِّينْ} {1.4|بِوَضْعَكْ.}
+LA: {1.1|il-jinniyyāt} {1.2|byibaṭṭalu} {1.3|muhtammīn} {1.4|bi-waḍʿak.}
+
+# general_lose_chains_grip
+EN: {1.1|You lose your grip} {2.4|on the} {2.1|chains} {2.0|of} {2.2|life} {2.0|and} {2.3|death.}
+AR: {1.1|بْتِفْلِتْ} {2.4|مِنْ} {2.1|سَلَاسِلْ} {2.2|الْحَيَاة} {2.3|وَالْمَوْتْ.}
+LA: {1.1|btiflit} {2.4|min} {2.1|salāsil} {2.2|il-ḥayāh} {2.3|wil-mawt.}
+
+# general_no_longer_glowing
+EN: {1.1|You are no longer} {1.2|glowing.}
+AR: {1.1|مَا} {1.1|عِدْتْ} {1.2|بْتِضَوِّي.}
+LA: {1.1|mā} {1.1|ʿidt} {1.2|btiḍawwi.}
+
+# general_control_self_again
+EN: {1.1|You feel} {2.0|more} {2.1|in control} {2.2|of yourself} {2.3|again.}
+AR: {1.1|بْتِحِسّْ} {2.0|إِنَّكْ} {2.1|مْسَيْطِرْ} {2.2|عَحَالَكْ} {2.3|مِنْ} {2.3|جْدِيدْ.}
+LA: {1.1|btiḥiss} {2.0|innak} {2.1|msayṭir} {2.2|ʿa-ḥālak} {2.3|min} {2.3|jdīd.}
+
+# general_fear_fades
+EN: {1.1|Your fear} {1.2|fades away.}
+AR: {1.1|خَوْفَكْ} {1.2|بْيِرُوحْ.}
+LA: {1.1|khawfak} {1.2|byirūḥ.}
+
+# general_familiar_recovers
+EN: {1.1|Your familiar} {1.2|recovers} {1.4|from} {1.0|its} {1.3|injuries.}
+AR: {1.1|رَفِيقَكْ} {1.1|السِّحْرِيّ} {1.2|بْيِتْعَافَى} {1.4|مِنْ} {1.3|جِرَاحُهْ.}
+LA: {1.1|rafīqak} {1.1|is-siḥri} {1.2|byitʿāfa} {1.4|min} {1.3|jirāḥuh.}
+
+# general_vision_normal
+EN: {1.1|Your vision} {1.2|returns} {1.3|to normal.}
+AR: {1.1|نَظَرَكْ} {1.2|بْيِرْجَعْ} {1.3|طَبِيعِيّ.}
+LA: {1.1|naẓarak} {1.2|byirjaʿ} {1.3|ṭabīʿi.}
+
+# general_break_daze
+EN: {1.1|You break out} {1.3|of} {1.0|your} {1.2|daze.}
+AR: {1.1|بْتِفُوقْ} {1.3|مِنْ} {1.2|ذُهُولَكْ.}
+LA: {1.1|btifūq} {1.3|min} {1.2|dhuhūlak.}
+
+# general_can_drink_again
+EN: {1.1|You can} {1.2|drink} {1.3|potions} {1.4|again.}
+AR: {1.1|بْتِقْدَرْ} {1.2|تِشْرَبْ} {1.3|جَرْعَاتْ} {1.4|مِنْ} {1.4|جْدِيدْ.}
+LA: {1.1|btiqdar} {1.2|tishrab} {1.3|jarʿāt} {1.4|min} {1.4|jdīd.}
+
+# general_can_read_again
+EN: {1.1|You can} {1.2|read} {1.3|scrolls} {1.4|again.}
+AR: {1.1|بْتِقْدَرْ} {1.2|تِقْرَا} {1.3|لَفَائِفْ} {1.4|مِنْ} {1.4|جْدِيدْ.}
+LA: {1.1|btiqdar} {1.2|tiqra} {1.3|lafāʾif} {1.4|min} {1.4|jdīd.}
+
+// main.cc
+
+# general_vainglory_cannot_leave
+EN: {1.1|It simply wouldn't do} {2.1|to leave} {2.2|so soon} {3.1|after} {3.2|announcing} {3.3|yourself.}
+AR: {1.1|مَا} {1.1|بْيِصِيرْ} {1.1|هَيْكْ} {2.1|تْرُوحْ} {2.2|بَكِّيرْ} {3.1|بَعْدْ} {3.0|مَا} {3.2|عَلَنْتْ} {3.0|عَنْ} {3.3|حَالَكْ.}
+LA: {1.1|mā} {1.1|byiṣīr} {1.1|hēk} {2.1|trūḥ} {2.2|bakkīr} {3.1|baʿd} {3.0|mā} {3.2|ʿalant} {3.0|ʿan} {3.3|ḥālak.}
+
+# general_shop_closed
+EN: {1.1|This shop} {1.2|appears to be} {1.3|closed.}
+AR: {1.1|هَالْمَحَلّْ} {1.2|مْبَيِّنْ} {1.3|مْسَكَّرْ.}
+LA: {1.1|hal-maḥall} {1.2|mbayyin} {1.3|msakkar.}
+
+# general_magical_barricade
+EN: {1.2|A magical} {1.1|barricade} {2.1|bars} {2.2|your way!}
+AR: {1.1|حَاجِزْ} {1.2|سِحْرِيّ} {2.1|بْسُدّْ} {2.2|طَرِيقَكْ!}
+LA: {1.1|ḥājiz} {1.2|siḥri} {2.1|bsudd} {2.2|ṭarīqak!}
+
+# general_need_rune_leave_vaults
+EN: {1.1|You need} {1.2|a rune} {2.1|to} {2.2|leave} {2.3|the Vaults.}
+AR: {1.1|بِدَّكْ} {1.2|رَمْزْ} {2.1|عَشَانْ} {2.2|تِطْلَعْ} {2.0|مِنَ} {2.3|الْخَزَائِنْ.}
+LA: {1.1|biddak} {1.2|ramz} {2.1|ʿashān} {2.2|tiṭlaʿ} {2.0|min} {2.3|il-khazāʾin.}
+
+# general_need_runes_enter_zot
+PATTERN: ^You need at least ([0-9]+) runes to enter the Realm of Zot\.$
+KEY: You need at least
+EN: {1.1|You need} {1.2|at least} {1.3|{1}} {1.4|runes} {2.1|to} {2.2|enter} {2.0|the} {2.4|Realm} {2.0|of} {2.3|Zot.}
+AR: {1.1|بِدَّكْ} {1.2|عَالْأَقَلّْ} {1.3|{1}} {1.4|رُمُوزْ} {2.1|عَشَانْ} {2.2|تْفُوتْ} {2.4|مَمْلَكَة} {2.3|زُوتْ.}
+LA: {1.1|biddak} {1.2|ʿal-aqall} {1.3|{1}} {1.4|rumūz} {2.1|ʿashān} {2.2|tfūt} {2.4|mamlakit} {2.3|Zōt.}
+
+# general_slime_stairs
+EN: {1.1|The stairs} {1.3|are too} {1.2|slimy} {2.1|for you} {2.2|to climb} {2.3|back up!}
+AR: {1.1|الدَّرَجْ} {1.2|مْزَلِّقْ} {1.3|كْثِيرْ} {2.1|عَلَيْكْ} {2.2|تِطْلَعْ} {2.3|مِنُّهْ!}
+LA: {1.1|id-daraj} {1.2|mzalliq} {1.3|kthīr} {2.1|ʿalēk} {2.2|tiṭlaʿ} {2.3|minnu!}
+
+# general_transporter_blocked
+EN: {1.1|The transporter} {1.2|is blocked} {2.3|on the} {2.2|other} {2.1|side!}
+AR: {1.1|النَّاقِلْ} {1.2|مَسْدُودْ} {2.3|مِنَ} {2.1|الْجِهَة} {2.2|الثَّانْيَة!}
+LA: {1.1|in-nāqil} {1.2|masdūd} {2.3|min} {2.1|il-jiha} {2.2|ith-thānye!}
+
+# general_transporter_creature_blocked
+EN: {1.1|The transporter} {1.2|is blocked} {2.1|by a creature} {2.4|on the} {2.3|other} {2.2|side!}
+AR: {1.1|النَّاقِلْ} {1.2|مَسْدُودْ} {2.1|بِمَخْلُوقْ} {2.4|مِنَ} {2.2|الْجِهَة} {2.3|الثَّانْيَة!}
+LA: {1.1|in-nāqil} {1.2|masdūd} {2.1|bi-makhlūq} {2.4|min} {2.2|il-jiha} {2.3|ith-thānye!}
+
+# general_enter_transporter
+EN: {1.1|You enter} {1.2|the transporter} {2.1|and appear} {2.0|at} {2.3|another} {2.2|place.}
+AR: {1.1|بْتْفُوتْ} {1.2|بِالنَّاقِلْ} {2.1|وْبِتْظْهَرْ} {2.2|بِمَكَانْ} {2.3|ثَانِي.}
+LA: {1.1|btfūt} {1.2|bin-nāqil} {2.1|w-bitẓhar} {2.2|bi-makān} {2.3|thāni.}
+
+# general_time_frozen_no_rest
+EN: {1.1|Cannot} {1.2|rest} {2.1|while time is} {2.2|frozen.}
+AR: {1.1|مَا} {1.1|بْتِقْدَرْ} {1.2|تِرْتَاحْ} {2.1|وَالْوَقْتْ} {2.2|مْجَمَّدْ.}
+LA: {1.1|mā} {1.1|btiqdar} {1.2|tirtāḥ} {2.1|wil-waqt} {2.2|mjammad.}
+
+# general_fight_recklessly
+EN: {1.0|You} {1.2|should} {1.1|not} {1.3|fight} {1.4|recklessly!}
+AR: {1.1|مَا} {1.2|لَازِمْ} {1.3|تِقَاتِلْ} {1.4|بِتَهَوُّرْ!}
+LA: {1.1|mā} {1.2|lāzim} {1.3|tiqātil} {1.4|bi-tahawwur!}
+
+# general_vision_gate
+EN: {1.1|You have a} {1.2|vision} {2.1|of a gate.}
+AR: {1.1|بْتِشُوفْ} {1.2|رُؤْيَا} {2.1|لِبَوَّابَة.}
+LA: {1.1|btishūf} {1.2|ruʾya} {2.1|li-bawwābe.}
+
+# general_vision_gates
+EN: {1.1|You have a} {1.2|vision} {2.0|of} {2.2|multiple} {2.1|gates.}
+AR: {1.1|بْتِشُوفْ} {1.2|رُؤْيَا} {2.2|لِكَمّْ} {2.1|بَوَّابَة.}
+LA: {1.1|btishūf} {1.2|ruʾya} {2.2|li-kamm} {2.1|bawwābe.}
+
+# general_world_ends
+EN: {1.1|Outside,} {1.2|the world} {1.3|ends.}
+AR: {1.1|بَرَّا،} {1.2|الدُّنْيَا} {1.3|بْتِنْتِهِي.}
+LA: {1.1|barra,} {1.2|id-dunya} {1.3|btintihi.}
+
+# general_orb_quest_pointless_quit
+EN: {1.1|Sorry,} {2.1|but} {2.2|your quest} {2.3|for the} {2.4|Orb} {3.1|is now} {3.3|rather} {3.2|pointless.} {4.1|You quit...}
+AR: {1.1|آسِفْ،} {2.1|بَسّْ} {2.2|مُهِمِّتَكْ} {2.3|عَشَانْ} {2.4|الْكُرَة} {3.1|صَارَتْ} {3.3|شْوَيّْ} {3.2|بِلَا} {3.2|مَعْنَى.} {4.1|بْتِنْسَحِبْ...}
+LA: {1.1|āsif,} {2.1|bass} {2.2|muhimmitak} {2.3|ʿashān} {2.4|il-kura} {3.1|ṣārat} {3.3|shwayy} {3.2|bilā} {3.2|maʿna.} {4.1|btinsaḥib...}
+
+# general_urge_attack
+EN: {1.1|You feel} {2.0|a} {2.2|strong} {2.1|urge} {2.0|to} {2.3|attack} {2.4|something.}
+AR: {1.1|بْتِحِسّْ} {2.1|بِرَغْبَة} {2.2|قَوِيَّة} {2.3|تِهْجَمْ} {2.4|عَإِشِي.}
+LA: {1.1|btiḥiss} {2.1|bi-raghbe} {2.2|qawiyye} {2.3|tihjam} {2.4|ʿa-ishi.}
+
+# general_anger_nearly_subsides
+EN: {1.1|You feel} {2.1|your anger} {2.2|nearly} {2.3|subside.}
+AR: {1.1|بْتِحِسّْ} {2.1|غَضَبَكْ} {2.2|قَرَّبْ} {2.3|يِهْدَا.}
+LA: {1.1|btiḥiss} {2.1|ghaḍabak} {2.2|qarrab} {2.3|yihda.}
+
+# general_blood_rage_leaving
+EN: {1.2|Your blood} {1.1|rage} {1.0|is} {1.5|quickly} {1.3|leaving} {1.4|you.}
+AR: {1.1|نَوْبَة} {1.1|هَيَجَانْ} {1.2|دَمَّكْ} {1.3|بْتِرُوحْ} {1.4|عَنْكْ} {1.5|بِسُرْعَة.}
+LA: {1.1|nawbit} {1.1|hayajān} {1.2|dammak} {1.3|btirūḥ} {1.4|ʿannak} {1.5|bi-surʿa.}
+
+// message.cc
+
+# general_something_appears_feet
+EN: {1.1|Something} {1.2|appears} {1.3|at} {1.4|your feet!}
+AR: {1.1|إِشِي} {1.2|بْيِظْهَرْ} {1.3|عِنْدْ} {1.4|إِجْرَيْكْ!}
+LA: {1.1|ishi} {1.2|byiẓhar} {1.3|ʿind} {1.4|ijrēk!}
+
+# general_something_appears_before
+EN: {1.1|Something} {1.2|appears} {1.3|before you!}
+AR: {1.1|إِشِي} {1.2|بْيِظْهَرْ} {1.3|قُدَّامَكْ!}
+LA: {1.1|ishi} {1.2|byiẓhar} {1.3|quddāmak!}
+
+# general_strange_stasis
+EN: {1.1|You feel} {2.2|a strange} {2.1|sense} {3.1|of stasis.}
+AR: {1.1|بْتِحِسّْ} {2.1|بِإِحْسَاسْ} {2.2|غَرِيبْ} {3.1|بِالثَّبَاتْ.}
+LA: {1.1|btiḥiss} {2.1|bi-iḥsās} {2.2|gharīb} {3.1|bith-thabāt.}
+
+# general_momentarily_disoriented
+EN: {1.1|You feel} {1.3|momentarily} {1.2|disoriented.}
+AR: {1.1|بْتِحِسّْ} {1.0|حَالَكْ} {1.2|تَايِهْ} {1.3|لَحْظَة.}
+LA: {1.1|btiḥiss} {1.0|ḥālak} {1.2|tāyih} {1.3|laḥẓa.}
+
+# general_ghostly_outline_fizzle
+EN: {1.1|You see} {2.2|a ghostly} {2.1|outline} {2.3|there,} {3.1|and the spell} {3.2|fizzles.}
+AR: {1.1|بْتِشُوفْ} {2.1|خَيَالْ} {2.2|شَبَحِيّ} {2.3|هُنَاكْ،} {3.1|وِالتَّعْوِيذَة} {3.2|بْتِفْشَلْ.}
+LA: {1.1|btishūf} {2.1|khayāl} {2.2|shabaḥi} {2.3|hunāk,} {3.1|wit-taʿwīdhe} {3.2|btifshal.}
+
+# general_momentarily_drained
+EN: {1.1|You feel} {1.3|momentarily} {1.2|drained.}
+AR: {1.1|بْتِحِسّْ} {1.0|حَالَكْ} {1.2|مَسْتَنْزَفْ} {1.3|لَحْظَة.}
+LA: {1.1|btiḥiss} {1.0|ḥālak} {1.2|mastanzaf} {1.3|laḥẓa.}
+
+# general_drained_magic_energy
+EN: {1.2|You} {1.1|suddenly} {1.2|feel} {2.1|drained} {2.2|of} {2.4|magical} {2.3|energy!}
+AR: {1.1|فَجْأَة} {1.2|بْتِحِسّْ} {2.0|إِنَّكْ} {2.1|مَسْتَنْزَفْ} {2.2|مِنَ} {2.3|الطَّاقَة} {2.4|السِّحْرِيَّة!}
+LA: {1.1|fajʾa} {1.2|btiḥiss} {2.0|innak} {2.1|mastanzaf} {2.2|min} {2.3|iṭ-ṭāqa} {2.4|is-siḥriyye!}
+
+# general_god_declines
+EN: {1.1|Your god} {1.0|is}{1.2|n't} {1.3|willing} {2.0|to} {2.1|do} {2.2|this} {2.3|for you} {2.4|now.}
+AR: {1.1|إِلَهَكْ} {1.2|مَشْ} {1.3|رَاضِي} {2.1|يِعْمَلْ} {2.2|هَيْكْ} {2.3|عَشَانَكْ} {2.4|هَسَّا.}
+LA: {1.1|ilāhak} {1.2|mish} {1.3|rāḍi} {2.1|yiʿmal} {2.2|hēk} {2.3|ʿashānak} {2.4|hassa.}
+
+// files.cc
+
+# general_summoned_allies_left
+EN: {1.1|Your} {1.2|summoned} {1.1|allies} {1.0|are} {1.3|left} {1.4|behind.}
+AR: {1.1|حُلَفَاؤَكْ} {1.2|الْمَسْتَدْعَيِينْ} {1.3|بْيِضَلُّوا} {1.4|وَرَاكْ.}
+LA: {1.1|ḥulafāʾak} {1.2|il-mastadʿayīn} {1.3|byiḍallu} {1.4|warāk.}
+
+# general_summoned_ally_left
+EN: {1.1|Your} {1.2|summoned} {1.1|ally} {1.0|is} {1.3|left} {1.4|behind.}
+AR: {1.1|حَلِيفَكْ} {1.2|الْمَسْتَدْعَى} {1.3|بْيِضَلّْ} {1.4|وَرَاكْ.}
+LA: {1.1|ḥalīfak} {1.2|il-mastadʿa} {1.3|byiḍall} {1.4|warāk.}
+
+# general_puppets_stay
+EN: {1.1|Your} {1.2|mindless} {1.1|puppets} {1.3|stay} {1.4|behind.}
+AR: {1.1|دُمَاكْ} {1.2|اللِّي} {1.2|بِلَا} {1.2|عَقْلْ} {1.3|بْيِضَلُّوا} {1.4|وَرَاكْ.}
+LA: {1.1|dumāk} {1.2|illi} {1.2|bilā} {1.2|ʿaql} {1.3|byiḍallu} {1.4|warāk.}
+
+# general_puppet_stays
+EN: {1.1|Your} {1.2|mindless} {1.1|puppet} {1.3|stays} {1.4|behind.}
+AR: {1.1|دُمْيِتَكْ} {1.2|اللِّي} {1.2|بِلَا} {1.2|عَقْلْ} {1.3|بْتِضَلّْ} {1.4|وَرَاكْ.}
+LA: {1.1|dumyitak} {1.2|illi} {1.2|bilā} {1.2|ʿaql} {1.3|btiḍall} {1.4|warāk.}
+
+# general_puppets_rot
+EN: {1.1|Your} {1.2|mindless} {1.1|puppets} {1.3|stay} {1.4|behind} {2.1|to rot.}
+AR: {1.1|دُمَاكْ} {1.2|اللِّي} {1.2|بِلَا} {1.2|عَقْلْ} {1.3|بْيِضَلُّوا} {1.4|وَرَاكْ} {2.1|يِتْعَفَّنُوا.}
+LA: {1.1|dumāk} {1.2|illi} {1.2|bilā} {1.2|ʿaql} {1.3|byiḍallu} {1.4|warāk} {2.1|yitʿaffanu.}
+
+# general_puppet_rots
+EN: {1.1|Your} {1.2|mindless} {1.1|puppet} {1.3|stays} {1.4|behind} {2.1|to rot.}
+AR: {1.1|دُمْيِتَكْ} {1.2|اللِّي} {1.2|بِلَا} {1.2|عَقْلْ} {1.3|بْتِضَلّْ} {1.4|وَرَاكْ} {2.1|تِتْعَفَّنْ.}
+LA: {1.1|dumyitak} {1.2|illi} {1.2|bilā} {1.2|ʿaql} {1.3|btiḍall} {1.4|warāk} {2.1|titʿaffan.}
+
+// player.cc — movement and progression
+
+# general_prune_curse_overcomes
+EN: {1.1|The curse} {1.2|of the Prune} {2.1|overcomes you.}
+AR: {1.1|لَعْنَة} {1.2|الْقَرَاصِيَا} {2.1|بْتِغْلِبَكْ.}
+LA: {1.1|laʿnit} {1.2|il-qarāṣiya} {2.1|btighlibak.}
+
+# general_cannot_enter_water_form
+EN: {1.0|You} {1.1|cannot} {1.2|enter} {1.3|water} {2.1|in your} {2.2|current} {2.1|form.}
+AR: {1.1|مَا} {1.1|بْتِقْدَرْ} {1.2|تْفُوتْ} {1.3|الْمَيّْ} {2.1|بِشَكْلَكْ} {2.2|الْحَالِي.}
+LA: {1.1|mā} {1.1|btiqdar} {1.2|tfūt} {1.3|il-mayy} {2.1|bi-shaklak} {2.2|il-ḥāli.}
+
+# general_unwise_walk_into
+EN: {1.1|It's unwise} {2.0|to} {2.1|walk} {2.2|into this.}
+AR: {1.1|مَشْ} {1.1|حَكِيمْ} {2.1|تِمْشِي} {2.2|بِهَادْ.}
+LA: {1.1|mish} {1.1|ḥakīm} {2.1|timshi} {2.2|bi-hād.}
+
+# general_enter_toxic_bog
+EN: {1.1|You enter} {1.0|the} {1.3|toxic} {1.2|bog.}
+AR: {1.1|بْتْفُوتْ} {1.2|الْمُسْتَنْقَعْ} {1.3|السَّامّْ.}
+LA: {1.1|btfūt} {1.2|il-mustanqaʿ} {1.3|is-sāmm.}
+
+# general_fall_toxic_bog
+EN: {1.1|You fall into} {1.0|the} {1.3|toxic} {1.2|bog.}
+AR: {1.1|بْتُوقَعْ} {1.2|بِالْمُسْتَنْقَعْ} {1.3|السَّامّْ.}
+LA: {1.1|btūqaʿ} {1.2|bil-mustanqaʿ} {1.3|is-sāmm.}
+
+# general_enter_shallow_water
+EN: {1.1|You enter} {1.0|the} {1.3|shallow} {1.2|water.}
+AR: {1.1|بْتْفُوتْ} {1.2|الْمَيّْ} {1.3|الضَّحْلَة.}
+LA: {1.1|btfūt} {1.2|il-mayy} {1.3|iḍ-ḍaḥle.}
+
+# general_fall_shallow_water
+EN: {1.1|You fall into} {1.0|the} {1.3|shallow} {1.2|water.}
+AR: {1.1|بْتُوقَعْ} {1.2|بِالْمَيّْ} {1.3|الضَّحْلَة.}
+LA: {1.1|btūqaʿ} {1.2|bil-mayy} {1.3|iḍ-ḍaḥle.}
+
+# general_enter_deep_water
+EN: {1.1|You enter} {1.0|the} {1.3|deep} {1.2|water.}
+AR: {1.1|بْتْفُوتْ} {1.2|الْمَيّْ} {1.3|الْعَمِيقَة.}
+LA: {1.1|btfūt} {1.2|il-mayy} {1.3|il-ʿamīqa.}
+
+# general_fall_deep_water
+EN: {1.1|You fall into} {1.0|the} {1.3|deep} {1.2|water.}
+AR: {1.1|بْتُوقَعْ} {1.2|بِالْمَيّْ} {1.3|الْعَمِيقَة.}
+LA: {1.1|btūqaʿ} {1.2|bil-mayy} {1.3|il-ʿamīqa.}
+
+# general_stuff_slow
+EN: {1.1|Moving} {1.2|in this stuff} {2.1|is going to be} {2.2|slow.}
+AR: {1.1|الْحَرَكَة} {1.2|بِهَالْإِشِي} {2.1|رَحْ} {2.1|تْكُونْ} {2.2|بَطِيئَة.}
+LA: {1.1|il-ḥaraka} {1.2|bi-hal-ishi} {2.1|raḥ} {2.1|tkūn} {2.2|baṭīʾa.}
+
+# general_expect_detected
+EN: {1.1|...and don't} {1.2|expect} {2.0|to} {2.1|remain} {2.2|undetected.}
+AR: {1.1|...وْمَا} {1.2|تِتْوَقَّعْ} {2.1|تِضَلّْ} {2.2|مَشْ} {2.2|مَكْشُوفْ.}
+LA: {1.1|...w-mā} {1.2|titwaqqaʿ} {2.1|tiḍall} {2.2|mish} {2.2|makshūf.}
+
+# general_water_expect_detected
+EN: {1.1|Don't} {1.2|expect} {2.0|to} {2.1|remain} {2.2|undetected} {3.1|while in the} {3.2|water.}
+AR: {1.1|مَا} {1.2|تِتْوَقَّعْ} {2.1|تِضَلّْ} {2.2|مَشْ} {2.2|مَكْشُوفْ} {3.1|وِإِنْتَ} {3.2|بِالْمَيّْ.}
+LA: {1.1|mā} {1.2|titwaqqaʿ} {2.1|tiḍall} {2.2|mish} {2.2|makshūf} {3.1|w-inta} {3.2|bil-mayy.}
+
+# general_acid_walls_corrode
+EN: {1.1|Acid} {1.2|dripping} {1.3|from} {1.0|the} {1.4|walls} {2.1|corrodes you.}
+AR: {1.1|الْحَامِضْ} {1.0|اللِّي} {1.2|بْيِنَقِّطْ} {1.3|مِنَ} {1.4|الْحِيطَانْ} {2.1|بْيِأَكْلَكْ.}
+LA: {1.1|il-ḥāmiḍ} {1.0|illi} {1.2|byinaqqiṭ} {1.3|min} {1.4|il-ḥīṭān} {2.1|byiʾkalak.}
+
+# general_life_force_restored
+EN: {1.2|Your life} {1.1|force} {1.3|feels} {1.4|restored.}
+AR: {1.1|قُوَّة} {1.2|حَيَاتَكْ} {1.3|بْتِحِسَّهَا} {1.4|رِجْعِتْ.}
+LA: {1.1|quwwit} {1.2|ḥayātak} {1.3|btiḥissha} {1.4|rijʿit.}
+
+# general_power_lungs
+EN: {1.1|You feel} {2.1|power} {2.2|welling} {2.3|in your lungs.}
+AR: {1.1|بْتِحِسّْ} {2.1|قُوَّة} {2.2|بْتِتْجَمَّعْ} {2.3|بِرِئَتَيْكْ.}
+LA: {1.1|btiḥiss} {2.1|quwwe} {2.2|btitjammaʿ} {2.3|bi-riʾatēk.}
+
+# general_ready_cacophony
+EN: {1.1|You feel} {1.2|ready} {2.1|to make} {2.3|another} {2.2|cacophony.}
+AR: {1.1|بْتِحِسّْ} {1.0|حَالَكْ} {1.2|جَاهِزْ} {2.1|تْعَمِّلْ} {2.2|ضَجَّة} {2.3|ثَانْيَة.}
+LA: {1.1|btiḥiss} {1.0|ḥālak} {1.2|jāhiz} {2.1|tʿammil} {2.2|ḍajja} {2.3|thānye.}
+
+# general_ready_bats
+EN: {1.1|You feel} {1.2|ready} {2.1|to scatter} {2.2|into bats} {2.3|once} {2.4|more.}
+AR: {1.1|بْتِحِسّْ} {1.0|حَالَكْ} {1.2|جَاهِزْ} {2.1|تِتْفَرَّقْ} {2.2|لِخَفَافِيشْ} {2.3|مَرَّة} {2.4|ثَانْيَة.}
+LA: {1.1|btiḥiss} {1.0|ḥālak} {1.2|jāhiz} {2.1|titfarraq} {2.2|li-khafāfīsh} {2.3|marra} {2.4|thānye.}
+
+# general_ready_drown_foes
+EN: {1.1|You feel} {1.2|ready} {2.1|to drown} {2.2|your foes} {2.3|once} {2.4|more.}
+AR: {1.1|بْتِحِسّْ} {1.0|حَالَكْ} {1.2|جَاهِزْ} {2.1|تْغَرِّقْ} {2.2|أَعْدَاءَكْ} {2.3|مَرَّة} {2.4|ثَانْيَة.}
+LA: {1.1|btiḥiss} {1.0|ḥālak} {1.2|jāhiz} {2.1|tgharriq} {2.2|aʿdāʾak} {2.3|marra} {2.4|thānye.}
+
+# general_doom_dissipates
+EN: {1.1|You feel} {2.1|the doom} {2.2|around you} {3.1|dissipate.}
+AR: {1.1|بْتِحِسّْ} {2.1|الْهَلَاكْ} {2.2|حَوَالَيْكْ} {3.1|بْيِتْبَدَّدْ.}
+LA: {1.1|btiḥiss} {2.1|il-halāk} {2.2|ḥawālēk} {3.1|byitbaddad.}
+
+# general_extra_life
+EN: {1.2|Extra} {1.1|life!}
+AR: {1.1|حَيَاة} {1.2|إِضَافِيَّة!}
+LA: {1.1|ḥayāh} {1.2|iḍāfiyye!}
+
+# general_spell_capacity_full
+EN: {1.1|Your capacity} {1.2|for spells} {2.1|is full,} {3.1|and you lose} {3.2|access} {3.3|to an earlier spell.}
+AR: {1.1|سِعَتَكْ} {1.2|لِلتَّعَاوِيذْ} {2.1|اِمْتَلَتْ،} {3.1|وْبِتْخَسَرْ} {3.2|وُصُولَكْ} {3.3|لِتَعْوِيذَة} {3.3|أَقْدَمْ.}
+LA: {1.1|siʿatak} {1.2|lit-taʿāwīdh} {2.1|imtalat,} {3.1|w-bitkhsar} {3.2|wuṣūlak} {3.3|li-taʿwīdhe} {3.3|aqdam.}
+
+# general_remember_oblivion
+EN: {1.1|You remember} {1.2|only oblivion.}
+AR: {1.1|مَا} {1.1|بْتِتْذَكَّرْ} {1.2|غَيْرْ} {1.2|النِّسْيَانْ.}
+LA: {1.1|mā} {1.1|btitdhakkar} {1.2|ghēr} {1.2|in-nisyān.}
+
+# general_welcome_back_level
+PATTERN: ^Welcome back to level ([0-9]+)!$
+KEY: Welcome back to level
+EN: {1.1|Welcome} {1.2|back} {2.1|to level} {3.1|{1}}{3.0|!}
+AR: {1.1|أَهْلًا} {1.2|بِرَجْعِتَكْ} {2.1|لِلطَّابِقْ} {3.1|{1}}{3.0|!}
+LA: {1.1|ahlan} {1.2|bi-rajʿitak} {2.1|liṭ-ṭābiq} {3.1|{1}}{3.0|!}
+
+# general_reached_level_final
+EN: {1.1|You have reached} {1.2|level} {1.3|27,} {2.1|the final one!}
+AR: {1.1|وْصِلْتْ} {1.2|لِلْمُسْتَوَى} {1.3|27،} {2.1|الْأَخِيرْ!}
+LA: {1.1|wṣilt} {1.2|lil-mustawa} {1.3|27,} {2.1|il-akhīr!}
+
+# general_reached_level
+PATTERN: ^You have reached level ([0-9]+)!$
+KEY: You have reached level
+EN: {1.1|You have reached} {1.2|level} {1.3|{1}}{1.0|!}
+AR: {1.1|وْصِلْتْ} {1.2|لِلْمُسْتَوَى} {1.3|{1}}{1.0|!}
+LA: {1.1|wṣilt} {1.2|lil-mustawa} {1.3|{1}}{1.0|!}
+
+# general_skin_tougher
+EN: {1.1|Your skin} {1.2|feels} {1.3|tougher.}
+AR: {1.1|جِلْدَكْ} {1.2|بْتِحِسُّهْ} {1.3|أَقْوَى.}
+LA: {1.1|jildak} {1.2|btiḥissu} {1.3|aqwa.}
+
+# general_demonic_heritage
+EN: {1.1|You feel} {1.2|monstrous} {2.0|as} {2.1|your} {2.2|demonic} {2.1|heritage} {2.3|exerts} {2.4|itself.}
+AR: {1.1|بْتِحِسّْ} {1.0|حَالَكْ} {1.2|وَحْشِيّ} {2.0|لَمَّا} {2.1|إِرْثَكْ} {2.2|الشَّيْطَانِيّ} {2.3|بْيِفْرِضْ} {2.4|حَالُهْ.}
+LA: {1.1|btiḥiss} {1.0|ḥālak} {1.2|waḥshi} {2.0|lamma} {2.1|irthak} {2.2|ish-shayṭāni} {2.3|byifriḍ} {2.4|ḥālu.}
+
+# general_demonic_ancestry
+EN: {1.1|Your} {1.2|demonic} {1.1|ancestry} {1.3|asserts} {1.4|itself...}
+AR: {1.1|أَصْلَكْ} {1.2|الشَّيْطَانِيّ} {1.3|بْيِفْرِضْ} {1.4|حَالُهْ...}
+LA: {1.1|aṣlak} {1.2|ish-shayṭāni} {1.3|byifriḍ} {1.4|ḥālu...}
+
+# general_gizmo_inspiration
+EN: {1.1|You feel} {1.2|a burst} {1.3|of inspiration!} {2.2|You are} {2.1|finally} {2.3|ready} {3.1|to make} {3.2|a one-of-a-kind gizmo!}
+AR: {1.1|بْتِحِسّْ} {1.2|بِدَفْعَة} {1.3|إِلْهَامْ!} {2.1|أَخِيرًا} {2.2|صِرْتْ} {2.3|جَاهِزْ} {3.1|تِعْمَلْ} {3.2|اِخْتِرَاعْ} {3.2|مَا} {3.2|إِلُهْ} {3.2|مَثِيلْ!}
+LA: {1.1|btiḥiss} {1.2|bi-dafʿit} {1.3|ilhām!} {2.1|akhīran} {2.2|ṣirt} {2.3|jāhiz} {3.1|tiʿmal} {3.2|ikhtirāʿ} {3.2|mā} {3.2|ilu} {3.2|mathīl!}
+
+# general_scales_tougher
+EN: {1.1|Your scales} {1.2|feel} {1.3|tougher.}
+AR: {1.1|حَرَاشِفَكْ} {1.2|بْتِحِسَّهَا} {1.3|أَقْوَى.}
+LA: {1.1|ḥarāshifak} {1.2|btiḥissha} {1.3|aqwa.}
+
+# general_low_magic_warning
+EN: {1.0|*} {1.0|*} {1.0|*} {1.3|LOW} {1.2|MAGIC} {1.1|WARNING} {1.0|*} {1.0|*} {1.0|*}
+AR: {1.0|*} {1.0|*} {1.0|*} {1.1|تَحْذِيرْ:} {1.2|السِّحِرْ} {1.3|وَاطِي} {1.0|*} {1.0|*} {1.0|*}
+LA: {1.0|*} {1.0|*} {1.0|*} {1.1|taḥdhīr:} {1.2|is-siḥr} {1.3|wāṭi} {1.0|*} {1.0|*} {1.0|*}
+
+# general_low_hitpoint_warning
+EN: {1.0|*} {1.0|*} {1.0|*} {1.3|LOW} {1.2|HITPOINT} {1.1|WARNING} {1.0|*} {1.0|*} {1.0|*}
+AR: {1.0|*} {1.0|*} {1.0|*} {1.1|تَحْذِيرْ:} {1.2|الصِّحَّة} {1.3|وَاطْيَة} {1.0|*} {1.0|*} {1.0|*}
+LA: {1.0|*} {1.0|*} {1.0|*} {1.1|taḥdhīr:} {1.2|iṣ-ṣiḥḥa} {1.3|wāṭye} {1.0|*} {1.0|*} {1.0|*}
+
+# general_cannot_pay_life_dead
+EN: {1.1|You cannot} {1.2|pay} {1.3|life} {2.1|while} {2.2|functionally} {2.3|dead.}
+AR: {1.1|مَا} {1.1|بْتِقْدَرْ} {1.2|تِدْفَعْ} {1.0|مِنْ} {1.3|حَيَاتَكْ} {2.1|وِإِنْتَ} {2.2|عَمَلِيًّا} {2.3|مَيِّتْ.}
+LA: {1.1|mā} {1.1|btiqdar} {1.2|tidfaʿ} {1.0|min} {1.3|ḥayātak} {2.1|w-inta} {2.2|ʿamaliyyan} {2.3|mayyit.}
+
+# general_not_enough_health
+EN: {1.1|You don't have} {1.3|enough} {1.2|health} {2.1|at the moment.}
+AR: {1.1|مَا} {1.1|عِنْدَكْ} {1.2|صِحَّة} {1.3|كَافْيَة} {2.1|هَسَّا.}
+LA: {1.1|mā} {1.1|ʿindak} {1.2|ṣiḥḥa} {1.3|kāfye} {2.1|hassa.}
+
+# general_not_enough_magic_capacity
+EN: {1.1|You don't have} {1.4|enough} {1.3|magic} {1.2|capacity.}
+AR: {1.1|مَا} {1.1|عِنْدَكْ} {1.2|سِعَة} {1.3|سِحْرِيَّة} {1.4|كَافْيَة.}
+LA: {1.1|mā} {1.1|ʿindak} {1.2|siʿa} {1.3|siḥriyye} {1.4|kāfye.}
+
+# general_not_enough_magic
+EN: {1.1|You don't have} {1.3|enough} {1.2|magic} {2.1|at the moment.}
+AR: {1.1|مَا} {1.1|عِنْدَكْ} {1.2|سِحِرْ} {1.3|كَافِي} {2.1|هَسَّا.}
+LA: {1.1|mā} {1.1|ʿindak} {1.2|siḥir} {1.3|kāfi} {2.1|hassa.}
+
+# general_contamination_safe
+EN: {1.1|Your} {1.2|magical} {1.1|contamination} {1.3|has faded} {2.1|to a safe level.}
+AR: {1.1|تَلَوُّثَكْ} {1.2|السِّحْرِيّ} {1.3|خَفّْ} {2.1|لِمُسْتَوَى} {2.1|آمِنْ.}
+LA: {1.1|talawwuthak} {1.2|is-siḥri} {1.3|khaff} {2.1|li-mustawa} {2.1|āmin.}
+
+# general_contamination_invisibility
+EN: {1.1|You fade} {1.2|completely} {2.1|from} {2.2|view} {3.0|now that} {3.1|you are no longer} {3.2|glowing} {4.1|from} {4.2|magical} {4.3|contamination.}
+AR: {1.1|بْتِخْتِفِي} {1.2|تَمَامًا} {2.1|عَنِ} {2.2|النَّظَرْ} {3.0|بَعْدْ} {3.0|مَا} {3.1|بَطَّلْتْ} {3.2|تِضَوِّي} {4.1|مِنَ} {4.3|التَّلَوُّثْ} {4.2|السِّحْرِيّ.}
+LA: {1.1|btikhtifi} {1.2|tamāman} {2.1|ʿan} {2.2|in-naẓar} {3.0|baʿd} {3.0|mā} {3.1|baṭṭalt} {3.2|tiḍawwi} {4.1|min} {4.3|it-talawwuth} {4.2|is-siḥri.}
+
+# general_contamination_gone
+EN: {1.1|Your} {1.2|magical} {1.1|contamination} {1.4|has completely} {1.3|faded away.}
+AR: {1.1|تَلَوُّثَكْ} {1.2|السِّحْرِيّ} {1.3|اِخْتَفَى} {1.4|تَمَامًا.}
+LA: {1.1|talawwuthak} {1.2|is-siḥri} {1.3|ikhtafa} {1.4|tamāman.}
+
+// player.cc — conditions and recovery
+
+# general_momentarily_confused
+EN: {1.1|You feel} {1.3|momentarily} {1.2|confused.}
+AR: {1.1|بْتِحِسّْ} {1.0|حَالَكْ} {1.2|مْلَخْبَطْ} {1.3|لَحْظَة.}
+LA: {1.1|btiḥiss} {1.0|ḥālak} {1.2|mlakhbaṭ} {1.3|laḥẓa.}
+
+# general_stamina_confusion
+EN: {1.1|Your divine stamina} {1.2|protects you} {2.1|from confusion!}
+AR: {1.1|تَحَمُّلَكْ} {1.1|الْإِلَهِيّ} {1.2|بْيِحْمِيكْ} {2.1|مِنَ} {2.1|التَّشَوُّشْ!}
+LA: {1.1|taḥammulak} {1.1|il-ilāhi} {1.2|byiḥmīk} {2.1|min} {2.1|it-tashawwush!}
+
+# general_confused
+EN: {1.1|You are} {1.2|confused.}
+AR: {1.1|إِنْتَ} {1.2|مْلَخْبَطْ.}
+LA: {1.1|inta} {1.2|mlakhbaṭ.}
+
+# general_more_confused
+EN: {1.1|You are} {1.3|more} {1.2|confused.}
+AR: {1.1|إِنْتَ} {1.2|مْلَخْبَطْ} {1.3|أَكْثَرْ.}
+LA: {1.1|inta} {1.2|mlakhbaṭ} {1.3|akthar.}
+
+# general_lethally_poisoned
+EN: {1.1|You are} {1.3|lethally} {1.2|poisoned!}
+AR: {1.1|إِنْتَ} {1.2|مَسْمُومْ} {1.3|بِشَكْلْ} {1.3|قَاتِلْ!}
+LA: {1.1|inta} {1.2|masmūm} {1.3|bi-shakl} {1.3|qātil!}
+
+# general_poisoned
+EN: {1.1|You are} {1.2|poisoned.}
+AR: {1.1|إِنْتَ} {1.2|مَسْمُومْ.}
+LA: {1.1|inta} {1.2|masmūm.}
+
+# general_more_poisoned
+EN: {1.1|You are} {1.3|more} {1.2|poisoned.}
+AR: {1.1|إِنْتَ} {1.2|مَسْمُومْ} {1.3|أَكْثَرْ.}
+LA: {1.1|inta} {1.2|masmūm} {1.3|akthar.}
+
+# general_stamina_miasma
+EN: {1.1|Your divine stamina} {1.2|protects you} {2.1|from the miasma!}
+AR: {1.1|تَحَمُّلَكْ} {1.1|الْإِلَهِيّ} {1.2|بْيِحْمِيكْ} {2.1|مِنَ} {2.1|الْمِيَازْمَا!}
+LA: {1.1|taḥammulak} {1.1|il-ilāhi} {1.2|byiḥmīk} {2.1|min} {2.1|il-miyāzmā!}
+
+# general_water_flames_out
+EN: {1.1|You dip} {1.2|into the water,} {2.1|and the flames} {2.2|go out!}
+AR: {1.1|بْتِغْطَسْ} {1.2|بِالْمَيّْ،} {2.1|وِاللَّهَبْ} {2.2|بْيِنْطَفِي!}
+LA: {1.1|btighṭas} {1.2|bil-mayy,} {2.1|wil-lahab} {2.2|byinṭafi!}
+
+# general_liquid_fire_exhausts
+EN: {1.2|The liquid} {1.1|fire} {2.2|finally} {2.1|exhausts itself.}
+AR: {1.1|النَّارْ} {1.2|السَّايْلَة} {2.2|أَخِيرًا} {2.1|بْتِخْمَدْ.}
+LA: {1.1|in-nār} {1.2|is-sāyle} {2.2|akhīran} {2.1|btikhmad.}
+
+# general_shake_off_liquid_fire
+EN: {1.1|You shake off} {1.3|the liquid} {1.2|fire.}
+AR: {1.1|بْتِنْفُضْ} {1.2|النَّارْ} {1.3|السَّايْلَة} {1.0|عَنْكْ.}
+LA: {1.1|btinfuḍ} {1.2|in-nār} {1.3|is-sāyle} {1.0|ʿannak.}
+
+# general_shake_some_fire
+EN: {1.1|You shake off} {1.2|some} {1.3|of the} {1.4|fire} {2.1|as you move.}
+AR: {1.1|بْتِنْفُضْ} {1.2|شْوَيّْ} {1.3|مِنَ} {1.4|النَّارْ} {2.1|لَمَّا} {2.1|بْتِتْحَرَّكْ.}
+LA: {1.1|btinfuḍ} {1.2|shwayy} {1.3|min} {1.4|in-nār} {2.1|lamma} {2.1|btitḥarrak.}
+
+# general_stasis_prevents_slow
+EN: {1.1|Your stasis} {1.2|prevents you} {2.1|from} {2.0|being} {2.2|slowed.}
+AR: {1.1|ثَبَاتَكْ} {1.2|بْيِمْنَعَكْ} {2.1|مِنَ} {2.2|الْبُطْءْ.}
+LA: {1.1|thabātak} {1.2|byimnaʿak} {2.1|min} {2.2|il-buṭʾ.}
+
+# general_slowest_already
+EN: {1.1|You already are} {1.2|as slow} {1.3|as you could be.}
+AR: {1.1|إِنْتَ} {1.1|أَصْلًا} {1.2|بِأَبْطَأْ} {1.3|حَالَة} {1.3|مُمْكِنَة.}
+LA: {1.1|inta} {1.1|aṣlan} {1.2|bi-abṭaʾ} {1.3|ḥāle} {1.3|mumkine.}
+
+# general_self_slow_down
+EN: {1.1|You feel yourself} {1.2|slow down.}
+AR: {1.1|بْتِحِسّْ} {1.0|حَالَكْ} {1.2|بْتِبَطِّئْ.}
+LA: {1.1|btiḥiss} {1.0|ḥālak} {1.2|btibaṭṭiʾ.}
+
+# general_slow_longer
+EN: {1.1|You feel as though} {2.1|you will be slow} {2.2|longer.}
+AR: {1.1|بْتِحِسّْ} {1.1|إِنَّكْ} {2.1|رَحْ} {2.1|تِضَلّْ} {2.1|بَطِيءْ} {2.2|أَطْوَلْ.}
+LA: {1.1|btiḥiss} {1.1|innak} {2.1|raḥ} {2.1|tiḍall} {2.1|baṭīʾ} {2.2|aṭwal.}
+
+# general_self_speed_up
+EN: {1.1|You feel yourself} {1.2|speed up.}
+AR: {1.1|بْتِحِسّْ} {1.0|حَالَكْ} {1.2|بْتِسْرَعْ.}
+LA: {1.1|btiḥiss} {1.0|ḥālak} {1.2|btisraʿ.}
+
+# general_barbs_lodged
+EN: {1.2|Barbed} {1.1|spikes} {1.3|become lodged} {1.4|in your body.}
+AR: {1.1|أَشْوَاكْ} {1.2|مُسَنَّنَة} {1.3|بْتِنْغَرِزْ} {1.4|بِجِسْمَكْ.}
+LA: {1.1|ashwāk} {1.2|musannane} {1.3|btinghariz} {1.4|bi-jismak.}
+
+# general_more_barbs_lodged
+EN: {1.3|More} {1.2|barbed} {1.1|spikes} {1.4|become lodged} {1.5|in your body.}
+AR: {1.1|أَشْوَاكْ} {1.2|مُسَنَّنَة} {1.3|أَكْثَرْ} {1.4|بْتِنْغَرِزْ} {1.5|بِجِسْمَكْ.}
+LA: {1.1|ashwāk} {1.2|musannane} {1.3|akthar} {1.4|btinghariz} {1.5|bi-jismak.}
+
+# general_blinded_longer
+EN: {1.1|You are blinded} {1.2|for an even longer time.}
+AR: {1.1|عَمِيتْ} {1.2|لِمُدَّة} {1.2|أَطْوَلْ} {1.2|كَمانْ.}
+LA: {1.1|ʿamīt} {1.2|li-mudde} {1.2|aṭwal} {1.2|kamān.}
+
+# general_blinded
+EN: {1.1|You are blinded!}
+AR: {1.1|عَمِيتْ!}
+LA: {1.1|ʿamīt!}
+
+# general_recover_berserk
+EN: {1.1|You recover} {2.1|from your berserk rage.}
+AR: {1.1|بْتِتْعَافَى} {2.1|مِنْ} {2.1|نَوْبَة} {2.1|هَيَجَانَكْ.}
+LA: {1.1|btitʿāfa} {2.1|min} {2.1|nawbit} {2.1|hayajānak.}
+
+# general_stasis_prevents_haste
+EN: {1.1|Your stasis} {1.2|prevents you} {2.1|from} {2.0|being} {2.2|hasted.}
+AR: {1.1|ثَبَاتَكْ} {1.2|بْيِمْنَعَكْ} {2.1|مِنَ} {2.2|التَّسْرِيعْ.}
+LA: {1.1|thabātak} {1.2|byimnaʿak} {2.1|min} {2.2|it-tasrīʿ.}
+
+# general_max_speed
+EN: {1.1|You already have} {1.2|as much speed} {1.3|as you can handle.}
+AR: {1.1|عِنْدَكْ} {1.1|أَصْلًا} {1.2|أَقْصَى} {1.2|سُرْعَة} {1.3|بْتِقْدَرْ} {1.3|تِسْتَحْمِلْهَا.}
+LA: {1.1|ʿindak} {1.1|aṣlan} {1.2|aqṣa} {1.2|surʿa} {1.3|btiqdar} {1.3|tistaḥmilha.}
+
+# general_haste_longer
+EN: {1.1|You feel as though} {2.1|your hastened speed} {2.2|will last longer.}
+AR: {1.1|بْتِحِسّْ} {1.1|إِنَّكْ} {2.1|سُرْعِتَكْ} {2.1|الزَّايْدَة} {2.2|رَحْ} {2.2|تْطَوِّلْ} {2.2|أَكْثَرْ.}
+LA: {1.1|btiḥiss} {1.1|innak} {2.1|surʿitak} {2.1|iz-zāyde} {2.2|raḥ} {2.2|tṭawwil} {2.2|akthar.}
+
+# general_extra_speed_running_out
+EN: {1.1|Your extra speed} {1.2|is starting} {1.3|to run out.}
+AR: {1.1|سُرْعِتَكْ} {1.1|الزَّايْدَة} {1.2|بْتِبْلَشْ} {1.3|تِخْلَصْ.}
+LA: {1.1|surʿitak} {1.1|iz-zāyde} {1.2|btiblash} {1.3|tikhlaṣ.}
+
+# general_less_invigorated
+EN: {1.1|You feel} {1.3|less} {1.2|invigorated.}
+AR: {1.1|بْتِحِسّْ} {1.0|حَالَكْ} {1.3|أَقَلّْ} {1.2|نَشَاطْ.}
+LA: {1.1|btiḥiss} {1.0|ḥālak} {1.3|aqall} {1.2|nashāṭ.}
+
+# general_frozen_ramparts_melt
+EN: {1.2|The frozen} {1.1|ramparts} {1.3|melt away.}
+AR: {1.1|الْمَتَارِيسْ} {1.2|الْمُجَمَّدَة} {1.3|بْتِذُوبْ.}
+LA: {1.1|il-matārīs} {1.2|il-mujammade} {1.3|btidhūb.}
+
+# general_tail_to_legs
+EN: {1.1|Your tail} {1.2|turns into legs} {2.1|as you fly} {2.2|out of the water.}
+AR: {1.1|ذَيْلَكْ} {1.2|بْيِتْحَوَّلْ} {1.2|لِإِجْرِينْ} {2.1|لَمَّا} {2.1|بْتِطِيرْ} {2.2|مِنَ} {2.2|الْمَيّْ.}
+LA: {1.1|dhēlak} {1.2|byitḥawwal} {1.2|li-ijrēn} {2.1|lamma} {2.1|btiṭīr} {2.2|min} {2.2|il-mayy.}
+
+# general_swoop_air
+EN: {1.1|You swoop lightly} {1.2|up into the air.}
+AR: {1.1|بْتِطْلَعْ} {1.1|بِخِفَّة} {1.2|عَالْهَوَا.}
+LA: {1.1|btiṭlaʿ} {1.1|bi-khiffe} {1.2|ʿal-hawa.}
+
+# general_fly_air
+EN: {1.1|You fly up} {1.2|into the air.}
+AR: {1.1|بْتِطِيرْ} {1.1|لَفُوقْ} {1.2|بِالْهَوَا.}
+LA: {1.1|btiṭīr} {1.1|la-fōq} {1.2|bil-hawa.}
+
+# general_very_buoyant
+EN: {1.1|You feel} {1.3|very} {1.2|buoyant.}
+AR: {1.1|بْتِحِسّْ} {1.0|حَالَكْ} {1.2|خَفِيفْ} {1.3|كْثِيرْ.}
+LA: {1.1|btiḥiss} {1.0|ḥālak} {1.2|khafīf} {1.3|kthīr.}
+
+# general_more_buoyant
+EN: {1.1|You feel} {1.2|more buoyant.}
+AR: {1.1|بْتِحِسّْ} {1.0|حَالَكْ} {1.2|أَخَفّْ.}
+LA: {1.1|btiḥiss} {1.0|ḥālak} {1.2|akhaff.}
+
+# general_emergency_fly_lava
+EN: {1.1|You can't survive} {1.2|in this terrain!} {2.1|You fly above} {2.2|the lava,} {3.1|but the process} {3.2|is draining.}
+AR: {1.1|مَا} {1.1|بْتِقْدَرْ} {1.1|تْعِيشْ} {1.2|بِهَالْأَرْضْ!} {2.1|بْتِطِيرْ} {2.1|فَوْقْ} {2.2|الْحَمَمْ،} {3.1|بَسّْ} {3.1|الْعَمَلِيَّة} {3.2|بْتِسْتَنْزِفَكْ.}
+LA: {1.1|mā} {1.1|btiqdar} {1.1|tʿīsh} {1.2|bi-hal-arḍ!} {2.1|btiṭīr} {2.1|fōq} {2.2|il-ḥamam,} {3.1|bass} {3.1|il-ʿamaliyye} {3.2|btistanzifak.}
+
+# general_emergency_fly_water
+EN: {1.1|You can't survive} {1.2|in this terrain!} {2.1|You fly above} {2.2|the water,} {3.1|but the process} {3.2|is draining.}
+AR: {1.1|مَا} {1.1|بْتِقْدَرْ} {1.1|تْعِيشْ} {1.2|بِهَالْأَرْضْ!} {2.1|بْتِطِيرْ} {2.1|فَوْقْ} {2.2|الْمَيّْ،} {3.1|بَسّْ} {3.1|الْعَمَلِيَّة} {3.2|بْتِسْتَنْزِفَكْ.}
+LA: {1.1|mā} {1.1|btiqdar} {1.1|tʿīsh} {1.2|bi-hal-arḍ!} {2.1|btiṭīr} {2.1|fōq} {2.2|il-mayy,} {3.1|bass} {3.1|il-ʿamaliyye} {3.2|btistanzifak.}
+
+# general_float_down
+EN: {1.1|You float} {1.2|gracefully} {1.3|downwards.}
+AR: {1.1|بْتِنْزَلْ} {1.2|بِرِشَاقَة} {1.3|لَتَحْتْ.}
+LA: {1.1|btinzal} {1.2|bi-rashāqa} {1.3|la-taḥt.}
+
+# general_resist_abyss_pull
+EN: {1.1|You resist} {2.1|the pull} {2.2|of the Abyss.}
+AR: {1.1|بْتُقَاوِمْ} {2.1|سَحْبَة} {2.2|الْهَاوِيَة.}
+LA: {1.1|btuqāwim} {2.1|saḥbit} {2.2|il-hāwiye.}
+
+# general_wobble_moment
+EN: {1.1|You wobble} {1.2|for a moment.}
+AR: {1.1|بْتِتْرَنْحَحْ} {1.2|لَحْظَة.}
+LA: {1.1|btitranḥaḥ} {1.2|laḥẓa.}
+
+# general_stasis_paralysis
+EN: {1.1|Your stasis} {1.2|prevents you} {2.1|from} {2.0|being} {2.2|paralysed.}
+AR: {1.1|ثَبَاتَكْ} {1.2|بْيِمْنَعَكْ} {2.1|مِنَ} {2.2|الشَّلَلْ.}
+LA: {1.1|thabātak} {1.2|byimnaʿak} {2.1|min} {2.2|ish-shalal.}
+
+# general_shrug_repeated_disable
+EN: {1.1|You shrug off} {2.2|the repeated} {2.1|attempt} {2.3|to disable you.}
+AR: {1.1|بْتِنْفُضْ} {2.1|الْمُحَاوَلَة} {2.2|الْمُتَكَرِّرَة} {2.3|لِشَلَّكْ.}
+LA: {1.1|btinfuḍ} {2.1|il-muḥāwale} {2.2|il-mutakarrira} {2.3|li-shallak.}
+
+# general_lose_move
+EN: {1.1|You suddenly lose} {2.1|the ability} {2.2|to move!}
+AR: {1.1|فَجْأَة} {1.1|بْتِخْسَرْ} {2.1|الْقُدْرَة} {2.2|عَالْحَرَكَة!}
+LA: {1.1|fajʾa} {1.1|btikhsar} {2.1|il-qudra} {2.2|ʿal-ḥaraka!}
+
+# general_stamina_petrification
+EN: {1.1|Your divine stamina} {1.2|protects you} {2.1|from petrification!}
+AR: {1.1|تَحَمُّلَكْ} {1.1|الْإِلَهِيّ} {1.2|بْيِحْمِيكْ} {2.1|مِنَ} {2.1|التَّحَجُّرْ!}
+LA: {1.1|taḥammulak} {1.1|il-ilāhi} {1.2|byiḥmīk} {2.1|min} {2.1|it-taḥajjur!}
+
+# general_slowing_down
+EN: {1.1|You are} {1.2|slowing down.}
+AR: {1.1|إِنْتَ} {1.2|بْتِبَطِّئْ.}
+LA: {1.1|inta} {1.2|btibaṭṭiʾ.}
+
+# general_turned_stone
+EN: {1.1|You have turned} {1.2|to stone.}
+AR: {1.1|تْحَوَّلْتْ} {1.2|لِحَجَرْ.}
+LA: {1.1|tḥawwalt} {1.2|li-ḥajar.}
+
+# general_clarity_shields
+EN: {1.1|Your clarity of mind} {1.2|shields you.}
+AR: {1.1|صَفَاءْ} {1.1|ذِهْنَكْ} {1.2|بْيِحْمِيكْ.}
+LA: {1.1|ṣafāʾ} {1.1|dhihnak} {1.2|byiḥmīk.}
+
+# general_frustration_overwhelms
+EN: {1.1|You feel overwhelmed} {2.1|by frustration!}
+AR: {1.1|بْتِحِسّْ} {1.1|حَالَكْ} {1.1|مَغْلُوبْ} {2.1|مِنَ} {2.1|الْإِحْبَاطْ!}
+LA: {1.1|btiḥiss} {1.1|ḥālak} {1.1|maghlūb} {2.1|min} {2.1|il-iḥbāṭ!}
+
+# general_stamina_disease
+EN: {1.1|Your divine stamina} {1.2|protects you} {2.1|from disease!}
+AR: {1.1|تَحَمُّلَكْ} {1.1|الْإِلَهِيّ} {1.2|بْيِحْمِيكْ} {2.1|مِنَ} {2.1|الْمَرَضْ!}
+LA: {1.1|taḥammulak} {1.1|il-ilāhi} {1.2|byiḥmīk} {2.1|min} {2.1|il-maraḍ!}
+
+# general_feel_ill
+EN: {1.1|You feel} {1.2|ill.}
+AR: {1.1|بْتِحِسّْ} {1.0|حَالَكْ} {1.2|مَرِيضْ.}
+LA: {1.1|btiḥiss} {1.0|ḥālak} {1.2|marīḍ.}
+
+# general_glow_brighter
+EN: {1.1|You glow} {1.2|brighter.}
+AR: {1.1|بْتِضَوِّي} {1.2|أَقْوَى.}
+LA: {1.1|btiḍawwi} {1.2|aqwa.}
+
+# general_outlined_light
+EN: {1.1|You are outlined} {2.1|in light.}
+AR: {1.1|حُدُودَكْ} {1.1|بْتِبَيِّنْ} {2.1|بِالضَّوّْ.}
+LA: {1.1|ḥudūdak} {1.1|btibayyin} {2.1|biḍ-ḍaww.}
+
+# general_strangely_conspicuous
+EN: {1.1|You feel} {2.1|strangely conspicuous.}
+AR: {1.1|بْتِحِسّْ} {1.0|حَالَكْ} {2.1|مَكْشُوفْ} {2.1|بِغَرَابَة.}
+LA: {1.1|btiḥiss} {1.0|ḥālak} {2.1|makshūf} {2.1|bi-gharābe.}
+
+# general_doom_befalls
+EN: {1.1|Doom} {1.2|befalls you....}
+AR: {1.1|الْهَلَاكْ} {1.2|بْيِنْزَلْ} {1.2|عَلَيْكْ....}
+LA: {1.1|il-halāk} {1.2|byinzal} {1.2|ʿalēk....}
+
+# general_cannot_sleep_state
+EN: {1.1|You can't} {1.2|fall asleep} {2.1|in your current state!}
+AR: {1.1|مَا} {1.1|بْتِقْدَرْ} {1.2|تِنَامْ} {2.1|بِحَالْتَكْ} {2.1|الْحَالِيَّة!}
+LA: {1.1|mā} {1.1|btiqdar} {1.2|tinām} {2.1|bi-ḥāltak} {2.1|il-ḥāliyye!}
+
+# general_fall_asleep
+EN: {1.1|You fall asleep.}
+AR: {1.1|بْتِنَامْ.}
+LA: {1.1|btinām.}
+
+# general_wake_up
+EN: {1.1|You wake up.}
+AR: {1.1|بْتِصْحَى.}
+LA: {1.1|btiṣḥa.}
+
+# general_snap_daze
+EN: {1.1|You snap out} {1.2|of your daze.}
+AR: {1.1|بْتِفُوقْ} {1.2|مِنْ} {1.2|دَوْخْتَكْ.}
+LA: {1.1|btifūq} {1.2|min} {1.2|dawkhtak.}
+
+# general_tunneler_avoids_shaft
+EN: {1.1|Your tunneler's instincts} {1.2|keep you} {2.1|from falling} {2.2|into a shaft!}
+AR: {1.1|غَرَايِزْ} {1.1|الْحَفَّارْ} {1.1|عِنْدَكْ} {1.2|بْتِحْمِيكْ} {2.1|مِنَ} {2.1|الْوُقُوعْ} {2.2|بِهُوَّة!}
+LA: {1.1|gharāyiz} {1.1|il-ḥaffār} {1.1|ʿindak} {1.2|btiḥmīk} {2.1|min} {2.1|il-wuqūʿ} {2.2|bi-huwwe!}
+
+# general_yred_avoids_shaft
+EN: {1.1|Yredelemnul} {1.2|refuses to let} {2.1|your conquest} {2.2|be stopped} {3.1|by a trick of the earth!}
+AR: {1.1|يِرِدِلِمْنُولْ} {1.2|بْيِرْفُضْ} {2.1|إِنُّهْ} {2.1|غَزْوَكْ} {2.2|يِتْوَقَّفْ} {3.1|بِخِدْعَة} {3.1|مِنَ} {3.1|الْأَرْضْ!}
+LA: {1.1|Yiridilimnūl} {1.2|byirfuḍ} {2.1|innu} {2.1|ghazwak} {2.2|yitwaqqaf} {3.1|bi-khidʿa} {3.1|min} {3.1|il-arḍ!}
+
+# general_cannot_shaft_form
+EN: {1.1|You can't shaft yourself} {2.1|in your current form.}
+AR: {1.1|مَا} {1.1|بْتِقْدَرْ} {1.1|تْوَقِّعْ} {1.1|حَالَكْ} {2.1|بِشَكْلَكْ} {2.1|الْحَالِي.}
+LA: {1.1|mā} {1.1|btiqdar} {1.1|twaqqiʿ} {1.1|ḥālak} {2.1|bi-shaklak} {2.1|il-ḥāli.}
+
+# general_cannot_shaft_immobile
+EN: {1.1|You can't shaft yourself} {2.1|while unable to move.}
+AR: {1.1|مَا} {1.1|بْتِقْدَرْ} {1.1|تْوَقِّعْ} {1.1|حَالَكْ} {2.1|وِإِنْتَ} {2.1|مَشْ} {2.1|قَادِرْ} {2.1|تِتْحَرَّكْ.}
+LA: {1.1|mā} {1.1|btiqdar} {1.1|twaqqiʿ} {1.1|ḥālak} {2.1|w-inta} {2.1|mish} {2.1|qādir} {2.1|titḥarrak.}
+
+# general_cannot_shaft_level
+EN: {1.1|You can't shaft yourself} {2.1|on this level.}
+AR: {1.1|مَا} {1.1|بْتِقْدَرْ} {1.1|تْوَقِّعْ} {1.1|حَالَكْ} {2.1|بِهَالطَّابِقْ.}
+LA: {1.1|mā} {1.1|btiqdar} {1.1|twaqqiʿ} {1.1|ḥālak} {2.1|bi-haṭ-ṭābiq.}
+
+# general_cannot_shaft_terrain
+EN: {1.1|You can't shaft yourself} {2.1|on this terrain.}
+AR: {1.1|مَا} {1.1|بْتِقْدَرْ} {1.1|تْوَقِّعْ} {1.1|حَالَكْ} {2.1|بِهَالْأَرْضْ.}
+LA: {1.1|mā} {1.1|btiqdar} {1.1|twaqqiʿ} {1.1|ḥālak} {2.1|bi-hal-arḍ.}
+
+# general_shaft_beneath
+EN: {1.1|A shaft} {1.2|appears} {1.3|beneath you!}
+AR: {1.1|هُوَّة} {1.2|بْتِظْهَرْ} {1.3|تَحْتَكْ!}
+LA: {1.1|huwwe} {1.2|btiẓhar} {1.3|taḥtak!}
+
+# general_mark_brighter
+EN: {1.1|The mark} {1.2|upon you} {1.3|grows} {1.4|brighter.}
+AR: {1.1|الْعَلَامَة} {1.2|عَلَيْكْ} {1.3|بْتِضَوِّي} {1.4|أَكْثَرْ.}
+LA: {1.1|il-ʿalāme} {1.2|ʿalēk} {1.3|btiḍawwi} {1.4|akthar.}
+
+# general_sentinel_mark
+EN: {1.2|A sentinel's} {1.1|mark} {2.1|forms} {2.2|upon you.}
+AR: {1.1|عَلَامَة} {1.2|حَارِسْ} {2.1|بْتِتْشَكَّلْ} {2.2|عَلَيْكْ.}
+LA: {1.1|ʿalāmit} {1.2|ḥāris} {2.1|btitashakkal} {2.2|ʿalēk.}
+
+# general_attacks_feeble
+EN: {1.1|You feel} {2.1|your attacks} {2.2|grow feeble.}
+AR: {1.1|بْتِحِسّْ} {2.1|هَجَمَاتَكْ} {2.2|بْتِضْعَفْ.}
+LA: {1.1|btiḥiss} {2.1|hajamātak} {2.2|btiḍʿaf.}
+
+# general_weak_longer
+EN: {1.1|You feel as though} {2.1|you will be weak} {2.2|longer.}
+AR: {1.1|بْتِحِسّْ} {1.1|إِنَّكْ} {2.1|رَحْ} {2.1|تِضَلّْ} {2.1|ضَعِيفْ} {2.2|أَطْوَلْ.}
+LA: {1.1|btiḥiss} {1.1|innak} {2.1|raḥ} {2.1|tiḍall} {2.1|ḍaʿīf} {2.2|aṭwal.}
+
+# general_spells_feeble
+EN: {1.1|You feel} {2.1|your spells} {2.2|grow feeble.}
+AR: {1.1|بْتِحِسّْ} {2.1|تَعَاوِيذَكْ} {2.2|بْتِضْعَفْ.}
+LA: {1.1|btiḥiss} {2.1|taʿāwīdhak} {2.2|btiḍʿaf.}
+
+# general_spells_weak_longer
+EN: {1.1|You feel as though} {2.1|your spells} {2.2|will be weakened} {2.3|for longer.}
+AR: {1.1|بْتِحِسّْ} {1.1|إِنَّكْ} {2.1|تَعَاوِيذَكْ} {2.2|رَحْ} {2.2|تِضَلّْ} {2.2|ضَعِيفَة} {2.3|أَطْوَلْ.}
+LA: {1.1|btiḥiss} {1.1|innak} {2.1|taʿāwīdhak} {2.2|raḥ} {2.2|tiḍall} {2.2|ḍaʿīfe} {2.3|aṭwal.}
+
+# general_willpower_stripped
+EN: {1.1|Your willpower} {1.2|is stripped away!}
+AR: {1.1|قُوَّة} {1.1|إِرَادْتَكْ} {1.2|بْتِنْزَعْ!}
+LA: {1.1|quwwit} {1.1|irādtak} {1.2|btinzaʿ!}
+
+# general_fragile_glass
+EN: {1.1|Your body} {1.2|becomes} {2.1|as fragile as glass!}
+AR: {1.1|جِسْمَكْ} {1.2|بْصِيرْ} {2.1|هَشّْ} {2.1|زَيّْ} {2.1|الزُّجَاجْ!}
+LA: {1.1|jismak} {1.2|bṣīr} {2.1|hashsh} {2.1|zayy} {2.1|iz-zujāj!}
+
+# general_fragility_longer
+EN: {1.1|You feel} {2.1|your fragility} {2.2|will last longer.}
+AR: {1.1|بْتِحِسّْ} {2.1|إِنَّهْ} {2.1|هَشَاشْتَكْ} {2.2|رَحْ} {2.2|تْطَوِّلْ} {2.2|أَكْثَرْ.}
+LA: {1.1|btiḥiss} {2.1|innu} {2.1|hashāshtak} {2.2|raḥ} {2.2|tṭawwil} {2.2|akthar.}
+
+# general_healing_enhanced
+EN: {1.1|The healing} {1.2|is enhanced.}
+AR: {1.1|الشِّفَا} {1.2|بْيِتْقَوَّى.}
+LA: {1.1|ish-shifa} {1.2|byitqawwa.}
+
+# general_system_rejects_healing
+EN: {1.1|Your system} {1.2|rejects} {1.3|the healing.}
+AR: {1.1|جِسْمَكْ} {1.2|بْيِرْفُضْ} {1.3|الشِّفَا.}
+LA: {1.1|jismak} {1.2|byirfuḍ} {1.3|ish-shifa.}
+
+# general_system_partially_rejects
+EN: {1.1|Your system} {1.3|partially} {1.2|rejects} {1.4|the healing.}
+AR: {1.1|جِسْمَكْ} {1.2|بْيِرْفُضْ} {1.3|جُزْئِيًّا} {1.4|الشِّفَا.}
+LA: {1.1|jismak} {1.2|byirfuḍ} {1.3|juzʾiyyan} {1.4|ish-shifa.}
+
+# general_exhausted
+EN: {1.1|You are} {1.2|exhausted.}
+AR: {1.1|إِنْتَ} {1.2|مُنْهَكْ.}
+LA: {1.1|inta} {1.2|munhak.}
+
+# general_blood_armour
+EN: {1.1|Your blood} {1.2|congeals} {2.1|into armour.}
+AR: {1.1|دَمَّكْ} {1.2|بْيِتْجَلَّطْ} {2.1|وْبِصِيرْ} {2.1|دِرْعْ.}
+LA: {1.1|dammak} {1.2|byitjallaṭ} {2.1|w-biṣīr} {2.1|dirʿ.}
+
+# general_weapon_protection_aura
+EN: {1.1|Your weapon} {1.2|exudes} {2.1|an aura} {2.2|of protection.}
+AR: {1.1|سِلَاحَكْ} {1.2|بْيِطْلَعْ} {2.1|هَالَة} {2.2|حِمَايَة.}
+LA: {1.1|silāḥak} {1.2|byiṭlaʿ} {2.1|hālit} {2.2|ḥimāye.}
+
+# general_bolstered_misfortune
+EN: {1.1|You feel bolstered} {2.1|by spreading misfortune.}
+AR: {1.1|بْتِحِسّْ} {1.1|حَالَكْ} {1.1|أَقْوَى} {2.1|مِنْ} {2.1|نَشْرْ} {2.1|سُوءْ} {2.1|الْحَظّْ.}
+LA: {1.1|btiḥiss} {1.1|ḥālak} {1.1|aqwa} {2.1|min} {2.1|nashr} {2.1|sūʾ} {2.1|il-ḥaẓẓ.}
+
+# general_agile_suddenly
+EN: {1.1|You feel} {1.2|agile} {2.1|all of a sudden.}
+AR: {1.1|بْتِحِسّْ} {1.0|حَالَكْ} {1.2|رَشِيقْ} {2.1|فَجْأَة.}
+LA: {1.1|btiḥiss} {1.0|ḥālak} {1.2|rashīq} {2.1|fajʾa.}
+
+# general_more_agile_suddenly
+EN: {1.1|You feel} {1.2|more agile} {2.1|all of a sudden.}
+AR: {1.1|بْتِحِسّْ} {1.0|حَالَكْ} {1.2|أَرْشَقْ} {2.1|فَجْأَة.}
+LA: {1.1|btiḥiss} {1.0|ḥālak} {1.2|arshaq} {2.1|fajʾa.}
+
+// art-func.h — static artefact narration
+
+# general_cerebov_burns_resistance
+EN: {1.1|The sword} {1.2|of Cerebov} {2.1|burns away} {2.2|your fire resistance.}
+AR: {1.1|سَيْفْ} {1.2|سِرِبُوفْ} {2.1|بْيِحْرِقْ} {2.2|مُقَاوَمْتَكْ} {2.2|لِلنَّارْ.}
+LA: {1.1|sēf} {1.2|Siribōf} {2.1|byiḥriq} {2.2|muqāwamtak} {2.2|lin-nār.}
+
+# general_strange_familiarity
+EN: {1.1|You feel} {2.2|a strange} {2.1|sense} {3.1|of familiarity.}
+AR: {1.1|بْتِحِسّْ} {2.1|بِإِحْسَاسْ} {2.2|غَرِيبْ} {3.1|بِالْأُلْفَة.}
+LA: {1.1|btiḥiss} {2.1|bi-iḥsās} {2.2|gharīb} {3.1|bil-ulfe.}
+
+# general_parted_friend_sad
+EN: {1.1|You feel oddly sad,} {2.1|like being parted} {2.2|from an old friend.}
+AR: {1.1|بْتِحِسّْ} {1.1|بِحُزْنْ} {1.1|غَرِيبْ،} {2.1|زَيّْ} {2.1|إِنَّكْ} {2.1|فَارَقْتْ} {2.2|صَاحِبْ} {2.2|قَدِيمْ.}
+LA: {1.1|btiḥiss} {1.1|bi-ḥuzn} {1.1|gharīb,} {2.1|zayy} {2.1|innak} {2.1|fāraqt} {2.2|ṣāḥib} {2.2|qadīm.}
+
+# general_shiver_spine
+EN: {1.1|A shiver} {1.2|runs down} {1.3|your spine.}
+AR: {1.1|قَشْعَرِيرَة} {1.2|بْتِمْشِي} {1.3|بِعَامُودَكْ} {1.3|الْفَقَرِيّ.}
+LA: {1.1|qashʿarīre} {1.2|btimshi} {1.3|bi-ʿamūdak} {1.3|il-faqari.}
+
+# general_smell_chlorine
+EN: {1.1|You smell} {1.2|chlorine.}
+AR: {1.1|بْتِشُمّْ} {1.2|كْلُورْ.}
+LA: {1.1|btishumm} {1.2|klōr.}
+
+# general_staff_sickly_glow
+EN: {1.1|The staff} {1.2|glows} {2.2|a sickly} {2.1|green.}
+AR: {1.1|الْعَصَا} {1.2|بْتِضَوِّي} {2.1|أَخْضَرْ} {2.2|مَرَضِيّ.}
+LA: {1.1|il-ʿaṣa} {1.2|btiḍawwi} {2.1|akhḍar} {2.2|maraḍi.}
+
+# general_chlorine_vanishes
+EN: {1.1|The smell} {1.2|of chlorine} {1.3|vanishes.}
+AR: {1.1|رِيحَة} {1.2|الْكْلُورْ} {1.3|بْتِخْتِفِي.}
+LA: {1.1|rīḥit} {1.2|il-klōr} {1.3|btikhtifi.}
+
+# general_staff_glow_vanishes
+EN: {1.1|The staff's} {1.2|sickly green glow} {1.3|vanishes.}
+AR: {1.1|ضَوّْ} {1.1|الْعَصَا} {1.2|الْأَخْضَرْ} {1.2|الْمَرَضِيّ} {1.3|بْيِخْتِفِي.}
+LA: {1.1|ḍaww} {1.1|il-ʿaṣa} {1.2|il-akhḍar} {1.2|il-maraḍi} {1.3|byikhtifi.}
+
+# general_singing_sword_intro
+EN: {1.1|The sword says,} {2.1|"Hi!} {2.2|I'm the Singing Sword!"}
+AR: {1.1|السَّيْفْ} {1.1|بْيِحْكِي،} {2.1|"مَرْحَبَا!} {2.2|أَنَا} {2.2|السَّيْفْ} {2.2|الْمُغَنِّي!"}
+LA: {1.1|is-sēf} {1.1|byiḥki,} {2.1|"marḥaba!} {2.2|ana} {2.2|is-sēf} {2.2|il-mughanni!"}
+
+# general_singing_sword_hums
+EN: {1.1|The Singing Sword} {1.2|hums} {1.3|in delight!}
+AR: {1.1|السَّيْفْ} {1.1|الْمُغَنِّي} {1.2|بْيِهَمْهِمْ} {1.3|مِنَ} {1.3|الْفَرَحْ!}
+LA: {1.1|is-sēf} {1.1|il-mughanni} {1.2|byihamhim} {1.3|min} {1.3|il-faraḥ!}
+
+# general_singing_sword_sighs
+EN: {1.1|The Singing Sword} {1.2|sighs.}
+AR: {1.1|السَّيْفْ} {1.1|الْمُغَنِّي} {1.2|بْيِتْنَهَّدْ.}
+LA: {1.1|is-sēf} {1.1|il-mughanni} {1.2|byitnahhad.}
+
+# general_resist_prune_curse
+EN: {1.1|You struggle} {1.2|to resist} {2.1|the curse} {2.2|of the Prune...}
+AR: {1.1|بْتِعَانِي} {1.2|وِإِنْتَ} {1.2|بْتُقَاوِمْ} {2.1|لَعْنَة} {2.2|الْقَرَاصِيَا...}
+LA: {1.1|btiʿāni} {1.2|w-inta} {1.2|btuqāwim} {2.1|laʿnit} {2.2|il-qarāṣiya...}
+
+# general_prune_no_hold_dead
+EN: {1.1|The curse} {1.2|of the Prune} {2.1|has no hold} {2.2|on the dead.}
+AR: {1.1|لَعْنَة} {1.2|الْقَرَاصِيَا} {2.1|مَا} {2.1|إِلْهَا} {2.1|سُلْطَة} {2.2|عَالْمَيِّتِينْ.}
+LA: {1.1|laʿnit} {1.2|il-qarāṣiya} {2.1|mā} {2.1|ilha} {2.1|sulṭa} {2.2|ʿal-mayyitīn.}
+
+# general_prune_curse_lifts
+EN: {1.1|The curse} {1.2|of the Prune} {2.1|lifts} {2.2|from you.}
+AR: {1.1|لَعْنَة} {1.2|الْقَرَاصِيَا} {2.1|بْتِنْرَفَعْ} {2.2|عَنْكْ.}
+LA: {1.1|laʿnit} {1.2|il-qarāṣiya} {2.1|btinrafaʿ} {2.2|ʿannak.}
+
+# general_lightning_quick
+EN: {1.1|You feel} {1.3|lightning} {1.2|quick.}
+AR: {1.1|بْتِحِسّْ} {1.0|حَالَكْ} {1.2|سَرِيعْ} {1.0|زَيّْ} {1.3|الْبَرْقْ.}
+LA: {1.1|btiḥiss} {1.0|ḥālak} {1.2|sarīʿ} {1.0|zayy} {1.3|il-barq.}
+
+# general_rather_sluggish
+EN: {1.1|You feel} {1.3|rather} {1.2|sluggish.}
+AR: {1.1|بْتِحِسّْ} {1.0|حَالَكْ} {1.2|خَامِلْ} {1.3|شْوَيّْ.}
+LA: {1.1|btiḥiss} {1.0|ḥālak} {1.2|khāmil} {1.3|shwayy.}
+
+# general_searing_arm_pain
+EN: {1.3|A terrible,} {1.2|searing} {1.1|pain} {2.1|shoots up} {2.2|your arm!}
+AR: {1.1|وَجَعْ} {1.3|فَظِيعْ} {1.2|وْحَارِقْ} {2.1|بْيِطْلَعْ} {2.2|بِذْرَاعَكْ!}
+LA: {1.1|wajaʿ} {1.3|faẓīʿ} {1.2|w-ḥāriq} {2.1|byiṭlaʿ} {2.2|bi-dhrāʿak!}
+
+# general_battles_exhaustion
+EN: {1.1|You feel} {2.1|the exhaustion} {2.2|of battles past.}
+AR: {1.1|بْتِحِسّْ} {2.1|بِإِرْهَاقْ} {2.2|الْمَعَارِكْ} {2.2|الْقَدِيمَة.}
+LA: {1.1|btiḥiss} {2.1|bi-irhāq} {2.2|il-maʿārik} {2.2|il-qadīme.}
+
+# general_less_violent
+EN: {1.1|You feel} {1.3|less} {1.2|violent.}
+AR: {1.1|بْتِحِسّْ} {1.0|حَالَكْ} {1.3|أَقَلّْ} {1.2|عُنْفْ.}
+LA: {1.1|btiḥiss} {1.0|ḥālak} {1.3|aqall} {1.2|ʿunf.}
+
+# general_variability_scintillates
+EN: {1.1|The mace} {1.2|of Variability} {1.3|scintillates.}
+AR: {1.1|دَبُّوسْ} {1.2|التَّغَيُّرْ} {1.3|بْيِتْلَأْلَأْ.}
+LA: {1.1|dabbūs} {1.2|it-taghayyur} {1.3|byitlaʾlaʾ.}
+
+# general_unholy_aura
+EN: {1.1|You sense} {2.3|an extremely} {2.2|unholy} {2.1|aura.}
+AR: {1.1|بْتِحِسّْ} {2.1|بِهَالَة} {2.2|مُدَنَّسَة} {2.3|كْثِيرْ} {2.3|كْثِيرْ.}
+LA: {1.1|btiḥiss} {2.1|bi-hāle} {2.2|mudannase} {2.3|kthīr} {2.3|kthīr.}
+
+# general_pan_gate_brief
+EN: {1.1|A gate} {1.2|to Pandemonium} {2.1|opens} {2.2|briefly!}
+AR: {1.1|بَوَّابَة} {1.2|لِبَانْدِيمُونْيُومْ} {2.1|بْتِنْفَتِحْ} {2.2|لَحْظَة!}
+LA: {1.1|bawwābe} {1.2|li-Pandemonium} {2.1|btinftiḥ} {2.2|laḥẓa!}
+
+# general_blood_thirst_clears_confusion
+EN: {1.1|Your confusion} {1.2|fades away} {2.0|as} {2.1|the thirst for blood} {2.2|takes over your mind.}
+AR: {1.1|تَشَوُّشَكْ} {1.2|بْيِرُوحْ} {2.0|لَمَّا} {2.1|الْعَطَشْ} {2.1|لِلدَّمّْ} {2.2|بْيِسَيْطِرْ} {2.2|عَذِهْنَكْ.}
+LA: {1.1|tashawwushak} {1.2|byirūḥ} {2.0|lamma} {2.1|il-ʿaṭash} {2.1|lid-damm} {2.2|byisayṭir} {2.2|ʿa-dhihnak.}
+
+# general_blood_thirst_fades
+EN: {1.1|Your thirst} {1.2|for blood} {1.3|fades away.}
+AR: {1.1|عَطَشَكْ} {1.2|لِلدَّمّْ} {1.3|بْيِرُوحْ.}
+LA: {1.1|ʿaṭashak} {1.2|lid-damm} {1.3|byirūḥ.}
+
+# general_shillelagh_law
+EN: {1.1|Time} {1.2|to lay down} {2.1|the shillelagh law.}
+AR: {1.1|إِجَا} {1.1|الْوَقْتْ} {1.2|نِفْرِضْ} {2.1|قَانُونْ} {2.1|الْعَصَا.}
+LA: {1.1|ija} {1.1|il-waqt} {1.2|nifriḍ} {2.1|qānūn} {2.1|il-ʿaṣa.}
+
+# general_elements_protected
+EN: {1.1|You feel} {2.1|oddly protected} {2.2|from the elements.}
+AR: {1.1|بْتِحِسّْ} {1.0|حَالَكْ} {2.1|مَحْمِيّ} {2.1|بِغَرَابَة} {2.2|مِنَ} {2.2|الْعَنَاصِرْ.}
+LA: {1.1|btiḥiss} {1.0|ḥālak} {2.1|maḥmi} {2.1|bi-gharābe} {2.2|min} {2.2|il-ʿanāṣir.}
+
+# general_elements_no_protection
+EN: {1.1|You no longer feel} {2.1|protected} {2.2|from the elements.}
+AR: {1.1|مَا} {1.1|عِدْتْ} {1.1|تِحِسّْ} {1.0|حَالَكْ} {2.1|مَحْمِيّ} {2.2|مِنَ} {2.2|الْعَنَاصِرْ.}
+LA: {1.1|mā} {1.1|ʿidt} {1.1|tiḥiss} {1.0|ḥālak} {2.1|maḥmi} {2.2|min} {2.2|il-ʿanāṣir.}
+
+# general_light_fades_surroundings
+EN: {1.1|The light} {1.2|fades} {1.3|from your surroundings.}
+AR: {1.1|الضَّوّْ} {1.2|بْيِخْفَتْ} {1.3|مِنْ} {1.3|حَوَالَيْكْ.}
+LA: {1.1|iḍ-ḍaww} {1.2|byikhfat} {1.3|min} {1.3|ḥawālēk.}
+
+# general_light_returns_surroundings
+EN: {1.1|The light} {1.2|returns} {1.3|to your surroundings.}
+AR: {1.1|الضَّوّْ} {1.2|بْيِرْجَعْ} {1.3|لِحَوَالَيْكْ.}
+LA: {1.1|iḍ-ḍaww} {1.2|byirjaʿ} {1.3|li-ḥawālēk.}
+
+# general_wind_guides_aim
+EN: {1.1|You feel} {2.1|the wind} {2.2|guiding} {2.3|your aim.}
+AR: {1.1|بْتِحِسّْ} {2.1|الرِّيحْ} {2.2|بْتِوَجِّهْ} {2.3|تَصْوِيبَكْ.}
+LA: {1.1|btiḥiss} {2.1|ir-rīḥ} {2.2|btiwajjih} {2.3|taṣwībak.}
+
+# general_winds_grow_still
+EN: {1.1|The winds} {1.2|around you} {2.1|sigh wistfully} {2.2|and grow still.}
+AR: {1.1|الرِّيَاحْ} {1.2|حَوَالَيْكْ} {2.1|بْتِتْنَهَّدْ} {2.1|بِحَسْرَة} {2.2|وْبِتْسْكُتْ.}
+LA: {1.1|ir-riyāḥ} {1.2|ḥawālēk} {2.1|btitnahhad} {2.1|bi-ḥasra} {2.2|w-btiskut.}
+
+# general_arc_blade_life
+EN: {1.1|The arc blade} {1.2|crackles to life.}
+AR: {1.1|نَصْلْ} {1.1|الْقَوْسْ} {1.1|الْكَهْرَبَائِيّ} {1.2|بْيِفَرْقِعْ} {1.2|وْبِيِشْتَغِلْ.}
+LA: {1.1|naṣl} {1.1|il-qaws} {1.1|il-kahrabāʾi} {1.2|byifarqiʿ} {1.2|w-byishtaghil.}
+
+# general_arc_blade_stops
+EN: {1.1|The arc blade} {1.2|stops crackling.}
+AR: {1.1|نَصْلْ} {1.1|الْقَوْسْ} {1.1|الْكَهْرَبَائِيّ} {1.2|بْيِبَطِّلْ} {1.2|فَرْقَعَة.}
+LA: {1.1|naṣl} {1.1|il-qaws} {1.1|il-kahrabāʾi} {1.2|byibaṭṭil} {1.2|farqaʿa.}
+
+# general_arc_blade_crackles
+EN: {1.1|The arc blade} {1.2|crackles.}
+AR: {1.1|نَصْلْ} {1.1|الْقَوْسْ} {1.1|الْكَهْرَبَائِيّ} {1.2|بْيِفَرْقِعْ.}
+LA: {1.1|naṣl} {1.1|il-qaws} {1.1|il-kahrabāʾi} {1.2|byifarqiʿ.}
+
+# general_inner_flame_filled
+EN: {1.1|You are filled} {2.1|with an inner flame.}
+AR: {1.1|بْتِمْتَلِي} {2.1|بِلَهِيبْ} {2.1|دَاخِلِيّ.}
+LA: {1.1|btimtali} {2.1|bi-lahīb} {2.1|dākhili.}
+
+# general_inner_flame_fades
+EN: {1.1|Your inner flame} {1.2|fades away.}
+AR: {1.1|لَهِيبَكْ} {1.1|الدَّاخِلِيّ} {1.2|بْيِخْفَتْ.}
+LA: {1.1|lahībak} {1.1|id-dākhili} {1.2|byikhfat.}
+
+# general_dagger_icy_glow
+EN: {1.1|The dagger} {1.2|glows} {2.1|with an icy blue light!}
+AR: {1.1|الْخَنْجَرْ} {1.2|بْيِضَوِّي} {2.1|بِضَوّْ} {2.1|أَزْرَقْ} {2.1|جْلِيدِيّ!}
+LA: {1.1|il-khanjar} {1.2|byiḍawwi} {2.1|bi-ḍaww} {2.1|azraq} {2.1|jlīdi!}
+
+# general_dagger_stops_glowing
+EN: {1.1|The dagger} {1.2|stops glowing.}
+AR: {1.1|الْخَنْجَرْ} {1.2|بْيِبَطِّلْ} {1.2|يِضَوِّي.}
+LA: {1.1|il-khanjar} {1.2|byibaṭṭil} {1.2|yiḍawwi.}
+
+# general_scimitar_flame
+EN: {1.1|The scimitar} {1.2|bursts into} {2.1|red hot flame!}
+AR: {1.1|السَّيْفْ} {1.1|الْمُقَوَّسْ} {1.2|بْيِنْفَجِرْ} {2.1|بِلَهِيبْ} {2.1|أَحْمَرْ} {2.1|حَارّْ!}
+LA: {1.1|is-sēf} {1.1|il-muqawwas} {1.2|byinfajir} {2.1|bi-lahīb} {2.1|aḥmar} {2.1|ḥārr!}
+
+# general_scimitar_stops
+EN: {1.1|The scimitar} {1.2|stops flaming.}
+AR: {1.1|السَّيْفْ} {1.1|الْمُقَوَّسْ} {1.2|بْيِبَطِّلْ} {1.2|يِلْتَهِبْ.}
+LA: {1.1|is-sēf} {1.1|il-muqawwas} {1.2|byibaṭṭil} {1.2|yiltahib.}
+
+# general_darkness_magic
+EN: {1.1|You feel} {2.1|a darkness} {2.2|envelop} {2.3|your magic.}
+AR: {1.1|بْتِحِسّْ} {2.1|بِعَتْمَة} {2.2|بْتِلِفّْ} {2.3|سِحْرَكْ.}
+LA: {1.1|btiḥiss} {2.1|bi-ʿatme} {2.2|btiliff} {2.3|siḥrak.}
+
+# general_darkness_releases_magic
+EN: {1.1|The darkness} {1.3|slowly} {1.2|releases} {1.4|its grasp} {2.1|on your magic.}
+AR: {1.1|الْعَتْمَة} {1.2|بْتِرْخِي} {1.3|بِشْوَيْشْ} {1.4|قَبْضِتْهَا} {2.1|عَسِحْرَكْ.}
+LA: {1.1|il-ʿatme} {1.2|btirkhi} {1.3|bi-shwēsh} {1.4|qabḍitha} {2.1|ʿa-siḥrak.}
+
+# general_feel_king
+EN: {1.1|You feel} {1.2|like a king!}
+AR: {1.1|بْتِحِسّْ} {1.2|حَالَكْ} {1.2|مَلِكْ!}
+LA: {1.1|btiḥiss} {1.2|ḥālak} {1.2|malik!}
+
+# general_feel_regal
+EN: {1.1|You feel} {1.2|regal.}
+AR: {1.1|بْتِحِسّْ} {1.0|حَالَكْ} {1.2|مَلَكِيّ.}
+LA: {1.1|btiḥiss} {1.0|ḥālak} {1.2|malaki.}
+
+# general_en_garde
+EN: {1.1|En garde!}
+AR: {1.1|خَلِّيكْ} {1.1|جَاهِزْ!}
+LA: {1.1|khallīk} {1.1|jāhiz!}
+
+# general_magic_flux
+EN: {1.1|You sense} {2.1|a greater flux} {2.2|of ambient magical fields.}
+AR: {1.1|بْتِحِسّْ} {2.1|بِتَدَفُّقْ} {2.1|أَقْوَى} {2.2|لِلْمَجَالَاتْ} {2.2|السِّحْرِيَّة} {2.2|حَوَالَيْكْ.}
+LA: {1.1|btiḥiss} {2.1|bi-tadaffuq} {2.1|aqwa} {2.2|lil-majālāt} {2.2|is-siḥriyye} {2.2|ḥawālēk.}
+
+# general_vines_latch
+EN: {1.1|The vines} {1.2|latch onto} {1.3|your body!}
+AR: {1.1|الْكُرُومْ} {1.2|بْتِتْعَلَّقْ} {1.3|بِجِسْمَكْ!}
+LA: {1.1|il-kurūm} {1.2|btitʿallaq} {1.3|bi-jismak!}
+
+# general_vines_fall
+EN: {1.1|The vines} {1.2|fall away} {1.3|from your body!}
+AR: {1.1|الْكُرُومْ} {1.2|بْتُوقَعْ} {1.3|عَنْ} {1.3|جِسْمَكْ!}
+LA: {1.1|il-kurūm} {1.2|btūqaʿ} {1.3|ʿan} {1.3|jismak!}
+
+# general_healing_attunement_up
+EN: {1.1|Your attunement} {1.2|to} {1.3|healing} {1.4|potions} {1.5|increases.}
+AR: {1.1|تَنَاغُمَكْ} {1.2|مَعْ} {1.4|جَرْعَاتْ} {1.3|الشِّفَا} {1.5|بْيِزِيدْ.}
+LA: {1.1|tanāghumak} {1.2|maʿ} {1.4|jarʿāt} {1.3|ish-shifa} {1.5|byizīd.}
+
+# general_healing_attunement_down
+EN: {1.1|Your attunement} {1.2|to} {1.3|healing} {1.4|potions} {1.5|decreases.}
+AR: {1.1|تَنَاغُمَكْ} {1.2|مَعْ} {1.4|جَرْعَاتْ} {1.3|الشِّفَا} {1.5|بْيِقِلّْ.}
+LA: {1.1|tanāghumak} {1.2|maʿ} {1.4|jarʿāt} {1.3|ish-shifa} {1.5|byiqill.}
+
+# general_engine_life
+EN: {1.1|The engine} {1.2|hums to life!}
+AR: {1.1|الْمُحَرِّكْ} {1.2|بْيِهَمْهِمْ} {1.2|وْبِيِشْتَغِلْ!}
+LA: {1.1|il-muḥarrik} {1.2|byihamhim} {1.2|w-byishtaghil!}
+
+# general_engine_halts
+EN: {1.1|The engine} {1.2|shudders} {1.3|to a halt.}
+AR: {1.1|الْمُحَرِّكْ} {1.2|بْيِرْتِجّْ} {1.3|وْبِيِوْقَفْ.}
+LA: {1.1|il-muḥarrik} {1.2|byirtijj} {1.3|w-byōqaf.}
+
+# general_corpse_armour_falls
+EN: {1.1|Your corpse armour} {1.2|falls away.}
+AR: {1.1|دِرْعْ} {1.1|الْجُثَثْ} {1.1|تَبَعَكْ} {1.2|بْيُوقَعْ.}
+LA: {1.1|dirʿ} {1.1|il-juthath} {1.1|tabaʿak} {1.2|byūqaʿ.}
+
+# general_corpse_armour_chunk
+EN: {1.1|A chunk} {1.2|of your corpse armour} {1.3|falls away.}
+AR: {1.1|قِطْعَة} {1.2|مِنْ} {1.2|دِرْعْ} {1.2|الْجُثَثْ} {1.2|تَبَعَكْ} {1.3|بْتُوقَعْ.}
+LA: {1.1|qiṭʿa} {1.2|min} {1.2|dirʿ} {1.2|il-juthath} {1.2|tabaʿak} {1.3|btūqaʿ.}
+
+# general_dead_embrace
+EN: {1.1|The bodies} {1.2|of the dead} {2.1|rush} {2.2|to embrace you!}
+AR: {1.1|أَجْسَادْ} {1.2|الْمَوْتَى} {2.1|بْتِنْدَفِعْ} {2.2|تِحْضَنَكْ!}
+LA: {1.1|ajsād} {1.2|il-mawta} {2.1|btindafiʿ} {2.2|tiḥḍanak!}
+
+# general_carrion_shell_thickens
+EN: {1.1|Your shell} {1.2|of carrion and bone} {1.3|grows thicker.}
+AR: {1.1|قَوْقَعْتَكْ} {1.2|مِنَ} {1.2|الْجِيَفْ} {1.2|وَالْعَظْمْ} {1.3|بْتِصِيرْ} {1.3|أَسْمَكْ.}
+LA: {1.1|qawqaʿtak} {1.2|min} {1.2|il-jiyaf} {1.2|wil-ʿaẓm} {1.3|btiṣīr} {1.3|asmak.}
+
+# general_air_flame
+EN: {1.1|The air} {1.2|around you} {1.3|leaps into flame!}
+AR: {1.1|الْهَوَا} {1.2|حَوَالَيْكْ} {1.3|بْيِشْتَعِلْ!}
+LA: {1.1|il-hawa} {1.2|ḥawālēk} {1.3|byishtaʿil!}
+
+# general_ring_flames_out
+EN: {1.1|Your ring} {1.2|of flames} {1.3|gutters out.}
+AR: {1.1|حَلْقَة} {1.2|اللَّهَبْ} {1.3|بْتِخْمَدْ.}
+LA: {1.1|ḥalqit} {1.2|il-lahab} {1.3|btikhmad.}
+
+# general_spectral_weapon_disappears
+EN: {1.1|Your spectral weapon} {1.2|disappears.}
+AR: {1.1|سِلَاحَكْ} {1.1|الشَّبَحِيّ} {1.2|بْيِخْتِفِي.}
+LA: {1.1|silāḥak} {1.1|ish-shabaḥi} {1.2|byikhtifi.}
+
+# general_crystal_ball_no_connect
+EN: {1.1|The crystal ball} {1.2|is unable} {2.1|to connect} {2.2|with your magical essence.}
+AR: {1.1|الْكُرَة} {1.1|الْبَلَّوْرِيَّة} {1.2|مَشْ} {1.2|قَادْرَة} {2.1|تِتَّصِلْ} {2.2|بِجَوْهَرَكْ} {2.2|السِّحْرِيّ.}
+LA: {1.1|il-kura} {1.1|il-ballawriyye} {1.2|mish} {1.2|qādra} {2.1|tittaṣil} {2.2|bi-jawharak} {2.2|is-siḥri.}
+
+# general_ready_stride_foes
+EN: {1.1|You feel ready} {2.1|to stride} {2.2|towards your foes.}
+AR: {1.1|بْتِحِسّْ} {1.0|حَالَكْ} {1.1|جَاهِزْ} {2.1|تِخْطِي} {2.2|نَاحِيِة} {2.2|أَعْدَاءَكْ.}
+LA: {1.1|btiḥiss} {1.0|ḥālak} {1.1|jāhiz} {2.1|tikhṭi} {2.2|nāḥyit} {2.2|aʿdāʾak.}
+
+# general_no_ready_stride_foes
+EN: {1.1|You no longer feel ready} {2.1|to stride} {2.2|towards your foes.}
+AR: {1.1|مَا} {1.1|عِدْتْ} {1.1|تِحِسّْ} {1.0|حَالَكْ} {1.1|جَاهِزْ} {2.1|تِخْطِي} {2.2|نَاحِيِة} {2.2|أَعْدَاءَكْ.}
+LA: {1.1|mā} {1.1|ʿidt} {1.1|tiḥiss} {1.0|ḥālak} {1.1|jāhiz} {2.1|tikhṭi} {2.2|nāḥyit} {2.2|aʿdāʾak.}
+
+# general_gloves_no_connect
+EN: {1.1|The gloves} {1.2|are unable} {2.1|to connect} {2.2|with your magical essence.}
+AR: {1.1|الْقُفَّازَاتْ} {1.2|مَشْ} {1.2|قَادْرَة} {2.1|تِتَّصِلْ} {2.2|بِجَوْهَرَكْ} {2.2|السِّحْرِيّ.}
+LA: {1.1|il-quffāzāt} {1.2|mish} {1.2|qādra} {2.1|tittaṣil} {2.2|bi-jawharak} {2.2|is-siḥri.}
+
+# general_magic_surge
+EN: {1.1|You feel} {2.2|an incredible} {2.1|surge} {3.1|of magic.}
+AR: {1.1|بْتِحِسّْ} {2.1|بِدَفْعَة} {2.2|مُذْهِلَة} {3.1|مِنَ} {3.1|السِّحِرْ.}
+LA: {1.1|btiḥiss} {2.1|bi-dafʿa} {2.2|mudhhile} {3.1|min} {3.1|is-siḥr.}
+
+# general_magic_surge_dissipates
+EN: {1.1|The surge} {1.2|of magic} {1.3|dissipates.}
+AR: {1.1|دَفْعَة} {1.2|السِّحِرْ} {1.3|بْتِتْبَدَّدْ.}
+LA: {1.1|dafʿit} {1.2|is-siḥr} {1.3|btitbaddad.}
+
+# general_whimsical_energy
+EN: {1.1|You feel} {2.2|a whimsical} {2.1|energy} {3.1|watch over you.}
+AR: {1.1|بْتِحِسّْ} {2.1|بِطَاقَة} {2.2|عَبَثِيَّة} {3.1|بْتِرْعَاكْ.}
+LA: {1.1|btiḥiss} {2.1|bi-ṭāqa} {2.2|ʿabathiyye} {3.1|btirʿāk.}
+
+# general_world_logical_grey
+EN: {1.1|The world} {1.2|feels} {2.1|relentlessly logical} {2.2|and grey.}
+AR: {1.1|الدُّنْيَا} {1.2|بْتِحِسَّهَا} {2.1|مَنْطِقِيَّة} {2.1|بِلَا} {2.1|رَحْمَة} {2.2|وْرَمَادِيَّة.}
+LA: {1.1|id-dunya} {1.2|btiḥissha} {2.1|manṭiqiyye} {2.1|bilā} {2.1|raḥme} {2.2|w-ramādiyye.}
+
+# general_sceptre_servant
+EN: {1.1|The sceptre} {1.2|summons} {2.1|one} {2.2|of its terrible servants.}
+AR: {1.1|الصَّوْلَجَانْ} {1.2|بْيِسْتَدْعِي} {2.1|وَاحَدْ} {2.2|مِنْ} {2.2|خَدَمُهْ} {2.2|الْمُرْعِبِينْ.}
+LA: {1.1|iṣ-ṣawlajān} {1.2|byistadʿi} {2.1|wāḥad} {2.2|min} {2.2|khadamuh} {2.2|il-murʿibīn.}
+
+# general_fedhas_smiles_cycle
+EN: {1.1|Fedhas} {1.2|smiles} {2.1|on your commitment} {2.2|to the cycle of life.}
+AR: {1.1|فِيدْهَاسْ} {1.2|بْيِبْتَسِمْ} {2.1|لِلْتِزَامَكْ} {2.2|بِدَوْرَة} {2.2|الْحَيَاة.}
+LA: {1.1|Fīdhās} {1.2|byibtasim} {2.1|lil-tizāmak} {2.2|bi-dawrit} {2.2|il-ḥayāh.}
+
+# general_thoughts_lonelier
+EN: {1.1|Your thoughts} {1.2|feel} {1.3|a little more lonely.}
+AR: {1.1|أَفْكَارَكْ} {1.2|بْتِحِسَّهَا} {1.3|أَوْحَدْ} {1.3|شْوَيّْ.}
+LA: {1.1|afkārak} {1.2|btiḥissha} {1.3|awḥad} {1.3|shwayy.}
+
+# general_supremely_confident
+EN: {1.1|You feel} {1.2|supremely confident.}
+AR: {1.1|بْتِحِسّْ} {1.0|حَالَكْ} {1.2|وَاثِقْ} {1.2|لِأَقْصَى} {1.2|دَرَجَة.}
+LA: {1.1|btiḥiss} {1.0|ḥālak} {1.2|wāthiq} {1.2|li-aqṣa} {1.2|daraje.}
+
+# general_toxic_glee
+EN: {1.1|The air} {1.2|around you} {2.1|shimmers} {2.2|with cruel toxic glee.}
+AR: {1.1|الْهَوَا} {1.2|حَوَالَيْكْ} {2.1|بْيِلْمَعْ} {2.2|بِفَرَحْ} {2.2|سَامّْ} {2.2|وْقَاسِي.}
+LA: {1.1|il-hawa} {1.2|ḥawālēk} {2.1|byilmaʿ} {2.2|bi-faraḥ} {2.2|sāmm} {2.2|w-qāsi.}
+
+// Remaining static one-line messages from cloud.cc and player-notices.cc
+
+# general_air_perfectly_still
+EN: {1.1|The air} {1.2|becomes} {1.4|perfectly} {1.3|still.}
+AR: {1.1|الْهَوَا} {1.2|بْيِصِيرْ} {1.3|سَاكِنْ} {1.4|تَمَامًا.}
+LA: {1.1|il-hawa} {1.2|byiṣīr} {1.3|sākin} {1.4|tamāman.}
+
+# general_wyrmbane_worthy_foe
+EN: {1.0|<green>}{1.1|Wyrmbane} {1.2|glows} {2.0|as} {2.2|a worthy} {2.1|foe} {2.3|approaches.}{1.0|</green>}
+AR: {1.0|<green>}{1.1|وِرْمْبَيْنْ} {1.2|بْيِضَوِّي} {2.0|لَمَّا} {2.1|عَدُوّْ} {2.2|بِسْتَاهِلْ} {2.3|بْيِقْرَبْ.}{1.0|</green>}
+LA: {1.0|<green>}{1.1|Wirmbēn} {1.2|byiḍawwi} {2.0|lamma} {2.1|ʿaduww} {2.2|bistāhil} {2.3|byiqrab.}{1.0|</green>}
+
+// Reviewed finite runtime families
+
+# general_reached_highest_level
+PATTERN: ^You have reached level ([0-9]+), the highest you will ever reach!$
+KEY: You have reached level
+EN: {1.1|You have reached} {1.2|level} {1.3|{1},} {2.1|the highest} {2.2|you will ever reach!}
+AR: {1.1|وْصِلْتْ} {1.2|لِلْمُسْتَوَى} {1.3|{1}،} {2.1|أَعْلَى} {2.1|مُسْتَوَى} {2.2|رَحْ} {2.2|تُوصَلُهْ!}
+LA: {1.1|wṣilt} {1.2|lil-mustawa} {1.3|{1},} {2.1|aʿla} {2.1|mustawa} {2.2|raḥ} {2.2|tūṣaluh!}
+
+# general_abyss_rune_memory_vanishes
+EN: {1.1|The abyss} {1.2|shimmers again} {2.0|as} {2.1|the detected abyssal rune} {2.2|vanishes from your memory.}
+AR: {1.1|الْهَاوِيَة} {1.2|بْتِلْمَعْ} {1.2|مِنْ} {1.2|جْدِيدْ} {2.0|لَمَّا} {2.1|الرَّمْزْ} {2.1|الْهَاوِيّ} {2.1|الْمَكْشُوفْ} {2.2|بْيِخْتِفِي} {2.2|مِنْ} {2.2|ذَاكِرْتَكْ.}
+LA: {1.1|il-hāwiye} {1.2|btilmaʿ} {1.2|min} {1.2|jdīd} {2.0|lamma} {2.1|ir-ramz} {2.1|il-hāwi} {2.1|il-makshūf} {2.2|byikhtifi} {2.2|min} {2.2|dhākirtak.}
+
+# general_abyss_rune_reappears
+EN: {1.1|The abyss} {1.2|shimmers again} {2.0|as} {2.1|the detected abyssal rune} {2.2|vanishes from your memory} {2.3|and reappears.}
+AR: {1.1|الْهَاوِيَة} {1.2|بْتِلْمَعْ} {1.2|مِنْ} {1.2|جْدِيدْ} {2.0|لَمَّا} {2.1|الرَّمْزْ} {2.1|الْهَاوِيّ} {2.1|الْمَكْشُوفْ} {2.2|بْيِخْتِفِي} {2.2|مِنْ} {2.2|ذَاكِرْتَكْ} {2.3|وْبِيِرْجَعْ} {2.3|يِظْهَرْ.}
+LA: {1.1|il-hāwiye} {1.2|btilmaʿ} {1.2|min} {1.2|jdīd} {2.0|lamma} {2.1|ir-ramz} {2.1|il-hāwi} {2.1|il-makshūf} {2.2|byikhtifi} {2.2|min} {2.2|dhākirtak} {2.3|w-byirjaʿ} {2.3|yiẓhar.}
+
+# general_abyss_gateway_down
+EN: {1.1|The substance} {1.2|of the Abyss} {2.1|twists violently,} {3.1|and a gateway} {3.2|leading down} {3.3|appears!}
+AR: {1.1|مَادَّة} {1.2|الْهَاوِيَة} {2.1|بْتِلْتَوِي} {2.1|بِعُنْفْ،} {3.1|وْبَوَّابَة} {3.2|بْتُودِّي} {3.2|لَتَحْتْ} {3.3|بْتِظْهَرْ!}
+LA: {1.1|māddat} {1.2|il-hāwiye} {2.1|btiltawi} {2.1|bi-ʿunf,} {3.1|w-bawwābe} {3.2|btwaddi} {3.2|la-taḥt} {3.3|btiẓhar!}
+
+# general_abyss_gateway_out
+EN: {1.1|The substance} {1.2|of the Abyss} {2.1|twists violently,} {3.1|and a gateway} {3.2|leading out} {3.3|appears!}
+AR: {1.1|مَادَّة} {1.2|الْهَاوِيَة} {2.1|بْتِلْتَوِي} {2.1|بِعُنْفْ،} {3.1|وْبَوَّابَة} {3.2|بْتُودِّي} {3.2|لَبَرَّا} {3.3|بْتِظْهَرْ!}
+LA: {1.1|māddat} {1.2|il-hāwiye} {2.1|btiltawi} {2.1|bi-ʿunf,} {3.1|w-bawwābe} {3.2|btwaddi} {3.2|la-barra} {3.3|btiẓhar!}
+
+# general_walls_disappear
+EN: {1.1|The walls} {1.2|disappear!}
+AR: {1.1|الْحِيطَانْ} {1.2|بْتِخْتِفِي!}
+LA: {1.1|il-ḥīṭān} {1.2|btikhtifi!}
+
+# general_walls_disappear_early
+EN: {1.1|The walls} {1.2|disappear} {1.3|prematurely!}
+AR: {1.1|الْحِيطَانْ} {1.2|بْتِخْتِفِي} {1.3|بَكِّيرْ!}
+LA: {1.1|il-ḥīṭān} {1.2|btikhtifi} {1.3|bakkīr!}
+
+# general_fall_lava
+EN: {1.1|You fall into} {1.2|the lava!}
+AR: {1.1|بْتُوقَعْ} {1.2|بِالْحَمَمْ!}
+LA: {1.1|btūqaʿ} {1.2|bil-ḥamam!}
+
+# general_fall_water
+EN: {1.1|You fall into} {1.2|the water!}
+AR: {1.1|بْتُوقَعْ} {1.2|بِالْمَيّْ!}
+LA: {1.1|btūqaʿ} {1.2|bil-mayy!}
+
+# general_covered_liquid_fire
+EN: {1.1|You are covered} {2.1|in liquid fire!} {3.1|Move} {3.2|or burn!}
+AR: {1.1|إِنْتَ} {1.1|مْغَطَّى} {2.1|بِنَارْ} {2.1|سَايْلَة!} {3.1|تْحَرَّكْ} {3.2|وِلَّا} {3.2|بْتِنْحَرِقْ!}
+LA: {1.1|inta} {1.1|mghaṭṭa} {2.1|bi-nār} {2.1|sāyle!} {3.1|tḥarrak} {3.2|willa} {3.2|btinḥariq!}
+
+# general_covered_intense_liquid_fire
+EN: {1.1|You are covered} {2.1|in intense liquid fire!} {3.1|Move} {3.2|or burn!}
+AR: {1.1|إِنْتَ} {1.1|مْغَطَّى} {2.1|بِنَارْ} {2.1|سَايْلَة} {2.1|شَدِيدَة!} {3.1|تْحَرَّكْ} {3.2|وِلَّا} {3.2|بْتِنْحَرِقْ!}
+LA: {1.1|inta} {1.1|mghaṭṭa} {2.1|bi-nār} {2.1|sāyle} {2.1|shadīde!} {3.1|tḥarrak} {3.2|willa} {3.2|btinḥariq!}
+
+# general_more_covered_liquid_fire
+EN: {1.1|You are even more covered} {2.1|in liquid fire!}
+AR: {1.1|إِنْتَ} {1.1|مْغَطَّى} {1.1|أَكْثَرْ} {2.1|بِنَارْ} {2.1|سَايْلَة!}
+LA: {1.1|inta} {1.1|mghaṭṭa} {1.1|akthar} {2.1|bi-nār} {2.1|sāyle!}
+
+# general_more_covered_intense_liquid_fire
+EN: {1.1|You are even more covered} {2.1|in intense liquid fire!}
+AR: {1.1|إِنْتَ} {1.1|مْغَطَّى} {1.1|أَكْثَرْ} {2.1|بِنَارْ} {2.1|سَايْلَة} {2.1|شَدِيدَة!}
+LA: {1.1|inta} {1.1|mghaṭṭa} {1.1|akthar} {2.1|bi-nār} {2.1|sāyle} {2.1|shadīde!}
+
+# general_liquid_fire_burns
+EN: {1.2|The liquid} {1.1|fire} {1.3|burns you!}
+AR: {1.1|النَّارْ} {1.2|السَّايْلَة} {1.3|بْتِحْرِقَكْ!}
+LA: {1.1|in-nār} {1.2|is-sāyle} {1.3|btiḥriqak!}
+
+# general_liquid_fire_burns_terribly
+EN: {1.2|The liquid} {1.1|fire} {1.3|burns you} {1.4|terribly!}
+AR: {1.1|النَّارْ} {1.2|السَّايْلَة} {1.3|بْتِحْرِقَكْ} {1.4|بِشَكْلْ} {1.4|فَظِيعْ!}
+LA: {1.1|in-nār} {1.2|is-sāyle} {1.3|btiḥriqak} {1.4|bi-shakl} {1.4|faẓīʿ!}
+
+# general_liquid_fire_resisted
+EN: {1.2|The liquid} {1.1|fire} {1.3|burns you.} {2.1|You resist.}
+AR: {1.1|النَّارْ} {1.2|السَّايْلَة} {1.3|بْتِحْرِقَكْ.} {2.1|بْتُقَاوِمْ.}
+LA: {1.1|in-nār} {1.2|is-sāyle} {1.3|btiḥriqak.} {2.1|btuqāwim.}
+
+# general_liquid_fire_terrible_resisted
+EN: {1.2|The liquid} {1.1|fire} {1.3|burns you} {1.4|terribly.} {2.1|You resist.}
+AR: {1.1|النَّارْ} {1.2|السَّايْلَة} {1.3|بْتِحْرِقَكْ} {1.4|بِشَكْلْ} {1.4|فَظِيعْ.} {2.1|بْتُقَاوِمْ.}
+LA: {1.1|in-nār} {1.2|is-sāyle} {1.3|btiḥriqak} {1.4|bi-shakl} {1.4|faẓīʿ.} {2.1|btuqāwim.}
+
+# general_feel_sick
+EN: {1.1|You feel} {1.2|sick.}
+AR: {1.1|بْتِحِسّْ} {1.0|حَالَكْ} {1.2|مَرِيضْ.}
+LA: {1.1|btiḥiss} {1.0|ḥālak} {1.2|marīḍ.}
+
+# general_feel_very_sick
+EN: {1.1|You feel} {1.3|very} {1.2|sick.}
+AR: {1.1|بْتِحِسّْ} {1.0|حَالَكْ} {1.2|مَرِيضْ} {1.3|كْثِيرْ.}
+LA: {1.1|btiḥiss} {1.0|ḥālak} {1.2|marīḍ} {1.3|kthīr.}
+
+# general_feel_extremely_sick
+EN: {1.1|You feel} {1.3|extremely} {1.2|sick.}
+AR: {1.1|بْتِحِسّْ} {1.0|حَالَكْ} {1.2|مَرِيضْ} {1.3|كْثِيرْ} {1.3|كْثِيرْ.}
+LA: {1.1|btiḥiss} {1.0|ḥālak} {1.2|marīḍ} {1.3|kthīr} {1.3|kthīr.}
+
+# general_disable_attempt_typo
+EN: {1.1|You shrug off} {2.1|repeated attempt} {2.2|to disable you.}
+AR: {1.1|بْتِنْفُضْ} {2.1|مُحَاوَلَة} {2.1|مُتَكَرِّرَة} {2.2|لِشَلَّكْ.}
+LA: {1.1|btinfuḍ} {2.1|muḥāwale} {2.1|mutakarrira} {2.2|li-shallak.}
+
+# general_strange_loud_sound
+EN: {1.1|You hear} {2.2|a strange loud} {2.1|sound.}
+AR: {1.1|بْتِسْمَعْ} {2.1|صَوْتْ} {2.2|غَرِيبْ} {2.2|وْعَالِي.}
+LA: {1.1|btismaʿ} {2.1|ṣawt} {2.2|gharīb} {2.2|w-ʿāli.}
+
+# general_dragon_desire_uncomfortable
+EN: {1.1|You feel} {2.1|an uncomfortable desire} {3.1|to slay dragons.}
+AR: {1.1|بْتِحِسّْ} {2.1|بِرَغْبَة} {2.1|مُزْعِجَة} {3.1|تِقْتُلْ} {3.1|تَنَانِينْ.}
+LA: {1.1|btiḥiss} {2.1|bi-raghbe} {2.1|muzʿije} {3.1|tiqtul} {3.1|tanānīn.}
+
+# general_dragon_desire_overwhelming
+EN: {1.1|You feel} {2.1|an overwhelming desire} {3.1|to slay dragons!}
+AR: {1.1|بْتِحِسّْ} {2.1|بِرَغْبَة} {2.1|طَاغْيَة} {3.1|تِقْتُلْ} {3.1|تَنَانِينْ!}
+LA: {1.1|btiḥiss} {2.1|bi-raghbe} {2.1|ṭāghye} {3.1|tiqtul} {3.1|tanānīn!}
+
+# general_body_deforms
+EN: {1.1|Your body} {1.2|deforms} {1.3|painfully.}
+AR: {1.1|جِسْمَكْ} {1.2|بْيِتْشَوَّهْ} {1.3|بِوَجَعْ.}
+LA: {1.1|jismak} {1.2|byitshawwah} {1.3|bi-wajaʿ.}
+
+# general_limbs_jelly
+EN: {1.1|Your limbs} {1.2|ache} {1.3|and wobble} {2.1|like jelly.}
+AR: {1.1|أَطْرَافَكْ} {1.2|بْتُوجَعْ} {1.3|وْبِتْرِجّْ} {2.1|زَيّْ} {2.1|الْجِلِي.}
+LA: {1.1|aṭrāfak} {1.2|btūjaʿ} {1.3|w-btirijj} {2.1|zayy} {2.1|il-jili.}
+
+# general_body_magic_radiation
+EN: {1.1|Your body} {1.2|is flooded} {2.1|with magical radiation.}
+AR: {1.1|جِسْمَكْ} {1.2|بْيِنْغَمَرْ} {2.1|بِإِشْعَاعْ} {2.1|سِحْرِيّ.}
+LA: {1.1|jismak} {1.2|byinghamar} {2.1|bi-ishʿāʿ} {2.1|siḥri.}
+
+# general_hear_splatter
+EN: {1.1|You hear} {2.1|a splatter.}
+AR: {1.1|بْتِسْمَعْ} {2.1|طَرْطَشَة.}
+LA: {1.1|btismaʿ} {2.1|ṭarṭashe.}
+
+# general_hear_splatters
+EN: {1.1|You hear} {2.1|a series} {2.2|of splatters.}
+AR: {1.1|بْتِسْمَعْ} {2.1|سِلْسِلَة} {2.2|طَرْطَشَاتْ.}
+LA: {1.1|btismaʿ} {2.1|silsilit} {2.2|ṭarṭashāt.}

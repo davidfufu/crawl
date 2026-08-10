@@ -1,0 +1,22 @@
+ M ../docs/options_guide.txt
+ M Makefile
+ M Makefile.obj
+ M initfile.cc
+ M message.cc
+ M options.h
+?? ../../ArabicNarrationProjectBundle/
+?? ../docs/arabic_narration.md
+?? ../docs/arabic_narration_translation_guide.md
+?? crawl-arabic-console
+?? crawl-arabic-tiles
+?? crawl-console
+?? dat/narration/
+?? narration-arabic.cc
+?? narration-arabic.h
+?? util/audit-arabic-narration-alignment.py
+?? util/compile-arabic-narration.py
+?? util/extract-narration-inventory.py
+?? util/migrate-arabic-narration-units.py
+?? util/report-arabic-narration-coverage.py
+?? util/test_arabic_narration_audit.py
+?? util/validate-arabic-narration.py

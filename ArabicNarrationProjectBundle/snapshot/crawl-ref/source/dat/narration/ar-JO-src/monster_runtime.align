@@ -1,0 +1,33 @@
+// Safe, fully static monster-runtime narration.
+// Dynamic actor, item, monster, and fragment templates are deliberately omitted.
+
+// mon-act.cc
+
+# monster_runtime_hear_sizzling_sound
+EN: {1.1|You hear} {2.0|a} {2.1|sizzling} {2.2|sound.}
+AR: {1.1|بْتِسْمَعْ} {2.2|صَوْتْ} {2.1|أَزِيزْ.}
+LA: {1.1|btismaʿ} {2.2|ṣawt} {2.1|ʾazīz.}
+
+// mon-death.cc
+
+# monster_runtime_tentacle_hauled_portal
+EN: {1.1|The tentacle} {2.1|is hauled} {2.2|back} {3.1|through} {3.2|the portal!}
+AR: {1.1|الْمِجَسّْ} {2.1|بِنْسَحَبْ} {2.2|رَجْعَة} {3.1|عَبْرْ} {3.2|الْبَوَّابِة!}
+LA: {1.1|il-mijass} {2.1|binsaḥab} {2.2|rajʿa} {3.1|ʿabr} {3.2|il-bawwābe!}
+
+# monster_runtime_tentacle_hauled_portal_roar
+EN: {1.1|With a} {1.2|roar,} {2.1|the tentacle} {3.1|is hauled} {3.2|back} {4.1|through} {4.2|the portal!}
+AR: {1.1|مَعْ} {1.2|زَئِيرْ،} {2.1|الْمِجَسّْ} {3.1|بِنْسَحَبْ} {3.2|رَجْعَة} {4.1|عَبْرْ} {4.2|الْبَوَّابِة!}
+LA: {1.1|maʿ} {1.2|zaʾīr,} {2.1|il-mijass} {3.1|binsaḥab} {3.2|rajʿa} {4.1|ʿabr} {4.2|il-bawwābe!}
+
+// mon-cast.cc
+
+# monster_runtime_fade_invisible
+EN: {1.1|You fade} {2.1|into} {2.2|invisibility!}
+AR: {1.1|بْتِخْتِفِي} {2.1|وَبْتِصِيرْ} {2.2|مَشْ} {2.2|مَرْئِيّْ!}
+LA: {1.1|btikhtifi} {2.1|w-btiṣīr} {2.2|mish} {2.2|marʾiyy!}
+
+# monster_runtime_fade_further_invisible
+EN: {1.1|You fade} {1.2|further} {2.1|into} {2.2|invisibility.}
+AR: {1.1|بْتِخْتِفِي} {1.2|أَكْثَرْ} {2.1|وَبْتِصِيرْ} {2.2|مَشْ} {2.2|مَرْئِيّْ.}
+LA: {1.1|btikhtifi} {1.2|ʾakthar} {2.1|w-btiṣīr} {2.2|mish} {2.2|marʾiyy.}

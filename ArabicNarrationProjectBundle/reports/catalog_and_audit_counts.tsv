@@ -1,0 +1,27 @@
+metric	value
+authored_entries	2236
+glossary_terms	205
+broad_audit_candidates_total	454
+strict_neutral_coarse_candidates_total	790
+audit_unit_tests	5/5 passed
+full_console_make	passed
+catalog_orphans_reviewed	148
+
+file	entries	broad_candidates	strict_neutral_coarse_candidates
+combat_magic.align	358	46	92
+core.align	40	7	14
+database_decor.align	20	1	3
+database_godspeak.align	449	41	73
+database_insult.align	3	2	4
+database_magic.align	407	86	132
+database_monflee.align	5	0	0
+database_monspeak.align	8	2	2
+database_shout.align	18	1	2
+database_wpnnoise.align	6	0	0
+divine_monsters.align	265	15	28
+environment_runtime.align	0	0	0
+exploration_player.align	218	44	94
+general_player.align	324	176	302
+monster_runtime.align	5	0	0
+runtime_gap.align	105	31	40
+spell_runtime.align	5	2	4

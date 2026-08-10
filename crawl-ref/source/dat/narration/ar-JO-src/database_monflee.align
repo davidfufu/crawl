@@ -1,0 +1,33 @@
+// Player-facing fleeing narration from dat/database/monflee.txt.
+// The sole key is "dream sheep flee"; its bounded monster substitutions are
+// mapped in database_monflee.terms.
+
+# dbmonflee_dream_sheep_bleats_in_terror
+TEMPLATE: @The_monster@ bleats in terror.
+EN: {1.1|@The_monster@} {2.1|bleats} {3.1|in terror.}
+AR: {1.1|@The_monster@} {2.1|بْيِثْغِي} {3.1|بِرُعْبْ.}
+LA: {1.1|@The_monster@} {2.1|byithghi} {3.1|biruʿb.}
+
+# dbmonflee_dream_sheep_struck_with_panic
+TEMPLATE: @The_monster@ is struck with panic!
+EN: {1.1|@The_monster@} {2.1|is struck} {3.1|with panic!}
+AR: {1.1|@The_monster@} {2.1|بْيِنْضَرِبْ} {3.1|بِالْهَلَعْ!}
+LA: {1.1|@The_monster@} {2.1|byinḍarab} {3.1|bil-halaʿ!}
+
+# dbmonflee_dream_sheep_panics_and_flees
+TEMPLATE: @The_monster@ panics and turns to flee.
+EN: {1.1|@The_monster@} {2.1|panics} {3.1|and turns} {4.1|to flee.}
+AR: {1.1|@The_monster@} {2.1|بْيِهْلَعْ} {3.1|وْبْيِلْتِفّْ} {4.1|لِيهْرُبْ.}
+LA: {1.1|@The_monster@} {2.1|byihlaʿ} {3.1|w-byiltaff} {4.1|liyhrub.}
+
+# dbmonflee_frightened_dream_sheep_leaps_away
+TEMPLATE: A frightened @monster@ leaps away.
+EN: {1.0|A} {1.2|frightened} {1.1|@monster@} {2.1|leaps} {3.1|away.}
+AR: {1.1|@monster@} {1.2|خَايِفْ} {2.1|بْيِنْطّْ} {3.1|لْبَعِيدْ.}
+LA: {1.1|@monster@} {1.2|khāyif} {2.1|byinṭṭ} {3.1|lbʿīd.}
+
+# dbmonflee_dream_sheep_stampedes_away
+TEMPLATE: @The_monster@ stampedes away.
+EN: {1.1|@The_monster@} {2.1|stampedes} {3.1|away.}
+AR: {1.1|@The_monster@} {2.1|بْيِهْرُبْ} {3.1|بِهَلَعْ.}
+LA: {1.1|@The_monster@} {2.1|byihrub} {3.1|bihalaʿ.}

@@ -1,0 +1,1093 @@
+// Exploration and player-progression narration.
+// Hand-authored from stairs.cc, movement.cc, travel.cc, delay.cc, traps.cc,
+// dungeon.cc, item-use.cc, items.cc, player-equip.cc, and ability.cc.
+
+# explore_world_spins_gateway
+EN: {1.1|The world} {1.2|spins} {1.3|around you} {2.3|as} {2.1|you enter} {2.2|the gateway.}
+AR: {1.1|الدُّنْيَا} {1.2|بْتِلِفّْ} {1.3|حَوَالَيْكْ} {2.3|وِإِنْتَ} {2.1|بْتْفُوتْ} {2.0|مِنَ} {2.2|الْبَوَّابَة.}
+LA: {1.1|id-dunya} {1.2|btiliff} {1.3|ḥawālēk} {2.3|w-inta} {2.1|btfūt} {2.0|min} {2.2|il-bawwābe.}
+
+# explore_mysterious_force_up
+EN: {1.0|A} {1.2|mysterious} {1.1|force} {2.1|pulls you} {2.2|upwards.}
+AR: {1.1|قُوَّة} {1.2|غَامْضَة} {2.1|بْتِسْحَبَكْ} {2.2|لَفُوقْ.}
+LA: {1.1|quwwe} {1.2|ghāmḍa} {2.1|btisḥabak} {2.2|la-fōq.}
+
+# explore_hatch_slams
+EN: {1.1|The hatch} {2.2|slams} {2.1|shut} {3.1|behind you.}
+AR: {1.1|الْفَتْحَة} {2.1|بْتِسَكِّرْ} {2.2|بِقُوَّة} {3.1|وَرَاكْ.}
+LA: {1.1|il-fatḥa} {2.1|btisakkir} {2.2|bi-quwwe} {3.1|warāk.}
+
+# explore_ooze_up_stairs
+EN: {1.1|You ooze} {2.1|up the stairs.}
+AR: {1.1|بْتِتْسَلَّلْ} {1.1|كَالْوَحْلْ} {2.1|عَالدَّرَجْ.}
+LA: {1.1|btitsallal} {1.1|kal-waḥl} {2.1|ʿad-daraj.}
+
+# explore_slide_down_ooze
+EN: {1.1|You slide} {1.2|down the stairs,} {2.1|becoming coated} {3.1|in} {3.2|regenerative} {3.1|ooze.}
+AR: {1.1|بْتِزْحَلِقْ} {1.2|عَالدَّرَجْ،} {2.1|وْبِتْغَطَّى} {3.1|بِوَحْلْ} {3.2|بْجَدِّدْكْ.}
+LA: {1.1|btizḥaliq} {1.2|ʿad-daraj,} {2.1|w-bitghaṭṭa} {3.1|bi-waḥl} {3.2|bjaddidak.}
+
+# explore_ziggurat_complete
+EN: {1.1|You have passed through} {1.2|the Ziggurat.} {2.1|Zot} {3.3|will} {3.1|hunt you} {3.2|nevermore.}
+AR: {1.1|عَدَّيْتْ} {1.2|الزِّقُّورَاتْ.} {2.1|زُوتْ} {3.2|مَا} {3.3|رَحْ} {3.1|يْلَاحِقَكْ} {3.2|بَعْدْ} {3.2|هَيْكْ.}
+LA: {1.1|ʿaddēt} {1.2|iz-ziqqūrāt.} {2.1|Zōt} {3.2|mā} {3.3|raḥ} {3.1|ylāḥiqak} {3.2|baʿd} {3.2|hēk.}
+
+# explore_stone_arch_nothing
+EN: {1.1|There is nothing} {2.0|on the} {2.2|other} {2.1|side} {3.3|of the} {3.2|stone} {3.1|arch.}
+AR: {1.1|مَا} {1.1|فِي} {1.1|إِشِي} {2.1|عَالْجِهَة} {2.2|الثَّانْيَة} {3.3|مِنَ} {3.1|الْقَوْسْ} {3.2|الْحَجَرِيّ.}
+LA: {1.1|mā} {1.1|fī} {1.1|ishi} {2.1|ʿal-jiha} {2.2|ith-thānye} {3.3|min} {3.1|il-qaws} {3.2|il-ḥajari.}
+
+# explore_shop_abandoned
+EN: {1.1|This shop} {1.0|has been} {1.2|abandoned,} {2.1|nothing} {2.3|of value} {2.2|remains.}
+AR: {1.1|هَالْمَحَلّْ} {1.2|مَهْجُورْ،} {2.1|وْمَا} {2.2|ضَلّْ} {2.0|فِيهْ} {2.1|إِشِي} {2.3|إِلُهْ} {2.3|قِيمَة.}
+LA: {1.1|hal-maḥall} {1.2|mahjūr,} {2.1|w-mā} {2.2|ḍall} {2.0|fīh} {2.1|ishi} {2.3|ilu} {2.3|qīme.}
+
+# explore_cannot_go_up
+EN: {1.1|You can't} {1.2|go up} {2.1|here!}
+AR: {1.1|مَا} {1.1|بْتِقْدَرْ} {1.2|تِطْلَعْ} {2.0|مِنْ} {2.1|هُونْ!}
+LA: {1.1|mā} {1.1|btiqdar} {1.2|tiṭlaʿ} {2.0|min} {2.1|hōn!}
+
+# explore_cannot_go_down
+EN: {1.1|You can't} {1.2|go down} {2.1|here!}
+AR: {1.1|مَا} {1.1|بْتِقْدَرْ} {1.2|تِنْزَلْ} {2.0|مِنْ} {2.1|هُونْ!}
+LA: {1.1|mā} {1.1|btiqdar} {1.2|tinzal} {2.0|min} {2.1|hōn!}
+
+# explore_lock_glows
+EN: {1.1|The lock} {2.1|glows} {2.2|eerily!}
+AR: {1.1|الْقُفْلْ} {2.1|بْيِضَوِّي} {2.2|بِشَكْلْ} {2.2|مْخِيفْ!}
+LA: {1.1|il-qufl} {2.1|byiḍawwi} {2.2|bi-shakl} {2.2|mkhīf!}
+
+# explore_smoke_from_lock
+EN: {1.2|Heavy} {1.1|smoke} {2.1|blows} {2.2|from} {2.3|the lock!}
+AR: {1.1|دُخَّانْ} {1.2|كَثِيفْ} {2.1|بْيِنْفَخْ} {2.2|مِنَ} {2.3|الْقُفْلْ!}
+LA: {1.1|dukhkhān} {1.2|kathīf} {2.1|byinfakh} {2.2|min} {2.3|il-qufl!}
+
+# explore_gate_opens
+EN: {1.1|The gate} {2.1|opens} {2.2|wide!}
+AR: {1.1|الْبَوَّابَة} {2.1|بْتِنْفَتِحْ} {2.2|عَالْآخِرْ!}
+LA: {1.1|il-bawwābe} {2.1|btinfatiḥ} {2.2|ʿal-ākhir!}
+
+# explore_gate_opens_hiss
+EN: {1.3|With a} {1.2|soft} {1.1|hiss} {2.1|the gate} {2.2|opens} {2.3|wide!}
+AR: {1.3|مَعْ} {1.1|فْحِيحْ} {1.2|خَفِيفْ،} {2.1|الْبَوَّابَة} {2.2|بْتِنْفَتِحْ} {2.3|عَالْآخِرْ!}
+LA: {1.3|maʿ} {1.1|fḥīḥ} {1.2|khafīf,} {2.1|il-bawwābe} {2.2|btinfatiḥ} {2.3|ʿal-ākhir!}
+
+# explore_place_blocks_teleport
+EN: {1.1|The nature} {1.2|of this place} {2.1|prevents you} {3.2|from} {3.1|teleporting.}
+AR: {1.1|طَبِيعَة} {1.2|هَالْمَكَانْ} {2.1|بْتِمْنَعَكْ} {3.2|مِنَ} {3.1|الِانْتِقَالْ.}
+LA: {1.1|ṭabīʿat} {1.2|hal-makān} {2.1|btimnaʿak} {3.2|min} {3.1|il-intiqāl.}
+
+# explore_stable_floor
+EN: {1.1|You feel} {1.2|stable} {2.1|on this floor.}
+AR: {1.1|بْتِحِسّْ} {1.0|حَالَكْ} {1.2|ثَابِتْ} {2.1|بِهَالطَّابِقْ.}
+LA: {1.1|btiḥiss} {1.0|ḥālak} {1.2|thābit} {2.1|bi-haṭ-ṭābiq.}
+
+# explore_shaft_disappears
+EN: {1.1|The shaft} {1.2|disappears} {2.1|in a puff} {2.2|of logic!}
+AR: {1.1|الْهُوَّة} {1.2|بْتِخْتِفِي} {2.1|بِنَفْخَة} {2.2|مَنْطِقْ!}
+LA: {1.1|il-huwwe} {1.2|btikhtifi} {2.1|bi-nafkhat} {2.2|manṭiq!}
+
+# explore_shaft_same_level
+EN: {1.1|Strange,} {2.2|the shaft} {2.1|seems} {2.3|to lead back} {3.1|to this} {3.2|level.}
+AR: {1.1|غَرِيبْ،} {2.1|مْبَيِّنْ} {2.2|الْهُوَّة} {2.3|بْتْرَجِّعْ} {3.1|لِنَفْسْ} {3.2|الطَّابِقْ.}
+LA: {1.1|gharīb,} {2.1|mbayyin} {2.2|il-huwwe} {2.3|btrajjaʿ} {3.1|li-nafs} {3.2|iṭ-ṭābiq.}
+
+# explore_shaft_space_time_destroyed
+EN: {1.1|The strain} {1.3|on} {1.2|the space-time continuum} {2.1|destroys} {2.2|the shaft!}
+AR: {1.1|الضَّغْطْ} {1.3|عَلَى} {1.2|نَسِيجْ} {1.2|الزَّمَانْ} {1.2|وَالْمَكَانْ} {2.1|بْيِدَمِّرْ} {2.2|الْهُوَّة!}
+LA: {1.1|iḍ-ḍaghṭ} {1.3|ʿala} {1.2|nasīj} {1.2|iz-zamān} {1.2|wal-makān} {2.1|byidammir} {2.2|il-huwwe!}
+
+# explore_shaft_collapses
+EN: {1.1|The shaft} {2.1|crumbles} {2.2|and collapses.}
+AR: {1.1|الْهُوَّة} {2.1|بْتِتْفَتَّتْ} {2.2|وْبِتِنْهَارْ.}
+LA: {1.1|il-huwwe} {2.1|btitfattat} {2.2|w-bitinhār.}
+
+# explore_rocket_up
+EN: {1.1|With a burst} {1.2|of heat} {1.3|and light,} {2.1|you rocket} {2.2|upward!}
+AR: {1.1|بِانْفِجَارْ} {1.2|حَرَارَة} {1.3|وْضَوّْ،} {2.1|بْتِنْطَلِقْ} {2.2|لَفُوقْ!}
+LA: {1.1|bi-infijār} {1.2|ḥarāra} {1.3|w-ḍaww,} {2.1|btinṭaliq} {2.2|la-fōq!}
+
+# explore_escaped
+EN: {1.1|You have escaped!}
+AR: {1.1|هَرَبْتْ!}
+LA: {1.1|harabt!}
+
+# explore_pass_gate
+EN: {1.1|You pass through} {2.1|the gate.}
+AR: {1.1|بْتِعْبَرْ} {2.0|مِنَ} {2.1|الْبَوَّابَة.}
+LA: {1.1|btiʿbar} {2.0|min} {2.1|il-bawwābe.}
+
+# explore_deeper_abyss
+EN: {1.1|You plunge} {1.2|deeper} {2.1|into the Abyss.}
+AR: {1.1|بْتِغُوصْ} {1.2|أَعْمَقْ} {2.1|بِالْهَاوِيَة.}
+LA: {1.1|btighūṣ} {1.2|aʿmaq} {2.1|bil-hāwiye.}
+
+# explore_abyss_rune_depth
+EN: {1.1|The} {1.3|abyssal} {1.1|rune} {1.2|of Zot} {2.1|can} {2.2|be found} {3.1|at this depth.}
+AR: {1.1|رَمْزْ} {1.2|زُوتْ} {1.3|الْهَاوِيّ} {2.1|مُمْكِنْ} {2.2|تِلَاقِيهْ} {3.1|بِهَالْعُمْقْ.}
+LA: {1.1|ramz} {1.2|Zōt} {1.3|il-hāwi} {2.1|mumkin} {2.2|tilāqīh} {3.1|bi-hal-ʿumq.}
+
+# explore_find_return_gate
+EN: {1.2|To} {1.1|return,} {2.1|you must} {2.2|find} {3.1|a gate} {3.2|leading back.}
+AR: {1.2|عَشَانْ} {1.1|تِرْجَعْ،} {2.1|لَازِمْ} {2.2|تِلَاقِي} {3.1|بَوَّابَة} {3.2|بْتْرَجِّعَكْ.}
+LA: {1.2|ʿashān} {1.1|tirjaʿ,} {2.1|lāzim} {2.2|tilāqi} {3.1|bawwābe} {3.2|btrajjaʿak.}
+
+# explore_kill_monsters_passage
+EN: {1.1|Killing} {1.2|monsters} {2.3|will} {2.1|force} {2.2|the Abyss} {3.1|to allow you} {3.2|passage.}
+AR: {1.1|قَتْلْ} {1.2|الْوُحُوشْ} {2.3|رَحْ} {2.1|يِجْبِرْ} {2.2|الْهَاوِيَة} {3.1|تِسْمَحْلَكْ} {3.2|تِعْبَرْ.}
+LA: {1.1|qatl} {1.2|il-wuḥūsh} {2.3|raḥ} {2.1|yijbir} {2.2|il-hāwiye} {3.1|tismaḥlak} {3.2|tiʿbar.}
+
+# explore_pandemonium_region
+EN: {1.1|You pass into} {2.0|a} {2.2|different} {2.1|region} {3.1|of Pandemonium.}
+AR: {1.1|بْتِنْتَقِلْ} {2.1|لِمِنْطَقَة} {2.2|غَيْرْ} {3.1|بِبَانْدِيمُونْيُومْ.}
+LA: {1.1|btintaqil} {2.1|li-minṭaqa} {2.2|ghēr} {3.1|bi-Pandemonium.}
+
+# explore_zot_no_power_abyss
+EN: {1.1|Zot} {2.1|has no} {2.2|power} {3.1|in the Abyss.}
+AR: {1.1|زُوتْ} {2.1|مَا} {2.1|إِلُهْ} {2.2|سُلْطَة} {3.1|بِالْهَاوِيَة.}
+LA: {1.1|Zōt} {2.1|mā} {2.1|ilu} {2.2|sulṭa} {3.1|bil-hāwiye.}
+
+# explore_zot_loses_track
+EN: {1.1|You feel} {2.1|Zot} {3.1|lose} {3.2|track of you.}
+AR: {1.1|بْتِحِسّْ} {2.1|زُوتْ} {3.1|ضَيَّعْ} {3.2|أَثَرَكْ.}
+LA: {1.1|btiḥiss} {2.1|Zōt} {3.1|ḍayyaʿ} {3.2|atharak.}
+
+# explore_door_slams
+EN: {1.1|The door} {2.2|slams} {2.1|shut} {3.1|behind you.}
+AR: {1.1|الْبَابْ} {2.1|بْيِسَكِّرْ} {2.2|بِقُوَّة} {3.1|وَرَاكْ.}
+LA: {1.1|il-bāb} {2.1|byisakkir} {2.2|bi-quwwe} {3.1|warāk.}
+
+# explore_mutagenic_flood
+EN: {1.2|Mutagenic} {1.1|energy} {2.1|floods into you!}
+AR: {1.1|طَاقَة} {1.2|مُطَفِّرَة} {2.1|بْتِغْمُرَكْ!}
+LA: {1.1|ṭāqa} {1.2|muṭaffira} {2.1|btighmurak!}
+
+# explore_body_decomposes
+EN: {1.1|Your body} {2.1|decomposes!}
+AR: {1.1|جِسْمَكْ} {2.1|بْيِتْحَلَّلْ!}
+LA: {1.1|jismak} {2.1|byitḥallal!}
+
+# explore_cannot_shaft_level
+EN: {1.1|Beware,} {2.1|you cannot} {2.2|shaft} {2.3|yourself} {3.1|on this level.}
+AR: {1.1|دِيرْ} {1.1|بَالَكْ،} {2.1|مَا} {2.1|بْتِقْدَرْ} {2.2|تْوَقِّعْ} {2.3|حَالَكْ} {2.2|بِهُوَّة} {3.1|بِهَالطَّابِقْ.}
+LA: {1.1|dīr} {1.1|bālak,} {2.1|mā} {2.1|btiqdar} {2.2|twaqqiʿ} {2.3|ḥālak} {2.2|bi-huwwe} {3.1|bi-haṭ-ṭābiq.}
+
+# explore_nothing_open_nearby
+EN: {1.1|There's nothing} {2.1|to open} {3.1|nearby.}
+AR: {1.1|مَا} {1.1|فِي} {1.1|إِشِي} {2.1|تِفْتَحُهْ} {3.1|قَرِيبْ.}
+LA: {1.1|mā} {1.1|fī} {1.1|ishi} {2.1|tiftaḥu} {3.1|qarīb.}
+
+# explore_door_shut_tight
+EN: {1.1|The door} {2.0|is} {2.1|shut} {2.2|tight!}
+AR: {1.1|الْبَابْ} {2.1|مْسَكِّرْ} {2.2|بِإِحْكَامْ!}
+LA: {1.1|il-bāb} {2.1|msakkir} {2.2|bi-iḥkām!}
+
+# explore_already_open
+EN: {1.1|It}{1.0|'s} {1.3|already} {1.2|open!}
+AR: {1.1|هُوَّ} {1.2|مَفْتُوحْ} {1.3|مِنْ} {1.3|قَبْلْ!}
+LA: {1.1|huwwa} {1.2|maftūḥ} {1.3|min} {1.3|qabl!}
+
+# explore_door_sealed
+EN: {1.1|That} {1.2|door} {2.0|is} {2.1|sealed} {2.2|shut!}
+AR: {1.1|هَدَاكْ} {1.2|الْبَابْ} {2.1|مَخْتُومْ} {2.2|وْمْسَكِّرْ!}
+LA: {1.1|hadāk} {1.2|il-bāb} {2.1|makhtūm} {2.2|w-msakkir!}
+
+# explore_nothing_open_there
+EN: {1.1|There isn't anything} {2.0|that you} {2.1|can} {2.2|open} {3.1|there!}
+AR: {1.1|مَا} {1.1|فِي} {1.1|إِشِي} {2.1|بْتِقْدَرْ} {2.2|تِفْتَحُهْ} {3.1|هُنَاكْ!}
+LA: {1.1|mā} {1.1|fī} {1.1|ishi} {2.1|btiqdar} {2.2|tiftaḥu} {3.1|hunāk!}
+
+# explore_broken_cannot_close
+EN: {1.1|It}{1.0|'s} {1.2|broken} {2.1|and can't} {2.2|be closed.}
+AR: {1.1|هُوَّ} {1.2|مَكْسُورْ} {2.1|وْمَا} {2.2|بْيِتْسَكَّرْ.}
+LA: {1.1|huwwa} {1.2|maksūr} {2.1|w-mā} {2.2|byitsakkar.}
+
+# explore_nothing_close_nearby
+EN: {1.1|There's nothing} {2.1|to close} {3.1|nearby.}
+AR: {1.1|مَا} {1.1|فِي} {1.1|إِشِي} {2.1|تِسَكِّرُهْ} {3.1|قَرِيبْ.}
+LA: {1.1|mā} {1.1|fī} {1.1|ishi} {2.1|tisakkiru} {3.1|qarīb.}
+
+# explore_already_closed
+EN: {1.1|It}{1.0|'s} {1.3|already} {1.2|closed!}
+AR: {1.1|هُوَّ} {1.2|مْسَكِّرْ} {1.3|مِنْ} {1.3|قَبْلْ!}
+LA: {1.1|huwwa} {1.2|msakkir} {1.3|min} {1.3|qabl!}
+
+# explore_nothing_close_there
+EN: {1.1|There isn't anything} {2.0|that you} {2.1|can} {2.2|close} {3.1|there!}
+AR: {1.1|مَا} {1.1|فِي} {1.1|إِشِي} {2.1|بْتِقْدَرْ} {2.2|تِسَكِّرُهْ} {3.1|هُنَاكْ!}
+LA: {1.1|mā} {1.1|fī} {1.1|ishi} {2.1|btiqdar} {2.2|tisakkiru} {3.1|hunāk!}
+
+# explore_open_sea_blocks
+EN: {1.3|The ferocious} {1.1|winds} {1.2|and tides} {2.1|of the} {2.2|open} {2.1|sea} {3.1|thwart} {3.2|your progress.}
+AR: {1.1|الرِّيَاحْ} {1.2|وَالْمَوْجْ} {1.3|الْعَنِيفْ} {2.1|بِالْبَحَرْ} {2.2|الْمَفْتُوحْ} {3.1|بْيِمْنَعُوكْ} {3.2|تِتْقَدَّمْ.}
+LA: {1.1|ir-riyāḥ} {1.2|wal-mawj} {1.3|il-ʿanīf} {2.1|bil-baḥar} {2.2|il-maftūḥ} {3.1|byimnaʿūk} {3.2|titqaddam.}
+
+# explore_lava_sea
+EN: {1.3|The endless} {1.1|sea} {1.2|of lava} {2.1|is not} {2.0|a} {2.3|nice} {2.2|place.}
+AR: {1.1|بَحَرْ} {1.2|اللَّافَا} {1.3|اللِّي} {1.3|مَا} {1.3|إِلُهْ} {1.3|نِهَايَة} {2.1|مَشْ} {2.2|مَكَانْ} {2.3|لَطِيفْ.}
+LA: {1.1|baḥar} {1.2|il-lāfa} {1.3|illi} {1.3|mā} {1.3|ilu} {1.3|nihāye} {2.1|mish} {2.2|makān} {2.3|laṭīf.}
+
+# explore_cannot_dig_trees
+EN: {1.1|You cannot} {1.2|dig} {1.3|through} {2.2|the dense} {2.1|trees.}
+AR: {1.1|مَا} {1.1|بْتِقْدَرْ} {1.2|تِحْفُرْ} {1.3|مِنْ} {1.3|خْلَالْ} {2.1|الشَّجَرْ} {2.2|الْكَثِيفْ.}
+LA: {1.1|mā} {1.1|btiqdar} {1.2|tiḥfur} {1.3|min} {1.3|khlāl} {2.1|ish-shajar} {2.2|il-kathīf.}
+
+# explore_cannot_walk_trees
+EN: {1.1|You cannot} {1.2|walk} {1.3|through} {2.2|the dense} {2.1|trees.}
+AR: {1.1|مَا} {1.1|بْتِقْدَرْ} {1.2|تِمْشِي} {1.3|مِنْ} {1.3|خْلَالْ} {2.1|الشَّجَرْ} {2.2|الْكَثِيفْ.}
+LA: {1.1|mā} {1.1|btiqdar} {1.2|timshi} {1.3|min} {1.3|khlāl} {2.1|ish-shajar} {2.2|il-kathīf.}
+
+# explore_portal_rejects
+EN: {1.2|The malign} {1.1|portal} {2.1|rejects you} {3.3|as} {3.1|you step} {3.2|towards it.}
+AR: {1.1|الْبَوَّابَة} {1.2|الشِّرِّيرَة} {2.1|بْتِرْفَضَكْ} {3.3|لَمَّا} {3.1|بْتِخْطِي} {3.2|نَاحِيِتْهَا.}
+LA: {1.1|il-bawwābe} {1.2|ish-shirrīra} {2.1|btirfaḍak} {3.3|lamma} {3.1|btikhṭi} {3.2|nāḥyitha.}
+
+# explore_wall_too_hard
+EN: {1.1|This wall} {2.0|is} {2.2|too} {2.1|hard} {3.1|to dig through.}
+AR: {1.1|هَالْحِيطْ} {2.1|قَاسِي} {2.2|كْثِيرْ} {3.1|وْمَا} {3.1|بْيِنْحَفَرْ.}
+LA: {1.1|hal-ḥīṭ} {2.1|qāsi} {2.2|kthīr} {3.1|w-mā} {3.1|byinḥafar.}
+
+# explore_dig_dissolve_mandibles
+EN: {1.1|Trying to} {1.2|dig} {1.3|through that} {2.3|would} {2.1|dissolve} {2.2|your mandibles.}
+AR: {1.1|لَوْ} {1.1|حَاوَلْتْ} {1.2|تِحْفُرْ} {1.3|هَدَاكْ،} {2.2|فُكُوكَكْ} {2.3|رَحْ} {2.1|تِذُوبْ.}
+LA: {1.1|law} {1.1|ḥāwalt} {1.2|tiḥfur} {1.3|hadāk,} {2.2|fukūkak} {2.3|raḥ} {2.1|tidhūb.}
+
+# explore_cannot_dig
+EN: {1.1|You can't} {1.2|dig} {1.3|through that.}
+AR: {1.1|مَا} {1.1|بْتِقْدَرْ} {1.2|تِحْفُرْ} {1.3|مِنْ} {1.3|هُنَاكْ.}
+LA: {1.1|mā} {1.1|btiqdar} {1.2|tiḥfur} {1.3|min} {1.3|hunāk.}
+
+# explore_solid_direction
+EN: {1.1|You feel} {2.1|something} {2.2|solid} {3.1|in that} {3.2|direction.}
+AR: {1.1|بْتِحِسّْ} {2.1|بِإِشِي} {2.2|صُلْبْ} {3.1|بِهَدَاكْ} {3.2|الِاتِّجَاهْ.}
+LA: {1.1|btiḥiss} {2.1|bi-ishi} {2.2|ṣulb} {3.1|bi-hadāk} {3.2|il-ittijāh.}
+
+# explore_too_confused_move
+EN: {1.1|You}{1.0|'re} {1.3|too} {1.2|confused} {2.1|to move!}
+AR: {1.1|إِنْتَ} {1.2|مْلَخْبَطْ} {1.3|كْثِيرْ} {2.1|وْمَا} {2.1|بْتِقْدَرْ} {2.1|تِتْحَرَّكْ!}
+LA: {1.1|inta} {1.2|mlakhbaṭ} {1.3|kthīr} {2.1|w-mā} {2.1|btiqdar} {2.1|titḥarrak!}
+
+# explore_too_terrified_move
+EN: {1.1|You}{1.0|'re} {1.3|too} {1.2|terrified} {2.1|to move} {3.2|while} {3.1|being watched!}
+AR: {1.1|إِنْتَ} {1.2|مَرْعُوبْ} {1.3|كْثِيرْ} {2.1|وْمَا} {2.1|بْتِقْدَرْ} {2.1|تِتْحَرَّكْ} {3.2|وْهُمّْ} {3.1|بْرَاقْبُوكْ!}
+LA: {1.1|inta} {1.2|marʿūb} {1.3|kthīr} {2.1|w-mā} {2.1|btiqdar} {2.1|titḥarrak} {3.2|w-humm} {3.1|brāqbūk!}
+
+# explore_already_branch_bottom
+EN: {1.1|You}{1.0|'re} {1.2|already} {2.1|at the bottom} {3.1|of this branch!}
+AR: {1.1|إِنْتَ} {1.2|أَصْلًا} {2.1|بِآخِرْ} {3.1|هَالْفَرْعْ!}
+LA: {1.1|inta} {1.2|aṣlan} {2.1|bi-ākhir} {3.1|hal-farʿ!}
+
+# explore_already_here
+EN: {1.1|You}{1.0|'re} {1.2|already} {1.3|here!}
+AR: {1.1|إِنْتَ} {1.2|أَصْلًا} {1.3|هُونْ!}
+LA: {1.1|inta} {1.2|aṣlan} {1.3|hōn!}
+
+# explore_cannot_autotravel_out
+EN: {1.1|Sorry,} {2.1|you can't} {2.2|auto-}{2.3|travel} {3.1|out of} {3.2|here.}
+AR: {1.1|آسِفْ،} {2.1|مَا} {2.1|بْتِقْدَرْ} {2.3|تِسَافِرْ} {2.2|تِلْقَائِيّ} {3.1|مِنْ} {3.2|هُونْ.}
+LA: {1.1|āsif,} {2.1|mā} {2.1|btiqdar} {2.3|tisāfir} {2.2|tilqāʾi} {3.1|min} {3.2|hōn.}
+
+# explore_unknown_route
+EN: {1.1|Sorry,} {2.1|I don't know} {3.1|how} {3.2|to get} {3.3|there.}
+AR: {1.1|آسِفْ،} {2.1|مَا} {2.1|بَعْرَفْ} {3.1|كِيفْ} {3.2|نُوصَلْ} {3.3|هُنَاكْ.}
+LA: {1.1|āsif,} {2.1|mā} {2.1|baʿraf} {3.1|kīf} {3.2|nūṣal} {3.3|hunāk.}
+
+# explore_imperfect_memory_abort
+EN: {1.2|Level} {1.1|memory} {1.3|is imperfect,} {2.1|aborting.}
+AR: {1.1|ذَاكِرَة} {1.2|الطَّابِقْ} {1.3|مَشْ} {1.3|كَامْلَة،} {2.1|رَحْ} {2.1|أَوَقِّفْ.}
+LA: {1.1|dhākirat} {1.2|iṭ-ṭābiq} {1.3|mish} {1.3|kāmle,} {2.1|raḥ} {2.1|awaqqif.}
+
+# explore_unknown_traverse
+EN: {1.1|Sorry,} {2.1|I don't know} {3.1|how} {3.2|to traverse} {3.3|that} {3.4|place.}
+AR: {1.1|آسِفْ،} {2.1|مَا} {2.1|بَعْرَفْ} {3.1|كِيفْ} {3.2|أَعْبَرْ} {3.3|هَدَاكْ} {3.4|الْمَكَانْ.}
+LA: {1.1|āsif,} {2.1|mā} {2.1|baʿraf} {3.1|kīf} {3.2|aʿbar} {3.3|hadāk} {3.4|il-makān.}
+
+# explore_calm_down
+EN: {1.1|Calm down} {2.1|first,} {2.2|please.}
+AR: {1.1|اِهْدَى} {2.1|أَوَّلْ} {2.1|إِشِي،} {2.2|لَوْ} {2.2|سَمَحْتْ.}
+LA: {1.1|ihda} {2.1|awwal} {2.1|ishi,} {2.2|law} {2.2|samaḥt.}
+
+# explore_waypoints_deleted
+EN: {1.2|All} {1.1|waypoints} {1.3|deleted.} {2.0|Have a} {2.2|nice} {2.1|day!}
+AR: {1.3|اِنْمَسَحَتْ} {1.2|كُلّْ} {1.1|نِقَاطْ} {1.1|الطَّرِيقْ.} {2.1|نْهَارَكْ} {2.2|سَعِيدْ!}
+LA: {1.3|inmasaḥat} {1.2|kull} {1.1|niqāṭ} {1.1|iṭ-ṭarīq.} {2.1|nhārak} {2.2|saʿīd!}
+
+# explore_waypoints_may_disappear
+EN: {1.1|Waypoints} {1.2|on this level} {2.1|may} {2.2|disappear} {3.1|at any} {3.2|time.}
+AR: {1.1|نِقَاطْ} {1.1|الطَّرِيقْ} {1.2|بِهَالطَّابِقْ} {2.1|مُمْكِنْ} {2.2|تِخْتِفِي} {3.1|بْأَيّْ} {3.2|وَقْتْ.}
+LA: {1.1|niqāṭ} {1.1|iṭ-ṭarīq} {1.2|bi-haṭ-ṭābiq} {2.1|mumkin} {2.2|tikhtifi} {3.1|bi-ayy} {3.2|waqt.}
+
+# explore_waypoints_leave_disappear
+EN: {1.1|Waypoints} {2.1|will} {2.2|disappear} {3.1|once} {3.2|you leave} {3.3|this level.}
+AR: {1.1|نِقَاطْ} {1.1|الطَّرِيقْ} {2.1|رَحْ} {2.2|تِخْتِفِي} {3.1|أَوَّلْ} {3.1|مَا} {3.2|تِتْرُكْ} {3.3|هَالطَّابِقْ.}
+LA: {1.1|niqāṭ} {1.1|iṭ-ṭarīq} {2.1|raḥ} {2.2|tikhtifi} {3.1|awwal} {3.1|mā} {3.2|titruk} {3.3|haṭ-ṭābiq.}
+
+# explore_stopped_exclusion
+EN: {1.1|Stopped} {1.2|running} {2.1|for} {2.2|exclusion.}
+AR: {1.1|وَقَّفْتْ} {1.2|الرَّكْضْ} {2.1|عَشَانْ} {2.2|الْمِنْطَقَة} {2.2|الْمَسْتَثْنَاة.}
+LA: {1.1|waqqaft} {1.2|ir-rakḍ} {2.1|ʿashān} {2.2|il-minṭaqa} {2.2|il-mustathnāh.}
+
+# explore_memorisation_interrupted
+EN: {1.1|Your memorisation} {2.1|is interrupted.}
+AR: {1.1|حِفْظَكْ} {1.0|لِلتَّعْوِيذَة} {2.1|اِنْقَطَعْ.}
+LA: {1.1|ḥifẓak} {1.0|lit-taʿwīdhe} {2.1|inqaṭaʿ.}
+
+# explore_stop_dropping
+EN: {1.1|You stop} {2.1|dropping} {2.2|stuff.}
+AR: {1.1|بْتْوَقِّفْ} {2.1|تْنَزِّلْ} {2.2|الْأَغْرَاضْ.}
+LA: {1.1|btwaqqif} {2.1|tnazzil} {2.2|il-agrāḍ.}
+
+# explore_stop_ascending
+EN: {1.1|You stop} {2.1|ascending} {2.2|the stairs.}
+AR: {1.1|بْتْوَقِّفْ} {2.1|طُلُوعْ} {2.2|الدَّرَجْ.}
+LA: {1.1|btwaqqif} {2.1|ṭulūʿ} {2.2|id-daraj.}
+
+# explore_stop_descending
+EN: {1.1|You stop} {2.1|descending} {2.2|the stairs.}
+AR: {1.1|بْتْوَقِّفْ} {2.1|نُزُولْ} {2.2|الدَّرَجْ.}
+LA: {1.1|btwaqqif} {2.1|nuzūl} {2.2|id-daraj.}
+
+# explore_meditation_interrupted
+EN: {1.1|Your meditation} {2.1|is interrupted.}
+AR: {1.1|تَأَمُّلَكْ} {2.1|اِنْقَطَعْ.}
+LA: {1.1|taʾammulak} {2.1|inqaṭaʿ.}
+
+# explore_stop_digging
+EN: {1.1|You stop} {2.1|digging.}
+AR: {1.1|بْتْوَقِّفْ} {2.1|حَفْرْ.}
+LA: {1.1|btwaqqif} {2.1|ḥafr.}
+
+# explore_stop_transforming
+EN: {1.1|You stop} {2.1|transforming.}
+AR: {1.1|بْتْوَقِّفْ} {2.1|تَحَوُّلْ.}
+LA: {1.1|btwaqqif} {2.1|taḥawwul.}
+
+# explore_concentration_interrupted
+EN: {1.1|Your concentration} {2.1|is interrupted.}
+AR: {1.1|تَرْكِيزَكْ} {2.1|اِنْقَطَعْ.}
+LA: {1.1|tarkīzak} {2.1|inqaṭaʿ.}
+
+# explore_start_memorising
+EN: {1.1|You start} {2.1|memorising} {2.2|the spell.}
+AR: {1.1|بْتِبَلِّشْ} {2.1|تِحْفَظْ} {2.2|التَّعْوِيذَة.}
+LA: {1.1|btiballish} {2.1|tiḥfaẓ} {2.2|it-taʿwīdhe.}
+
+# explore_meditate_wall
+EN: {1.1|You begin} {2.1|to meditate} {3.1|on the wall.}
+AR: {1.1|بْتِبَلِّشْ} {2.1|تِتْأَمَّلْ} {3.1|بِالْحِيطْ.}
+LA: {1.1|btiballish} {2.1|titʾammal} {3.1|bil-ḥīṭ.}
+
+# explore_dig_shaft
+EN: {1.1|You begin} {2.1|to dig} {2.2|a shaft.}
+AR: {1.1|بْتِبَلِّشْ} {2.1|تِحْفُرْ} {2.2|هُوَّة.}
+LA: {1.1|btiballish} {2.1|tiḥfur} {2.2|huwwe.}
+
+# explore_begin_untransforming
+EN: {1.1|You begin} {2.1|untransforming.}
+AR: {1.1|بْتِبَلِّشْ} {2.1|تِرْجَعْ} {2.1|لِشَكْلَكْ.}
+LA: {1.1|btiballish} {2.1|tirjaʿ} {2.1|li-shaklak.}
+
+# explore_begin_transforming
+EN: {1.1|You begin} {2.1|transforming.}
+AR: {1.1|بْتِبَلِّشْ} {2.1|تِتْحَوَّلْ.}
+LA: {1.1|btiballish} {2.1|titḥawwal.}
+
+# explore_continue_untransforming
+EN: {1.1|You continue} {2.1|untransforming.}
+AR: {1.1|بْتِكَمِّلْ} {2.1|تِرْجَعْ} {2.1|لِشَكْلَكْ.}
+LA: {1.1|btikammil} {2.1|tirjaʿ} {2.1|li-shaklak.}
+
+# explore_continue_transforming
+EN: {1.1|You continue} {2.1|transforming.}
+AR: {1.1|بْتِكَمِّلْ} {2.1|تِتْحَوَّلْ.}
+LA: {1.1|btikammil} {2.1|titḥawwal.}
+
+# explore_finish_memorising
+EN: {1.1|You finish} {2.1|memorising.}
+AR: {1.1|بْتِخَلِّصْ} {2.1|حِفْظْ.}
+LA: {1.1|btikhalliṣ} {2.1|ḥifẓ.}
+
+# explore_finish_rock_merge
+EN: {1.1|You finish} {2.1|merging} {2.2|with} {2.3|the rock.}
+AR: {1.1|بْتِخَلِّصْ} {2.1|اِنْدِمَاجْ} {2.2|مَعَ} {2.3|الصَّخْرَة.}
+LA: {1.1|btikhalliṣ} {2.1|indimāj} {2.2|maʿ} {2.3|iṣ-ṣakhra.}
+
+# explore_new_other_side_turn_back
+EN: {1.3|...yet} {1.1|there is something} {1.2|new} {2.0|on the} {2.2|other} {2.1|side.} {3.1|You} {3.2|quickly} {3.1|turn back.}
+AR: {1.3|...بَسّْ} {1.1|فِي} {1.1|إِشِي} {1.2|جْدِيدْ} {2.1|عَالْجِهَة} {2.2|الثَّانْيَة.} {3.1|بْتِرْجَعْ} {3.2|بِسُرْعَة.}
+LA: {1.3|...bass} {1.1|fī} {1.1|ishi} {1.2|jdīd} {2.1|ʿal-jiha} {2.2|ith-thānye.} {3.1|btirjaʿ} {3.2|bi-surʿa.}
+
+# explore_way_blocked_turn_back
+EN: {1.1|...and sense} {1.2|your way} {1.3|blocked.} {2.1|You} {2.2|quickly} {2.1|turn back.}
+AR: {1.1|...وْبِتِحِسّْ} {1.0|إِنُّهْ} {1.2|طَرِيقَكْ} {1.3|مَسْدُودْ.} {2.1|بْتِرْجَعْ} {2.2|بِسُرْعَة.}
+LA: {1.1|...w-btiḥiss} {1.0|innu} {1.2|ṭarīqak} {1.3|masdūd.} {2.1|btirjaʿ} {2.2|bi-surʿa.}
+
+# explore_monster_nearby
+EN: {1.1|You sense} {2.1|a monster} {3.1|nearby.}
+AR: {1.1|بْتِحِسّْ} {2.1|بِوَحْشْ} {3.1|قَرِيبْ.}
+LA: {1.1|btiḥiss} {2.1|bi-waḥsh} {3.1|qarīb.}
+
+# explore_hostile_presence
+EN: {1.1|You sense} {2.0|a} {2.2|hostile} {2.1|presence.}
+AR: {1.1|بْتِحِسّْ} {2.1|بِوُجُودْ} {2.2|عَدَائِيّ.}
+LA: {1.1|btiḥiss} {2.1|bi-wujūd} {2.2|ʿadāʾi.}
+
+# explore_air_vortex
+EN: {1.0|A} {1.3|huge} {1.1|vortex} {1.2|of air} {2.1|appears!}
+AR: {1.1|دَوَّامَة} {1.2|هَوَا} {1.3|ضَخْمَة} {2.1|بْتِظْهَرْ!}
+LA: {1.1|dawwāmat} {1.2|hawa} {1.3|ḍakhme} {2.1|btiẓhar!}
+
+# explore_zot_power_invoked
+EN: {1.1|The power} {1.2|of Zot} {2.1|is invoked} {3.1|against you!}
+AR: {1.1|قُوَّة} {1.2|زُوتْ} {2.1|بْيِتِمّْ} {2.1|اِسْتِدْعَاؤْهَا} {3.1|ضِدَّكْ!}
+LA: {1.1|quwwat} {1.2|Zōt} {2.1|byitimm} {2.1|istidʿāʾha} {3.1|ḍiddak!}
+
+# explore_golubria_passage
+EN: {1.1|You enter} {2.1|the passage} {2.2|of Golubria.}
+AR: {1.1|بْتْفُوتْ} {2.1|مَمَرّْ} {2.2|غُولُوبْرِيَا.}
+LA: {1.1|btfūt} {2.1|mamarr} {2.2|Golubria.}
+
+# explore_dispersal_trap
+EN: {1.1|You enter} {2.0|a} {2.2|dispersal} {2.1|trap!}
+AR: {1.1|بْتْفُوتْ} {2.1|بِفَخّْ} {2.2|تَشْتِيتْ!}
+LA: {1.1|btfūt} {2.1|bi-fakhkh} {2.2|tashtīt!}
+
+# explore_teleport_trap
+EN: {1.1|You enter} {2.0|a} {2.2|teleport} {2.1|trap!}
+AR: {1.1|بْتْفُوتْ} {2.1|بِفَخّْ} {2.2|اِنْتِقَالْ!}
+LA: {1.1|btfūt} {2.1|bi-fakhkh} {2.2|intiqāl!}
+
+# explore_teleport_trap_disappears
+EN: {1.2|The teleport} {1.1|trap} {2.1|disappears.}
+AR: {1.1|فَخّْ} {1.2|الِانْتِقَالْ} {2.1|بْيِخْتِفِي.}
+LA: {1.1|fakhkh} {1.2|il-intiqāl} {2.1|byikhtifi.}
+
+# explore_tyrant_trap
+EN: {1.1|You enter} {2.0|a} {2.2|tyrant's} {2.1|trap.}
+AR: {1.1|بْتْفُوتْ} {2.1|بِفَخّْ} {2.2|طَاغْيَة.}
+LA: {1.1|btfūt} {2.1|bi-fakhkh} {2.2|ṭāghye.}
+
+# explore_strength_siphoned
+EN: {1.1|Your strength} {1.2|is siphoned away,} {2.1|and you feel} {3.1|your attacks} {3.2|grow feeble!}
+AR: {1.1|قُوَّتَكْ} {1.2|بْتِنْسَحَبْ،} {2.1|وْبِتِحِسّْ} {3.1|هَجَمَاتَكْ} {3.2|بْتِضْعَفْ!}
+LA: {1.1|quwwatak} {1.2|btinsaḥab,} {2.1|w-btiḥiss} {3.1|hajamātak} {3.2|btiḍʿaf!}
+
+# explore_archmage_trap
+EN: {1.1|You enter} {2.0|an} {2.2|archmage's} {2.1|trap.}
+AR: {1.1|بْتْفُوتْ} {2.1|بِفَخّْ} {2.2|سَاحِرْ} {2.2|أَعْظَمْ.}
+LA: {1.1|btfūt} {2.1|bi-fakhkh} {2.2|sāḥir} {2.2|aʿẓam.}
+
+# explore_power_siphoned
+EN: {1.1|Your power} {2.1|is siphoned away!}
+AR: {1.1|قُوَّتَكْ} {2.1|بْتِنْسَحَبْ!}
+LA: {1.1|quwwatak} {2.1|btinsaḥab!}
+
+# explore_harlequin_trap
+EN: {1.1|You enter} {2.0|a} {2.2|harlequin's} {2.1|trap.}
+AR: {1.1|بْتْفُوتْ} {2.1|بِفَخّْ} {2.2|الْمُهَرِّجْ.}
+LA: {1.1|btfūt} {2.1|bi-fakhkh} {2.2|il-muharrij.}
+
+# explore_divine_disapproval
+EN: {1.1|You feel} {2.1|a twinge} {3.3|of} {3.2|divine} {3.1|disapproval.}
+AR: {1.1|بْتِحِسّْ} {2.1|بِوَخْزَة} {3.3|مِنْ} {3.1|سَخَطْ} {3.2|إِلَاهِيّ.}
+LA: {1.1|btiḥiss} {2.1|bi-wakhze} {3.3|min} {3.1|sakhaṭ} {3.2|ilāhi.}
+
+# explore_devourer_trap
+EN: {1.1|You enter} {2.0|a} {2.2|devourer's} {2.1|trap.}
+AR: {1.1|بْتْفُوتْ} {2.1|بِفَخّْ} {2.2|الْمُلْتَهِمْ.}
+LA: {1.1|btfūt} {2.1|bi-fakhkh} {2.2|il-multahim.}
+
+# explore_alarm_set_off
+EN: {1.1|You set off} {2.1|the alarm!}
+AR: {1.1|بْتِشَغِّلْ} {2.1|الْإِنْذَارْ!}
+LA: {1.1|btishaghghil} {2.1|il-indhār!}
+
+# explore_alarm_trap_silent
+EN: {1.1|The} {1.2|alarm} {1.1|trap} {1.3|vibrates} {1.4|slightly,} {2.1|failing to make} {2.2|a sound.}
+AR: {1.1|فَخّْ} {1.2|الْإِنْذَارْ} {1.3|بْيِرْتِجّْ} {1.4|شْوَيّ،} {2.0|بَسّْ} {2.1|مَا} {2.1|بْيِطْلَعْ} {2.2|صَوْتْ.}
+LA: {1.1|fakhkh} {1.2|il-indhār} {1.3|byirtijj} {1.4|shwayy,} {2.0|bass} {2.1|mā} {2.1|byiṭlaʿ} {2.2|ṣawt.}
+
+# explore_net_launched
+EN: {1.1|Something} {2.1|launches} {2.2|a net} {3.1|on you.}
+AR: {1.1|إِشِي} {2.1|بْيِرْمِي} {2.2|شَبَكَة} {3.1|عَلَيْكْ.}
+LA: {1.1|ishi} {2.1|byirmi} {2.2|shabake} {3.1|ʿalēk.}
+
+# explore_trigger_net_trap
+EN: {1.1|You trigger} {2.0|a} {2.2|net} {2.1|trap.}
+AR: {1.1|بْتِشَغِّلْ} {2.1|فَخّْ} {2.2|شَبَكَة.}
+LA: {1.1|btishaghghil} {2.1|fakhkh} {2.2|shabake.}
+
+# explore_avoid_net
+EN: {1.1|You avoid} {2.1|being caught} {3.1|in a net.}
+AR: {1.1|بْتِتْجَنَّبْ} {2.1|تِنْمَسِكْ} {3.1|بِالشَّبَكَة.}
+LA: {1.1|btitjannab} {2.1|tinmasik} {3.1|bish-shabake.}
+
+# explore_web_pick_way
+EN: {1.1|You pick your way} {1.2|through} {2.1|the web.}
+AR: {1.1|بْتِمْشِي} {1.1|بِحَذَرْ} {1.2|مِنْ} {1.2|خْلَالْ} {2.1|الشَّبَكَة.}
+LA: {1.1|btimshi} {1.1|bi-ḥadhar} {1.2|min} {1.2|khlāl} {2.1|ish-shabake.}
+
+# explore_web_catches_something
+EN: {1.0|A} {1.1|web} {1.2|moves} {1.3|frantically} {2.4|as} {2.1|something} {2.2|is caught} {2.3|in it!}
+AR: {1.1|شَبَكَة} {1.2|بْتِتْحَرَّكْ} {1.3|بِجُنُونْ} {2.4|لَمَّا} {2.1|إِشِي} {2.2|بْيِنْمَسِكْ} {2.3|فِيهَا!}
+LA: {1.1|shabake} {1.2|btitḥarrak} {1.3|bi-junūn} {2.4|lamma} {2.1|ishi} {2.2|byinmasik} {2.3|fīha!}
+
+# explore_zot_trap
+EN: {1.1|You enter} {2.2|the Zot} {2.1|trap.}
+AR: {1.1|بْتْفُوتْ} {2.1|بِفَخّْ} {2.2|زُوتْ.}
+LA: {1.1|btfūt} {2.1|bi-fakhkh} {2.2|Zōt.}
+
+# explore_hear_zot
+EN: {1.1|You hear} {2.0|a} {2.2|loud} {2.1|"Zot"!}
+AR: {1.1|بْتِسْمَعْ} {2.0|صَرْخَة} {2.1|"زُوتْ"} {2.2|عَالْيَة!}
+LA: {1.1|btismaʿ} {2.0|ṣarkha} {2.1|"Zōt"} {2.2|ʿālye!}
+
+# explore_alarm_wail
+EN: {1.3|With a} {1.2|horrendous} {1.1|wail,} {2.0|an} {2.1|alarm} {2.2|goes off!}
+AR: {1.3|مَعْ} {1.1|عَوِيلْ} {1.2|مُرَعِّبْ،} {2.1|الْإِنْذَارْ} {2.2|بْيِشْتَغِلْ!}
+LA: {1.3|maʿ} {1.1|ʿawīl} {1.2|muraʿʿib,} {2.1|il-indhār} {2.2|byishtaghil!}
+
+# explore_caught_web
+EN: {1.1|You are caught} {2.1|in a web!}
+AR: {1.1|اِنْمَسَكْتْ} {2.1|بِشَبَكَة!}
+LA: {1.1|inmasakt} {2.1|bi-shabake!}
+
+# explore_entangled_net
+EN: {1.1|You become entangled} {2.1|in the net!}
+AR: {1.1|بْتِتْشَابَكْ} {2.1|بِالشَّبَكَة!}
+LA: {1.1|btitashābak} {2.1|bish-shabake!}
+
+# explore_something_caught_net
+EN: {1.1|Something} {1.2|gets caught} {2.1|in the net!}
+AR: {1.1|إِشِي} {1.2|بْيِنْمَسِكْ} {2.1|بِالشَّبَكَة!}
+LA: {1.1|ishi} {1.2|byinmasik} {2.1|bish-shabake!}
+
+# explore_struggle_web
+EN: {1.1|You struggle} {2.3|to} {2.1|detach} {2.2|yourself} {3.1|from} {3.2|the web.}
+AR: {1.1|بْتِجَاهِدْ} {2.3|عَشَانْ} {2.1|تْفُكّْ} {2.2|حَالَكْ} {3.1|مِنَ} {3.2|الشَّبَكَة.}
+LA: {1.1|btijāhid} {2.3|ʿashān} {2.1|tfukk} {2.2|ḥālak} {3.1|min} {3.2|ish-shabake.}
+
+# explore_disentangle
+EN: {1.1|You disentangle} {1.2|yourself.}
+AR: {1.1|بْتْفُكّْ} {1.2|حَالَكْ.}
+LA: {1.1|btfukk} {1.2|ḥālak.}
+
+# explore_net_gash
+EN: {1.1|You tear} {2.0|a} {2.2|large} {2.1|gash} {3.1|into the net.}
+AR: {1.1|بْتِشُقّْ} {2.1|شَقّْ} {2.2|كْبِيرْ} {3.1|بِالشَّبَكَة.}
+LA: {1.1|btishuqq} {2.1|shaqq} {2.2|kbīr} {3.1|bish-shabake.}
+
+# explore_struggle_net
+EN: {1.1|You struggle} {2.1|against} {2.2|the net.}
+AR: {1.1|بْتِجَاهِدْ} {2.1|ضِدّْ} {2.2|الشَّبَكَة.}
+LA: {1.1|btijāhid} {2.1|ḍidd} {2.2|ish-shabake.}
+
+# explore_feel_light
+EN: {1.1|You feel} {2.0|rather} {2.1|light.}
+AR: {1.1|بْتِحِسّْ} {2.0|حَالَكْ} {2.1|خَفِيفْ.}
+LA: {1.1|btiḥiss} {2.0|ḥālak} {2.1|khafīf.}
+
+# explore_mutagenic_buildup
+EN: {1.1|You feel} {2.1|a build-up} {3.0|of} {3.2|mutagenic} {3.1|energy.}
+AR: {1.1|بْتِحِسّْ} {2.1|بِتَرَاكُمْ} {3.1|طَاقَة} {3.2|مُطَفِّرَة.}
+LA: {1.1|btiḥiss} {2.1|bi-tarākum} {3.1|ṭāqa} {3.2|muṭaffira.}
+
+# explore_malign_power_afflicts
+EN: {1.1|You feel} {2.0|a} {2.2|malign} {2.1|power} {3.1|afflict you.}
+AR: {1.1|بْتِحِسّْ} {2.1|بِقُوَّة} {2.2|شِرِّيرَة} {3.1|بْتِصِيبَكْ.}
+LA: {1.1|btiḥiss} {2.1|bi-quwwe} {2.2|shirrīra} {3.1|btiṣībak.}
+
+# explore_ready_rampage
+EN: {1.1|You feel} {1.2|ready} {2.1|to rampage} {2.2|towards enemies.}
+AR: {1.1|بْتِحِسّْ} {1.0|حَالَكْ} {1.2|جَاهِزْ} {2.1|تِنْدَفِعْ} {2.2|عَالْأَعْدَا.}
+LA: {1.1|btiḥiss} {1.0|ḥālak} {1.2|jāhiz} {2.1|tindafiʿ} {2.2|ʿal-aʿda.}
+
+# explore_lacking_power
+EN: {1.1|You feel} {2.3|strangely} {2.1|lacking in} {2.2|power.}
+AR: {1.1|بْتِحِسّْ} {2.0|إِنَّكْ} {2.1|نَاقْصَكْ} {2.2|قُوَّة} {2.3|بِشَكْلْ} {2.3|غَرِيبْ.}
+LA: {1.1|btiḥiss} {2.0|innak} {2.1|nāqṣak} {2.2|quwwe} {2.3|bi-shakl} {2.3|gharīb.}
+
+# explore_feel_powerful
+EN: {1.1|You feel} {2.1|powerful.}
+AR: {1.1|بْتِحِسّْ} {2.0|حَالَكْ} {2.1|قَوِيّ.}
+LA: {1.1|btiḥiss} {2.0|ḥālak} {2.1|qawi.}
+
+# explore_no_longer_rampage
+EN: {1.2|You} {1.1|no longer} {1.2|feel} {1.3|able} {2.1|to rampage} {2.2|towards enemies.}
+AR: {1.1|مَا} {1.1|عَادْ} {1.2|بْتِحِسّْ} {1.0|إِنَّكْ} {1.3|قَادِرْ} {2.1|تِنْدَفِعْ} {2.2|عَالْأَعْدَا.}
+LA: {1.1|mā} {1.1|ʿād} {1.2|btiḥiss} {1.0|innak} {1.3|qādir} {2.1|tindafiʿ} {2.2|ʿal-aʿda.}
+
+# explore_feel_numb
+EN: {1.1|You feel} {2.2|strangely} {2.1|numb.}
+AR: {1.1|بْتِحِسّْ} {2.0|حَالَكْ} {2.1|مْخَدَّرْ} {2.2|بِشَكْلْ} {2.2|غَرِيبْ.}
+LA: {1.1|btiḥiss} {2.0|ḥālak} {2.1|mkhaddar} {2.2|bi-shakl} {2.2|gharīb.}
+
+# explore_mutagenic_body_flood
+EN: {1.2|Mutagenic} {1.1|energies} {2.1|flood into} {2.2|your body!}
+AR: {1.1|طَاقَاتْ} {1.2|مُطَفِّرَة} {2.1|بْتِغْمُرْ} {2.2|جِسْمَكْ!}
+LA: {1.1|ṭāqāt} {1.2|muṭaffira} {2.1|btighmur} {2.2|jismak!}
+
+# explore_sparks_fly
+EN: {1.1|You see} {2.1|sparks} {2.2|fly.}
+AR: {1.1|بْتْشُوفْ} {2.1|شَرَرْ} {2.2|بْيِطِيرْ.}
+LA: {1.1|btshūf} {2.1|sharar} {2.2|byiṭīr.}
+
+# explore_sense_dread
+EN: {1.1|You feel} {2.1|a sense of dread.}
+AR: {1.1|بْتِحِسّْ} {2.1|بِرُعْبْ.}
+LA: {1.1|btiḥiss} {2.1|bi-ruʿb.}
+
+# explore_ineptitude
+EN: {1.1|You have} {2.1|a feeling} {2.2|of ineptitude.}
+AR: {1.1|عِنْدَكْ} {2.1|إِحْسَاسْ} {2.2|بِالْعَجْزْ.}
+LA: {1.1|ʿindak} {2.1|iḥsās} {2.2|bil-ʿajz.}
+
+# explore_force_fails_suppress_magic
+EN: {1.1|You feel} {2.1|a force} {2.2|failing} {3.1|to suppress} {3.2|your magic.}
+AR: {1.1|بْتِحِسّْ} {2.1|بِقُوَّة} {2.2|بْتِفْشَلْ} {3.1|تْكَبِّتْ} {3.2|سِحْرَكْ.}
+LA: {1.1|btiḥiss} {2.1|bi-quwwe} {2.2|btifshal} {3.1|tkabbit} {3.2|siḥrak.}
+
+# explore_magic_leaves
+EN: {1.1|You feel} {2.1|magic} {2.2|leave you.}
+AR: {1.1|بْتِحِسّْ} {2.1|السِّحْرْ} {2.2|بْيِتْرُكْكْ.}
+LA: {1.1|btiḥiss} {2.1|is-siḥr} {2.2|byitrukak.}
+
+# explore_space_warps_around
+EN: {1.1|Space} {1.2|warps} {2.1|around you} {3.1|for a moment!}
+AR: {1.1|الْمَكَانْ} {1.2|بْيِلْتَوِي} {2.1|حَوَالَيْكْ} {3.1|لِلَحْظَة!}
+LA: {1.1|il-makān} {1.2|byiltawi} {2.1|ḥawālēk} {3.1|li-laḥẓa!}
+
+# explore_weapon_eager
+EN: {1.1|Your weapon} {2.1|gleams} {2.2|with eagerness.}
+AR: {1.1|سِلَاحَكْ} {2.1|بْيِلْمَعْ} {2.2|بِلَهْفَة.}
+LA: {1.1|silāḥak} {2.1|byilmaʿ} {2.2|bi-lahfe.}
+
+# explore_baleful_cunning
+EN: {1.1|You feel} {2.0|a} {2.2|baleful} {2.1|cunning.}
+AR: {1.1|بْتِحِسّْ} {2.1|بِمَكْرْ} {2.2|خَبِيثْ.}
+LA: {1.1|btiḥiss} {2.1|bi-makr} {2.2|khabīth.}
+
+# explore_dread_subsides
+EN: {1.1|You feel} {2.2|the dreadful} {2.1|sensation} {3.1|subside.}
+AR: {1.1|بْتِحِسّْ} {2.1|الْإِحْسَاسْ} {2.2|الْمُرَعِّبْ} {3.1|بْيِهْدَى.}
+LA: {1.1|btiḥiss} {2.1|il-iḥsās} {2.2|il-muraʿʿib} {3.1|byihda.}
+
+# explore_magic_returns
+EN: {1.1|You feel} {2.1|magic} {2.2|returning to you.}
+AR: {1.1|بْتِحِسّْ} {2.1|السِّحْرْ} {2.2|بْيِرْجَعْلَكْ.}
+LA: {1.1|btiḥiss} {2.1|is-siḥr} {2.2|byirjaʿlak.}
+
+# explore_feel_meek
+EN: {1.1|You feel} {2.2|very} {2.1|meek.}
+AR: {1.1|بْتِحِسّْ} {2.0|حَالَكْ} {2.1|وَدِيعْ} {2.2|كْثِيرْ.}
+LA: {1.1|btiḥiss} {2.0|ḥālak} {2.1|wadīʿ} {2.2|kthīr.}
+
+# explore_feel_guileless
+EN: {1.1|You feel} {2.1|guileless.}
+AR: {1.1|بْتِحِسّْ} {2.1|حَالَكْ} {2.1|بَدُونْ} {2.1|مَكْرْ.}
+LA: {1.1|btiḥiss} {2.1|ḥālak} {2.1|bidūn} {2.1|makr.}
+
+# explore_power_protective_spirit
+EN: {1.1|You feel} {2.1|your power} {2.2|drawn} {3.0|to a} {3.2|protective} {3.1|spirit.}
+AR: {1.1|بْتِحِسّْ} {2.1|قُوَّتَكْ} {2.2|بْتِنْسَحَبْ} {3.1|لِرُوحْ} {3.2|حَامْيَة.}
+LA: {1.1|btiḥiss} {2.1|quwwatak} {2.2|btinsaḥab} {3.1|li-rūḥ} {3.2|ḥāmye.}
+
+# explore_magic_health_link
+EN: {1.1|Now} {1.2|linked} {1.3|to your health,} {2.1|your magic} {2.2|stops} {2.3|regenerating.}
+AR: {1.1|هَسَّا} {1.0|بَعْدْ} {1.0|مَا} {1.2|اِرْتَبَطْ} {1.3|بِصِحَّتَكْ،} {2.1|سِحْرَكْ} {2.2|بْيِبَطِّلْ} {2.3|يِتْجَدَّدْ.}
+LA: {1.1|hassa} {1.0|baʿd} {1.0|mā} {1.2|irtabaṭ} {1.3|bi-ṣiḥḥatak,} {2.1|siḥrak} {2.2|byibaṭṭil} {2.3|yitjaddad.}
+
+# explore_powerless_spirit
+EN: {1.1|You feel} {2.1|the presence} {3.0|of a} {3.2|powerless} {3.1|spirit.}
+AR: {1.1|بْتِحِسّْ} {2.1|بِوُجُودْ} {3.1|رُوحْ} {3.2|بِلَا} {3.2|قُوَّة.}
+LA: {1.1|btiḥiss} {2.1|bi-wujūd} {3.1|rūḥ} {3.2|bilā} {3.2|quwwe.}
+
+# explore_spirits_watch
+EN: {1.1|You feel} {2.1|spirits} {2.2|watching over you.}
+AR: {1.1|بْتِحِسّْ} {2.1|بِأَرْوَاحْ} {2.2|بْتِرْعَاكْ.}
+LA: {1.1|btiḥiss} {2.1|bi-arwāḥ} {2.2|btirʿāk.}
+
+# explore_resist_fire
+EN: {1.1|You feel} {2.1|resistant} {2.2|to fire.}
+AR: {1.1|بْتِحِسّْ} {2.0|إِنَّكْ} {2.1|مْقَاوِمْ} {2.2|لِلنَّارْ.}
+LA: {1.1|btiḥiss} {2.0|innak} {2.1|mqāwim} {2.2|lin-nār.}
+
+# explore_resist_cold
+EN: {1.1|You feel} {2.1|resistant} {2.2|to cold.}
+AR: {1.1|بْتِحِسّْ} {2.0|إِنَّكْ} {2.1|مْقَاوِمْ} {2.2|لِلْبَرْدْ.}
+LA: {1.1|btiḥiss} {2.0|innak} {2.1|mqāwim} {2.2|lil-bard.}
+
+# explore_resist_poison
+EN: {1.1|You feel} {2.1|resistant} {2.2|to poison.}
+AR: {1.1|بْتِحِسّْ} {2.0|إِنَّكْ} {2.1|مْقَاوِمْ} {2.2|لِلسُّمّْ.}
+LA: {1.1|btiḥiss} {2.0|innak} {2.1|mqāwim} {2.2|lis-summ.}
+
+# explore_perceptive
+EN: {1.1|You feel} {2.1|perceptive.}
+AR: {1.1|بْتِحِسّْ} {2.1|حَوَاسَّكْ} {2.1|أَقْوَى.}
+LA: {1.1|btiḥiss} {2.1|ḥawāssak} {2.1|aqwa.}
+
+# explore_transparent_moment
+EN: {1.1|You become} {1.2|transparent} {2.1|for a moment.}
+AR: {1.1|بْتِصِيرْ} {1.2|شَفَّافْ} {2.1|لِلَحْظَة.}
+LA: {1.1|btiṣīr} {1.2|shaffāf} {2.1|li-laḥẓa.}
+
+# explore_ponderous
+EN: {1.1|You feel} {2.0|rather} {2.1|ponderous.}
+AR: {1.1|بْتِحِسّْ} {2.0|حَالَكْ} {2.1|ثَقِيلْ.}
+LA: {1.1|btiḥiss} {2.0|ḥālak} {2.1|thaqīl.}
+
+# explore_strong_willed
+EN: {1.1|You feel} {2.1|strong-willed.}
+AR: {1.1|بْتِحِسّْ} {2.1|إِرَادْتَكْ} {2.1|قَوِيَّة.}
+LA: {1.1|btiḥiss} {2.1|irādtak} {2.1|qawiyye.}
+
+# explore_protected
+EN: {1.1|You feel} {2.1|protected.}
+AR: {1.1|بْتِحِسّْ} {2.1|حَالَكْ} {2.1|مَحْمِيّ.}
+LA: {1.1|btiḥiss} {2.1|ḥālak} {2.1|maḥmi.}
+
+# explore_stealthy
+EN: {1.1|You feel} {2.1|stealthy.}
+AR: {1.1|بْتِحِسّْ} {2.1|حَالَكْ} {2.1|خَفِيّ.}
+LA: {1.1|btiḥiss} {2.1|ḥālak} {2.1|khafi.}
+
+# explore_temperature_resist
+EN: {1.1|You feel} {2.1|resistant} {2.3|to extremes} {2.2|of temperature.}
+AR: {1.1|بْتِحِسّْ} {2.0|إِنَّكْ} {2.1|مْقَاوِمْ} {2.2|لِلْحَرّْ} {2.2|وَالْبَرْدْ} {2.3|الشَّدِيدْ.}
+LA: {1.1|btiḥiss} {2.0|innak} {2.1|mqāwim} {2.2|lil-ḥarr} {2.2|wal-bard} {2.3|ish-shadīd.}
+
+# explore_negative_energy_protected
+EN: {1.1|You feel} {2.2|more} {2.1|protected} {3.3|from} {3.2|negative} {3.1|energy.}
+AR: {1.1|بْتِحِسّْ} {2.0|حَالَكْ} {2.1|مَحْمِيّ} {2.2|أَكْثَرْ} {3.3|مِنَ} {3.1|الطَّاقَة} {3.2|السَّلْبِيَّة.}
+LA: {1.1|btiḥiss} {2.0|ḥālak} {2.1|maḥmi} {2.2|akthar} {3.3|min} {3.1|iṭ-ṭāqa} {3.2|is-salbiyye.}
+
+# explore_aim_steady
+EN: {1.1|You feel} {2.2|that} {2.1|your aim} {3.1|is} {3.2|more steady.}
+AR: {1.1|بْتِحِسّْ} {2.2|إِنَّهْ} {2.1|تَصْوِيبَكْ} {3.1|صَارْ} {3.2|أَثْبَتْ.}
+LA: {1.1|btiḥiss} {2.2|innu} {2.1|taṣwībak} {3.1|ṣār} {3.2|athbat.}
+
+# explore_repulsion_field
+EN: {1.2|You} {1.1|are surrounded} {2.0|by a} {2.2|repulsion} {2.1|field.}
+AR: {1.1|بْيِحِيطْ} {1.2|فِيكْ} {2.1|حَقْلْ} {2.2|تَنَافُرْ.}
+LA: {1.1|byiḥīṭ} {1.2|fīk} {2.1|ḥaql} {2.2|tanāfur.}
+
+# explore_gets_dark
+EN: {1.1|It gets dark.}
+AR: {1.1|بْتِعْتِمْ.}
+LA: {1.1|btiʿtim.}
+
+# explore_less_fire_resist
+EN: {1.1|You feel} {2.1|less} {2.2|resistant} {2.3|to fire.}
+AR: {1.1|بْتِحِسّْ} {2.0|إِنَّكْ} {2.1|أَقَلّْ} {2.2|مْقَاوَمَة} {2.3|لِلنَّارْ.}
+LA: {1.1|btiḥiss} {2.0|innak} {2.1|aqall} {2.2|mqāwame} {2.3|lin-nār.}
+
+# explore_less_cold_resist
+EN: {1.1|You feel} {2.1|less} {2.2|resistant} {2.3|to cold.}
+AR: {1.1|بْتِحِسّْ} {2.0|إِنَّكْ} {2.1|أَقَلّْ} {2.2|مْقَاوَمَة} {2.3|لِلْبَرْدْ.}
+LA: {1.1|btiḥiss} {2.0|innak} {2.1|aqall} {2.2|mqāwame} {2.3|lil-bard.}
+
+# explore_no_poison_resist
+EN: {1.2|You} {1.1|no longer} {1.2|feel} {2.1|resistant} {2.2|to poison.}
+AR: {1.1|مَا} {1.1|عَادْ} {1.2|بْتِحِسّْ} {2.0|إِنَّكْ} {2.1|مْقَاوِمْ} {2.2|لِلسُّمّْ.}
+LA: {1.1|mā} {1.1|ʿād} {1.2|btiḥiss} {2.0|innak} {2.1|mqāwim} {2.2|lis-summ.}
+
+# explore_less_perceptive
+EN: {1.1|You feel} {2.2|less} {2.1|perceptive.}
+AR: {1.1|بْتِحِسّْ} {2.1|حَوَاسَّكْ} {2.2|أَضْعَفْ.}
+LA: {1.1|btiḥiss} {2.1|ḥawāssak} {2.2|aḍʿaf.}
+
+# explore_less_strong_willed
+EN: {1.1|You feel} {2.2|less} {2.1|strong-willed.}
+AR: {1.1|بْتِحِسّْ} {2.1|إِرَادْتَكْ} {2.2|أَضْعَفْ.}
+LA: {1.1|btiḥiss} {2.1|irādtak} {2.2|aḍʿaf.}
+
+# explore_less_protected
+EN: {1.1|You feel} {2.2|less} {2.1|protected.}
+AR: {1.1|بْتِحِسّْ} {2.1|حِمَايْتَكْ} {2.2|أَقَلّْ.}
+LA: {1.1|btiḥiss} {2.1|ḥimāytak} {2.2|aqall.}
+
+# explore_less_stealthy
+EN: {1.1|You feel} {2.1|less} {2.2|stealthy.}
+AR: {1.1|بْتِحِسّْ} {2.0|إِنَّكْ} {2.1|أَقَلّْ} {2.2|خَفَا.}
+LA: {1.1|btiḥiss} {2.0|innak} {2.1|aqall} {2.2|khafa.}
+
+# explore_hot_cold
+EN: {1.1|You feel} {2.1|hot} {2.2|and cold} {3.1|all} {3.2|over.}
+AR: {1.1|بْتِحِسّْ} {2.1|حَرّْ} {2.2|وْبَرْدْ} {3.1|بِكُلّْ} {3.2|جِسْمَكْ.}
+LA: {1.1|btiḥiss} {2.1|ḥarr} {2.2|w-bard} {3.1|bi-kull} {3.2|jismak.}
+
+# explore_strangely_alone
+EN: {1.1|You feel} {2.2|strangely} {2.1|alone.}
+AR: {1.1|بْتِحِسّْ} {2.0|حَالَكْ} {2.1|لَحَالَكْ} {2.2|بِشَكْلْ} {2.2|غَرِيبْ.}
+LA: {1.1|btiḥiss} {2.0|ḥālak} {2.1|la-ḥālak} {2.2|bi-shakl} {2.2|gharīb.}
+
+# explore_magic_regenerates
+EN: {1.1|Your magic} {2.1|begins} {2.2|regenerating} {3.1|once more.}
+AR: {1.1|سِحْرَكْ} {2.1|بْيِرْجَعْ} {2.2|يِتْجَدَّدْ} {3.1|مَرَّة} {3.1|ثَانْيَة.}
+LA: {1.1|siḥrak} {2.1|byirjaʿ} {2.2|yitjaddad} {3.1|marra} {3.1|thānye.}
+
+# explore_aim_unsteady
+EN: {1.1|Your aim} {2.1|is not} {2.3|that} {2.2|steady} {3.1|anymore.}
+AR: {1.1|تَصْوِيبَكْ} {2.1|مَشْ} {2.2|ثَابِتْ} {2.3|زَيّْ} {2.3|قَبْلْ} {3.1|بَعْدْ} {3.1|الْهَسَّا.}
+LA: {1.1|taṣwībak} {2.1|mish} {2.2|thābit} {2.3|zayy} {2.3|qabl} {3.1|baʿd} {3.1|il-hassa.}
+
+# explore_repulsion_haze_gone
+EN: {1.1|The haze} {2.0|of the} {2.2|repulsion} {2.1|field} {3.1|disappears.}
+AR: {1.1|ضَبَابْ} {2.1|حَقْلْ} {2.2|التَّنَافُرْ} {3.1|بْيِخْتِفِي.}
+LA: {1.1|ḍabāb} {2.1|ḥaql} {2.2|it-tanāfur} {3.1|byikhtifi.}
+
+# explore_dungeon_light_normal
+EN: {1.2|The dungeon's} {1.1|light} {2.1|returns} {2.2|to normal.}
+AR: {1.1|ضَوّْ} {1.2|الدَّهْلِيزْ} {2.1|بْيِرْجَعْ} {2.2|طَبِيعِيّ.}
+LA: {1.1|ḍaww} {1.2|id-dahlīz} {2.1|byirjaʿ} {2.2|ṭabīʿi.}
+
+# explore_less_pious
+EN: {1.1|You feel} {2.2|less} {2.1|pious.}
+AR: {1.1|بْتِحِسّْ} {2.1|إِيمَانَكْ} {2.2|أَقَلّْ.}
+LA: {1.1|btiḥiss} {2.1|īmānak} {2.2|aqall.}
+
+# explore_shielding_aura
+EN: {1.1|You feel} {2.0|a} {2.2|shielding} {2.1|aura} {3.1|gather} {3.2|around you.}
+AR: {1.1|بْتِحِسّْ} {2.1|بِهَالَة} {2.2|حِمَايَة} {3.1|بْتِتْجَمَّعْ} {3.2|حَوَالَيْكْ.}
+LA: {1.1|btiḥiss} {2.1|bi-hālat} {2.2|ḥimāye} {3.1|btitjammaʿ} {3.2|ḥawālēk.}
+
+# explore_repel_foreign_magic
+EN: {1.1|You repel} {2.1|a surge} {3.0|of} {3.2|foreign} {3.1|magic.}
+AR: {1.1|بْتِصُدّْ} {2.1|مَوْجَة} {3.1|سِحْرْ} {3.2|غَرِيبْ.}
+LA: {1.1|btiṣudd} {2.1|mawje} {3.1|siḥr} {3.2|gharīb.}
+
+# explore_self_confidence
+EN: {1.1|You feel} {2.1|a surge} {3.0|of} {3.2|self-}{3.1|confidence.}
+AR: {1.1|بْتِحِسّْ} {2.1|بِمَوْجَة} {3.1|ثِقَة} {3.2|بِنَفْسَكْ.}
+LA: {1.1|btiḥiss} {2.1|bi-mawje} {3.1|thiqa} {3.2|bi-nafsak.}
+
+# explore_faith_full
+EN: {1.1|You} {1.2|already} {1.1|have} {2.1|all} {2.2|the faith} {3.1|you need.}
+AR: {1.1|عِنْدَكْ} {1.2|أَصْلًا} {2.1|كُلّْ} {2.2|الْإِيمَانْ} {3.0|اللِّي} {3.1|بْتِحْتَاجُهْ.}
+LA: {1.1|ʿindak} {1.2|aṣlan} {2.1|kull} {2.2|il-īmān} {3.0|illi} {3.1|btiḥtāju.}
+
+# explore_no_more_acrobatic
+EN: {1.1|You feel} {2.1|no more} {2.2|acrobatic} {3.1|than} {3.2|usual.}
+AR: {2.1|مَا} {1.1|بْتِحِسّْ} {2.0|حَالَكْ} {2.2|أَرْشَقْ} {3.1|مِنَ} {3.2|الْعَادَة.}
+LA: {2.1|mā} {1.1|btiḥiss} {2.0|ḥālak} {2.2|arshaq} {3.1|min} {3.2|il-ʿāde.}
+
+# explore_tumble_ready
+EN: {1.1|You feel} {1.2|ready} {2.1|to tumble} {2.2|and roll} {3.1|out} {3.2|of} {3.3|harm's way.}
+AR: {1.1|بْتِحِسّْ} {1.0|حَالَكْ} {1.2|جَاهِزْ} {2.1|تِتْشَقْلَبْ} {2.2|وْتِتْدَحْرَجْ} {3.1|بَعِيدْ} {3.2|عَنَ} {3.3|الْخَطَرْ.}
+LA: {1.1|btiḥiss} {1.0|ḥālak} {1.2|jāhiz} {2.1|titshaqlab} {2.2|w-titdaḥraj} {3.1|baʿīd} {3.2|ʿan} {3.3|il-khaṭar.}
+
+# explore_wild_power
+EN: {1.1|You feel} {2.0|a} {2.2|wild} {2.1|power.}
+AR: {1.1|بْتِحِسّْ} {2.1|بِقُوَّة} {2.2|مُتَوَحِّشَة.}
+LA: {1.1|btiḥiss} {2.1|bi-quwwe} {2.2|mutawaḥḥishe.}
+
+# explore_alchemy_understanding
+EN: {1.1|You feel} {2.0|a} {2.2|deeper} {2.1|understanding} {3.1|of alchemy.}
+AR: {1.1|بْتِحِسّْ} {2.1|بِفَهْمْ} {2.2|أَعْمَقْ} {3.1|لِلْخِيمْيَا.}
+LA: {1.1|btiḥiss} {2.1|bi-fahm} {2.2|aʿmaq} {3.1|lil-khīmya.}
+
+# explore_troubles_faster
+EN: {1.1|You feel} {1.2|as though} {2.1|your troubles} {3.1|will} {3.2|go away} {3.3|faster.}
+AR: {1.1|بْتِحِسّْ} {1.2|كَإِنُّهْ} {2.1|مَشَاكِلَكْ} {3.1|رَحْ} {3.2|تِرُوحْ} {3.3|أَسْرَعْ.}
+LA: {1.1|btiḥiss} {1.2|ka-innu} {2.1|mashākilak} {3.1|raḥ} {3.2|tirūḥ} {3.3|asraʿ.}
+
+# explore_space_warps_into
+EN: {1.1|Space} {1.2|warps} {2.1|into you!}
+AR: {1.1|الْمَكَانْ} {1.2|بْيِلْتَوِي} {2.1|لْجُوَّاتَكْ!}
+LA: {1.1|il-makān} {1.2|byiltawi} {2.1|l-juwwātak!}
+
+# explore_barbs_hurt_moving
+EN: {1.2|The barbed} {1.1|spikes} {1.3|dig} {1.5|painfully} {1.4|into your body} {2.1|as you} {2.2|move.}
+AR: {1.1|الشَّوْكْ} {1.2|الْمُسَنَّنْ} {1.3|بْيِغْرَزْ} {1.4|بِجِسْمَكْ} {1.5|بِوَجَعْ} {2.1|وِإِنْتَ} {2.2|بْتِتْحَرَّكْ.}
+LA: {1.1|ish-shawk} {1.2|il-musannan} {1.3|byighraz} {1.4|bi-jismak} {1.5|bi-wajaʿ} {2.1|w-inta} {2.2|btitḥarrak.}
+
+# explore_icy_armour_breaks
+EN: {1.1|Your} {1.2|icy} {1.1|armour} {1.3|cracks} {1.4|and falls away} {2.1|as} {2.2|you move.}
+AR: {1.1|دِرْعَكْ} {1.2|الْمُثَلَّجْ} {1.3|بْيِتْشَقَّقْ} {1.4|وْبِيُوقَعْ} {2.1|لَمَّا} {2.2|بْتِتْحَرَّكْ.}
+LA: {1.1|dirʿak} {1.2|il-muthallaj} {1.3|byitshaqqaq} {1.4|w-byūqaʿ} {2.1|lamma} {2.2|btitḥarrak.}
+
+# explore_ramparts_melt
+EN: {1.2|The frozen} {1.1|ramparts} {1.3|melt away} {2.1|as} {2.2|you move.}
+AR: {1.1|الْمَتَارِيسْ} {1.2|الْمُجَمَّدَة} {1.3|بْتِذُوبْ} {2.1|لَمَّا} {2.2|بْتِتْحَرَّكْ.}
+LA: {1.1|il-matārīs} {1.2|il-mujammade} {1.3|btidhūb} {2.1|lamma} {2.2|btitḥarrak.}
+
+# explore_broken_cannot_close_bang
+EN: {1.1|It}{1.0|'s} {1.2|broken} {2.1|and can't} {2.2|be closed!}
+AR: {1.1|هُوَّ} {1.2|مَكْسُورْ} {2.1|وْمَا} {2.2|بْيِتْسَكَّرْ!}
+LA: {1.1|huwwa} {1.2|maksūr} {2.1|w-mā} {2.2|byitsakkar!}
+
+# explore_weave_solar_ember
+EN: {1.1|You weave} {1.3|more} {1.2|energy} {2.1|into your} {2.2|solar} {2.1|ember.}
+AR: {1.1|بْتِنْسُجْ} {1.2|طَاقَة} {1.3|أَكْثَرْ} {2.1|بِجَمْرَتَكْ} {2.2|الشَّمْسِيَّة.}
+LA: {1.1|btinsuj} {1.2|ṭāqa} {1.3|akthar} {2.1|bi-jamratak} {2.2|ish-shamsiyye.}
+
+# explore_rocket_blocked
+EN: {1.1|In a burst} {1.2|of heat} {1.3|and light,} {1.4|you rocket} {1.6|briefly} {1.5|upward...} {2.1|but} {2.2|you can't} {2.3|rise} {2.4|from} {2.5|here.}
+AR: {1.1|بِانْفِجَارْ} {1.2|حَرَارَة} {1.3|وْضَوّْ،} {1.4|بْتِنْطَلِقْ} {1.5|لَفُوقْ} {1.6|شْوَيّ...} {2.1|بَسّْ} {2.2|مَا} {2.2|بْتِقْدَرْ} {2.3|تِطْلَعْ} {2.4|مِنْ} {2.5|هُونْ.}
+LA: {1.1|bi-infijār} {1.2|ḥarāra} {1.3|w-ḍaww,} {1.4|btinṭaliq} {1.5|la-fōq} {1.6|shwayy...} {2.1|bass} {2.2|mā} {2.2|btiqdar} {2.3|tiṭlaʿ} {2.4|min} {2.5|hōn.}
+
+# explore_cacophony_subsides
+EN: {1.1|Your cacophony} {1.2|subsides} {2.1|as} {2.2|you depart} {2.3|the area.}
+AR: {1.1|ضَجِيجَكْ} {1.2|بْيِهْدَى} {2.1|لَمَّا} {2.2|بْتِتْرُكْ} {2.3|الْمِنْطَقَة.}
+LA: {1.1|ḍajījak} {1.2|byihda} {2.1|lamma} {2.2|btitruk} {2.3|il-minṭaqa.}
+
+# explore_hell_thanks
+EN: {1.1|Thank you} {1.2|for visiting} {1.3|Hell.} {2.0|Please} {2.1|come again} {2.2|soon.}
+AR: {1.1|شُكْرًا} {1.2|عَزِيَارْتَكْ} {1.3|لِلْجَحِيمْ.} {2.1|اِرْجَعْلْنَا} {2.2|قَرِيبْ.}
+LA: {1.1|shukran} {1.2|ʿa-ziyārtak} {1.3|lil-jaḥīm.} {2.1|irjaʿlna} {2.2|qarīb.}
+
+# explore_zot_branch_warning
+EN: {1.1|Zot} {1.0|already} {1.2|knows} {1.3|this place} {1.4|too well.} {2.1|Descend} {2.2|or} {2.3|flee} {2.4|this branch!}
+AR: {1.1|زُوتْ} {1.2|بَعْرَفْ} {1.3|هَالْمَكَانْ} {1.4|مْنِيحْ} {1.4|زِيَادَة.} {2.1|اِنْزَلْ} {2.2|أَوْ} {2.3|اِهْرَبْ} {2.3|مِنْ} {2.4|هَالْفَرْعْ!}
+LA: {1.1|Zōt} {1.2|baʿraf} {1.3|hal-makān} {1.4|mnīḥ} {1.4|ziyāde.} {2.1|inzal} {2.2|aw} {2.3|ihrab} {2.3|min} {2.4|hal-farʿ!}
+
+# explore_zot_attention_returns
+EN: {1.2|Zot's} {1.1|attention} {1.4|fixes} {1.5|on you} {1.3|again.} {2.1|Descend} {2.2|or} {2.3|flee} {2.4|this branch!}
+AR: {1.1|اِنْتِبَاهْ} {1.2|زُوتْ} {1.3|بْيِرْجَعْ} {1.4|يِثْبَتْ} {1.5|عَلَيْكْ.} {2.1|اِنْزَلْ} {2.2|أَوْ} {2.3|اِهْرَبْ} {2.3|مِنْ} {2.4|هَالْفَرْعْ!}
+LA: {1.1|intibāh} {1.2|Zōt} {1.3|byirjaʿ} {1.4|yithbat} {1.5|ʿalēk.} {2.1|inzal} {2.2|aw} {2.3|ihrab} {2.3|min} {2.4|hal-farʿ!}
+
+# explore_cannot_wear
+EN: {1.1|You can't} {1.2|wear} {1.3|anything.}
+AR: {1.1|مَا} {1.1|بْتِقْدَرْ} {1.2|تِلْبَسْ} {1.3|إِشِي.}
+LA: {1.1|mā} {1.1|btiqdar} {1.2|tilbas} {1.3|ishi.}
+
+# explore_carry_limit
+EN: {1.1|You can't} {1.2|carry} {2.1|that many} {2.2|items.}
+AR: {1.1|مَا} {1.1|بْتِقْدَرْ} {1.2|تِشِيلْ} {2.1|هَالْقَدّْ} {2.2|أَغْرَاضْ.}
+LA: {1.1|mā} {1.1|btiqdar} {1.2|tishīl} {2.1|hal-qadd} {2.2|agrāḍ.}
+
+# explore_blood_thirst_weapon
+EN: {1.1|Your thirst} {1.2|for blood} {2.1|prevents you} {3.0|from} {3.1|unwielding} {3.2|your weapon!}
+AR: {1.1|عَطَشَكْ} {1.2|لِلدَّمّْ} {2.1|بْيِمْنَعَكْ} {3.1|تِتْرُكْ} {3.2|سِلَاحَكْ!}
+LA: {1.1|ʿaṭashak} {1.2|lid-damm} {2.1|byimnaʿak} {3.1|titruk} {3.2|silāḥak!}
+
+# explore_glorious_crown
+EN: {1.1|It would be unfitting} {2.1|for someone} {2.2|so glorious} {3.1|to remove} {3.2|their crown} {3.3|in front of} {3.4|an audience.}
+AR: {1.1|مَشْ} {1.1|لَايِقْ} {2.1|لِوَاحَدْ} {2.2|مَهِيبْ} {2.2|زَيَّكْ} {3.1|يِشْلَحْ} {3.2|تَاجُهْ} {3.3|قُدَّامْ} {3.4|جُمْهُورْ.}
+LA: {1.1|mish} {1.1|lāyiq} {2.1|li-wāḥad} {2.2|mahīb} {2.2|zayyak} {3.1|yishlaḥ} {3.2|tāju} {3.3|quddām} {3.4|jumhūr.}
+
+# explore_potion_flex
+EN: {1.1|You take a swig} {1.2|of} {1.3|the potion} {2.1|and flex} {2.2|your muscles.}
+AR: {1.1|بْتِرْشَفْ} {1.2|مِنَ} {1.3|الْجُرْعَة} {2.1|وْبِتْشُدّْ} {2.2|عَضَلَاتَكْ.}
+LA: {1.1|btirshaf} {1.2|min} {1.3|il-jurʿa} {2.1|w-bitshudd} {2.2|ʿaḍalātak.}
+
+# explore_discovery_fingertips
+EN: {1.1|The energy} {1.2|of discovery} {2.1|flows} {2.2|from} {2.3|your fingertips!}
+AR: {1.1|طَاقَة} {1.2|الِاكْتِشَافْ} {2.1|بْتِتْدَفَّقْ} {2.2|مِنْ} {2.3|رُؤُوسْ} {2.3|أَصَابِعَكْ!}
+LA: {1.1|ṭāqat} {1.2|il-iktishāf} {2.1|btitdaffaq} {2.2|min} {2.3|ruʾūs} {2.3|aṣābiʿak!}
+
+# explore_despondency_wave
+EN: {1.1|A wave} {1.2|of despondency} {2.1|washes over} {2.2|your surroundings.}
+AR: {1.1|مَوْجَة} {1.2|يَأْسْ} {2.1|بْتِغْمُرْ} {2.0|اللِّي} {2.2|حَوَالَيْكْ.}
+LA: {1.1|mawjat} {1.2|yaʾs} {2.1|btighmur} {2.0|illi} {2.2|ḥawālēk.}
+
+# explore_acquirement_scroll
+EN: {1.1|This is} {2.0|a} {2.1|scroll} {2.2|of acquirement!}
+AR: {1.1|هَايْ} {2.1|لَفَافَة} {2.2|اِقْتِنَا!}
+LA: {1.1|hāy} {2.1|lafāfat} {2.2|iqtina!}
+
+# explore_acquired_would_fall
+EN: {1.1|Anything} {1.2|you acquired} {1.3|here} {2.1|would} {2.2|fall} {2.3|and be lost!}
+AR: {1.1|أَيّْ} {1.1|إِشِي} {1.2|بْتِقْتَنِيهْ} {1.3|هُونْ} {2.1|رَحْ} {2.2|يُوقَعْ} {2.3|وْيِضِيعْ!}
+LA: {1.1|ayy} {1.1|ishi} {1.2|btiqtanīh} {1.3|hōn} {2.1|raḥ} {2.2|yūqaʿ} {2.3|w-yiḍīʿ!}
+
+# explore_fearsome_visage
+EN: {1.1|You assume} {2.0|a} {2.2|fearsome} {2.1|visage.}
+AR: {1.1|بْتِتَّخِذْ} {2.1|شَكْلْ} {2.2|مُرَعِّبْ.}
+LA: {1.1|btittakhidh} {2.1|shakl} {2.2|muraʿʿib.}
+
+# explore_creatures_inner_flame
+EN: {1.1|The creatures} {1.2|around you} {2.1|are filled} {3.0|with an} {3.2|inner} {3.1|flame!}
+AR: {1.1|الْمَخْلُوقَاتْ} {1.0|اللِّي} {1.2|حَوَالَيْكْ} {2.1|بْتِمْتَلِي} {3.1|بِنَارْ} {3.2|دَاخِلِيَّة!}
+LA: {1.1|il-makhlūqāt} {1.0|illi} {1.2|ḥawālēk} {2.1|btimtali} {3.1|bi-nār} {3.2|dākhiliyye!}
+
+# explore_heat_dissipates
+EN: {1.1|The air} {1.2|around you} {1.4|briefly} {1.3|surges with heat,} {2.1|but} {2.2|it} {2.3|dissipates.}
+AR: {1.1|الْهَوَا} {1.2|حَوَالَيْكْ} {1.3|بْيِسْخَنْ} {1.4|لِلَحْظَة،} {2.1|بَسّْ} {2.2|الْحَرَارَة} {2.3|بْتِتْبَدَّدْ.}
+LA: {1.1|il-hawa} {1.2|ḥawālēk} {1.3|byiskhan} {1.4|li-laḥẓa,} {2.1|bass} {2.2|il-ḥarāra} {2.3|btitbaddad.}
+
+# explore_scroll_enchant_weapon
+EN: {1.1|It is} {2.0|a} {2.1|scroll} {2.2|of enchant} {2.3|weapon.}
+AR: {1.1|هَايْ} {2.1|لَفَافَة} {2.2|سَحْرْ} {2.3|سِلَاحْ.}
+LA: {1.1|hāy} {2.1|lafāfat} {2.2|saḥr} {2.3|silāḥ.}
+
+# explore_scroll_brand_weapon
+EN: {1.1|It is} {2.0|a} {2.1|scroll} {2.2|of brand} {2.3|weapon.}
+AR: {1.1|هَايْ} {2.1|لَفَافَة} {2.2|وَسْمْ} {2.3|سِلَاحْ.}
+LA: {1.1|hāy} {2.1|lafāfat} {2.2|wasm} {2.3|silāḥ.}
+
+# explore_scroll_identify
+EN: {1.1|It is} {2.0|a} {2.1|scroll} {2.2|of identify.}
+AR: {1.1|هَايْ} {2.1|لَفَافَة} {2.2|تَعْرِيفْ.}
+LA: {1.1|hāy} {2.1|lafāfat} {2.2|taʿrīf.}
+
+# explore_scroll_enchant_armour
+EN: {1.1|It is} {2.0|a} {2.1|scroll} {2.2|of enchant} {2.3|armour.}
+AR: {1.1|هَايْ} {2.1|لَفَافَة} {2.2|سَحْرْ} {2.3|دِرْعْ.}
+LA: {1.1|hāy} {2.1|lafāfat} {2.2|saḥr} {2.3|dirʿ.}
+
+# explore_scroll_amnesia
+EN: {1.1|It is} {2.0|a} {2.1|scroll} {2.2|of amnesia.}
+AR: {1.1|هَايْ} {2.1|لَفَافَة} {2.2|نِسْيَانْ.}
+LA: {1.1|hāy} {2.1|lafāfat} {2.2|nisyān.}
+
+# explore_forgetful_moment
+EN: {1.1|You feel} {1.2|forgetful} {2.1|for a moment.}
+AR: {1.1|بْتِحِسّْ} {1.0|إِنَّكْ} {1.2|نِسْيَانْ} {2.1|لِلَحْظَة.}
+LA: {1.1|btiḥiss} {1.0|innak} {1.2|nisyān} {2.1|li-laḥẓa.}
+
+# explore_no_items_here
+EN: {1.1|There are no} {1.2|items} {2.1|here.}
+AR: {1.1|مَا} {1.1|فِي} {1.2|أَغْرَاضْ} {2.1|هُونْ.}
+LA: {1.1|mā} {1.1|fī} {1.2|agrāḍ} {2.1|hōn.}
+
+# explore_no_pickup_objects
+EN: {1.1|There are no} {1.2|objects} {2.0|that} {2.1|can} {2.2|be picked up} {3.1|here.}
+AR: {1.1|مَا} {1.1|فِي} {1.2|أَغْرَاضْ} {2.1|مُمْكِنْ} {2.2|تِلْتِقِطْهَا} {3.1|هُونْ.}
+LA: {1.1|mā} {1.1|fī} {1.2|agrāḍ} {2.1|mumkin} {2.2|tiltiqiṭha} {3.1|hōn.}
+
+# explore_several_objects
+EN: {1.1|There are} {2.1|several} {2.2|objects} {3.1|here.}
+AR: {1.1|فِي} {2.1|كَمّْ} {2.2|غَرَضْ} {3.1|هُونْ.}
+LA: {1.1|fī} {2.1|kamm} {2.2|gharaḍ} {3.1|hōn.}
+
+# explore_learned_nothing
+EN: {1.1|Unfortunately,} {2.1|you learned} {2.2|nothing} {2.3|new} {2.4|or} {2.5|useful.}
+AR: {1.1|لِلْأَسَفْ،} {2.2|مَا} {2.1|تْعَلَّمْتْ} {2.2|إِشِي} {2.3|جْدِيدْ} {2.4|أَوْ} {2.5|مُفِيدْ.}
+LA: {1.1|lil-asaf,} {2.2|mā} {2.1|tʿallamt} {2.2|ishi} {2.3|jdīd} {2.4|aw} {2.5|mufīd.}
+
+# explore_all_runes
+EN: {1.1|You have collected} {1.2|all} {1.3|the runes!} {2.1|Now} {2.2|go} {2.3|and win!}
+AR: {1.1|جَمَعْتْ} {1.2|كُلّْ} {1.3|الرُّمُوزْ!} {2.1|هَسَّا} {2.2|رُوحْ} {2.3|وِارْبَحْ!}
+LA: {1.1|jamaʿt} {1.2|kull} {1.3|ir-rumūz!} {2.1|hassa} {2.2|rūḥ} {2.3|w-irbaḥ!}
+
+# explore_pandemonium_empty
+EN: {1.1|You've emptied out} {1.2|Pandemonium!} {2.1|Nothing left} {2.2|here} {2.3|but} {2.4|demons.}
+AR: {1.1|فَضَّيْتْ} {1.2|بَانْدِيمُونْيُومْ!} {2.1|مَا} {2.1|ضَلّْ} {2.2|هُونْ} {2.3|غَيْرْ} {2.4|الشَّيَاطِينْ.}
+LA: {1.1|faḍḍēt} {1.2|Pandemonium!} {2.1|mā} {2.1|ḍall} {2.2|hōn} {2.3|ghēr} {2.4|ish-shayāṭīn.}
+
+# explore_abyss_rune_guides
+EN: {1.1|You feel} {2.2|the abyssal} {2.1|rune} {3.1|guiding you} {3.2|out of} {3.3|this place.}
+AR: {1.1|بْتِحِسّْ} {2.1|رَمْزْ} {2.2|الْهَاوِيَة} {3.1|بْيِدُلَّكْ} {3.2|لَبَرَّا} {3.3|هَالْمَكَانْ.}
+LA: {1.1|btiḥiss} {2.1|ramz} {2.2|il-hāwiye} {3.1|byidullak} {3.2|la-barra} {3.3|hal-makān.}
+
+# explore_zot_no_harm
+EN: {1.1|Zot} {2.2|can} {2.3|harm you} {2.1|no longer.}
+AR: {1.1|زُوتْ} {2.1|مَا} {2.1|عَادْ} {2.2|بْيِقْدَرْ} {2.3|يِأْذِيكْ.}
+LA: {1.1|Zōt} {2.1|mā} {2.1|ʿād} {2.2|byiqdar} {2.3|yiʾdhīk.}
+
+# explore_exoskeleton_installed
+EN: {1.1|That} {1.0|is} {1.3|permanently} {1.2|installed} {2.1|in your} {2.2|exo}{2.1|skeleton.}
+AR: {1.1|هَدَاكْ} {1.2|مُثَبَّتْ} {1.3|نِهَائِيّ} {2.1|بِهَيْكَلَكْ} {2.2|الْخَارْجِيّ.}
+LA: {1.1|hadāk} {1.2|muthabbat} {1.3|nihāʾi} {2.1|bi-haykalak} {2.2|il-khāriji.}
+
+# explore_take_off_first
+EN: {1.2|You} {1.1|will} {1.2|have to} {2.1|take} {2.2|that} {2.1|off} {2.3|first.}
+AR: {1.1|رَحْ} {1.2|تِضْطَرّْ} {2.1|تِشْلَحْ} {2.2|هَدَاكْ} {2.3|أَوَّلْ.}
+LA: {1.1|raḥ} {1.2|tiḍṭarr} {2.1|tishlaḥ} {2.2|hadāk} {2.3|awwal.}
+
+# explore_no_item_drop
+EN: {1.1|No} {1.2|item} {2.1|to drop.}
+AR: {1.1|مَا} {1.1|فِي} {1.2|غَرَضْ} {2.1|تْنَزِّلُهْ.}
+LA: {1.1|mā} {1.1|fī} {1.2|gharaḍ} {2.1|tnazzilu.}

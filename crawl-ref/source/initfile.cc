@@ -351,6 +351,10 @@ const vector<GameOption*> game_options::build_options_list()
             }),
         new StringGameOption(SIMPLE_NAME(fake_lang), "", false,
             [this]() { set_fake_langs(fake_lang); }),
+        new BoolGameOption(SIMPLE_NAME(arabic_narration), false),
+        new BoolGameOption(SIMPLE_NAME(arabic_narration_log_missing), true),
+        new StringGameOption(SIMPLE_NAME(arabic_narration_file),
+                             "narration/ar-JO.json", true),
 
 #ifdef DGAMELAUNCH
         // for DGL builds, determined from server config / command line only

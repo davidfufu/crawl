@@ -1,0 +1,1339 @@
+// Gods, divine abilities, monster actions, enchantments, and monster deaths.
+// Hand-authored Jordanian Levantine narration; see the translation guide.
+
+# divine_xom_detect_items_only
+EN: {1.1|You detect} {1.2|items,} {1.3|but} {2.1|no} {2.2|nearby} {2.3|creatures.}
+AR: {1.1|بْتِكْتِشِفْ} {1.2|أَغْرَاضْ،} {1.3|بَسْ} {2.1|مَا} {2.1|فِي} {2.3|مَخْلُوقَاتْ} {2.2|قَرِيبَةْ.}
+LA: {1.1|btiktishif} {1.2|aghrāḍ,} {1.3|bas} {2.1|mā} {2.1|fī} {2.3|makhlūqāt} {2.2|qarībe.}
+
+# divine_xom_detect_items_and_creatures
+EN: {1.1|You detect} {1.2|items} {1.3|and creatures!}
+AR: {1.1|بْتِكْتِشِفْ} {1.2|أَغْرَاضْ} {1.3|وَمَخْلُوقَاتْ!}
+LA: {1.1|btiktishif} {1.2|aghrāḍ} {1.3|wa-makhlūqāt!}
+
+# divine_xom_detect_creatures_only
+EN: {1.1|You detect} {1.2|creatures,} {1.3|but} {2.1|no} {2.2|further} {2.3|items.}
+AR: {1.1|بْتِكْتِشِفْ} {1.2|مَخْلُوقَاتْ،} {1.3|بَسْ} {2.1|مَا} {2.1|فِي} {2.3|أَغْرَاضْ} {2.2|ثَانْيَةْ.}
+LA: {1.1|btiktishif} {1.2|makhlūqāt,} {1.3|bas} {2.1|mā} {2.1|fī} {2.3|aghrāḍ} {2.2|thānye.}
+
+# divine_xom_never_mind
+EN: {1.1|"No,} {1.2|never mind.\"}
+AR: {1.1|«لَا،} {1.2|خَلَاصْ.»}
+LA: {1.1|“lā,} {1.2|khalāṣ.”}
+
+# divine_xom_monsters_swap
+EN: {1.1|Some} {1.2|monsters} {1.3|swap} {1.4|places.}
+AR: {1.1|بَعْضْ} {1.2|الْوحُوشْ} {1.3|بْبَدّْلُوا} {1.4|أَمَاكِنْهُمْ.}
+LA: {1.1|baʿḍ} {1.2|il-wuḥūsh} {1.3|bbaddlu} {1.4|amākinhum.}
+
+# divine_xom_demonic_plants
+EN: {1.2|Demonic} {1.1|plants} {1.3|sprout up} {1.4|around you!}
+AR: {1.1|نَبَاتَاتْ} {1.2|شَيْطَانِيِّةْ} {1.3|بْتِنْبُتْ} {1.4|حَوَالَيْكْ!}
+LA: {1.1|nabātāt} {1.2|shayṭāniyye} {1.3|btinbut} {1.4|ḥawālēk!}
+
+# divine_xom_toadstools
+EN: {1.1|Toadstools} {1.2|sprout up} {1.3|around you!}
+AR: {1.1|فِطْرْ} {1.1|سَامّْ} {1.2|بْيِنْبُتْ} {1.3|حَوَالَيْكْ!}
+LA: {1.1|fiṭr} {1.1|sāmm} {1.2|byinbut} {1.3|ḥawālēk!}
+
+# divine_xom_door_shatters
+EN: {1.0|A} {1.1|door} {1.2|shatters!}
+AR: {1.1|الْبَابْ} {1.2|بْيِتْحَطَّمْ!}
+LA: {1.1|il-bāb} {1.2|byitḥaṭṭam!}
+
+# divine_xom_grate_ripped_apart
+EN: {1.0|An} {1.2|iron} {1.1|grate} {1.3|is ripped} {1.4|into pieces!}
+AR: {1.1|الشُّبَّاكْ} {1.2|الْحَدِيدْ} {1.3|بْيِنْشَقّْ} {1.4|نِتَفْ!}
+LA: {1.1|ish-shubbāk} {1.2|il-ḥadīd} {1.3|byinshaqq} {1.4|nitaf!}
+
+# divine_xom_dungeon_shakes
+EN: {1.0|The} {1.1|dungeon} {1.2|shakes...} {1.3|harmlessly?}
+AR: {1.1|الدَّهْلِيزْ} {1.2|بْيِهْتَزّْ...} {1.3|بْدُونْ} {1.3|ضَرَرْ؟}
+LA: {1.1|id-dahlīz} {1.2|byihtazz...} {1.3|bdūn} {1.3|ḍarar?}
+
+# divine_xom_dungeon_rumbles
+EN: {1.0|The} {1.1|dungeon} {1.2|rumbles...} {1.3|harmlessly?}
+AR: {1.1|الدَّهْلِيزْ} {1.2|بْيِرِجّْ...} {1.3|بْدُونْ} {1.3|ضَرَرْ؟}
+LA: {1.1|id-dahlīz} {1.2|byirijj...} {1.3|bdūn} {1.3|ḍarar?}
+
+# divine_xom_rocks_dislodged
+EN: {1.1|Some} {1.2|rocks} {1.3|are dislodged} {1.4|from} {1.0|the} {1.5|ceiling.}
+AR: {1.1|شْوَيِّةْ} {1.2|حْجَارَةْ} {1.3|بْتِنْخَلَعْ} {1.4|مِنْ} {1.5|السَّقْفْ.}
+LA: {1.1|shwayyet} {1.2|ḥjāra} {1.3|btinkhalaʿ} {1.4|min} {1.5|is-saqf.}
+
+# divine_xom_distortional_energy
+EN: {1.1|Your body} {1.2|is suffused} {1.0|with} {1.4|distortional} {1.3|energy.}
+AR: {1.1|جِسْمَكْ} {1.2|بْيِمْتلِي} {1.3|بْطَاقَةْ} {1.4|تَشْوِيهْ.}
+LA: {1.1|jismak} {1.2|byimtali} {1.3|b-ṭāqa} {1.4|tashwīh.}
+
+# divine_xom_cursed_skeletons
+EN: {1.1|Skeletons,} {1.2|inanimate} {1.3|yet} {1.4|cursed,} {1.5|drop down} {1.6|from} {1.0|the} {1.7|ceiling.}
+AR: {1.1|هَيَاكِلْ} {1.1|عَظْمِيِّةْ،} {1.2|مَا} {1.2|فِيهَا} {1.2|رُوحْ} {1.3|بَسْ} {1.4|مَلْعُونَةْ،} {1.5|بْتوقَعْ} {1.6|مِنْ} {1.7|السَّقْفْ.}
+LA: {1.1|hayākil} {1.1|ʿaẓmiyye,} {1.2|mā} {1.2|fīhā} {1.2|rūḥ} {1.3|bas} {1.4|malʿūne,} {1.5|btūqaʿ} {1.6|min} {1.7|is-saqf.}
+
+# divine_xom_despair_tide
+EN: {1.0|A} {1.2|draining} {1.1|tide} {1.8|of} {1.3|despair} {1.0|and} {1.4|horror} {1.5|washes over you} {1.6|and} {1.7|your surroundings!}
+AR: {1.1|مَوْجَةْ} {1.2|مْسْتَنْزِفَةْ} {1.8|مِنْ} {1.3|الْيَأْسْ} {1.4|وَالرُّعْبْ} {1.5|بْتِغْمُرَكْ} {1.6|وَبْتِغْمُرْ} {1.7|كُلّْ} {1.7|إِشِي} {1.7|حَوَالَيْكْ!}
+LA: {1.1|mawje} {1.2|mstanzife} {1.8|min} {1.3|il-yaʾs} {1.4|war-ruʿb} {1.5|btighmurak} {1.6|wa-btighmur} {1.7|kull} {1.7|ishi} {1.7|ḥawālēk!}
+
+# divine_xom_nothing_ominous
+EN: {1.1|Nothing} {1.2|appears} {1.3|to happen...} {1.4|Ominous!}
+AR: {1.1|مَا} {1.2|بْيِبَيِّنْ} {1.3|إِنُّهْ} {1.3|صَارْ} {1.1|إِشِي...} {1.4|مْخِيفْ!}
+LA: {1.1|mā} {1.2|byibayyin} {1.3|innu} {1.3|ṣār} {1.1|ishi...} {1.4|mkhīf!}
+
+# divine_xom_power_leaking
+EN: {1.1|You feel} {1.2|nearly} {1.3|all of} {1.4|your power} {1.5|leaking away!}
+AR: {1.1|بْتِحِسّْ} {1.2|تَقْرِيبًا} {1.3|كُلّْ} {1.4|طَاقَتَكْ} {1.5|بْتِتْسَرَّبْ!}
+LA: {1.1|btiḥiss} {1.2|taqrīban} {1.3|kull} {1.4|ṭāqatak} {1.5|btitsarrab!}
+
+# divine_xom_revives_you
+EN: {1.1|Xom} {1.2|revives you!}
+AR: {1.1|زُومْ} {1.2|بْيِرَجِّعَكْ} {1.2|لِلْحَيَاةْ!}
+LA: {1.1|Zūm} {1.2|byirajjiʿak} {1.2|lil-ḥayāh!}
+
+# divine_mon_weapon_flame
+EN: {1.1|It} {1.2|bursts into flame!}
+AR: {1.1|هُوّْ} {1.2|بْيِلْتَهِبْ!}
+LA: {1.1|huww} {1.2|byiltahib!}
+
+# divine_mon_weapon_frost
+EN: {1.1|It} {1.2|is covered} {1.0|in} {1.3|frost.}
+AR: {1.1|هُوّْ} {1.2|بْيِنْغَطَّى} {1.3|بْالصَّقِيعْ.}
+LA: {1.1|huww} {1.2|byinghaṭṭa} {1.3|biṣ-ṣaqīʿ.}
+
+# divine_mon_weapon_cold_glow
+EN: {1.1|It glows} {1.0|with a} {1.4|cold} {1.3|blue} {1.2|light!}
+AR: {1.1|بْيِلْمَعْ} {1.2|بِضَوْ} {1.3|أَزْرَقْ} {1.4|بَارِدْ!}
+LA: {1.1|byilmaʿ} {1.2|bi-ḍaw} {1.3|azraq} {1.4|bārid!}
+
+# divine_mon_weapon_holy_glow
+EN: {1.0|It} {1.2|softly} {1.1|glows} {1.0|with a} {1.3|divine} {1.4|radiance!}
+AR: {1.1|بْيِلْمَعْ} {1.2|بِهُدُوءْ} {1.4|بِنُورْ} {1.3|إِلَهِيّْ!}
+LA: {1.1|byilmaʿ} {1.2|bi-hudūʾ} {1.4|bi-nūr} {1.3|ilāhiyy!}
+
+# divine_mon_weapon_foul_glow
+EN: {1.0|It} {1.1|glows} {1.2|horrifically} {1.0|with a} {1.4|foul} {1.3|blackness!}
+AR: {1.1|بْيِلْمَعْ} {1.2|بِشَكْلْ} {1.2|مْرَعِّبْ} {1.3|بِعْتْمَةْ} {1.4|نِجْسَةْ!}
+LA: {1.1|byilmaʿ} {1.2|bi-shakl} {1.2|mraʿʿib} {1.3|bi-ʿitme} {1.4|nijse!}
+
+# divine_mon_weapon_electricity
+EN: {1.1|You hear} {1.0|the} {1.2|crackle} {1.0|of} {1.3|electricity.}
+AR: {1.1|بْتِسْمَعْ} {1.2|طَقْطَقَةْ} {1.3|كَهْرَبَاءْ.}
+LA: {1.1|btismaʿ} {1.2|ṭaqṭaqat} {1.3|kahrabāʾ.}
+
+# divine_mon_weapon_poison
+EN: {1.1|It begins} {1.2|to drip} {1.0|with} {1.3|poison!}
+AR: {1.1|بْيِبْدَا} {1.2|يْقَطِّرْ} {1.3|سُمّْ!}
+LA: {1.1|byibda} {1.2|yqaṭṭir} {1.3|summ!}
+
+# divine_mon_unholy_aura
+EN: {1.1|You sense} {1.0|an} {1.3|unholy} {1.2|aura.}
+AR: {1.1|بْتِحِسّْ} {1.2|بِهَالَةْ} {1.3|نِجْسَةْ.}
+LA: {1.1|btiḥiss} {1.2|bi-hāle} {1.3|nijse.}
+
+# divine_mon_weapon_distorts
+EN: {1.1|Its appearance} {1.2|distorts} {1.0|for a} {1.3|moment.}
+AR: {1.1|شَكْلُهْ} {1.2|بْيِتْشَوَّهْ} {1.3|لَحْظَةْ.}
+LA: {1.1|shaklu} {1.2|byitshawwah} {1.3|laḥẓa.}
+
+# divine_mon_weapon_random_aura
+EN: {1.7|It} {1.0|is} {1.2|briefly} {1.1|surrounded} {1.0|by a} {1.4|scintillating} {1.3|aura} {1.0|of} {1.6|random} {1.5|colours.}
+AR: {1.1|بْتِحيطْ} {1.7|فِيهْ} {1.2|لَحْظَةْ} {1.3|هَالَةْ} {1.4|لَمَّاعَةْ} {1.5|بِأَلْوَانْ} {1.6|عَشْوَائِيِّةْ.}
+LA: {1.1|btiḥīṭ} {1.7|fīh} {1.2|laḥẓa} {1.3|hāle} {1.4|lammaʿa} {1.5|bi-alwān} {1.6|ʿashwāʾiyye.}
+
+# divine_mon_weapon_shadows
+EN: {1.5|It} {1.0|is} {1.2|briefly} {1.1|surrounded} {1.0|by} {1.4|shifting} {1.3|shadows.}
+AR: {1.1|بْتِحيطْ} {1.5|فِيهْ} {1.2|لَحْظَةْ} {1.3|ظْلَالْ} {1.4|مْتَحَرِّكَةْ.}
+LA: {1.1|btiḥīṭ} {1.5|fīh} {1.2|laḥẓa} {1.3|ẓlāl} {1.4|mtaḥarrike.}
+
+# divine_mon_weapon_slime
+EN: {1.1|It begins} {1.2|to drip} {1.4|corrosive} {1.3|slime!}
+AR: {1.1|بْيِبْدَا} {1.2|يْقَطِّرْ} {1.3|وْحُولْ} {1.4|حَارِقَةْ!}
+LA: {1.1|byibda} {1.2|yqaṭṭir} {1.3|wḥūl} {1.4|ḥāriqa!}
+
+# divine_mon_weapon_stops_flaming
+EN: {1.1|It stops} {1.2|flaming.}
+AR: {1.1|بْيُوقَفْ} {1.2|يْلْتَهِبْ.}
+LA: {1.1|byūqaf} {1.2|yiltahib.}
+
+# divine_mon_weapon_stops_glowing
+EN: {1.1|It stops} {1.2|glowing.}
+AR: {1.1|بْيُوقَفْ} {1.2|يْلْمَعْ.}
+LA: {1.1|byūqaf} {1.2|yilmaʿ.}
+
+# divine_mon_weapon_stops_crackling
+EN: {1.1|It stops} {1.2|crackling.}
+AR: {1.1|بْيُوقَفْ} {1.2|يْطَقْطِقْ.}
+LA: {1.1|byūqaf} {1.2|yṭaqṭiq.}
+
+# divine_mon_weapon_stops_poison
+EN: {1.1|It stops} {1.2|dripping} {1.0|with} {1.3|poison.}
+AR: {1.1|بْيُوقَفْ} {1.2|يْقَطِّرْ} {1.3|سُمّْ.}
+LA: {1.1|byūqaf} {1.2|yqaṭṭir} {1.3|summ.}
+
+# divine_mon_splashing_noise
+EN: {1.1|You hear} {1.0|a} {1.3|splashing} {1.2|noise.}
+AR: {1.1|بْتِسْمَعْ} {1.2|صَوْتْ} {1.3|طَرْطَشَةْ.}
+LA: {1.1|btismaʿ} {1.2|ṣawt} {1.3|ṭarṭashe.}
+
+# divine_spectral_weapon_damage
+EN: {1.1|Your} {1.2|spectral} {1.1|weapon} {1.3|shares} {1.4|its damage} {1.5|with you!}
+AR: {1.1|سِلَاحَكْ} {1.2|الطَّيْفِيّْ} {1.3|بْيِقْتَسِمْ} {1.4|ضَرَرُهْ} {1.5|مَعَكْ!}
+LA: {1.1|silāḥak} {1.2|iṭ-ṭayfiyy} {1.3|byiqtasim} {1.4|ḍararu} {1.5|maʿak!}
+
+# divine_abil_nothing_to_donate
+EN: {1.1|You have} {1.2|nothing} {1.3|to donate!}
+AR: {1.2|مَا} {1.1|مَعَكْ} {1.2|إِشِي} {1.3|تِتْبَرَّعْ} {1.0|فِيهْ!}
+LA: {1.2|mā} {1.1|maʿak} {1.2|ishi} {1.3|titbarraʿ} {1.0|fīh!}
+
+# divine_abil_absolved_soon
+EN: {1.1|You feel} {1.2|that} {1.5|you} {1.3|will} {1.4|soon} {1.5|be absolved} {1.0|of} {1.6|all} {1.7|your sins.}
+AR: {1.1|بْتِحِسّْ} {1.2|إِنُّهْ} {1.4|قَرِيبْ} {1.3|رَحْ} {1.5|تِنْغَفِرْ} {1.6|كُلّْ} {1.7|خَطَايَاكْ.}
+LA: {1.1|btiḥiss} {1.2|innu} {1.4|qarīb} {1.3|raḥ} {1.5|tinghafir} {1.6|kull} {1.7|khaṭāyāk.}
+
+# divine_abil_sins_lighter_soon
+EN: {1.1|You feel} {1.2|that} {1.3|your burden} {1.0|of} {1.4|sins} {1.5|will} {1.6|soon} {1.7|be lighter.}
+AR: {1.1|بْتِحِسّْ} {1.2|إِنُّهْ} {1.3|حِمْلْ} {1.4|خَطَايَاكْ} {1.6|قَرِيبْ} {1.5|رَحْ} {1.7|يْخِفّْ.}
+LA: {1.1|btiḥiss} {1.2|innu} {1.3|ḥiml} {1.4|khaṭāyāk} {1.6|qarīb} {1.5|raḥ} {1.7|ykhiff.}
+
+# divine_abil_finish_sermon
+EN: {1.1|Finish} {1.2|your} {1.3|current} {1.2|sermon} {1.4|first,} {1.5|please.}
+AR: {1.1|خَلِّصْ} {1.2|مَوْعِظْتَكْ} {1.3|الْحَالِيِّةْ} {1.4|أَوَّلْ،} {1.5|لَوْ} {1.5|سَمَحْتْ.}
+LA: {1.1|khalliṣ} {1.2|mawʿiẓtak} {1.3|il-ḥāliyye} {1.4|awwal,} {1.5|law} {1.5|samaḥt.}
+
+# divine_abil_not_ready_recite
+EN: {1.0|You're} {1.1|not} {1.2|ready} {1.0|to} {1.3|recite} {1.4|again} {1.5|yet.}
+AR: {1.5|لِسَّاكْ} {1.1|مُشْ} {1.2|جَاهِزْ} {1.3|تِرَتِّلْ} {1.4|مَرَّةْ} {1.4|ثَانْيَةْ.}
+LA: {1.5|lissāk} {1.1|mush} {1.2|jāhiz} {1.3|tirattil} {1.4|marra} {1.4|thānye.}
+
+# divine_abil_stamina_fades
+EN: {1.1|Your} {1.2|divine} {1.1|stamina} {1.3|fades away.}
+AR: {1.1|جَلَدَكْ} {1.2|الْإِلَهِيّْ} {1.3|بْيِرُوحْ.}
+LA: {1.1|jaladak} {1.2|il-ilāhiyy} {1.3|byirūḥ.}
+
+# divine_abil_no_monster_imprison
+EN: {1.1|You can see} {1.2|no} {1.3|monster} {1.4|there} {1.0|to} {1.5|imprison!}
+AR: {1.2|مَا} {1.1|بْتِشُوفْ} {1.2|وَلَا} {1.3|وَحْشْ} {1.4|هُنَاكْ} {1.5|تِسْجِنُهْ!}
+LA: {1.2|mā} {1.1|btishūf} {1.2|wala} {1.3|waḥsh} {1.4|hunāk} {1.5|tisjinu!}
+
+# divine_abil_cannot_imprison_that
+EN: {1.1|You} {1.2|cannot} {1.3|imprison} {1.4|that!}
+AR: {1.2|مَا} {1.1|بْتِقْدَرْ} {1.3|تِسْجِنْ} {1.4|هَادْ!}
+LA: {1.2|mā} {1.1|btiqdar} {1.3|tisjin} {1.4|hād!}
+
+# divine_abil_cannot_imprison_lawful
+EN: {1.1|You} {1.2|cannot} {1.3|imprison} {1.0|a} {1.5|law-abiding} {1.4|creature!}
+AR: {1.2|مَا} {1.1|بْتِقْدَرْ} {1.3|تِسْجِنْ} {1.4|مَخْلُوقْ} {1.5|مْلْتَزِمْ} {1.5|بِالْقَانُونْ!}
+LA: {1.2|mā} {1.1|btiqdar} {1.3|tisjin} {1.4|makhlūq} {1.5|mltazim} {1.5|bil-qānūn!}
+
+# divine_abil_hear_choir
+EN: {1.1|You} {1.2|hear} {1.0|a} {1.3|choir} {1.4|sing!}
+AR: {1.1|إِنْتَ} {1.2|بْتِسْمَعْ} {1.3|جَوْقَةْ} {1.4|بْتِغَنِّي!}
+LA: {1.1|inta} {1.2|btismaʿ} {1.3|jawqa} {1.4|btighanni!}
+
+# divine_abil_bathed_radiance
+EN: {1.1|You are} {1.2|suddenly} {1.1|bathed} {1.0|in} {1.3|radiance!}
+AR: {1.2|بَغْتَةْ} {1.1|بْيِغْمُرَكْ} {1.3|نُورْ!}
+LA: {1.2|baghta} {1.1|byighmurak} {1.3|nūr!}
+
+# divine_abil_shield_manifests
+EN: {1.0|A} {1.2|divine} {1.1|shield} {1.3|manifests} {1.4|in front of you!}
+AR: {1.1|دِرْعْ} {1.2|إِلَهِيّْ} {1.3|بْيِظْهَرْ} {1.4|قُدَّامَكْ!}
+LA: {1.1|dirʿ} {1.2|ilāhiyy} {1.3|byiẓhar} {1.4|quddāmak!}
+
+# divine_abil_shield_renewed
+EN: {1.1|Your} {1.2|divine} {1.1|shield} {1.3|is renewed.}
+AR: {1.1|دِرْعَكْ} {1.2|الْإِلَهِيّْ} {1.3|بْيِتْجَدَّدْ.}
+LA: {1.1|dirʿak} {1.2|il-ilāhiyy} {1.3|byitjaddad.}
+
+# divine_abil_shield_fades
+EN: {1.1|Your} {1.2|divine} {1.1|shield} {1.3|fades away.}
+AR: {1.1|دِرْعَكْ} {1.2|الْإِلَهِيّْ} {1.3|بْيِخْتِفِي.}
+LA: {1.1|dirʿak} {1.2|il-ilāhiyy} {1.3|byikhtifi.}
+
+# divine_abil_feel_purified
+EN: {1.1|You} {1.2|feel} {1.3|purified!}
+AR: {1.2|بْتِحِسّْ} {1.1|حَالَكْ} {1.3|تْطَهَّرْتْ!}
+LA: {1.2|btiḥiss} {1.1|ḥālak} {1.3|ṭṭahhart!}
+
+# divine_abil_vigour_fades
+EN: {1.1|Your} {1.2|divine} {1.1|vigour} {1.3|fades away.}
+AR: {1.1|نَشَاطَكْ} {1.2|الْإِلَهِيّْ} {1.3|بْيِرُوحْ.}
+LA: {1.1|nashāṭak} {1.2|il-ilāhiyy} {1.3|byirūḥ.}
+
+# divine_abil_time_bends
+EN: {1.0|The} {1.1|flow} {1.0|of} {1.2|time} {1.3|bends} {1.4|around you.}
+AR: {1.1|مَجْرَى} {1.2|الوَقْتْ} {1.3|بْيِنْحَنِي} {1.4|حَوَالَيْكْ.}
+LA: {1.1|majra} {1.2|il-waqt} {1.3|byinḥani} {1.4|ḥawālēk.}
+
+# divine_abil_time_thickens
+EN: {1.1|You} {1.2|can} {1.1|feel} {1.3|time} {1.4|thicken} {1.0|for a} {1.5|moment.}
+AR: {1.2|بْتِقْدَرْ} {1.1|تِحِسّْ} {1.3|الوَقْتْ} {1.4|بْيِثْقَلْ} {1.5|لَحْظَةْ.}
+LA: {1.2|btiqdar} {1.1|tiḥiss} {1.3|il-waqt} {1.4|byithqal} {1.5|laḥẓa.}
+
+# divine_abil_warp_time
+EN: {1.1|You warp} {1.0|the} {1.2|flow} {1.0|of} {1.3|time} {1.4|around you!}
+AR: {1.1|بْتِشَوِّهْ} {1.2|مَجْرَى} {1.3|الوَقْتْ} {1.4|حَوَالَيْكْ!}
+LA: {1.1|btishawwih} {1.2|majra} {1.3|il-waqt} {1.4|ḥawālēk!}
+
+# divine_abil_step_out_time
+EN: {1.1|You step out} {1.2|of} {1.0|the} {1.3|flow} {1.0|of} {1.4|time.}
+AR: {1.1|بْتِطْلَعْ} {1.2|مِنْ} {1.3|مَجْرَى} {1.4|الوَقْتْ.}
+LA: {1.1|btiṭlaʿ} {1.2|min} {1.3|majra} {1.4|il-waqt.}
+
+# divine_abil_return_time
+EN: {1.1|You return} {1.0|to the} {1.4|normal} {1.3|time} {1.2|flow.}
+AR: {1.1|بْتِرْجَعْ} {1.2|لِمَجْرَى} {1.3|الوَقْتْ} {1.4|الطَّبِيعِيّْ.}
+LA: {1.1|btirjaʿ} {1.2|li-majra} {1.3|il-waqt} {1.4|iṭ-ṭabīʿiyy.}
+
+# divine_abil_cannot_curse
+EN: {1.1|You} {1.2|cannot} {1.3|curse} {1.4|that!}
+AR: {1.2|مَا} {1.1|بْتِقْدَرْ} {1.3|تِلْعَنْ} {1.4|هَادْ!}
+LA: {1.2|mā} {1.1|btiqdar} {1.3|tilʿan} {1.4|hād!}
+
+# divine_abil_cannot_uncurse_destroy
+EN: {1.1|You} {1.2|cannot} {1.3|uncurse} {1.0|and} {1.4|destroy} {1.5|that!}
+AR: {1.2|مَا} {1.1|بْتِقْدَرْ} {1.3|تِفُكّْ} {1.3|لَعْنْتُهْ} {1.4|وْتِدَمِّرُهْ} {1.5|هَادْ!}
+LA: {1.2|mā} {1.1|btiqdar} {1.3|tifukk} {1.3|laʿntu} {1.4|w-tidammiru} {1.5|hād!}
+
+# divine_abil_orcish_features
+EN: {1.1|Your} {1.2|orcish} {1.1|features} {1.3|manifest} {1.4|fully.}
+AR: {1.1|مَلَامِحَكْ} {1.2|الْأُورْكِيِّةْ} {1.3|بْتِظْهَرْ} {1.4|كَامْلَةْ.}
+LA: {1.1|malāmiḥak} {1.2|il-Urkiyye} {1.3|btiẓhar} {1.4|kāmle.}
+
+# divine_abil_lightless_night
+EN: {1.0|The} {1.1|world} {1.2|around you} {1.3|is engulfed} {1.4|in} {1.5|lightless} {1.4|night!}
+AR: {1.1|الدُّنْيَا} {1.2|حَوَالَيْكْ} {1.3|بْتِنْغَمِرْ} {1.4|بِلَيْلْ} {1.5|بْدُونْ} {1.5|نُورْ!}
+LA: {1.1|id-dunya} {1.2|ḥawālēk} {1.3|btinhamir} {1.4|bi-lēl} {1.5|bdūn} {1.5|nūr!}
+
+# divine_abil_performance_ends
+EN: {1.1|Your performance} {1.2|comes to an} {1.3|abrupt} {1.2|end.}
+AR: {1.1|عَرْضَكْ} {1.2|بْيِنْتِهِي} {1.3|فَجْأَةْ.}
+LA: {1.1|ʿarḍak} {1.2|byintihi} {1.3|fajʾa.}
+
+# divine_abil_clouds_coalesce
+EN: {1.1|Clouds} {1.2|arounds you} {1.3|coalesce} {1.4|and take} {1.5|form!}
+AR: {1.1|الْغُيُومْ} {1.2|حَوَالَيْكْ} {1.3|بْتِتْجَمَّعْ} {1.4|وَبْتَاخُذْ} {1.5|شَكْلْ!}
+LA: {1.1|il-ghuyūm} {1.2|ḥawālēk} {1.3|btitjammaʿ} {1.4|wa-btākhudh} {1.5|shakl!}
+
+# divine_abil_nature_churns
+EN: {1.1|Nature} {1.2|churns} {1.3|violently} {1.4|around you!}
+AR: {1.1|الطَّبِيعَةْ} {1.2|بْتِهْتَاجْ} {1.3|بِعُنْفْ} {1.4|حَوَالَيْكْ!}
+LA: {1.1|iṭ-ṭabīʿa} {1.2|btihtāj} {1.3|bi-ʿunf} {1.4|ḥawālēk!}
+
+# divine_abil_burst_webs
+EN: {1.1|You} {1.2|burst} {1.1|free} {1.3|from} {1.0|the} {1.4|webs!}
+AR: {1.1|بْتِفِلْتِتْ} {1.2|بِقُوِّةْ} {1.3|مِنْ} {1.4|الشِّبَاكْ!}
+LA: {1.1|btifiltit} {1.2|bi-quwwe} {1.3|min} {1.4|ish-shibāk!}
+
+# divine_abil_burst_net
+EN: {1.1|You} {1.2|burst} {1.1|free} {1.3|from} {1.0|the} {1.4|net!}
+AR: {1.1|بْتِفِلْتِتْ} {1.2|بِقُوِّةْ} {1.3|مِنْ} {1.4|الشَّبَكَةْ!}
+LA: {1.1|btifiltit} {1.2|bi-quwwe} {1.3|min} {1.4|ish-shabake!}
+
+# divine_abil_powerful_leap
+EN: {1.1|You perform} {1.0|a} {1.3|powerful} {1.2|leap!}
+AR: {1.1|بْتِعْمَلْ} {1.2|نَطِّةْ} {1.3|قَوِيِّةْ!}
+LA: {1.1|btiʿmal} {1.2|naṭṭa} {1.3|qawiyye!}
+
+# divine_abil_cannot_walk_walls
+EN: {1.1|You} {1.2|can't} {1.3|walk} {1.4|through} {1.5|walls!}
+AR: {1.2|مَا} {1.1|بْتِقْدَرْ} {1.3|تِمْشِي} {1.4|مِنْ} {1.4|خِلَالْ} {1.5|الْحيطَانْ!}
+LA: {1.2|mā} {1.1|btiqdar} {1.3|timshi} {1.4|min} {1.4|khilāl} {1.5|il-ḥīṭān!}
+
+# divine_abil_golden_clouds
+EN: {1.0|The} {1.1|air} {1.2|is filled} {1.0|with} {1.5|shimmering} {1.4|golden} {1.3|clouds!}
+AR: {1.1|الْهَوَا} {1.2|بْيِمْتلِي} {1.3|بْغُيُومْ} {1.4|ذَهَبِيِّةْ} {1.5|بْتِلْمَعْ!}
+LA: {1.1|il-hawa} {1.2|byimtali} {1.3|b-ghuyūm} {1.4|dhahabiyye} {1.5|btilmaʿ!}
+
+# divine_cast_mutagenic_energy
+EN: {1.2|Mutagenic} {1.1|energy} {1.3|flows} {1.4|into you.}
+AR: {1.1|طَاقَةْ} {1.2|مُطَفِّرَةْ} {1.3|بْتِتْدَفَّقْ} {1.4|جُوَّاتَكْ.}
+LA: {1.1|ṭāqa} {1.2|muṭaffira} {1.3|btitdaffaq} {1.4|juwwātak.}
+
+# divine_cast_dangerous_fate
+EN: {1.1|You feel} {1.0|a} {1.3|dangerous} {1.2|fate} {1.4|closing in on you...}
+AR: {1.1|بْتِحِسّْ} {1.2|قَدَرْ} {1.3|خَطِيرْ} {1.4|بْيِحَاصْرَكْ...}
+LA: {1.1|btiḥiss} {1.2|qadar} {1.3|khaṭīr} {1.4|byiḥāṣrak...}
+
+# divine_cast_suddenly_mighty
+EN: {1.1|You} {1.2|feel} {1.4|very} {1.3|mighty} {1.5|all of a sudden.}
+AR: {1.2|بْتِحِسّْ} {1.1|حَالَكْ} {1.3|قَوِيّْ} {1.4|كْثِيرْ} {1.5|فَجْأَةْ.}
+LA: {1.2|btiḥiss} {1.1|ḥālak} {1.3|qawiyy} {1.4|kthīr} {1.5|fajʾa.}
+
+# divine_cast_mind_gnawed_heavily
+EN: {1.1|Something} {1.2|gnaws} {1.3|heavily} {1.4|on your mind!}
+AR: {1.1|إِشِي} {1.2|بْيِنْهَشْ} {1.3|بِقُوِّةْ} {1.4|عَقْلَكْ!}
+LA: {1.1|ishi} {1.2|byinhash} {1.3|bi-quwwe} {1.4|ʿaqlak!}
+
+# divine_cast_mind_gnawed
+EN: {1.1|Something} {1.2|gnaws} {1.3|on your mind!}
+AR: {1.1|إِشِي} {1.2|بْيِنْهَشْ} {1.3|عَقْلَكْ!}
+LA: {1.1|ishi} {1.2|byinhash} {1.3|ʿaqlak!}
+
+# divine_cast_power_leaking
+EN: {1.1|You feel} {1.2|your power} {1.3|leaking away.}
+AR: {1.1|بْتِحِسّْ} {1.2|طَاقَتَكْ} {1.3|بْتِتْسَرَّبْ.}
+LA: {1.1|btiḥiss} {1.2|ṭāqatak} {1.3|btitsarrab.}
+
+# divine_cast_stolen_life_void
+EN: {1.2|Stolen} {1.1|life} {1.3|floods into} {1.0|an} {1.5|unseen} {1.4|void!}
+AR: {1.1|الْحَيَاةْ} {1.2|الْمَسْرُوقَةْ} {1.3|بْتِنْدَفِقْ} {1.4|بِفَرَاغْ} {1.5|مُشْ} {1.5|مْبَيَّنْ!}
+LA: {1.1|il-ḥayāh} {1.2|il-masrūqa} {1.3|btindafiq} {1.4|bi-farāgh} {1.5|mush} {1.5|mbayyan!}
+
+# divine_cast_doors_slam
+EN: {1.0|The} {1.1|doors} {1.3|slam} {1.2|shut!}
+AR: {1.1|الْأَبْوَابْ} {1.2|بْتِنْسَكِّرْ} {1.3|بِقُوِّةْ!}
+LA: {1.1|il-abwāb} {1.2|btinsakkir} {1.3|bi-quwwe!}
+
+# divine_cast_door_slams
+EN: {1.0|A} {1.1|door} {1.3|slams} {1.2|shut!}
+AR: {1.1|بَابْ} {1.2|بْيِنْسَكِّرْ} {1.3|بِقُوِّةْ!}
+LA: {1.1|bāb} {1.2|byinsakkir} {1.3|bi-quwwe!}
+
+# divine_cast_pushed_doorway
+EN: {1.1|You are pushed} {1.2|out of} {1.0|the} {1.3|doorway!}
+AR: {1.1|بْيِنْدفَعُوكْ} {1.2|مِنْ} {1.3|مَدْخَلْ} {1.3|الْبَابْ!}
+LA: {1.1|byindfaʿūk} {1.2|min} {1.3|madkhal} {1.3|il-bāb!}
+
+# divine_cast_vines
+EN: {1.1|Vines} {1.2|fly forth} {1.3|from} {1.0|the} {1.4|trees!}
+AR: {1.1|كُرُومْ} {1.2|بْتِنْدَفِعْ} {1.3|مِنْ} {1.4|الشَّجَرْ!}
+LA: {1.1|kurūm} {1.2|btindafiʿ} {1.3|min} {1.4|ish-shajar!}
+
+# divine_cast_briars
+EN: {1.2|Thorny} {1.1|briars} {1.3|emerge} {1.4|from} {1.0|the} {1.5|ground!}
+AR: {1.1|عَلَيْقْ} {1.2|شَوْكِيّْ} {1.3|بْيِطْلَعْ} {1.4|مِنْ} {1.5|الْأَرْضْ!}
+LA: {1.1|ʿalēq} {1.2|shawkiyy} {1.3|byiṭlaʿ} {1.4|min} {1.5|il-arḍ!}
+
+# divine_cast_fear_aura
+EN: {1.0|An} {1.1|aura} {1.0|of} {1.2|fear} {1.3|fills} {1.0|the} {1.4|air!}
+AR: {1.1|هَالَةْ} {1.2|خَوْفْ} {1.3|بْتِمْلَا} {1.4|الْهَوَا!}
+LA: {1.1|hālet} {1.2|khawf} {1.3|btimla} {1.4|il-hawa!}
+
+# divine_cast_dream_dust
+EN: {1.1|Motes} {1.0|of} {1.4|dream} {1.2|dust} {1.3|float} {1.5|from} {1.0|an} {1.7|unseen} {1.6|source.}
+AR: {1.1|ذَرَّاتْ} {1.2|غُبَارْ} {1.4|الْأَحْلَامْ} {1.3|بْتِطْفُو} {1.5|مِنْ} {1.6|مَصْدَرْ} {1.7|مُشْ} {1.7|مْبَيَّنْ.}
+LA: {1.1|dharrāt} {1.2|ghubār} {1.4|il-aḥlām} {1.3|btiṭfu} {1.5|min} {1.6|maṣdar} {1.7|mush} {1.7|mbayyan.}
+
+# divine_cast_freezing_vortex
+EN: {1.0|A} {1.2|freezing} {1.1|vortex} {1.3|appears} {1.4|out of thin air!}
+AR: {1.1|دَوَّامَةْ} {1.2|مُجَمِّدَةْ} {1.3|بْتِظْهَرْ} {1.4|مِنْ} {1.4|وَلَا} {1.4|إِشِي!}
+LA: {1.1|dawwāme} {1.2|mujammide} {1.3|btiẓhar} {1.4|min} {1.4|wala} {1.4|ishi!}
+
+# divine_cast_long_dead_rise
+EN: {1.0|The} {1.2|long-}{1.1|dead} {1.3|rise up} {1.4|around you.}
+AR: {1.1|الْمَوْتَى} {1.2|مِنْ} {1.2|زَمَانْ} {1.3|بْيِقُومُوا} {1.4|حَوَالَيْكْ.}
+LA: {1.1|il-mawta} {1.2|min} {1.2|zamān} {1.3|byiqūmu} {1.4|ḥawālēk.}
+
+# divine_cast_feel_haunted
+EN: {1.1|You feel} {1.2|haunted.}
+AR: {1.1|بْتِحِسّْ} {1.0|إِنُّهْ} {1.2|الْأَشْبَاحْ} {1.2|مْلَاحْقِيتَكْ.}
+LA: {1.1|btiḥiss} {1.0|innu} {1.2|il-ashbāḥ} {1.2|mlāḥqītak.}
+
+# divine_cast_evil_presence
+EN: {1.1|You sense} {1.0|an} {1.3|evil} {1.2|presence.}
+AR: {1.1|بْتِحِسّْ} {1.2|بِوُجُودْ} {1.3|شِرِّيرْ.}
+LA: {1.1|btiḥiss} {1.2|bi-wujūd} {1.3|shirrīr.}
+
+# divine_cast_wave_cold
+EN: {1.0|A} {1.1|wave} {1.0|of} {1.2|cold} {1.3|passes} {1.4|over you.}
+AR: {1.1|مَوْجَةْ} {1.2|بَرْدْ} {1.3|بْتِمْرَقْ} {1.4|عَلَيْكْ.}
+LA: {1.1|mawjet} {1.2|bard} {1.3|btimraq} {1.4|ʿalēk.}
+
+# divine_death_more_experienced
+EN: {1.1|You feel} {1.3|a bit} {1.2|more experienced.}
+AR: {1.1|بْتِحِسّْ} {1.0|إِنَّكْ} {1.0|صِرْتْ} {1.2|أَخْبَرْ} {1.3|شْوَيّْ.}
+LA: {1.1|btiḥiss} {1.0|innak} {1.0|ṣirt} {1.2|akhbar} {1.3|shwayy.}
+
+# divine_death_cheated_fate
+EN: {1.1|You feel} {1.2|as though} {1.0|you may have} {1.3|cheated} {1.4|fate.}
+AR: {1.1|بْتِحِسّْ} {1.2|كِإِنَّكْ} {1.3|ضَحِكْتْ} {1.3|عَلَى} {1.4|الْقَدَرْ.}
+LA: {1.1|btiḥiss} {1.2|ki-innak} {1.3|ḍaḥikt} {1.3|ʿala} {1.4|il-qadar.}
+
+# divine_death_ambush_close
+EN: {1.1|You feel} {1.2|an ambush} {1.3|drawing close....}
+AR: {1.1|بْتِحِسّْ} {1.2|كَمِينْ} {1.3|بْيِقْرَبْ....}
+LA: {1.1|btiḥiss} {1.2|kamīn} {1.3|byiqrab....}
+
+# divine_death_strength_returning
+EN: {1.1|You feel} {1.2|your strength} {1.3|returning.}
+AR: {1.1|بْتِحِسّْ} {1.2|قُوِّتَكْ} {1.3|بْتِرْجَعْ.}
+LA: {1.1|btiḥiss} {1.2|quwwtak} {1.3|btirjaʿ.}
+
+# divine_death_magic_returns
+EN: {1.1|Your magic} {1.2|returns} {1.3|to you!}
+AR: {1.1|سِحْرَكْ} {1.2|بْيِرْجَعْ} {1.3|إِلَكْ!}
+LA: {1.1|siḥrak} {1.2|byirjaʿ} {1.3|ilak!}
+
+# divine_death_unrewarding
+EN: {1.1|That} {1.2|felt} {1.3|strangely} {1.4|unrewarding.}
+AR: {1.1|هَادْ} {1.2|حَسِّيتُهْ} {1.3|غَرِيبْ} {1.4|وَبْدُونْ} {1.4|مُكَافَأَةْ.}
+LA: {1.1|hād} {1.2|ḥassētu} {1.3|gharīb} {1.4|wa-bdūn} {1.4|mukāfaʾa.}
+
+# divine_death_kraken_tentacles
+EN: {1.0|The} {1.2|kraken's} {1.1|tentacles} {1.3|disappear.}
+AR: {1.1|مَجَسَّاتْ} {1.2|الْكَرَاكِنْ} {1.3|بْتِخْتِفِي.}
+LA: {1.1|majassāt} {1.2|il-karākin} {1.3|btikhtifi.}
+
+# divine_death_starspawn_tentacles
+EN: {1.0|The} {1.2|starspawn's} {1.1|tentacles} {1.3|wither} {1.0|and} {1.4|die.}
+AR: {1.1|مَجَسَّاتْ} {1.2|نَسْلْ} {1.2|النُّجُومْ} {1.3|بْتِذْبَلْ} {1.4|وَبْتِمُوتْ.}
+LA: {1.1|majassāt} {1.2|nasl} {1.2|in-nujūm} {1.3|btidhbal} {1.4|wa-btimūt.}
+
+# divine_act_dazed_spores
+EN: {1.1|You are dazed} {1.2|by} {1.0|the} {1.3|spores!}
+AR: {1.1|بْتِدُوخْ} {1.2|مِنْ} {1.3|الْأَبْوَاغْ!}
+LA: {1.1|btidūkh} {1.2|min} {1.3|il-abwāgh!}
+
+# divine_act_hear_zap
+EN: {1.1|You hear} {1.2|a zap.}
+AR: {1.1|بْتِسْمَعْ} {1.2|طَقَّةْ} {1.2|كَهْرَبَا.}
+LA: {1.1|btismaʿ} {1.2|ṭaqqa} {1.2|kahraba.}
+
+# divine_act_loud_crackle
+EN: {1.1|You hear} {1.0|a} {1.3|loud} {1.2|crackle.}
+AR: {1.1|بْتِسْمَعْ} {1.2|طَقْطَقَةْ} {1.3|عَالْيَةْ.}
+LA: {1.1|btismaʿ} {1.2|ṭaqṭaqa} {1.3|ʿālye.}
+
+# divine_act_unseen_web
+EN: {1.1|Something} {1.3|you} {1.2|can't} {1.3|see} {1.4|is thrashing} {1.5|in a web.}
+AR: {1.1|إِشِي} {1.2|مَا} {1.3|بْتِشُوفُهْ} {1.4|بْيِتْخَبَّطْ} {1.5|بِشِبْكْ.}
+LA: {1.1|ishi} {1.2|mā} {1.3|btishūfu} {1.4|byitkhabbaṭ} {1.5|bi-shibk.}
+
+# divine_act_net_wriggle
+EN: {1.1|Something} {1.2|wriggles} {1.3|in the net.}
+AR: {1.1|إِشِي} {1.2|بْيِتْلَوَّى} {1.3|بِالشَّبَكَةْ.}
+LA: {1.1|ishi} {1.2|byitlawwa} {1.3|bish-shabake.}
+
+# divine_act_net_rips
+EN: {1.1|All of a sudden} {1.0|the} {1.2|net} {1.3|rips apart!}
+AR: {1.1|فَجْأَةْ} {1.2|الشَّبَكَةْ} {1.3|بْتِنْشَقّْ!}
+LA: {1.1|fajʾa} {1.2|ish-shabake} {1.3|btinshaqq!}
+
+# divine_act_squelch
+EN: {1.1|You hear} {1.0|a} {1.3|squelching} {1.2|noise.}
+AR: {1.1|بْتِسْمَعْ} {1.2|صَوْتْ} {1.3|مَيِّعْ.}
+LA: {1.1|btismaʿ} {1.2|ṣawt} {1.3|mayyiʿ.}
+
+# divine_act_door_shrapnel
+EN: {1.0|The} {1.1|door} {1.2|bursts} {1.0|into} {1.3|shrapnel!}
+AR: {1.1|الْبَابْ} {1.2|بْيِنْفَجِرْ} {1.3|شَظَايَا!}
+LA: {1.1|il-bāb} {1.2|byinfajir} {1.3|shaẓāyā!}
+
+# divine_act_door_vanishes
+EN: {1.0|The} {1.1|door} {1.2|mysteriously} {1.3|vanishes.}
+AR: {1.1|الْبَابْ} {1.3|بْيِخْتِفِي} {1.2|بِغُمُوضْ.}
+LA: {1.1|il-bāb} {1.3|byikhtifi} {1.2|bi-ghumūḍ.}
+
+# divine_ench_shadow_forms_still
+EN: {1.0|The} {1.2|shadowy} {1.1|forms} {1.3|in the deep} {1.4|grow still} {1.5|as} {1.6|others} {1.7|approach.}
+AR: {1.1|الْأَشْكَالْ} {1.2|الظِّلِّيِّةْ} {1.3|بِالْعُمْقْ} {1.4|بْتِهْدَا} {1.5|لَمَّا} {1.7|بْيِقْرَبُوا} {1.6|غَيْرهَا.}
+LA: {1.1|il-ashkāl} {1.2|iẓ-ẓilliyye} {1.3|bil-ʿumq} {1.4|btihda} {1.5|lamma} {1.7|byiqrabu} {1.6|ghērha.}
+
+# divine_ench_distant_thrashing
+EN: {1.1|You hear} {1.0|a} {1.5|distant} {1.0|and} {1.4|violent} {1.3|thrashing} {1.2|sound.}
+AR: {1.1|بْتِسْمَعْ} {1.2|صَوْتْ} {1.3|خَبْطْ} {1.4|عَنِيفْ} {1.5|وْبِعِيدْ.}
+LA: {1.1|btismaʿ} {1.2|ṣawt} {1.3|khabṭ} {1.4|ʿanīf} {1.5|w-biʿīd.}
+
+// Deferred ability.cc narration and gameplay feedback.
+
+# divine_ability_no_special_ability
+EN: {1.1|Sorry,} {1.2|you're} {1.3|not} {1.4|good enough} {1.0|to} {1.5|have} {1.0|a} {1.7|special} {1.6|ability.}
+AR: {1.1|آسِفْ،} {1.2|إِنْتَ} {1.3|مِشْ} {1.4|قَدْهَا} {1.0|يْكُونْ} {1.5|عِنْدَكْ} {1.6|قُدْرَةْ} {1.7|خَاصِّةْ.}
+LA: {1.1|āsif,} {1.2|inte} {1.3|mish} {1.4|qaddha} {1.0|ykūn} {1.5|ʿindak} {1.6|qudra} {1.7|khāṣṣe.}
+
+# divine_ability_cannot_do_that
+EN: {1.1|You} {1.2|can't} {1.3|do} {1.4|that.}
+AR: {1.2|مَا} {1.1|بْتِقْدَرْ} {1.3|تِعْمَلْ} {1.4|هَيْكْ.}
+LA: {1.2|mā} {1.1|btiqdar} {1.3|tiʿmal} {1.4|hēk.}
+
+# divine_ability_legs_worn_out
+EN: {1.1|Your legs} {1.0|are} {1.3|too} {1.2|worn out} {1.4|to} {1.5|hop.}
+AR: {1.1|إِجْرَيْكْ} {1.2|مْهْلُوكَاتْ} {1.3|كْثِيرْ} {1.4|عَشَانْ} {1.5|تْنُطّْ.}
+LA: {1.1|ijrēk} {1.2|mhlūkāt} {1.3|kthīr} {1.4|ʿashān} {1.5|tnuṭṭ.}
+
+# divine_ability_already_rising
+EN: {1.1|You're} {1.2|already} {1.3|rising!}
+AR: {1.1|إِنْتَ} {1.2|أَصْلًا} {1.3|طَالِعْ!}
+LA: {1.1|inte} {1.2|aṣlan} {1.3|ṭāliʿ!}
+
+# divine_ability_cannot_rise_without_orb
+EN: {1.1|You} {1.2|can't} {1.3|rise} {1.4|from} {1.5|this level} {1.6|without} {1.0|the} {1.7|Orb!}
+AR: {1.2|مَا} {1.1|بْتِقْدَرْ} {1.3|تِطْلَعْ} {1.4|مِنْ} {1.5|هَالْمُسْتَوَى} {1.6|بْدُونْ} {1.7|الْكُرَةْ!}
+LA: {1.2|mā} {1.1|btiqdar} {1.3|tiṭlaʿ} {1.4|min} {1.5|hal-mustawa} {1.6|bdūn} {1.7|il-kure!}
+
+# divine_ability_cannot_rise_level
+EN: {1.1|You} {1.2|can't} {1.3|rise} {1.4|from} {1.5|this level!}
+AR: {1.2|مَا} {1.1|بْتِقْدَرْ} {1.3|تِطْلَعْ} {1.4|مِنْ} {1.5|هَالْمُسْتَوَى!}
+LA: {1.2|mā} {1.1|btiqdar} {1.3|tiṭlaʿ} {1.4|min} {1.5|hal-mustawa!}
+
+# divine_ability_empty_deck
+EN: {1.0|That} {1.1|deck} {1.2|is empty!}
+AR: {1.1|هَالْرُزْمَةْ} {1.2|فَاضْيَةْ!}
+LA: {1.1|hal-ruzme} {1.2|fāḍye!}
+
+# divine_ability_no_audience
+EN: {1.1|There's no} {1.3|appreciative} {1.2|audience!}
+AR: {1.1|مَا} {1.1|فِي} {1.2|جُمْهُورْ} {1.3|مْقَدِّرْ!}
+LA: {1.1|mā} {1.1|fī} {1.2|jumhūr} {1.3|mqaddir!}
+
+# divine_ability_not_zealous_audience
+EN: {1.0|You are} {1.1|not} {1.2|zealous} {1.3|enough} {1.0|to} {1.4|affect} {1.0|this} {1.5|audience!}
+AR: {1.2|حَمَاسَكْ} {1.1|مِشْ} {1.3|كَافِي} {1.4|تْأَثِّرْ} {1.5|عَالْجُمْهُورْ!}
+LA: {1.2|ḥamāsak} {1.1|mish} {1.3|kāfi} {1.4|tʾaththir} {1.5|ʿal-jumhūr!}
+
+# divine_ability_sanctuary_exists
+EN: {1.1|There's} {1.2|already} {1.0|a} {1.3|sanctuary} {1.4|in place} {1.5|on this level.}
+AR: {1.1|فِي} {1.2|أَصْلًا} {1.3|مَلْجَأْ} {1.4|مَوْجُودْ} {1.5|بِهَالْمُسْتَوَى.}
+LA: {1.1|fī} {1.2|aṣlan} {1.3|maljaʾ} {1.4|mawjūd} {1.5|bi-hal-mustawa.}
+
+# divine_ability_single_combat_active
+EN: {1.1|You are} {1.2|already} {1.3|engaged} {1.0|in} {1.5|single} {1.4|combat!}
+AR: {1.1|إِنْتَ} {1.2|أَصْلًا} {1.3|دَاخِلْ} {1.4|بِنِزَالْ} {1.5|فَرْدِيّْ!}
+LA: {1.1|inte} {1.2|aṣlan} {1.3|dākhil} {1.4|bi-nizāl} {1.5|fardiyy!}
+
+# divine_ability_gift_would_fall
+EN: {1.1|Any} {1.2|gift} {1.3|you received} {1.4|here} {1.5|would} {1.6|fall} {1.0|and} {1.7|be lost!}
+AR: {1.1|أَيّْ} {1.2|هَدِيِّةْ} {1.3|بْتُوخُذْهَا} {1.4|هُونْ} {1.5|رَحْ} {1.6|تُوقَعْ} {1.7|وْتِضِيعْ!}
+LA: {1.1|ayy} {1.2|hadiyye} {1.3|btūkhudhha} {1.4|hōn} {1.5|raḥ} {1.6|tūqaʿ} {1.7|w-tiḍīʿ!}
+
+# divine_ability_cannot_heal_deaths_door
+EN: {1.1|You} {1.2|can't} {1.3|heal} {1.4|while} {1.5|in} {1.7|death's} {1.6|door.}
+AR: {1.2|مَا} {1.1|بْتِقْدَرْ} {1.3|تِتْعَالَجْ} {1.4|وِإِنْتَ} {1.5|عَلَى} {1.6|بَابْ} {1.7|الْمَوْتْ.}
+LA: {1.2|mā} {1.1|btiqdar} {1.3|titʿālaj} {1.4|w-inte} {1.5|ʿala} {1.6|bāb} {1.7|il-mawt.}
+
+# divine_ability_nothing_ails
+EN: {1.1|Nothing} {1.2|ails you!}
+AR: {1.1|مَا} {1.1|فِيكْ} {1.2|إِشِي!}
+LA: {1.1|mā} {1.1|fīk} {1.2|ishi!}
+
+# divine_ability_divine_vigour_active
+EN: {1.1|You have} {1.2|already} {1.1|been granted} {1.4|divine} {1.3|vigour!}
+AR: {1.1|أَخَذْتْ} {1.2|أَصْلًا} {1.3|الْقُوِّةْ} {1.4|الْإِلَهِيِّةْ!}
+LA: {1.1|akhadt} {1.2|aṣlan} {1.3|il-quwwe} {1.4|il-ilāhiyye!}
+
+# divine_ability_already_oozemancy
+EN: {1.1|You are} {1.2|already} {1.3|calling forth} {1.4|ooze!}
+AR: {1.1|إِنْتَ} {1.2|أَصْلًا} {1.3|بْتِسْتَدْعِي} {1.4|الْوَحْلْ!}
+LA: {1.1|inte} {1.2|aṣlan} {1.3|btistadʿi} {1.4|il-waḥl!}
+
+# divine_ability_not_in_abyss
+EN: {1.1|You} {1.2|aren't} {1.3|in the Abyss!}
+AR: {1.1|إِنْتَ} {1.2|مِشْ} {1.3|بِالْهَاوِيَةْ!}
+LA: {1.1|inte} {1.2|mish} {1.3|bil-hāwiye!}
+
+# divine_ability_no_space_briars
+EN: {1.1|There isn't} {1.3|enough} {1.2|space} {1.4|to grow} {1.5|briars} {1.6|here.}
+AR: {1.1|مَا} {1.1|فِي} {1.2|مَحَلّْ} {1.3|كَافِي} {1.4|يِنْبُتْ} {1.5|عَلَيْقْ} {1.6|هُونْ.}
+LA: {1.1|mā} {1.1|fī} {1.2|maḥall} {1.3|kāfi} {1.4|yinbut} {1.5|ʿalēq} {1.6|hōn.}
+
+# divine_ability_exhausted_draw_power
+EN: {1.1|You're} {1.3|too} {1.2|exhausted} {1.4|to draw out} {1.5|your power.}
+AR: {1.1|إِنْتَ} {1.2|مْنْهَكْ} {1.3|كْثِيرْ} {1.4|تِسْحَبْ} {1.5|قُوِّتَكْ.}
+LA: {1.1|inte} {1.2|mnhak} {1.3|kthīr} {1.4|tisḥab} {1.5|quwwtak.}
+
+# divine_ability_no_need_draw_power
+EN: {1.1|You have no} {1.2|need} {1.3|to draw out} {1.4|power.}
+AR: {1.1|مَا} {1.1|إِلَكْ} {1.2|حَاجَةْ} {1.3|تِسْحَبْ} {1.4|قُوِّةْ.}
+LA: {1.1|mā} {1.1|ilak} {1.2|ḥāje} {1.3|tisḥab} {1.4|quwwe.}
+
+# divine_ability_exhausted_power_leap
+EN: {1.1|You're} {1.3|too} {1.2|exhausted} {1.5|to} {1.4|power} {1.5|leap.}
+AR: {1.1|إِنْتَ} {1.2|مْنْهَكْ} {1.3|كْثِيرْ} {1.5|تْنُطّْ} {1.4|بِقُوِّةْ.}
+LA: {1.1|inte} {1.2|mnhak} {1.3|kthīr} {1.5|tnuṭṭ} {1.4|bi-quwwe.}
+
+# divine_ability_exhausted_apocalyptic_power
+EN: {1.1|You're} {1.3|too} {1.2|exhausted} {1.4|to unleash} {1.5|your} {1.6|apocalyptic} {1.5|power.}
+AR: {1.1|إِنْتَ} {1.2|مْنْهَكْ} {1.3|كْثِيرْ} {1.4|تِطْلِقْ} {1.5|قُوِّتَكْ} {1.6|الْقِيَامِيِّةْ.}
+LA: {1.1|inte} {1.2|mnhak} {1.3|kthīr} {1.4|tiṭliq} {1.5|quwwtak} {1.6|il-qiyāmiyye.}
+
+# divine_ability_no_empowerable_clouds
+EN: {1.1|You} {1.2|can't} {1.1|see} {1.3|any} {1.4|clouds} {1.5|you can empower.}
+AR: {1.2|مَا} {1.1|بْتِشُوفْ} {1.3|أَيّْ} {1.4|غُيُومْ} {1.5|تْقَوِّيهَا.}
+LA: {1.2|mā} {1.1|btishūf} {1.3|ayy} {1.4|ghuyūm} {1.5|tqawwīha.}
+
+# divine_ability_breath_exhausted
+EN: {1.1|You have exhausted} {1.2|your} {1.2|breath} {1.3|weapon.} {2.1|Slay} {2.3|more} {2.2|foes!}
+AR: {1.1|خَلَّصْتْ} {1.2|نَفَسَكْ} {1.3|الْقِتَالِيّْ.} {2.1|اُقْتُلْ} {2.2|أَعْدَا} {2.3|زْيَادَةْ!}
+LA: {1.1|khallaṣt} {1.2|nafasak} {1.3|il-qitāliyy.} {2.1|uqtul} {2.2|aʿda} {2.3|zyāde!}
+
+# divine_ability_low_innate_magic
+EN: {1.1|You don't have} {1.2|enough} {1.5|innate} {1.4|magic} {1.3|capacity.}
+AR: {1.1|مَا} {1.1|عِنْدَكْ} {1.2|كَفَايَةْ} {1.3|سِعَةْ} {1.4|سِحْرِيِّةْ} {1.5|فِطْرِيِّةْ.}
+LA: {1.1|mā} {1.1|ʿindak} {1.2|kifāye} {1.3|siʿa} {1.4|siḥriyye} {1.5|fiṭriyye.}
+
+# divine_ability_cacophony_active
+EN: {1.1|You are} {1.2|already} {1.3|making} {1.0|a} {1.4|cacophony!}
+AR: {1.1|إِنْتَ} {1.2|أَصْلًا} {1.3|عَامِلْ} {1.4|ضَجِّةْ!}
+LA: {1.1|inte} {1.2|aṣlan} {1.3|ʿāmil} {1.4|ḍajje!}
+
+# divine_ability_recover_before_cacophony
+EN: {1.1|You must} {1.2|recover} {1.3|your energy} {1.4|before} {1.5|unleashing} {1.7|another} {1.6|cacophony.}
+AR: {1.1|لَازِمْ} {1.2|تِسْتَرِدّْ} {1.3|طَاقَتَكْ} {1.4|قَبْلْ} {1.0|مَا} {1.5|تِطْلِقْ} {1.6|ضَجِّةْ} {1.7|ثَانْيَةْ.}
+LA: {1.1|lāzim} {1.2|tistaridd} {1.3|ṭāqatak} {1.4|qabl} {1.0|mā} {1.5|tiṭliq} {1.6|ḍajje} {1.7|thānye.}
+
+# divine_ability_not_haunting_armour
+EN: {1.1|You} {1.2|aren't} {1.3|haunting} {1.4|any} {1.5|armour} {1.6|at the moment!}
+AR: {1.1|إِنْتَ} {1.2|مِشْ} {1.3|مْسَكِّنْ} {1.4|أَيّْ} {1.5|دِرْعْ} {1.6|هَسَّا!}
+LA: {1.1|inte} {1.2|mish} {1.3|msakkin} {1.4|ayy} {1.5|dirʿ} {1.6|hassa!}
+
+# divine_ability_recover_before_bats
+EN: {1.1|You must} {1.2|recover} {1.3|your energy} {1.4|before} {1.5|scattering} {1.6|into bats} {1.7|again.}
+AR: {1.1|لَازِمْ} {1.2|تِسْتَرِدّْ} {1.3|طَاقَتَكْ} {1.4|قَبْلْ} {1.0|مَا} {1.5|تِتْشَتَّتْ} {1.6|لْخَفَافِيشْ} {1.7|مَرَّةْ} {1.7|ثَانْيَةْ.}
+LA: {1.1|lāzim} {1.2|tistaridd} {1.3|ṭāqatak} {1.4|qabl} {1.0|mā} {1.5|titshattat} {1.6|l-khafāfīsh} {1.7|marra} {1.7|thānye.}
+
+# divine_ability_burning_memories
+EN: {1.1|You are} {1.2|already} {1.3|burning} {1.4|your memories away!}
+AR: {1.1|إِنْتَ} {1.2|أَصْلًا} {1.3|بْتِحْرَقْ} {1.4|ذِكْرَيَاتَكْ!}
+LA: {1.1|inte} {1.2|aṣlan} {1.3|btiḥraq} {1.4|dhikrayātak!}
+
+# divine_ability_no_memories_to_burn
+EN: {1.1|You don't have} {1.0|any} {1.2|memories} {1.3|left} {1.4|to burn.}
+AR: {1.1|مَا} {1.3|ضَلّْ} {1.1|عِنْدَكْ} {1.2|ذِكْرَيَاتْ} {1.4|تِحْرَقْهَا.}
+LA: {1.1|mā} {1.3|ḍall} {1.1|ʿindak} {1.2|dhikrayāt} {1.4|tiḥraqha.}
+
+# divine_ability_recover_before_again
+EN: {1.1|You must} {1.2|recover} {1.3|your energy} {1.4|before} {1.5|doing} {1.6|this} {1.7|again.}
+AR: {1.1|لَازِمْ} {1.2|تِسْتَرِدّْ} {1.3|طَاقَتَكْ} {1.4|قَبْلْ} {1.0|مَا} {1.5|تِعْمَلْ} {1.6|هَيْكْ} {1.7|مَرَّةْ} {1.7|ثَانْيَةْ.}
+LA: {1.1|lāzim} {1.2|tistaridd} {1.3|ṭāqatak} {1.4|qabl} {1.0|mā} {1.5|tiʿmal} {1.6|hēk} {1.7|marra} {1.7|thānye.}
+
+# divine_ability_no_water_range
+EN: {1.1|There is no} {1.2|water} {1.3|in range!}
+AR: {1.1|مَا} {1.1|فِي} {1.2|مَيّْ} {1.3|قَرِيبَةْ!}
+LA: {1.1|mā} {1.1|fī} {1.2|mayy} {1.3|qarībe!}
+
+# divine_ability_already_invisible
+EN: {1.1|You are} {1.2|already} {1.3|invisible!}
+AR: {1.1|إِنْتَ} {1.2|أَصْلًا} {1.3|مُخْتَفِي!}
+LA: {1.1|inte} {1.2|aṣlan} {1.3|mukhtafi!}
+
+# divine_ability_low_experience_sacrifice
+EN: {1.1|You don't have} {1.3|enough} {1.2|experience} {1.4|to sacrifice.}
+AR: {1.1|مَا} {1.1|عِنْدَكْ} {1.2|خِبْرَةْ} {1.3|كَفَايَةْ} {1.4|تِضَحِّي} {1.2|مِنْهَا.}
+LA: {1.1|mā} {1.1|ʿindak} {1.2|khibra} {1.3|kifāye} {1.4|tiḍaḥḥi} {1.2|minha.}
+
+# divine_ability_already_lashing
+EN: {1.1|You are} {1.2|already} {1.3|lashing out.}
+AR: {1.1|إِنْتَ} {1.2|أَصْلًا} {1.3|بْتِهَاجِمْ.}
+LA: {1.1|inte} {1.2|aṣlan} {1.3|btihājim.}
+
+# divine_ability_exhausted_lash
+EN: {1.1|You are} {1.3|too} {1.2|exhausted} {1.4|to lash out.}
+AR: {1.1|إِنْتَ} {1.2|مْنْهَكْ} {1.3|كْثِيرْ} {1.4|تْهَاجِمْ.}
+LA: {1.1|inte} {1.2|mnhak} {1.3|kthīr} {1.4|thājim.}
+
+# divine_ability_heavenly_storm_active
+EN: {1.1|You are} {1.2|already} {1.3|engulfed} {1.0|in a} {1.5|heavenly} {1.4|storm!}
+AR: {1.1|إِنْتَ} {1.2|أَصْلًا} {1.3|مَغْمُورْ} {1.4|بِعَاصْفَةْ} {1.5|سَمَاوِيِّةْ!}
+LA: {1.1|inte} {1.2|aṣlan} {1.3|maghmūr} {1.4|bi-ʿāṣfe} {1.5|samāwiyye!}
+
+# divine_ability_terrified_wall_jump
+EN: {1.1|You are} {1.3|too} {1.2|terrified} {1.0|to} {1.5|wall} {1.4|jump!}
+AR: {1.1|إِنْتَ} {1.2|مَرْعُوبْ} {1.3|كْثِيرْ} {1.4|تْنُطّْ} {1.5|عَالْحِيطْ!}
+LA: {1.1|inte} {1.2|marʿūb} {1.3|kthīr} {1.4|tnuṭṭ} {1.5|ʿal-ḥīṭ!}
+
+# divine_ability_no_wall_jump_surface
+EN: {1.1|There is nothing} {1.0|to} {1.3|wall} {1.2|jump} {1.3|against} {1.4|here.}
+AR: {1.1|مَا} {1.1|فِي} {1.1|إِشِي} {1.2|تْنُطّْ} {1.3|عَلَيْهْ} {1.4|هُونْ.}
+LA: {1.1|mā} {1.1|fī} {1.1|ishi} {1.2|tnuṭṭ} {1.3|ʿalēh} {1.4|hōn.}
+
+# divine_ability_black_torch_ablaze
+EN: {1.0|The} {1.2|black} {1.1|torch} {1.0|is} {1.4|already} {1.3|ablaze!}
+AR: {1.1|الشُّعْلَةْ} {1.2|السَّوْدَا} {1.3|مُشْتَعْلَةْ} {1.4|أَصْلًا!}
+LA: {1.1|ish-shuʿle} {1.2|is-sawda} {1.3|mushtaʿle} {1.4|aṣlan!}
+
+# divine_ability_black_torch_unlit
+EN: {1.0|The} {1.2|black} {1.1|torch} {1.0|is} {1.3|unlit!}
+AR: {1.1|الشُّعْلَةْ} {1.2|السَّوْدَا} {1.3|مَطْفِيِّةْ!}
+LA: {1.1|ish-shuʿle} {1.2|is-sawda} {1.3|maṭfiyye!}
+
+# divine_ability_stoke_torch_first
+EN: {1.1|You must} {1.2|stoke} {1.0|the} {1.4|torch's} {1.3|fire} {1.5|more} {1.6|first.}
+AR: {1.1|لَازِمْ} {1.2|تِذَكِّي} {1.3|نَارْ} {1.4|الشُّعْلَةْ} {1.5|أَكْثَرْ} {1.6|بِالْأَوَّلْ.}
+LA: {1.1|lāzim} {1.2|tidhakki} {1.3|nār} {1.4|ish-shuʿle} {1.5|akthar} {1.6|bil-awwal.}
+
+# divine_ability_yred_grip_active
+EN: {1.1|You are} {1.2|already} {1.3|invoking} {1.5|Yredulemnul's} {1.4|grip!}
+AR: {1.1|إِنْتَ} {1.2|أَصْلًا} {1.3|بْتِسْتَدْعِي} {1.4|قَبْضَةْ} {1.5|يِرِدِلِمْنُولْ!}
+LA: {1.1|inte} {1.2|aṣlan} {1.3|btistadʿi} {1.4|qabḍet} {1.5|Yiridilimnūl!}
+
+# divine_ability_max_followers
+EN: {1.1|You} {1.2|already} {1.1|have} {1.0|the} {1.4|maximum} {1.3|number} {1.5|of} {1.6|followers.} {2.1|Dismiss} {2.2|one} {2.3|first.}
+AR: {1.1|عِنْدَكْ} {1.2|أَصْلًا} {1.4|أَقْصَى} {1.3|عَدَدْ} {1.5|مِنْ} {1.6|الْأَتْبَاعْ.} {2.1|سَرِّحْ} {2.2|وَاحَدْ} {2.3|بِالْأَوَّلْ.}
+LA: {1.1|ʿindak} {1.2|aṣlan} {1.4|aqṣa} {1.3|ʿadad} {1.5|min} {1.6|il-atbāʿ.} {2.1|sarriḥ} {2.2|wāḥad} {2.3|bil-awwal.}
+
+# divine_ability_called_for_blood
+EN: {1.1|You have} {1.2|already} {1.1|called} {1.3|for blood!}
+AR: {1.1|نَادَيْتْ} {1.2|أَصْلًا} {1.3|لِلدَّمّْ!}
+LA: {1.1|nādēt} {1.2|aṣlan} {1.3|lid-damm!}
+
+# divine_ability_apostles_alive
+EN: {1.1|Your apostles} {1.0|are} {1.2|all} {1.3|alive!}
+AR: {1.1|رُسُلَكْ} {1.2|كُلّهُمْ} {1.3|عَايْشِينْ!}
+LA: {1.1|rusulak} {1.2|kullhum} {1.3|ʿāyshīn!}
+
+# divine_ability_need_apostle_corpse
+EN: {1.1|You must} {1.2|be} {1.3|standing} {1.4|atop} {1.0|the} {1.5|corpse} {1.0|of a} {1.7|fallen} {1.6|apostle!}
+AR: {1.1|لَازِمْ} {1.2|تْكُونْ} {1.3|وَاقِفْ} {1.4|فَوْقْ} {1.5|جُثِّةْ} {1.6|رَسُولْ} {1.7|سَاقِطْ!}
+LA: {1.1|lāzim} {1.2|tkūn} {1.3|wāqif} {1.4|fōq} {1.5|juththa} {1.6|rasūl} {1.7|sāqiṭ!}
+
+# divine_ability_night_fallen
+EN: {1.1|Night} {1.0|has} {1.3|already} {1.2|fallen.}
+AR: {1.1|اللَّيْلْ} {1.2|نِزِلْ} {1.3|أَصْلًا.}
+LA: {1.1|il-lēl} {1.2|nizil} {1.3|aṣlan.}
+
+# divine_ability_makhleb_denies
+EN: {1.1|Makhleb} {1.2|denies you.} {2.1|Endure} {2.0|the} {2.2|Crucible} {2.3|first!}
+AR: {1.1|مَخْلِبْ} {1.2|بْيِرْفُضَكْ.} {2.1|اِسْتَحْمِلْ} {2.2|الْبُوتَقَةْ} {2.3|بِالْأَوَّلْ!}
+LA: {1.1|Makhlab} {1.2|byirfuḍak.} {2.1|istaḥmil} {2.2|il-būtaqa} {2.3|bil-awwal!}
+
+# divine_ability_vessel_slaughter
+EN: {1.1|You are} {1.2|already} {1.0|a} {1.3|vessel} {1.4|of slaughter!}
+AR: {1.1|إِنْتَ} {1.2|أَصْلًا} {1.3|وِعَا} {1.4|لِلذَّبْحْ!}
+LA: {1.1|inte} {1.2|aṣlan} {1.3|wiʿa} {1.4|lidh-dhabḥ!}
+
+# divine_ability_dragon_answers
+EN: {1.0|A} {1.1|dragon} {1.2|answers} {1.3|your prayer!}
+AR: {1.1|تِنِّينْ} {1.2|بْيِسْتَجِيبْ} {1.3|لِصَلَاتَكْ!}
+LA: {1.1|tinnīn} {1.2|byistajīb} {1.3|li-ṣalātak!}
+
+# divine_ability_use_fails
+EN: {1.1|You fail} {1.2|to use} {1.3|your ability.}
+AR: {1.1|بْتِفْشَلْ} {1.2|تِسْتَخْدِمْ} {1.3|قُدْرَتَكْ.}
+LA: {1.1|btifshal} {1.2|tistakhdim} {1.3|qudratak.}
+
+# divine_ability_orb_feeds
+EN: {1.1|You feel} {1.0|the} {1.2|orb} {1.3|feeding} {1.4|on} {1.5|your energy!}
+AR: {1.1|بْتِحِسّْ} {1.2|بِالْكُرَةْ} {1.3|بْتِتْغَذَّى} {1.4|عَلَى} {1.5|طَاقَتَكْ!}
+LA: {1.1|btiḥiss} {1.2|bil-kure} {1.3|btitghadhdha} {1.4|ʿala} {1.5|ṭāqatak!}
+
+# divine_ability_stolen_life_into_you
+EN: {1.1|You feel} {1.3|stolen} {1.2|life} {1.4|flooding} {1.5|into you!}
+AR: {1.1|بْتِحِسّْ} {1.2|بِالْحَيَاةْ} {1.3|الْمَسْرُوقَةْ} {1.4|بْتِنْدَفِقْ} {1.5|جُوَّاتَكْ!}
+LA: {1.1|btiḥiss} {1.2|bil-ḥayāh} {1.3|il-masrūqa} {1.4|btindafiq} {1.5|juwwātak!}
+
+# divine_ability_stolen_life_unseen
+EN: {1.1|You feel} {1.3|stolen} {1.2|life} {1.4|flooding} {1.5|into you} {1.6|from} {1.0|an} {1.8|unseen} {1.7|source!}
+AR: {1.1|بْتِحِسّْ} {1.2|بِالْحَيَاةْ} {1.3|الْمَسْرُوقَةْ} {1.4|بْتِنْدَفِقْ} {1.5|جُوَّاتَكْ} {1.6|مِنْ} {1.7|مَصْدَرْ} {1.8|مِشْ} {1.8|مْبَيَّنْ!}
+LA: {1.1|btiḥiss} {1.2|bil-ḥayāh} {1.3|il-masrūqa} {1.4|btindafiq} {1.5|juwwātak} {1.6|min} {1.7|maṣdar} {1.8|mish} {1.8|mbayyan!}
+
+# divine_ability_armour_cacophony
+EN: {1.1|You send} {1.2|your armour} {1.3|flying} {1.0|and} {1.4|begin to make} {1.0|an} {1.6|unholy} {1.5|cacophony!}
+AR: {1.1|بْتِرْمِي} {1.2|دِرْعَكْ} {1.3|بِالْهَوَا} {1.4|وَبْتِبْدَا} {1.5|ضَجِّةْ} {1.6|نِجْسَةْ!}
+LA: {1.1|btirmi} {1.2|dirʿak} {1.3|bil-hawa} {1.4|wa-btibda} {1.5|ḍajje} {1.6|nijse!}
+
+# divine_ability_magical_essence_drained
+EN: {1.1|Your} {1.2|magical} {1.1|essence} {1.3|is drained} {1.4|by} {1.0|the} {1.5|effort!}
+AR: {1.1|جَوْهَرَكْ} {1.2|السِّحْرِيّْ} {1.3|بْيِنْسَحَبْ} {1.4|مِنْ} {1.5|الْمَجْهُودْ!}
+LA: {1.1|jawharak} {1.2|is-siḥriyy} {1.3|byinsaḥab} {1.4|min} {1.5|il-majhūd!}
+
+# divine_ability_extend_mandibles
+EN: {1.1|You extend} {1.2|your mandibles.}
+AR: {1.1|بْتِمُدّْ} {1.2|فُكُوكَكْ.}
+LA: {1.1|btimudd} {1.2|fukūkak.}
+
+# divine_ability_retract_mandibles
+EN: {1.1|You retract} {1.2|your mandibles.}
+AR: {1.1|بْتِرَجِّعْ} {1.2|فُكُوكَكْ.}
+LA: {1.1|btirajjiʿ} {1.2|fukūkak.}
+
+# divine_ability_scatter_bats
+EN: {1.1|You scatter} {1.2|into} {1.0|a} {1.3|swarm} {1.0|of} {1.5|vampire} {1.4|bats!}
+AR: {1.1|بْتِتْشَتَّتْ} {1.2|وْبْتِصِيرْ} {1.3|سِرْبْ} {1.4|خَفَافِيشْ} {1.5|مُصَّاصَةْ} {1.5|دَمّْ!}
+LA: {1.1|btitshattat} {1.2|w-btiṣīr} {1.3|sirb} {1.4|khafāfīsh} {1.5|muṣṣāṣet} {1.5|damm!}
+
+# divine_ability_flames_remembrance
+EN: {1.1|Your flames} {1.2|flare} {1.3|with remembrance!}
+AR: {1.1|لَهِيبَكْ} {1.2|بْيِشْتَعِلْ} {1.3|بِالذِّكْرَى!}
+LA: {1.1|lahībak} {1.2|byishtaʿil} {1.3|bidh-dhikra!}
+
+# divine_ability_prepare_recite
+EN: {1.1|You clear your throat} {1.0|and} {1.2|prepare} {1.3|to recite.}
+AR: {1.1|بْتِنَحْنَحْ} {1.2|وْبْتِتْحَضَّرْ} {1.3|تِتْلُو.}
+LA: {1.1|btinaḥnaḥ} {1.2|w-btitḥaḍḍar} {1.3|titlu.}
+
+# divine_ability_invoke_kiku
+EN: {1.1|You invoke} {1.0|the} {1.2|name} {1.0|of} {1.3|Kikubaaqudgha!}
+AR: {1.1|بْتِسْتَدْعِي} {1.2|اِسِمْ} {1.3|كِيكُوبَاكُودْغَا!}
+LA: {1.1|btistadʿi} {1.2|isim} {1.3|Kīkūbākūdghā!}
+
+# divine_ability_yred_grip
+EN: {1.1|You call down} {1.2|Yredelemnul's} {1.4|inexorable} {1.3|grip.}
+AR: {1.1|بْتِسْتَدْعِي} {1.3|قَبْضَةْ} {1.2|يِرِدِلِمْنُولْ} {1.4|اللِّي} {1.4|مَا} {1.4|بْتِنْرَدّْ.}
+LA: {1.1|btistadʿi} {1.3|qabḍet} {1.2|Yiridilimnūl} {1.4|illi} {1.4|mā} {1.4|btinradd.}
+
+# divine_ability_lightning_blows
+EN: {1.2|You can} {1.1|now} {1.3|deal} {1.6|lightning-}{1.5|fast} {1.4|blows.}
+AR: {1.1|هَسَّا} {1.2|بْتِقْدَرْ} {1.3|تْوَجِّهْ} {1.4|ضَرَبَاتْ} {1.5|بِسُرْعَةْ} {1.6|الْبَرْقْ.}
+LA: {1.1|hassa} {1.2|btiqdar} {1.3|twajjih} {1.4|ḍarabāt} {1.5|bi-surʿet} {1.6|il-barq.}
+
+# divine_ability_no_nearby_targets
+EN: {1.1|You} {1.2|can't} {1.1|see} {1.3|any} {1.5|nearby} {1.4|targets.}
+AR: {1.2|مَا} {1.1|بْتِشُوفْ} {1.3|أَيّْ} {1.4|هَدَفْ} {1.5|قَرِيبْ.}
+LA: {1.2|mā} {1.1|btishūf} {1.3|ayy} {1.4|hadaf} {1.5|qarīb.}
+
+# divine_ability_channel_magic
+EN: {1.1|You channel} {1.0|some} {1.3|magical} {1.2|energy.}
+AR: {1.1|بْتِسَخِّرْ} {1.2|طَاقَةْ} {1.3|سِحْرِيِّةْ.}
+LA: {1.1|btisakhkhir} {1.2|ṭāqa} {1.3|siḥriyye.}
+
+# divine_ability_healed
+EN: {1.1|You are healed.}
+AR: {1.1|بْتِتْعَالَجْ.}
+LA: {1.1|btitʿālaj.}
+
+# divine_ability_cannot_banish_self
+EN: {1.1|You} {1.2|cannot} {1.3|banish} {1.4|yourself!}
+AR: {1.2|مَا} {1.1|بْتِقْدَرْ} {1.3|تِنْفِي} {1.4|حَالَكْ!}
+LA: {1.2|mā} {1.1|btiqdar} {1.3|tinfi} {1.4|ḥālak!}
+
+# divine_ability_muscles_tense
+EN: {1.1|Your muscles} {1.2|tense,} {1.3|ready} {1.4|for} {1.5|explosive} {1.4|movement...}
+AR: {1.1|عَضَلَاتَكْ} {1.2|بْتِشْتَدّْ،} {1.3|جَاهْزَةْ} {1.4|لِحَرَكَةْ} {1.5|اِنْفِجَارِيِّةْ...}
+LA: {1.1|ʿaḍalātak} {1.2|btishtadd,} {1.3|jāhze} {1.4|li-ḥarake} {1.5|infijāriyye...}
+
+# divine_ability_begin_rise
+EN: {1.1|You begin} {1.2|to rise} {1.3|into the air.}
+AR: {1.1|بْتِبْدَا} {1.2|تِطْلَعْ} {1.3|بِالْهَوَا.}
+LA: {1.1|btibda} {1.2|tiṭlaʿ} {1.3|bil-hawa.}
+
+# divine_ability_sorry_cannot_do
+EN: {1.1|Sorry,} {1.2|you} {1.3|can't} {1.4|do} {1.5|that.}
+AR: {1.1|آسِفْ،} {1.3|مَا} {1.2|بْتِقْدَرْ} {1.4|تِعْمَلْ} {1.5|هَيْكْ.}
+LA: {1.1|āsif,} {1.3|mā} {1.2|btiqdar} {1.4|tiʿmal} {1.5|hēk.}
+
+// Remaining static monster casting and death narration.
+
+# divine_cast_protects_warrior
+EN: {1.1|The Shining One} {1.2|protects} {1.3|your fellow} {1.4|warrior} {1.5|from} {1.7|evil} {1.6|magic!}
+AR: {1.1|الْمُنَوِّرْ} {1.2|بْيِحْمِي} {1.3|رَفِيقَكْ} {1.4|الْمُحَارِبْ} {1.5|مِنْ} {1.6|السِّحْرْ} {1.7|الشِّرِّيرْ!}
+LA: {1.1|il-mnawwir} {1.2|byiḥmi} {1.3|rafīqak} {1.4|il-muḥārib} {1.5|min} {1.6|is-siḥr} {1.7|ish-shirrīr!}
+
+# divine_cast_shields_ally
+EN: {1.1|Trog} {1.2|shields} {1.3|your ally} {1.4|from} {1.6|puny} {1.5|magic!}
+AR: {1.1|تْرُوغْ} {1.2|بْيِحْمِي} {1.3|حَلِيفَكْ} {1.4|مِنْ} {1.5|السِّحْرْ} {1.6|الضَّعِيفْ!}
+LA: {1.1|Trūgh} {1.2|byiḥmi} {1.3|ḥalīfak} {1.4|min} {1.5|is-siḥr} {1.6|iḍ-ḍaʿīf!}
+
+# divine_cast_zin_protects_warrior
+EN: {1.1|Zin's} {1.2|power} {1.3|protects} {1.4|your fellow} {1.5|warrior} {1.6|from} {1.8|evil} {1.7|magic!}
+AR: {1.2|قُوِّةْ} {1.1|زِنْ} {1.3|بْتِحْمِي} {1.4|رَفِيقَكْ} {1.5|الْمُحَارِبْ} {1.6|مِنْ} {1.7|السِّحْرْ} {1.8|الشِّرِّيرْ!}
+LA: {1.2|quwwet} {1.1|Zin} {1.3|btiḥmi} {1.4|rafīqak} {1.5|il-muḥārib} {1.6|min} {1.7|is-siḥr} {1.8|ish-shirrīr!}
+
+# divine_cast_send_them_back
+EN: {1.1|Send 'em back} {1.2|where} {1.4|they came} {1.3|from!}
+AR: {1.1|رَجِّعْهُمْ} {1.3|مِنْ} {1.2|وَيْنْ} {1.4|إِجُوا!}
+LA: {1.1|rajjiʿhum} {1.3|min} {1.2|wēn} {1.4|iju!}
+
+# divine_death_child_abyss
+EN: {1.1|Beogh} {1.2|pulls} {1.3|their child} {1.4|back} {1.5|from} {1.0|the} {1.6|Abyss.}
+AR: {1.1|بِيُوغْ} {1.2|بْيِسْحَبْ} {1.3|اِبْنُهْ} {1.4|وْبْيِرَجِّعُهْ} {1.5|مِنْ} {1.6|الْهَاوِيَةْ.}
+LA: {1.1|Biyōgh} {1.2|byisḥab} {1.3|ibnu} {1.4|w-byirajjiʿu} {1.5|min} {1.6|il-hāwiye.}
+
+# divine_death_infernal_shudder
+EN: {1.1|With} {1.0|an} {1.3|infernal} {1.2|shudder,} {1.0|the} {1.4|power} {1.5|ruling} {1.6|this place} {1.7|vanishes!}
+AR: {1.1|مَعْ} {1.2|رَجْفَةْ} {1.3|جَحِيمِيِّةْ،} {1.4|الْقُوِّةْ} {1.0|اللِّي} {1.5|حَاكْمَةْ} {1.6|هَالْمَكَانْ} {1.7|بْتِخْتِفِي!}
+LA: {1.1|maʿ} {1.2|rajfe} {1.3|jaḥīmiyye,} {1.4|il-quwwe} {1.0|illi} {1.5|ḥākme} {1.6|hal-makān} {1.7|btikhtifi!}
+
+# divine_death_infernal_noise
+EN: {1.1|With} {1.0|an} {1.3|infernal} {1.2|noise,} {1.0|the} {1.4|power} {1.5|ruling} {1.6|this place} {1.7|vanishes!}
+AR: {1.1|مَعْ} {1.2|صَوْتْ} {1.3|جَحِيمِيّْ،} {1.4|الْقُوِّةْ} {1.0|اللِّي} {1.5|حَاكْمَةْ} {1.6|هَالْمَكَانْ} {1.7|بْتِخْتِفِي!}
+LA: {1.1|maʿ} {1.2|ṣawt} {1.3|jaḥīmiyy,} {1.4|il-quwwe} {1.0|illi} {1.5|ḥākme} {1.6|hal-makān} {1.7|btikhtifi!}
+
+# divine_death_bloodlust_necklace
+EN: {1.0|The} {1.1|necklace} {1.0|of} {1.2|Blood}{1.3|lust} {1.4|glows} {1.0|a} {1.6|violent} {1.5|red.}
+AR: {1.1|قِلَادَةْ} {1.3|هَوَسْ} {1.2|الدَّمّْ} {1.4|بْتِلْمَعْ} {1.5|بِأَحْمَرْ} {1.6|عَنِيفْ.}
+LA: {1.1|qilādet} {1.3|hawas} {1.2|id-damm} {1.4|btilmaʿ} {1.5|bi-aḥmar} {1.6|ʿanīf.}
+
+# divine_death_ancient_axe_rage
+EN: {1.1|You feel} {1.0|the} {1.3|ancient} {1.2|rage} {1.0|of} {1.4|your axe.}
+AR: {1.1|بْتِحِسّْ} {1.2|بِغَضَبْ} {1.3|قَدِيمْ} {1.4|بْفَاسَكْ.}
+LA: {1.1|btiḥiss} {1.2|bi-ghaḍab} {1.3|qadīm} {1.4|b-fāsak.}
+
+# divine_death_wailing_fever_pitch
+EN: {1.0|The} {1.1|wailing} {1.0|of the} {1.2|fallen} {1.3|reaches} {1.0|a} {1.5|fever} {1.4|pitch!}
+AR: {1.1|عُوِيلْ} {1.2|السَّاقْطِينْ} {1.3|بْيُوصَلْ} {1.4|لِذِرْوَةْ} {1.5|مَجْنُونَةْ!}
+LA: {1.1|ʿuwīl} {1.2|is-sāqṭīn} {1.3|byūṣal} {1.4|li-dhirwe} {1.5|majnūne!}
+
+# divine_death_sun_fades
+EN: {1.1|You feel} {1.2|your sun} {1.3|fade away.}
+AR: {1.1|بْتِحِسّْ} {1.2|شَمْسَكْ} {1.3|بْتِخْفَتْ.}
+LA: {1.1|btiḥiss} {1.2|shamsak} {1.3|btikhfat.}
+
+# divine_death_psychic_alarm
+EN: {1.1|You feel} {1.2|something} {1.3|broadcast} {1.0|a} {1.5|psychic} {1.4|alarm.}
+AR: {1.1|بْتِحِسّْ} {1.2|بِإِشِي} {1.3|بْيِبُثّْ} {1.4|إِنْذَارْ} {1.5|نَفْسِيّْ.}
+LA: {1.1|btiḥiss} {1.2|bi-ishi} {1.3|byibuthth} {1.4|indhār} {1.5|nafsiyy.}
+
+# divine_death_zot_reach_diminishes
+EN: {1.0|A} {1.1|wave} {1.0|of} {1.3|disorienting} {1.2|energy} {1.4|ripples} {1.5|outward} {1.6|as} {1.7|you feel} {1.0|the} {1.8|reach} {1.0|of} {1.9|Zot} {1.10|diminish.}
+AR: {1.1|مَوْجَةْ} {1.2|طَاقَةْ} {1.3|مْشَوِّشَةْ} {1.4|بْتِنْتَشِرْ} {1.5|لَبَرَّا} {1.6|وِإِنْتَ} {1.7|بْتِحِسّْ} {1.8|نُفُوذْ} {1.9|زُوتْ} {1.10|بْيِضْعَفْ.}
+LA: {1.1|mawje} {1.2|ṭāqa} {1.3|mshawwishe} {1.4|btintashir} {1.5|la-barra} {1.6|w-inte} {1.7|btiḥiss} {1.8|nufūdh} {1.9|Zūt} {1.10|byiḍʿaf.}
+
+// Spoken commands from shout.cc; menu text is intentionally excluded.
+
+# divine_shout_follow_me
+EN: {1.1|Follow me!}
+AR: {1.1|اِتْبَعْنِي!}
+LA: {1.1|itbaʿni!}
+
+# divine_shout_stop_fighting
+EN: {1.1|Stop} {1.2|fighting!}
+AR: {1.1|وَقِّفْ} {1.2|قِتَالْ!}
+LA: {1.1|waqqif} {1.2|qitāl!}
+
+# divine_shout_guard_area
+EN: {1.1|Guard} {1.2|this area!}
+AR: {1.1|اِحْرُسْ} {1.2|هَالْمِنْطَقَةْ!}
+LA: {1.1|iḥrus} {1.2|hal-minṭaqa!}
+
+# divine_shout_fall_back
+EN: {1.1|Fall} {1.2|back!}
+AR: {1.1|اِرْجَعْ} {1.2|لَوَرَا!}
+LA: {1.1|irjaʿ} {1.2|la-wara!}
+
+# divine_shout_too_berserk
+EN: {1.1|You're} {1.3|too} {1.2|berserk} {1.4|to give} {1.5|orders,} {1.0|and} {1.6|you} {1.7|can't} {1.8|shout!}
+AR: {1.1|إِنْتَ} {1.2|مِهْتَاجْ} {1.3|كْثِيرْ} {1.4|تِعْطِي} {1.5|أَوَامِرْ،} {1.7|وْمَا} {1.6|بْتِقْدَرْ} {1.8|تِصْرُخْ!}
+LA: {1.1|inte} {1.2|mihtāj} {1.3|kthīr} {1.4|tiʿṭi} {1.5|awāmir,} {1.7|w-mā} {1.6|btiqdar} {1.8|tiṣrukh!}
+
+# divine_shout_attack
+EN: {1.1|Attack!}
+AR: {1.1|هَاجِمْ!}
+LA: {1.1|hājim!}
+
+# divine_shout_cannot_sound
+EN: {1.1|You} {1.2|are unable} {1.3|to make} {1.0|a} {1.4|sound!}
+AR: {1.2|مَا} {1.1|بْتِقْدَرْ} {1.3|تِطْلَعْ} {1.4|صَوْتْ!}
+LA: {1.2|mā} {1.1|btiqdar} {1.3|tiṭlaʿ} {1.4|ṣawt!}
+
+// Remaining static god-ability narration.
+
+# divine_god_yred_sends_servants
+EN: {1.1|Yredelemnul} {1.2|sends} {1.3|servants} {1.4|to aid you!}
+AR: {1.1|يِرِدِلِمْنُولْ} {1.2|بْيِبْعَثْ} {1.3|خَدَمْ} {1.4|يْسَاعْدُوكْ!}
+LA: {1.1|Yiridilimnūl} {1.2|byibʿath} {1.3|khadam} {1.4|ysāʿdūk!}
+
+# divine_god_black_torch_howls
+EN: {1.0|The} {1.2|black} {1.1|torch} {1.3|howls} {1.4|with} {1.5|new} {1.4|intensity!}
+AR: {1.1|الشُّعْلَةْ} {1.2|السَّوْدَا} {1.3|بْتِعْوِي} {1.4|بِقُوِّةْ} {1.5|جْدِيدَةْ!}
+LA: {1.1|ish-shuʿle} {1.2|is-sawda} {1.3|btiʿwi} {1.4|bi-quwwe} {1.5|jdīde!}
+
+# divine_god_priest_welcomes
+EN: {1.0|The} {1.1|priest} {1.2|grants you succour} {1.0|and} {1.3|welcomes} {1.4|you} {1.5|into the fold.}
+AR: {1.1|الْكَاهِنْ} {1.2|بْيِغِيثَكْ} {1.3|وَبْيِرَحِّبْ} {1.4|فِيكْ} {1.5|بِالْجَمَاعَةْ.}
+LA: {1.1|il-kāhin} {1.2|byighīthak} {1.3|wa-byiraḥḥib} {1.4|fīk} {1.5|bil-jamāʿa.}
+
+# divine_god_orcs_approve
+EN: {1.0|The} {1.2|other} {1.1|orcs} {1.3|roar} {1.4|their approval!}
+AR: {1.1|الْأُورْكْ} {1.2|الثَّانْيِينْ} {1.3|بْيِزَأَرُوا} {1.4|بِمُوَافَقْتْهُمْ!}
+LA: {1.1|il-Urk} {1.2|ith-thānyīn} {1.3|byizaʾaru} {1.4|bi-muwāfaqt-hum!}
+
+# divine_god_prayer_ends_brethren
+EN: {1.1|You reach} {1.0|the} {1.2|end} {1.0|of} {1.3|your prayer} {1.0|and} {1.5|your brethren} {1.4|are recalled.}
+AR: {1.1|بْتُوصَلْ} {1.2|لِنِهَايَةْ} {1.3|صَلَاتَكْ} {1.4|وْبْيِنْسَحَبُوا} {1.5|إِخْوَانَكْ.}
+LA: {1.1|btūṣal} {1.2|li-nihāyet} {1.3|ṣalātak} {1.4|w-byinsaḥabu} {1.5|ikhwānak.}
+
+# divine_god_beogh_bravery
+EN: {1.1|Beogh} {1.2|appreciates} {1.3|your bravery.}
+AR: {1.1|بِيُوغْ} {1.2|بْيِقَدِّرْ} {1.3|شَجَاعَتَكْ.}
+LA: {1.1|Biyōgh} {1.2|byiqaddir} {1.3|shajāʿatak.}
+
+# divine_god_shadow_swap
+EN: {1.1|You swap} {1.2|places} {1.3|with} {1.4|your shadow} {1.0|and} {1.5|weave} {1.0|the} {1.6|vestiges} {1.0|of} {1.7|your form} {1.8|into it.}
+AR: {1.1|بْتِبَدِّلْ} {1.2|مَكَانَكْ} {1.3|مَعْ} {1.4|ظِلَّكْ} {1.5|وْبْتِنْسُجْ} {1.6|بَقَايَا} {1.7|هَيْئَتَكْ} {1.8|فِيهْ.}
+LA: {1.1|btibaddil} {1.2|makānak} {1.3|maʿ} {1.4|ẓillak} {1.5|w-btinsuj} {1.6|baqāya} {1.7|hayʾatak} {1.8|fīh.}
+
+# divine_god_deep_reserves_restore
+EN: {1.1|You are restored} {1.2|by} {1.3|drawing out} {1.5|deep} {1.4|reserves} {1.6|of} {1.7|power} {1.8|within.}
+AR: {1.1|بْتِسْتَعِيدْ} {1.7|قُوِّتَكْ} {1.2|لَمَّا} {1.3|بْتِسْحَبْ} {1.4|مَخْزُونْ} {1.5|عَمِيقْ} {1.6|مِنْ} {1.8|جُوَّاتَكْ.}
+LA: {1.1|btistaʿīd} {1.7|quwwtak} {1.2|lamma} {1.3|btisḥab} {1.4|makhzūn} {1.5|ʿamīq} {1.6|min} {1.8|juwwātak.}
+
+# divine_god_annihilating_truth
+EN: {1.1|You reveal} {1.0|the} {1.3|great} {1.4|annihilating} {1.2|truth} {1.5|to your foes!}
+AR: {1.1|بْتِكْشِفْ} {1.2|الْحَقِيقَةْ} {1.3|الْعَظِيمَةْ} {1.4|الْمُبِيدَةْ} {1.5|لِأَعْدَاكْ!}
+LA: {1.1|btikshif} {1.2|il-ḥaqīqa} {1.3|il-ʿaẓīme} {1.4|il-mubīde} {1.5|li-aʿdāk!}
+
+# divine_god_stomp_shockwave
+EN: {1.1|You stomp} {1.2|with} {1.0|the} {1.3|beat,} {1.4|sending} {1.0|a} {1.5|shockwave} {1.6|through the revellers} {1.7|around you!}
+AR: {1.1|بْتِدُعُسْ} {1.2|مَعْ} {1.3|الْإِيقَاعْ،} {1.4|وْبْتِبْعَثْ} {1.5|مَوْجَةْ} {1.5|صَدْمَةْ} {1.6|بِالْمُحْتَفْلِينْ} {1.7|حَوَالَيْكْ!}
+LA: {1.1|btiduʿus} {1.2|maʿ} {1.3|il-īqāʿ,} {1.4|w-btibʿath} {1.5|mawjet} {1.5|ṣadme} {1.6|bil-muḥtaflīn} {1.7|ḥawālēk!}
+
+# divine_god_spring_back
+EN: {1.1|You spring} {1.2|back} {1.3|to your} {1.4|original} {1.3|position.}
+AR: {1.1|بْتِنُطّْ} {1.2|رَاجِعْ} {1.3|لْمَكَانَكْ} {1.4|الْأَصْلِيّْ.}
+LA: {1.1|btinuṭṭ} {1.2|rājiʿ} {1.3|l-makānak} {1.4|il-aṣliyy.}
+
+# divine_god_it_is_so
+EN: {1.1|It is so.}
+AR: {1.1|هَيْكْ} {1.1|يْكُونْ.}
+LA: {1.1|hēk} {1.1|ykūn.}
+
+# divine_god_crowd_invigorates
+EN: {1.1|You feel} {1.2|invigorated} {1.3|by} {1.0|the} {1.4|roar} {1.0|of the} {1.5|crowd!}
+AR: {1.1|بْتِحِسّْ} {1.2|بِنَشَاطْ} {1.3|مِنْ} {1.4|زَئِيرْ} {1.5|الْجُمْهُورْ!}
+LA: {1.1|btiḥiss} {1.2|bi-nashāṭ} {1.3|min} {1.4|zaʾīr} {1.5|il-jumhūr!}
+
+# divine_god_meek_peon
+EN: {1.1|You feel} {1.2|like} {1.0|a} {1.4|meek} {1.3|peon} {1.5|again.}
+AR: {1.1|بْتِحِسّْ} {1.2|حَالَكْ} {1.3|تَابِعْ} {1.4|ذَلِيلْ} {1.5|مَرَّةْ} {1.5|ثَانْيَةْ.}
+LA: {1.1|btiḥiss} {1.2|ḥālak} {1.3|tābiʿ} {1.4|dhalīl} {1.5|marra} {1.5|thānye.}
+
+# divine_god_slime_oozes
+EN: {1.1|Slime} {1.2|begins} {1.3|to ooze} {1.4|from} {1.0|the} {1.6|nearby} {1.5|walls!}
+AR: {1.1|الْوَحْلْ} {1.2|بْيِبْدَا} {1.3|يْسِيلْ} {1.4|مِنْ} {1.5|الْحِيطَانْ} {1.6|الْقَرِيبَةْ!}
+LA: {1.1|il-waḥl} {1.2|byibda} {1.3|ysīl} {1.4|min} {1.5|il-ḥīṭān} {1.6|il-qarībe!}
+
+# divine_god_destruction_dissipates
+EN: {1.1|Your} {1.2|accumulated} {1.1|destruction} {1.3|dissipates} {1.4|without} {1.0|a} {1.5|target.}
+AR: {1.1|دَمَارَكْ} {1.2|الْمُتَرَاكِمْ} {1.3|بْيِتْبَدَّدْ} {1.4|بْدُونْ} {1.5|هَدَفْ.}
+LA: {1.1|damārak} {1.2|il-mutarākim} {1.3|byitbaddad} {1.4|bdūn} {1.5|hadaf.}
+
+# divine_god_destruction_surges
+EN: {1.1|Your destruction} {1.2|surges} {1.3|wildly!}
+AR: {1.1|دَمَارَكْ} {1.2|بْيِهْتَاجْ} {1.3|بِجُنُونْ!}
+LA: {1.1|damārak} {1.2|byihtāj} {1.3|bi-junūn!}
+
+# divine_god_legions_active
+EN: {1.1|You are} {1.2|already} {1.3|unleashing} {1.0|the} {1.4|legions} {1.0|of} {1.5|chaos!}
+AR: {1.1|إِنْتَ} {1.2|أَصْلًا} {1.3|بْتِطْلِقْ} {1.4|جُيُوشْ} {1.5|الْفَوْضَى!}
+LA: {1.1|inte} {1.2|aṣlan} {1.3|btiṭliq} {1.4|juyūsh} {1.5|il-fawḍa!}
+
+# divine_god_gateway_legions
+EN: {1.1|You carve} {1.0|a} {1.2|gateway} {1.3|into yourself} {1.0|and} {1.4|beckon forth} {1.0|the} {1.5|legions} {1.0|of} {1.6|chaos!}
+AR: {1.1|بْتِنْحَتْ} {1.2|بَوَّابَةْ} {1.3|جُوَّاتَكْ} {1.4|وَبْتِنَادِي} {1.5|جُيُوشْ} {1.6|الْفَوْضَى!}
+LA: {1.1|btinḥat} {1.2|bawwābe} {1.3|juwwātak} {1.4|wa-btinādi} {1.5|juyūsh} {1.6|il-fawḍa!}
+
+# divine_god_makhleb_instrument
+EN: {1.1|You offer} {1.2|yourself} {1.3|as an instrument} {1.0|of} {1.5|Makhleb's} {1.4|will} {1.0|and} {1.6|feel} {1.8|overwhelming} {1.7|power} {1.9|flowing} {1.10|through you!}
+AR: {1.1|بْتِقَدِّمْ} {1.2|حَالَكْ} {1.3|كَأَدَاةْ} {1.4|لِإِرَادَةْ} {1.5|مَخْلِبْ} {1.6|وَبْتِحِسّْ} {1.7|بِقُوِّةْ} {1.8|طَاغْيَةْ} {1.9|بْتِجْرِي} {1.10|فِيكْ!}
+LA: {1.1|btiqaddim} {1.2|ḥālak} {1.3|ka-adāh} {1.4|li-irādet} {1.5|Makhlab} {1.6|wa-btiḥiss} {1.7|bi-quwwe} {1.8|ṭāghye} {1.9|btijri} {1.10|fīk!}
+
+// Static religion state changes.
+
+# divine_religion_halo_returns
+EN: {1.1|Your} {1.2|divine} {1.1|halo} {1.3|returns!}
+AR: {1.1|هَالَتَكْ} {1.2|الْإِلَهِيِّةْ} {1.3|بْتِرْجَعْ!}
+LA: {1.1|hālatak} {1.2|il-ilāhiyye} {1.3|btirjaʿ!}
+
+# divine_religion_dark_aura_returns
+EN: {1.2|Your} {1.1|aura} {1.0|of} {1.3|darkness} {1.4|returns!}
+AR: {1.1|هَالَةْ} {1.3|الظَّلَامْ} {1.2|تَبَعْتَكْ} {1.4|بْتِرْجَعْ!}
+LA: {1.1|hālet} {1.3|iẓ-ẓalām} {1.2|tabaʿtak} {1.4|btirjaʿ!}
+
+# divine_religion_sight_returns
+EN: {1.1|Your vision} {1.2|regains} {1.3|its} {1.4|divine} {1.3|sight.}
+AR: {1.1|نَظَرَكْ} {1.2|بْيِسْتَعِيدْ} {1.3|بَصِيرْتُهْ} {1.4|الْإِلَهِيِّةْ.}
+LA: {1.1|naẓarak} {1.2|byistaʿīd} {1.3|baṣīrtu} {1.4|il-ilāhiyye.}
+
+# divine_religion_storm_forms
+EN: {1.0|A} {1.1|storm} {1.3|instantly} {1.2|forms} {1.4|around you!}
+AR: {1.1|عَاصْفَةْ} {1.2|بْتِتْكَوَّنْ} {1.3|فَوْرًا} {1.4|حَوَالَيْكْ!}
+LA: {1.1|ʿāṣfe} {1.2|btitkawwan} {1.3|fawran} {1.4|ḥawālēk!}
+
+# divine_religion_life_essence_returns
+EN: {1.2|Your} {1.4|full} {1.2|life} {1.1|essence} {1.3|returns.}
+AR: {1.1|جَوْهَرْ} {1.2|حَيَاتَكْ} {1.4|كَامِلْ} {1.3|بْيِرْجَعْ.}
+LA: {1.1|jawhar} {1.2|ḥayātak} {1.4|kāmil} {1.3|byirjaʿ.}
+
+# divine_religion_water_walk_warning
+EN: {1.1|Your} {1.2|water-}{1.1|walking} {1.3|will} {1.4|last} {1.5|only} {1.6|until} {1.7|you reach} {1.9|solid} {1.8|ground.}
+AR: {1.1|مَشْيَكْ} {1.2|عَالْمَيّْ} {1.3|رَحْ} {1.4|يْضَلّْ} {1.5|بَسْ} {1.6|لَحَدّْ} {1.0|مَا} {1.7|تُوصَلْ} {1.8|لِأَرْضْ} {1.9|صُلْبَةْ.}
+LA: {1.1|mashyak} {1.2|ʿal-mayy} {1.3|raḥ} {1.4|yḍall} {1.5|bas} {1.6|la-ḥadd} {1.0|mā} {1.7|tūṣal} {1.8|li-arḍ} {1.9|ṣulbe.}
+
+# divine_religion_halo_fades
+EN: {1.1|Your} {1.2|divine} {1.1|halo} {1.3|fades away.}
+AR: {1.1|هَالَتَكْ} {1.2|الْإِلَهِيِّةْ} {1.3|بْتِخْفَتْ.}
+LA: {1.1|hālatak} {1.2|il-ilāhiyye} {1.3|btikhfat.}
+
+# divine_religion_dark_aura_fades
+EN: {1.2|Your} {1.1|aura} {1.0|of} {1.3|darkness} {1.4|fades away.}
+AR: {1.1|هَالَةْ} {1.3|الظَّلَامْ} {1.2|تَبَعْتَكْ} {1.4|بْتِخْفَتْ.}
+LA: {1.1|hālet} {1.3|iẓ-ẓalām} {1.2|tabaʿtak} {1.4|btikhfat.}
+
+# divine_religion_storm_dissipates
+EN: {1.0|The} {1.1|storm} {1.2|surrounding you} {1.3|dissipates.}
+AR: {1.1|الْعَاصْفَةْ} {1.2|حَوَالَيْكْ} {1.3|بْتِتْبَدَّدْ.}
+LA: {1.1|il-ʿāṣfe} {1.2|ḥawālēk} {1.3|btitbaddad.}
+
+# divine_religion_fire_resistance_fades
+EN: {1.1|Your resistance} {1.2|to fire} {1.3|fades away.}
+AR: {1.1|مُقَاوَمْتَكْ} {1.2|لِلنَّارْ} {1.3|بْتِخْفَتْ.}
+LA: {1.1|muqāwamtak} {1.2|lin-nār} {1.3|btikhfat.}
+
+# divine_religion_cold_resistance_fades
+EN: {1.1|Your resistance} {1.2|to cold} {1.3|fades away.}
+AR: {1.1|مُقَاوَمْتَكْ} {1.2|لِلْبَرْدْ} {1.3|بْتِخْفَتْ.}
+LA: {1.1|muqāwamtak} {1.2|lil-bard} {1.3|btikhfat.}
+
+# divine_religion_electric_resistance_fades
+EN: {1.1|Your resistance} {1.2|to electricity} {1.3|fades away.}
+AR: {1.1|مُقَاوَمْتَكْ} {1.2|لِلْكَهْرَبَا} {1.3|بْتِخْفَتْ.}
+LA: {1.1|muqāwamtak} {1.2|lil-kahraba} {1.3|btikhfat.}
+
+# divine_religion_physical_resistance_fades
+EN: {1.1|Your resistance} {1.3|to} {1.4|physical} {1.3|damage} {1.2|fades away.}
+AR: {1.1|مُقَاوَمْتَكْ} {1.3|لِلضَّرَرْ} {1.4|الْجَسَدِيّْ} {1.2|بْتِخْفَتْ.}
+LA: {1.1|muqāwamtak} {1.3|liḍ-ḍarar} {1.4|il-jasadiyy} {1.2|btikhfat.}
+
+# divine_religion_nothing_appears
+EN: {1.1|...but} {1.2|nothing} {1.3|appears.}
+AR: {1.1|...بَسْ} {1.2|مَا} {1.3|بْيِظْهَرْ} {1.2|إِشِي.}
+LA: {1.1|...bas} {1.2|mā} {1.3|byiẓhar} {1.2|ishi.}
+
+# divine_religion_nothing_changed
+EN: {1.1|You feel} {1.2|as though} {1.3|nothing} {1.4|has changed.}
+AR: {1.1|بْتِحِسّْ} {1.2|كِإِنُّهْ} {1.3|مَا} {1.4|تْغَيَّرْ} {1.3|إِشِي.}
+LA: {1.1|btiḥiss} {1.2|ki-innu} {1.3|mā} {1.4|tghayyar} {1.3|ishi.}
+
+# divine_religion_halo_surrounds
+EN: {1.0|A} {1.2|divine} {1.1|halo} {1.3|surrounds} {1.4|you!}
+AR: {1.1|هَالَةْ} {1.2|إِلَهِيِّةْ} {1.3|بْتِحِيطْ} {1.4|فِيكْ!}
+LA: {1.1|hāle} {1.2|ilāhiyye} {1.3|btiḥīṭ} {1.4|fīk!}
+
+# divine_religion_shrouded_darkness
+EN: {1.1|You are shrouded} {1.0|in an} {1.2|aura} {1.0|of} {1.3|darkness!}
+AR: {1.1|بْتِنْغَلِّفْ} {1.2|بِهَالَةْ} {1.3|ظَلَامْ!}
+LA: {1.1|btinǧallaf} {1.2|bi-hālet} {1.3|ẓalām!}
+
+# divine_religion_curses_shatter
+EN: {1.1|Your curses} {1.2|shatter.}
+AR: {1.1|لَعَنَاتَكْ} {1.2|بْتِتْحَطَّمْ.}
+LA: {1.1|laʿanātak} {1.2|btitḥaṭṭam.}
+
+# divine_religion_lost_religion
+EN: {1.1|You have lost} {1.2|your religion!}
+AR: {1.1|خْسِرْتْ} {1.2|دِينَكْ!}
+LA: {1.1|khsirt} {1.2|dīnak!}
+
+# divine_religion_sense_decay
+EN: {1.1|You sense} {1.2|decay.}
+AR: {1.1|بْتِحِسّْ} {1.2|بِالتَّعَفُّنْ.}
+LA: {1.1|btiḥiss} {1.2|bit-taʿaffun.}
+
+# divine_religion_followers_abandon
+EN: {1.1|All} {1.0|of} {1.2|your followers} {1.3|decide} {1.4|to abandon you.}
+AR: {1.1|كُلّْ} {1.2|أَتْبَاعَكْ} {1.3|بْيِقَرِّرُوا} {1.4|يِتْرُكُوكْ.}
+LA: {1.1|kull} {1.2|atbāʿak} {1.3|byiqarriru} {1.4|yitrukūk.}
+
+# divine_religion_slimes_turn
+EN: {1.1|All} {1.0|of} {1.2|your fellow} {1.3|slimes} {1.4|turn} {1.5|on you.}
+AR: {1.1|كُلّْ} {1.2|رِفْقَاتَكْ} {1.3|الْوُحُولْ} {1.4|بْيِنْقَلِبُوا} {1.5|عَلَيْكْ.}
+LA: {1.1|kull} {1.2|rifqātak} {1.3|il-wuḥūl} {1.4|byinqalibu} {1.5|ʿalēk.}
+
+# divine_religion_plants_turn
+EN: {1.0|The} {1.1|plants} {1.0|of the} {1.2|dungeon} {1.3|turn} {1.4|on you.}
+AR: {1.1|نَبَاتَاتْ} {1.2|الدَّهْلِيزْ} {1.3|بْتِنْقَلِبْ} {1.4|عَلَيْكْ.}
+LA: {1.1|nabātāt} {1.2|id-dahlīz} {1.3|btinqalib} {1.4|ʿalēk.}
+
+# divine_religion_storm_instant_dissipates
+EN: {1.1|Your storm} {1.3|instantly} {1.2|dissipates.}
+AR: {1.1|عَاصْفْتَكْ} {1.2|بْتِتْبَدَّدْ} {1.3|فَوْرًا.}
+LA: {1.1|ʿāṣftak} {1.2|btitbaddad} {1.3|fawran.}
+
+# divine_religion_flame_cloak_burns_out
+EN: {1.3|Your} {1.1|cloak} {1.0|of} {1.2|flame} {1.4|burns out.}
+AR: {1.1|عَبَايَةْ} {1.2|اللَّهِيبْ} {1.3|تَبَعْتَكْ} {1.4|بْتِنْطَفِي.}
+LA: {1.1|ʿabāyet} {1.2|il-lahīb} {1.3|tabaʿtak} {1.4|btinṭafi.}
+
+# divine_religion_rising_flame_fizzles
+EN: {1.1|Your} {1.2|rising} {1.1|flame} {1.3|fizzles} {1.4|out.}
+AR: {1.1|لَهِيبَكْ} {1.2|الطَّالِعْ} {1.3|بْيِفْشَلْ} {1.4|وْبْيِنْطَفِي.}
+LA: {1.1|lahībak} {1.2|iṭ-ṭāliʿ} {1.3|byifshal} {1.4|w-byinṭafi.}
+
+# divine_religion_amulet_flashes
+EN: {1.1|Your amulet} {1.2|flashes!}
+AR: {1.1|تَعْوِيذْتَكْ} {1.2|بْتِلْمَعْ!}
+LA: {1.1|taʿwīdhtak} {1.2|btilmaʿ!}
+
+# divine_religion_allies_dismissed
+EN: {1.1|Your} {1.2|summoned} {1.1|allies} {1.3|are dismissed!}
+AR: {1.1|حُلَفَاكْ} {1.2|الْمُسْتَدْعِينْ} {1.3|بْيِنْصَرَفُوا!}
+LA: {1.1|ḥulafāk} {1.2|il-mustadʿīn} {1.3|byinṣarafu!}
+
+# divine_religion_zin_cleanses_taint
+EN: {1.1|Zin} {1.2|cleanses} {1.3|your body} {1.4|of} {1.6|Beogh's} {1.5|taint.}
+AR: {1.1|زِنْ} {1.2|بْيِطَهِّرْ} {1.3|جِسْمَكْ} {1.4|مِنْ} {1.5|دَنَسْ} {1.6|بِيُوغْ.}
+LA: {1.1|Zin} {1.2|byiṭahhir} {1.3|jismak} {1.4|min} {1.5|danas} {1.6|Biyōgh.}
+
+# divine_religion_plants_cease
+EN: {1.0|The} {1.1|plants} {1.0|of the} {1.2|dungeon} {1.3|cease} {1.4|their hostilities.}
+AR: {1.1|نَبَاتَاتْ} {1.2|الدَّهْلِيزْ} {1.3|بْتُوقَفْ} {1.4|عَدَاوَتْهَا.}
+LA: {1.1|nabātāt} {1.2|id-dahlīz} {1.3|btūqaf} {1.4|ʿadāwatha.}
+
+# divine_religion_bow_missionary
+EN: {1.1|You bow} {1.2|before} {1.0|the} {1.3|missionary} {1.0|of} {1.4|Beogh.}
+AR: {1.1|بْتِنْحَنِي} {1.2|قُدَّامْ} {1.3|مُبَشِّرْ} {1.4|بِيُوغْ.}
+LA: {1.1|btinḥani} {1.2|quddām} {1.3|mubashshir} {1.4|Biyōgh.}
+
+# divine_religion_loss_confidence
+EN: {1.1|You feel} {1.0|a} {1.3|momentary} {1.2|loss} {1.0|of} {1.4|self-}{1.5|confidence.}
+AR: {1.1|بْتِحِسّْ} {1.3|لَحْظَةْ} {1.2|بِفُقْدَانْ} {1.5|ثِقْتَكْ} {1.4|بِحَالَكْ.}
+LA: {1.1|btiḥiss} {1.3|laḥẓa} {1.2|bi-fuqdān} {1.5|thiqtak} {1.4|bi-ḥālak.}
+
+# divine_religion_divine_more_distant
+EN: {1.1|You feel} {1.0|the} {1.2|divine} {1.3|grow} {1.4|more} {1.3|distant.}
+AR: {1.1|بْتِحِسّْ} {1.2|الْآلِهَةْ} {1.3|بْتِبْعَدْ} {1.4|أَكْثَرْ.}
+LA: {1.1|btiḥiss} {1.2|il-āliha} {1.3|btibʿad} {1.4|akthar.}
+
+# divine_religion_divine_notices_again
+EN: {1.1|You feel} {1.0|the} {1.2|divine} {1.3|notice you} {1.4|fully} {1.5|once more.}
+AR: {1.1|بْتِحِسّْ} {1.2|الْآلِهَةْ} {1.3|بْتِنْتَبِهْلَكْ} {1.4|كَامِلْ} {1.5|مَرَّةْ} {1.5|ثَانْيَةْ.}
+LA: {1.1|btiḥiss} {1.2|il-āliha} {1.3|btintabihlak} {1.4|kāmil} {1.5|marra} {1.5|thānye.}
+
+// Static divine-wrath narration without runtime name fragments.
+
+# divine_wrath_shining_one_rage
+EN: {1.1|You feel} {1.0|the} {1.2|Shining One's} {1.4|silent} {1.3|rage} {1.5|upon you!}
+AR: {1.1|بْتِحِسّْ} {1.3|بِغَضَبْ} {1.2|الْمُنَوِّرْ} {1.4|السَّاكِتْ} {1.5|عَلَيْكْ!}
+LA: {1.1|btiḥiss} {1.3|bi-ghaḍab} {1.2|il-mnawwir} {1.4|is-sākit} {1.5|ʿalēk!}
+
+# divine_wrath_lose_time
+EN: {1.1|You lose track} {1.0|of} {1.2|time!}
+AR: {1.1|بْتِضَيِّعْ} {1.2|إِحْسَاسَكْ} {1.2|بِالْوَقْتْ!}
+LA: {1.1|btiḍayyiʿ} {1.2|iḥsāsak} {1.2|bil-waqt!}
+
+# divine_wrath_world_leaves_behind
+EN: {1.0|The} {1.1|world} {1.2|leaves you} {1.3|behind!}
+AR: {1.1|الدُّنْيَا} {1.2|بْتِتْرُكَكْ} {1.3|وَرَاهَا!}
+LA: {1.1|id-dunya} {1.2|btitrukak} {1.3|warāha!}
+
+# divine_wrath_jiyva_alters
+EN: {1.1|You feel} {1.2|Jiyva} {1.3|alter} {1.4|your body.}
+AR: {1.1|بْتِحِسّْ} {1.2|جِيفَا} {1.3|بْيِغَيِّرْ} {1.4|جِسْمَكْ.}
+LA: {1.1|btiḥiss} {1.2|Jīva} {1.3|byighayyir} {1.4|jismak.}
+
+# divine_wrath_mutagenic_flood
+EN: {1.2|Mutagenic} {1.1|energy} {1.3|floods into} {1.4|your body!}
+AR: {1.1|طَاقَةْ} {1.2|مُطَفِّرَةْ} {1.3|بْتِنْدَفِقْ} {1.4|بِجِسْمَكْ!}
+LA: {1.1|ṭāqa} {1.2|muṭaffira} {1.3|btindafiq} {1.4|bi-jismak!}
+
+# divine_wrath_fedhas_cycle
+EN: {1.1|Fedhas} {1.2|booms out:} {2.1|Become one} {2.2|with} {2.0|the} {2.3|cycle} {2.0|of} {2.4|life!}
+AR: {1.1|فِدْهَاسْ} {1.2|بْيِدَوِّي:} {2.1|اِنْدَمِجْ} {2.2|مَعْ} {2.3|دَوْرَةْ} {2.4|الْحَيَاةْ!}
+LA: {1.1|Fidhās} {1.2|byidawwi:} {2.1|indamij} {2.2|maʿ} {2.3|dawret} {2.4|il-ḥayāh!}
+
+# divine_wrath_ominous_plants
+EN: {1.1|Plants} {1.2|grow} {1.3|around you} {1.4|in an} {1.5|ominous} {1.4|manner.}
+AR: {1.1|نَبَاتَاتْ} {1.2|بْتِنْمُو} {1.3|حَوَالَيْكْ} {1.4|بِشَكْلْ} {1.5|مْخِيفْ.}
+LA: {1.1|nabātāt} {1.2|btinmu} {1.3|ḥawālēk} {1.4|bi-shakl} {1.5|mkhīf.}
+
+# divine_wrath_lethargic
+EN: {1.1|You feel} {1.2|lethargic.}
+AR: {1.1|بْتِحِسّْ} {1.2|بِخُمُولْ.}
+LA: {1.1|btiḥiss} {1.2|bi-khumūl.}
+
+# divine_wrath_shadows_overwhelm
+EN: {1.1|You feel} {1.2|overwhelmed} {1.3|by} {1.0|the} {1.4|shadows} {1.5|around you.}
+AR: {1.1|بْتِحِسّْ} {1.0|حَالَكْ} {1.2|مَغْلُوبْ} {1.3|مِنْ} {1.4|الظْلَالْ} {1.5|حَوَالَيْكْ.}
+LA: {1.1|btiḥiss} {1.0|ḥālak} {1.2|maghlūb} {1.3|min} {1.4|iẓ-ẓlāl} {1.5|ḥawālēk.}
+
+# divine_wrath_experience_confuses
+EN: {1.0|The} {1.2|divine} {1.1|experience} {1.3|confuses you!}
+AR: {1.1|التَّجْرِبَةْ} {1.2|الْإِلَهِيِّةْ} {1.3|بْتِشَوِّشَكْ!}
+LA: {1.1|it-tajribe} {1.2|il-ilāhiyye} {1.3|btishawwshak!}
+
+# divine_wrath_experience_drains
+EN: {1.0|The} {1.2|divine} {1.1|experience} {1.3|drains} {1.4|your vigour!}
+AR: {1.1|التَّجْرِبَةْ} {1.2|الْإِلَهِيِّةْ} {1.3|بْتِسْتَنْزِفْ} {1.4|نَشَاطَكْ!}
+LA: {1.1|it-tajribe} {1.2|il-ilāhiyye} {1.3|btistanzif} {1.4|nashāṭak!}

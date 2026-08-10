@@ -844,6 +844,9 @@ public:
     const char*         lang_name;        // Database name of the language.
     string fake_lang;
     vector<flang_entry> fake_langs;       // The fake language(s) in use.
+    bool arabic_narration;                // Three-line Arabic message mode.
+    bool arabic_narration_log_missing;    // Log untranslated narration lines.
+    string arabic_narration_file;         // Editable aligned narration catalog.
     bool has_fake_lang(flang_t flang)
     {
         return any_of(begin(fake_langs), end(fake_langs),

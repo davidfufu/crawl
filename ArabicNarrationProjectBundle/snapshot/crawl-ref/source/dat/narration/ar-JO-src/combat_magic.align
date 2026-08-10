@@ -1,0 +1,1820 @@
+// Combat, magic, status, mutation, evocation, and transformation narration.
+// Jordanian Levantine; masculine singular player convention.
+
+// beam.cc
+
+# combat_hear_grinding
+EN: {1.1|You hear} {2.0|a} {2.2|grinding} {2.1|noise.}
+AR: {1.1|بْتِسْمَعْ} {2.1|صَوْتْ} {2.2|طَحْنْ.}
+LA: {1.1|btismaʿ} {2.1|ṣawt} {2.2|ṭaḥn.}
+
+# combat_damaged_grate_falls_apart
+EN: {1.1|The} {1.2|damaged} {1.1|grate} {2.1|falls apart.}
+AR: {1.1|الشُّبَّاكْ} {1.2|الْمَضْرُوبْ} {2.1|بْيِتْفَرْطْ.}
+LA: {1.1|ish-shubbāk} {1.2|il-maḍrūb} {2.1|byitfaraṭ.}
+
+# combat_mercury_splashes
+EN: {1.1|The mercury} {2.1|splashes!}
+AR: {1.1|الزِّئْبَقْ} {2.1|بْيِطَرْطِشْ!}
+LA: {1.1|iz-ziʾbaq} {2.1|byiṭarṭish!}
+
+# combat_difficulty_breathing
+EN: {1.1|You have} {2.1|difficulty} {2.2|breathing.}
+AR: {1.1|عِنْدَكْ} {2.1|صُعُوبِة} {2.2|بِالتَّنَفُّسْ.}
+LA: {1.1|ʿindak} {2.1|ṣuʿūbe} {2.2|bit-tanaffus.}
+
+# combat_projectile_teleports
+EN: {1.1|Your projectile} {2.1|teleports!}
+AR: {1.1|مَقْذُوفَكْ} {2.1|بْيِنْتَقِلْ} {2.1|بْلَحْظَة!}
+LA: {1.1|maqdhūfak} {2.1|byintaqil} {2.1|blaḥẓa!}
+
+# combat_wave_splashes_down
+EN: {1.1|The wave} {2.1|splashes} {2.2|down.}
+AR: {1.1|الْمَوْجِة} {2.1|بْتِرْتَطِمْ} {2.2|وبْتِنْزَلْ.}
+LA: {1.1|il-mawje} {2.1|btirtaṭim} {2.2|w-bitnzal.}
+
+# combat_hear_splash
+EN: {1.1|You hear} {2.0|a} {2.1|splash.}
+AR: {1.1|بْتِسْمَعْ} {2.1|صَوْتْ} {2.1|طَرْطَشِة.}
+LA: {1.1|btismaʿ} {2.1|ṣawt} {2.1|ṭarṭashe.}
+
+# combat_mud_splashes_down
+EN: {1.1|The mud} {2.1|splashes} {2.2|down.}
+AR: {1.1|الْوَحْلْ} {2.1|بْيِطَرْطِشْ} {2.2|لَتَحْتْ.}
+LA: {1.1|il-waḥl} {2.1|byiṭarṭish} {2.2|la-taḥt.}
+
+# combat_hear_sizzling
+EN: {1.1|You hear} {2.0|a} {2.2|sizzling} {2.1|sound!}
+AR: {1.1|بْتِسْمَعْ} {2.1|صَوْتْ} {2.2|أَزِيزْ!}
+LA: {1.1|btismaʿ} {2.1|ṣawt} {2.2|ʾazīz!}
+
+# combat_strange_energies_course
+EN: {1.2|Strange} {1.1|energies} {2.1|course through} {3.1|your body.}
+AR: {1.1|طَاقَاتْ} {1.2|غَرِيبِة} {2.1|بْتِسْرِي} {3.1|بِجِسْمَكْ.}
+LA: {1.1|ṭāqāt} {1.2|gharībe} {2.1|btisri} {3.1|bi-jismak.}
+
+# combat_will_overpowered
+EN: {1.1|Your will} {2.1|is overpowered!}
+AR: {1.1|إِرَادْتَكْ} {2.1|انْكَسَرْتْ!}
+LA: {1.1|ʾirādtak} {2.1|inkasarat!}
+
+# combat_spell_too_weak_to_banish_self
+EN: {1.1|This} {1.2|spell} {2.1|isn't} {2.2|strong} {2.3|enough} {3.1|to banish yourself.}
+AR: {1.1|هَايْ} {1.2|التَّعْوِيذِة} {2.1|مَشْ} {2.2|قَوِيِّة} {2.3|كْفَايِة} {3.1|تِنْفِيكْ.}
+LA: {1.1|hāy} {1.2|it-taʿwīdhe} {2.1|mash} {2.2|qawiyye} {2.3|kfāye} {3.1|tinfīk.}
+
+# combat_pain_shoots_through_body
+EN: {1.1|Pain} {2.1|shoots through} {3.1|your body!}
+AR: {1.1|وَجَعْ} {2.1|بْيِشْتَغِلْ} {3.1|بِجِسْمَكْ!}
+LA: {1.1|wajaʿ} {2.1|byishtaghil} {3.1|bi-jismak!}
+
+# combat_convulse
+EN: {1.1|You} {1.2|convulse!}
+AR: {1.1|جِسْمَكْ} {1.2|بْيِتْشَنَّجْ!}
+LA: {1.1|jismak} {1.2|byitshannaj!}
+
+# combat_mind_blasted
+EN: {1.1|Your mind} {2.1|is blasted!}
+AR: {1.1|عَقْلَكْ} {2.1|بْيِنْسَحِقْ!}
+LA: {1.1|ʿaqlak} {2.1|byinsaḥiq!}
+
+# combat_urge_to_oink
+EN: {1.1|You feel} {2.0|a} {2.2|momentary} {2.1|urge} {3.1|to oink.}
+AR: {1.1|بْتِحِسّْ} {2.1|بِرَغْبِة} {2.2|لَحْظِيِّة} {3.1|تِخْنِزْ.}
+LA: {1.1|btiḥiss} {2.1|bi-raghbe} {2.2|laḥẓiyye} {3.1|tikhniz.}
+
+# combat_teleport_interrupted
+EN: {1.1|Your teleport} {2.1|is interrupted.}
+AR: {1.1|انْتِقَالَكْ} {1.1|اللَّحْظِي} {2.1|انْقَطَعْ.}
+LA: {1.1|intiqālak} {1.1|il-laḥẓi} {2.1|inqaṭaʿ.}
+
+# combat_more_vulnerable_poison
+EN: {1.1|You feel} {1.2|yourself} {2.1|grow} {2.2|more vulnerable} {3.1|to} {3.2|poison.}
+AR: {1.1|بْتِحِسّْ} {1.2|حَالَكْ} {2.1|عَمَّالَكْ} {2.2|تِضْعَفْ} {3.1|قُدَّامْ} {3.2|السُّمّْ.}
+LA: {1.1|btiḥiss} {1.2|ḥālak} {2.1|ʿammālak} {2.2|tiḍʿaf} {3.1|quddām} {3.2|is-summ.}
+
+# combat_feel_ill_omen
+EN: {1.1|You feel} {2.0|an} {2.2|ill-}{2.1|omen....}
+AR: {1.1|بْتِحِسّْ} {2.1|بْنَذِيرْ} {2.2|شُؤْمْ....}
+LA: {1.1|btiḥiss} {2.1|b-nadhīr} {2.2|shuʾm....}
+
+# combat_body_warped_painfully
+EN: {1.1|Your body} {2.1|is warped} {3.1|painfully!}
+AR: {1.1|جِسْمَكْ} {2.1|بْيِتْشَوَّهْ} {3.1|بْوَجَعْ!}
+LA: {1.1|jismak} {2.1|byitshawwah} {3.1|b-wajaʿ!}
+
+# combat_software_bugs_nibble_toes
+EN: {1.2|Software} {1.1|bugs} {2.1|nibble} {3.1|your toes!}
+AR: {1.1|بَقّْ} {1.2|الْبْرَمَجِة} {2.1|بْيِقْرُضْ} {3.1|صوَابِعْ} {3.1|إِجْرَيْكْ!}
+LA: {1.1|baqq} {1.2|il-bramaje} {2.1|byiqruḍ} {3.1|ṣwābiʿ} {3.1|ʾijrēk!}
+
+# combat_lightheadedness_longer
+EN: {1.1|You feel} {2.1|your light-headedness} {3.1|will} {3.2|last longer.}
+AR: {1.1|بْتِحِسّْ} {2.0|إِنُّه} {2.1|دَوْخْتَكْ} {3.1|رَحْ} {3.2|تْطَوِّلْ.}
+LA: {1.1|btiḥiss} {2.0|innu} {2.1|dawkhtak} {3.1|raḥ} {3.2|ṭtawwil.}
+
+# combat_feel_lightheaded
+EN: {1.1|You feel} {2.1|light-headed.}
+AR: {1.1|بْتِحِسّْ} {2.0|حَالَكْ} {2.1|دَايِخْ.}
+LA: {1.1|btiḥiss} {2.0|ḥālak} {2.1|dāyikh.}
+
+# combat_cannot_drink_longer
+EN: {1.1|You feel} {2.1|your inability} {2.2|to} {2.3|drink} {3.1|will} {3.2|last longer.}
+AR: {1.1|بْتِحِسّْ} {2.0|إِنُّه} {2.1|عَجْزَكْ} {2.2|عَنْ} {2.3|الشُّرْبْ} {3.1|رَحْ} {3.2|يْطَوِّلْ.}
+LA: {1.1|btiḥiss} {2.0|innu} {2.1|ʿajzak} {2.2|ʿan} {2.3|ish-shurb} {3.1|raḥ} {3.2|yṭawwil.}
+
+# combat_unable_to_drink
+EN: {1.1|You feel} {2.1|unable} {2.2|to drink.}
+AR: {1.1|بْتِحِسّْ} {2.0|إِنَّكْ} {2.1|مَا} {2.1|بْتِقْدَرْ} {2.2|تِشْرَبْ.}
+LA: {1.1|btiḥiss} {2.0|innak} {2.1|mā} {2.1|btiqdar} {2.2|tishrab.}
+
+# combat_silence_longer
+EN: {1.1|You feel} {2.1|your silence} {3.1|will} {3.2|last longer.}
+AR: {1.1|بْتِحِسّْ} {2.0|إِنُّه} {2.1|صَمْتَكْ} {3.1|رَحْ} {3.2|يْطَوِّلْ.}
+LA: {1.1|btiḥiss} {2.0|innu} {2.1|ṣamtak} {3.1|raḥ} {3.2|yṭawwil.}
+
+# combat_unnatural_silence_engulfs
+EN: {1.0|An} {1.2|un}{1.3|natural} {1.1|silence} {2.1|engulfs you.}
+AR: {1.1|صَمْتْ} {1.2|مْشْ} {1.3|طَبِيعِي} {2.1|بْيِغْمْرَكْ.}
+LA: {1.1|ṣamt} {1.2|mish} {1.3|ṭabīʿi} {2.1|byighmrak.}
+
+# combat_fire_vulnerability_longer
+EN: {1.1|You feel} {2.1|your vulnerability} {2.2|to} {2.3|fire} {3.1|will} {3.2|last longer.}
+AR: {1.1|بْتِحِسّْ} {2.0|إِنُّه} {2.1|ضَعْفَكْ} {2.2|قُدَّامْ} {2.3|النَّارْ} {3.1|رَحْ} {3.2|يْطَوِّلْ.}
+LA: {1.1|btiḥiss} {2.0|innu} {2.1|ḍaʿfak} {2.2|quddām} {2.3|in-nār} {3.1|raḥ} {3.2|yṭawwil.}
+
+# combat_flames_burn_fire_resistance
+EN: {1.3|Cherry-}{1.2|coloured} {1.1|flames} {2.1|burn away} {3.1|your} {3.2|fire} {3.1|resistance!}
+AR: {1.1|لَهَبْ} {1.2|لَوْنُه} {1.3|كَرَزِي} {2.1|بْيِحْرَقْ} {3.1|مُقَاوَمْتَكْ} {3.2|لِلنَّارْ!}
+LA: {1.1|lahab} {1.2|lawnu} {1.3|karazi} {2.1|byiḥraq} {3.1|muqāwamtak} {3.2|lin-nār!}
+
+# combat_skewered_in_place
+EN: {1.1|You are skewered} {2.1|in place!}
+AR: {1.1|انْشَكْتْ} {2.1|مَحَلَّكْ!}
+LA: {1.1|inshakt} {2.1|maḥallak!}
+
+# combat_encased_in_ice
+EN: {1.1|You are encased} {2.1|in} {2.2|ice.}
+AR: {1.1|انْحَبَسْتْ} {2.1|جُوَّا} {2.2|الْجلِيدْ.}
+LA: {1.1|inḥabast} {2.1|juwwa} {2.2|il-jlīd.}
+
+# combat_body_part_evaporates
+EN: {1.0|A} {1.1|part} {1.2|of} {1.3|your body} {2.1|evaporates} {3.1|into} {3.2|steam!}
+AR: {1.1|جُزْءْ} {1.2|مِنْ} {1.3|جِسْمَكْ} {2.1|بْيِتْبَخَّرْ} {3.1|وبْيِصِيرْ} {3.2|بُخَارْ!}
+LA: {1.1|juzʾ} {1.2|min} {1.3|jismak} {2.1|byitbakhkhar} {3.1|w-byiṣīr} {3.2|bukhār!}
+
+// evoke.cc
+
+# combat_hideous_howling_noise
+EN: {1.1|You produce} {2.0|a} {2.3|hideous} {2.2|howling} {2.1|noise!}
+AR: {1.1|بْتِطْلَعْ} {2.1|صَوْتْ} {2.2|عُوَاءْ} {2.3|مُقْرِفْ!}
+LA: {1.1|btiṭlaʿ} {2.1|ṣawt} {2.2|ʿuwāʾ} {2.3|muqrif!}
+
+# combat_nothing_answers_call
+EN: {1.1|No}{1.2|thing} {2.1|answers} {3.1|your call.}
+AR: {1.1|وَلَا} {1.2|إِشِي} {2.1|بْيِرُدّْ} {2.1|عَلَى} {3.1|نِدَاكْ.}
+LA: {1.1|wala} {1.2|ishi} {2.1|byirudd} {2.1|ʿala} {3.1|nidāk.}
+
+# combat_cannot_zap_that
+EN: {1.1|You can't} {1.2|zap} {2.1|that!}
+AR: {1.1|مَا} {1.1|بْتِقْدَرْ} {1.2|تِطْلَقْ} {1.2|عَلَى} {2.1|هَدَاكْ!}
+LA: {1.1|mā} {1.1|btiqdar} {1.2|tiṭlaq} {1.2|ʿala} {2.1|hadāk!}
+
+# combat_conserve_wand_charge
+EN: {1.1|You conserve} {2.0|a} {2.1|charge} {3.1|of} {3.2|your wand.}
+AR: {1.1|بْتِوَفِّرْ} {2.1|شَحْنِة} {3.1|مِنْ} {3.2|عَصَاكْ.}
+LA: {1.1|btiwaffir} {2.1|shaḥne} {3.1|min} {3.2|ʿaṣāk.}
+
+# combat_empty_wand_crumbles
+EN: {1.1|The} {1.2|now-empty} {1.1|wand} {2.1|crumbles} {2.2|to} {2.3|dust.}
+AR: {1.1|الْعَصَا} {1.2|الْفَاضْيِة} {2.1|بْتِتْفَتَّتْ} {2.2|وبْتِصِيرْ} {2.3|غْبَارْ.}
+LA: {1.1|il-ʿaṣa} {1.2|il-fāḍye} {2.1|btitfattat} {2.2|w-btiṣīr} {2.3|ghbār.}
+
+# combat_open_lid
+EN: {1.1|You open} {2.1|the lid...}
+AR: {1.1|بْتِفْتَحْ} {2.1|الْغَطَا...}
+LA: {1.1|btiftaḥ} {2.1|il-ghaṭa...}
+
+# combat_but_nothing_happens
+EN: {1.1|...but} {2.1|nothing} {2.2|happens.}
+AR: {1.1|...بَسْ} {2.1|مَا} {2.2|بْيِصِيرْ} {2.1|إِشِي.}
+LA: {1.1|...bas} {2.1|mā} {2.2|byiṣīr} {2.1|ishi.}
+
+# combat_reach_into_sack
+EN: {1.1|You reach} {2.1|into} {2.2|the sack...}
+AR: {1.1|بْتِمِدّْ} {1.1|إِيدَكْ} {2.1|جُوَّا} {2.2|الْكِيسْ...}
+LA: {1.1|btimidd} {1.1|ʾīdak} {2.1|juwwa} {2.2|il-kīs...}
+
+# combat_things_crawl_out
+EN: {2.2|...and} {1.1|things} {2.1|crawl} {2.2|out!}
+AR: {2.2|...وبْتِطْلَعْ} {1.1|أَشْيَا} {2.1|بْتِزْحَفْ!}
+LA: {2.2|...w-btiṭlaʿ} {1.1|ʾashyā} {2.1|btizḥaf!}
+
+# combat_only_cobwebs
+EN: {1.1|...but only} {2.1|cobwebs} {3.1|fall out.}
+AR: {1.1|...بَسْ} {2.1|خُيُوطْ} {2.1|عَنْكَبُوتْ} {3.1|بْتِوْقَعْ.}
+LA: {1.1|...bas} {2.1|khuyūṭ} {2.1|ʿankabūt} {3.1|btiwqaʿ.}
+
+# combat_cannot_place_ziggurat_gateway
+EN: {1.1|You can't} {1.2|place} {2.0|a} {2.1|gateway} {2.2|to} {2.0|a} {2.2|ziggurat} {3.1|here.}
+AR: {1.1|مَا} {1.1|بْتِقْدَرْ} {1.2|تِحُطّْ} {2.1|بَوَّابِة} {2.2|لِزِيغُورَاتْ} {3.1|هُونْ.}
+LA: {1.1|mā} {1.1|btiqdar} {1.2|tiḥuṭṭ} {2.1|bawwābe} {2.2|li-zīghūrāt} {3.1|hūn.}
+
+# combat_finish_current_ziggurat
+EN: {1.1|Finish} {2.3|your} {2.2|current} {2.1|ziggurat} {3.1|first!}
+AR: {1.1|خَلِّصْ} {2.1|الزِّيغُورَاتْ} {2.3|تَبَعَكْ} {2.2|الْحَالِي} {3.1|أَوَّلْ!}
+LA: {1.1|khalliṣ} {2.1|iz-zīghūrāt} {2.3|tabaʿak} {2.2|il-ḥāli} {3.1|ʾawwal!}
+
+# combat_figurine_forms_ziggurat_portal
+EN: {1.1|You set} {1.2|the figurine} {1.1|down,} {3.1|and} {2.0|a} {2.2|mystic} {2.1|portal} {2.3|to} {2.0|a} {2.3|ziggurat} {3.1|forms.}
+AR: {1.1|بْتِحُطّْ} {1.2|التِّمْثَالْ،} {3.1|وبْتِتْكَوَّنْ} {2.1|بَوَّابِة} {2.2|سِحْرِيِّة} {2.3|لِزِيغُورَاتْ.}
+LA: {1.1|btiḥuṭṭ} {1.2|it-timthāl,} {3.1|w-btitkawwan} {2.1|bawwābe} {2.2|siḥriyye} {2.3|li-zīghūrāt.}
+
+# combat_mighty_gale_card
+EN: {1.0|A} {1.2|mighty} {1.1|gale} {2.1|blasts forth} {3.1|from} {3.2|the card!}
+AR: {1.1|عَاصِفِة} {1.2|قَوِيِّة} {2.1|بْتِنْفَجِرْ} {3.1|مِنْ} {3.2|الْكَرْتْ!}
+LA: {1.1|ʿāṣfe} {1.2|qawiyye} {2.1|btinfajir} {3.1|min} {3.2|il-kart!}
+
+# combat_fierce_wind_card
+EN: {1.0|A} {1.2|fierce} {1.1|wind} {2.1|blows} {3.1|from} {3.2|the card.}
+AR: {1.1|هَوَا} {1.2|قَوِي} {2.1|بْيِهِبّْ} {3.1|مِنْ} {3.2|الْكَرْتْ.}
+LA: {1.1|hawa} {1.2|qawi} {2.1|byihibb} {3.1|min} {3.2|il-kart.}
+
+# combat_tremorstone_explodes
+EN: {1.2|The tremor}{1.1|stone} {2.1|explodes} {3.1|into} {3.2|fragments!}
+AR: {1.1|حَجَرْ} {1.2|الرَّجِّة} {2.1|بْيِنْفَجِرْ} {3.1|وبْيِصِيرْ} {3.2|شَظَايَا!}
+LA: {1.1|ḥajar} {1.2|ir-rajje} {2.1|byinfajir} {3.1|w-byiṣīr} {3.2|shaẓāya!}
+
+# combat_clouds_condense
+EN: {1.1|Clouds} {2.1|condense} {3.1|from} {3.2|the air!}
+AR: {1.1|غُيُومْ} {2.1|بْتِتْكَثَّفْ} {3.1|مِنْ} {3.2|الْهَوَا!}
+LA: {1.1|ghuyūm} {2.1|btitkaththaf} {3.1|min} {3.2|il-hawa!}
+
+# combat_box_emptied
+EN: {1.1|The box} {2.1|is emptied!}
+AR: {1.1|الصُّنْدُوقْ} {2.1|فِضِيْ!}
+LA: {1.1|iṣ-ṣundūq} {2.1|fiḍi!}
+
+# combat_sack_emptied
+EN: {1.1|The sack} {2.1|is emptied!}
+AR: {1.1|الْكِيسْ} {2.1|فِضِيْ!}
+LA: {1.1|il-kīs} {2.1|fiḍi!}
+
+# combat_lightning_rod_overheats
+EN: {1.2|The lightning} {1.1|rod} {2.2|over}{2.1|heats!}
+AR: {1.1|قَضِيبْ} {1.2|الْبَرْقْ} {2.1|بْيِحْمَى} {2.2|زِيَادِة!}
+LA: {1.1|qaḍīb} {1.2|il-barq} {2.1|byiḥma} {2.2|ziyāde!}
+
+# combat_quad_damage
+EN: {1.2|QUAD} {1.1|DAMAGE!}
+AR: {1.1|ضَرَرْ} {1.2|رُبَاعِيّْ!}
+LA: {1.1|ḍarar} {1.2|rubāʿiyy!}
+
+# combat_mirror_clouds
+EN: {1.1|The mirror} {2.1|clouds!}
+AR: {1.1|الْمِرَايِة} {2.1|بْتِتْغَيَّمْ!}
+LA: {1.1|il-mrāye} {2.1|btitghayyam!}
+
+# combat_tin_emptied
+EN: {1.1|The tin} {2.1|is emptied!}
+AR: {1.1|الْعُلْبِة} {2.1|فِضِيْتْ!}
+LA: {1.1|il-ʿulbe} {2.1|fiḍyat!}
+
+# combat_condenser_dries_out
+EN: {1.1|The condenser} {2.1|dries out!}
+AR: {1.1|الْمُكَثِّفْ} {2.1|بْيِنْشَفْ!}
+LA: {1.1|il-mukaththif} {2.1|byinshaf!}
+
+// fineff.cc and melee-attack.cc
+
+# combat_damage_reflected
+EN: {1.1|Your damage} {2.1|is reflected} {2.1|back} {3.1|at you!}
+AR: {1.1|ضَرَرَكْ} {2.1|بْيِرْتَدّْ} {3.1|عَلَيْكْ!}
+LA: {1.1|ḍararak} {2.1|byirtadd} {3.1|ʿalēk!}
+
+# combat_royal_jelly_fragment_survives
+EN: {1.1|One} {2.1|of} {2.2|the Royal} {2.3|Jelly's} {2.4|fragments} {3.1|survives.}
+AR: {1.1|وَاحْدِة} {2.1|مِنْ} {2.4|شَظَايَا} {2.2|الرُّويَالْ} {2.3|جِلِّي} {3.1|بْتِضَلّْ} {3.1|عَايْشِة.}
+LA: {1.1|wāḥde} {2.1|min} {2.4|shaẓāya} {2.2|ir-Rūyāl} {2.3|Jilli} {3.1|btiḍall} {3.1|ʿāyshe.}
+
+# combat_extremely_nervous
+EN: {1.1|You feel} {2.2|extremely} {2.1|nervous} {3.1|for a moment...}
+AR: {1.1|بْتِحِسّْ} {2.1|بْتَوَتُّرْ} {2.2|شَدِيدْ} {3.1|لَلَحْظِة...}
+LA: {1.1|btiḥiss} {2.1|b-tawattur} {2.2|shadīd} {3.1|la-laḥẓe...}
+
+# combat_orb_hungry_flame
+EN: {1.1|Your orb} {2.1|flickers} {3.1|with a} {3.2|hungry} {3.1|flame!}
+AR: {1.1|كُرْتَكْ} {2.1|بْتِلْمَعْ} {3.1|بِلَهَبْ} {3.2|جُوعَانْ!}
+LA: {1.1|kurtak} {2.1|btilmaʿ} {3.1|bi-lahab} {3.2|jūʿān!}
+
+# combat_invoke_rites_of_blood
+EN: {1.1|You consecrate} {2.1|your suffering} {3.1|and invoke} {4.0|the} {4.1|rites} {4.2|of blood!}
+AR: {1.1|بْتِقَدِّسْ} {2.1|عَذَابَكْ} {3.1|وبْتِسْتَدْعِي} {4.1|طُقُوسْ} {4.2|الدَّمّْ!}
+LA: {1.1|btiqaddis} {2.1|ʿadhābak} {3.1|w-btistadʿi} {4.1|ṭuqūs} {4.2|id-damm!}
+
+# combat_grapnel_guides_strike
+EN: {1.1|The grapnel} {2.1|guides} {3.1|your strike.}
+AR: {1.1|الْخُطَّافْ} {2.1|بْيِوَجِّهْ} {3.1|ضَرْبْتَكْ.}
+LA: {1.1|il-khuṭṭāf} {2.1|byiwajjih} {3.1|ḍarbtak.}
+
+# combat_furious_retaliation
+EN: {1.1|You furiously} {2.1|retaliate!}
+AR: {1.1|بْغَضَبْ} {2.1|بْتِرُدّْ} {2.1|الضَّرْبِة!}
+LA: {1.1|b-ghaḍab} {2.1|btirudd} {2.1|iḍ-ḍarbe!}
+
+# combat_unstable_energy_dissipates
+EN: {1.0|The} {1.1|last} {1.2|of your} {1.3|unstable} {1.2|energy} {2.1|dissipates} {3.1|and you return} {4.1|to your} {4.2|previous} {4.1|form.}
+AR: {1.1|آخِرْ} {1.2|طَاقْتَكْ} {1.3|الْمُضْطَرْبِة} {2.1|بْتِتْلَاشَى} {3.1|وبْتِرْجَعْ} {4.1|لِهَيْئْتَكْ} {4.2|السَّابْقِة.}
+LA: {1.1|ākhir} {1.2|ṭāqtak} {1.3|il-muḍṭarbe} {2.1|btitlāsha} {3.1|w-btirjaʿ} {4.1|li-hayʾtak} {4.2|is-sābqe.}
+
+# combat_transmutational_energy_low
+EN: {1.1|You feel} {2.2|the transmutational} {2.1|energy} {2.3|in your body} {3.1|is nearly} {3.2|expended.}
+AR: {1.1|بْتِحِسّْ} {2.0|إِنُّه} {2.1|طَاقْة} {2.2|التَّحَوُّلْ} {2.3|بِجِسْمَكْ} {3.1|قِرْبِتْ} {3.2|تِخْلَصْ.}
+LA: {1.1|btiḥiss} {2.0|innu} {2.1|ṭāqet} {2.2|it-taḥawwul} {2.3|bi-jismak} {3.1|qirbet} {3.2|tikhlaṣ.}
+
+# combat_spicy
+EN: {1.1|Spicy!}
+AR: {1.1|حَارّْ!}
+LA: {1.1|ḥārr!}
+
+# combat_revel_in_kill
+EN: {1.1|You revel} {2.1|in your kill!}
+AR: {1.1|بْتِنْتَشِي} {2.1|بِقِتْلْتَكْ!}
+LA: {1.1|btintashi} {2.1|bi-qitltak!}
+
+# combat_silent_howl_attempt
+EN: {1.1|You raise} {1.2|your head} {2.1|to howl,} {3.1|but} {3.2|no} {3.3|sound} {3.4|comes out.}
+AR: {1.1|بْتِرْفَعْ} {1.2|رَاسَكْ} {2.1|تِعَوِّيْ،} {3.1|بَسْ} {3.2|مَا} {3.4|بْيِطْلَعْ} {3.3|صَوْتْ.}
+LA: {1.1|btirfaʿ} {1.2|rāsak} {2.1|tiʿawwi,} {3.1|bas} {3.2|mā} {3.4|byiṭlaʿ} {3.3|ṣawt.}
+
+# combat_blood_chilling_howl
+EN: {1.1|You let out} {2.0|a} {2.3|blood-}{2.2|chilling} {2.1|howl!}
+AR: {1.1|بْتِطْلَعْ} {2.1|عُوَاءْ} {2.2|بْيِجَمِّدْ} {2.3|الدَّمّْ!}
+LA: {1.1|btiṭlaʿ} {2.1|ʿuwāʾ} {2.2|byijammid} {2.3|id-damm!}
+
+# combat_feel_invigorated
+EN: {1.1|You feel} {2.1|invigorated.}
+AR: {1.1|بْتِحِسّْ} {2.0|حَالَكْ} {2.1|نْشِيطْ.}
+LA: {1.1|btiḥiss} {2.0|ḥālak} {2.1|nshīṭ.}
+
+# combat_flame_cauterises_wound
+EN: {1.1|The flame} {2.1|cauterises} {3.1|the wound!}
+AR: {1.1|اللَّهَبْ} {2.1|بْيِكْوِي} {3.1|الْجُرْحْ!}
+LA: {1.1|il-lahab} {2.1|byikwi} {3.1|il-jurḥ!}
+
+# combat_draw_released_energy
+EN: {1.1|You draw in} {2.1|some} {2.2|of} {2.3|the} {2.4|released} {2.3|energy.}
+AR: {1.1|بْتِمِصّْ} {2.1|شْوَيّْ} {2.2|مِنْ} {2.3|الطَّاقِة} {2.4|الْمُحَرَّرِة.}
+LA: {1.1|btimiṣṣ} {2.1|shwayy} {2.2|min} {2.3|iṭ-ṭāqe} {2.4|il-muḥarrare.}
+
+# combat_divine_stamina_blocks_poison
+EN: {1.1|Your} {1.2|divine} {1.1|stamina} {2.1|protects you} {3.1|from} {3.2|poison!}
+AR: {1.1|صُمُودَكْ} {1.2|الْإِلَهِي} {2.1|بْيِحْمِيكْ} {3.1|مِنْ} {3.2|السُّمّْ!}
+LA: {1.1|ṣumūdak} {1.2|il-ʾilāhi} {2.1|byiḥmīk} {3.1|min} {3.2|is-summ!}
+
+# combat_spider_from_wound
+EN: {1.0|A} {1.1|spider} {2.1|bursts forth} {3.1|from} {3.2|the wound!}
+AR: {1.1|عَنْكَبُوتْ} {2.1|بْيِنْدَفِعْ} {3.1|مِنْ} {3.2|الْجُرْحْ!}
+LA: {1.1|ʿankabūt} {2.1|byindafiʿ} {3.1|min} {3.2|il-jurḥ!}
+
+# combat_doom_draws_closer
+EN: {1.1|Your doom} {2.1|draws closer.}
+AR: {1.1|هَلَاكَكْ} {2.1|بْيِقْرَبْ.}
+LA: {1.1|halākak} {2.1|byiqrab.}
+
+# combat_emit_foul_miasma
+EN: {1.1|You emit} {2.0|a} {2.1|cloud} {2.3|of foul} {2.2|miasma!}
+AR: {1.1|بْتِطْلَعْ} {2.1|غَيْمِة} {2.2|وَبَا} {2.3|نْتِنْ!}
+LA: {1.1|btiṭlaʿ} {2.1|ghayme} {2.2|waba} {2.3|ntin!}
+
+# combat_spellmotor_activates
+EN: {1.2|Your spell}{1.1|motor} {2.1|activates!}
+AR: {1.1|مُحَرِّكْ} {1.2|تَعَاوِيذَكْ} {2.1|بْيِشْتَغِلْ!}
+LA: {1.1|muḥarrik} {1.2|taʿāwīdhak} {2.1|byishtaghil!}
+
+// mutation.cc
+
+# combat_feel_odd_moment
+EN: {1.1|You feel} {2.1|odd} {3.1|for a moment.}
+AR: {1.1|بْتِحِسّْ} {2.0|حَالَكْ} {2.1|غَرِيبْ} {3.1|لَلَحْظِة.}
+LA: {1.1|btiḥiss} {2.0|ḥālak} {2.1|gharīb} {3.1|la-laḥẓe.}
+
+# combat_zin_forbids_foul_brew
+EN: {1.1|Zin} {2.1|forbids you} {3.1|from} {3.2|drinking} {3.4|this foul} {3.3|brew!}
+AR: {1.1|زِينْ} {2.1|بْيِمْنَعَكْ} {3.1|مِنْ} {3.2|شُرْبْ} {3.3|هَالْخَلْطِة} {3.4|الْقَذْرِة!}
+LA: {1.1|Zīn} {2.1|byimnaʿak} {3.1|min} {3.2|shurb} {3.3|hal-khalṭe} {3.4|il-qadhre!}
+
+# combat_return_to_life_to_mutate
+EN: {1.1|You must} {1.2|return} {1.3|to life} {2.1|before} {2.2|you may} {2.3|mutate.}
+AR: {1.1|لَازِمْ} {1.2|تِرْجَعْ} {1.3|لِلْحَيَاة} {2.1|قَبْلْ} {2.2|مَا} {2.3|تِتْطَوَّرْ.}
+LA: {1.1|lāzim} {1.2|tirjaʿ} {1.3|lil-ḥayāh} {2.1|qabl} {2.2|mā} {2.3|titṭawwar.}
+
+# combat_cannot_mutate
+EN: {1.1|Sadly,} {2.1|you cannot} {2.2|mutate.}
+AR: {1.1|لِلْأَسَفْ،} {2.1|مَا} {2.1|بْتِقْدَرْ} {2.2|تِتْطَوَّرْ.}
+LA: {1.1|lil-ʾasaf,} {2.1|mā} {2.1|btiqdar} {2.2|titṭawwar.}
+
+# combat_break_mutation_catalyst
+EN: {1.1|You break open} {2.2|the mutation} {2.1|catalyst,} {3.1|and} {3.3|crackling} {3.2|magic} {3.1|pours forth!}
+AR: {1.1|بْتِكْسَرْ} {2.1|مُحَفِّزْ} {2.2|التَّطَوُّرْ،} {3.1|وبْيِنْدَفِقْ} {3.2|سِحِرْ} {3.3|بْيِطَقْطِقْ!}
+LA: {1.1|btiksar} {2.1|muḥaffiz} {2.2|it-taṭawwur,} {3.1|w-byindafiq} {3.2|siḥir} {3.3|byiṭaqṭiq!}
+
+# combat_bathe_mutagenic_serum
+EN: {1.1|You bathe} {2.1|in the mists} {2.2|of the} {2.3|mutagenic} {2.2|serum} {3.1|and feel} {3.3|extremely} {3.2|strange.}
+AR: {1.1|بْتِسْتَحَمّْ} {2.1|بِضَبَابْ} {2.2|الْمَصْلْ} {2.3|الْمُطَوِّرْ} {3.1|وبْتِحِسّْ} {3.0|حَالَكْ} {3.2|غَرِيبْ} {3.3|كْثِيرْ.}
+LA: {1.1|btistaḥamm} {2.1|bi-ḍabāb} {2.2|il-maṣl} {2.3|il-muṭawwir} {3.1|w-btiḥiss} {3.0|ḥālak} {3.2|gharīb} {3.3|kthīr.}
+
+# combat_feel_rather_odd
+EN: {1.1|You feel} {2.2|rather} {2.1|odd} {3.1|for a moment.}
+AR: {1.1|بْتِحِسّْ} {2.0|حَالَكْ} {2.1|غَرِيبْ} {2.2|شْوَيّْ} {3.1|لَلَحْظِة.}
+LA: {1.1|btiḥiss} {2.0|ḥālak} {2.1|gharīb} {2.2|shwayy} {3.1|la-laḥẓe.}
+
+# combat_demonic_guardian_appears
+EN: {1.0|A} {1.2|demonic} {1.1|guardian} {2.1|appears!}
+AR: {1.1|حَارِسْ} {1.2|شَيْطَانِي} {2.1|بْيِظْهَرْ!}
+LA: {1.1|ḥāris} {1.2|shayṭāni} {2.1|byiẓhar!}
+
+# combat_maximum_affliction
+EN: {1.1|You} {1.0|are} {1.2|already} {2.1|as afflicted} {2.2|as possible.}
+AR: {1.1|إِنْتَ} {1.2|أَصْلًا} {2.1|مُصَابْ} {2.2|لِأَقْصَى} {2.2|دَرَجِة.}
+LA: {1.1|inta} {1.2|ʾaṣlan} {2.1|muṣāb} {2.2|li-ʾaqṣa} {2.2|daraje.}
+
+// ouch.cc
+
+# combat_reach_level
+PATTERN: ^You are now level ([0-9]+)!$
+KEY: You are now level
+EN: {1.1|You} {1.0|are} {1.2|now} {2.1|level} {2.2|{1}!}
+AR: {1.1|إِنْتَ} {1.2|هَسَّا} {2.1|بِالْمُسْتَوَى} {2.2|{1}!}
+LA: {1.1|inta} {1.2|hassa} {2.1|bil-mustawa} {2.2|{1}!}
+
+# combat_icy_defences_dissipate
+EN: {1.1|Your} {1.2|icy} {1.1|defences} {2.1|dissipate!}
+AR: {1.1|دِفَاعَاتَكْ} {1.2|الْجَلِيدِيِّة} {2.1|بْتِتْلَاشَى!}
+LA: {1.1|difāʿātak} {1.2|il-jalīdiyye} {2.1|btitlāsha!}
+
+# combat_condensation_shield_dissipates
+EN: {1.3|Your} {1.2|condensation} {1.1|shield} {2.1|dissipates!}
+AR: {1.1|دِرْعْ} {1.2|التَّكَثُّفْ} {1.3|تَبَعَكْ} {2.1|بْيِتْلَاشَى!}
+LA: {1.1|dirʿ} {1.2|it-takaththuf} {1.3|tabaʿak} {2.1|byitlāsha!}
+
+# combat_shrug_off_wave
+EN: {1.1|You shrug} {1.2|off} {2.1|the wave.}
+AR: {1.1|بْتِنْفُضْ} {2.1|الْمَوْجِة} {1.2|عَنْكْ.}
+LA: {1.1|btinfuḍ} {2.1|il-mawje} {1.2|ʿannak.}
+
+# combat_steam_scalds
+EN: {1.1|The steam} {2.1|scalds you} {3.1|terribly!}
+AR: {1.1|الْبُخَارْ} {2.1|بْيِسْلَخَكْ} {3.1|بِشَكِلْ} {3.1|فَظِيعْ!}
+LA: {1.1|il-bukhār} {2.1|byislakhak} {3.1|bi-shakil} {3.1|faẓīʿ!}
+
+# combat_fire_burns_terribly
+EN: {1.1|The fire} {2.1|burns you} {3.1|terribly!}
+AR: {1.1|النَّارْ} {2.1|بْتِحْرَقَكْ} {3.1|بِشَكِلْ} {3.1|فَظِيعْ!}
+LA: {1.1|in-nār} {2.1|btiḥraqak} {3.1|bi-shakil} {3.1|faẓīʿ!}
+
+# combat_cold_chills_terribly
+EN: {1.1|The cold} {2.1|chills you} {3.1|terribly!}
+AR: {1.1|الْبَرْدْ} {2.1|بْيِجَمِّدَكْ} {3.1|بِشَكِلْ} {3.1|فَظِيعْ!}
+LA: {1.1|il-bard} {2.1|byijammidak} {3.1|bi-shakil} {3.1|faẓīʿ!}
+
+# combat_ice_freezes_terribly
+EN: {1.1|The ice} {2.1|freezes you} {3.1|terribly!}
+AR: {1.1|الْجَلِيدْ} {2.1|بْيِجَمِّدَكْ} {3.1|بِشَكِلْ} {3.1|فَظِيعْ!}
+LA: {1.1|il-jalīd} {2.1|byijammidak} {3.1|bi-shakil} {3.1|faẓīʿ!}
+
+# combat_lava_burns_terribly
+EN: {1.1|The lava} {2.1|burns you} {3.1|terribly!}
+AR: {1.1|الْحِمَمْ} {2.1|بْتِحْرَقَكْ} {3.1|بِشَكِلْ} {3.1|فَظِيعْ!}
+LA: {1.1|il-ḥimam} {2.1|btiḥraqak} {3.1|bi-shakil} {3.1|faẓīʿ!}
+
+# combat_writhe_agony
+EN: {1.1|You writhe} {2.1|in} {2.2|agony!}
+AR: {1.1|بْتِتْلَوَّى} {2.1|مِنْ} {2.2|الْوَجَعْ!}
+LA: {1.1|btitlawwa} {2.1|min} {2.2|il-wajaʿ!}
+
+# combat_bolas_passes_through_you
+EN: {1.1|The bolas} {2.1|passes} {2.2|through you!}
+AR: {1.1|الْبُولَاسْ} {2.1|بْتِمُرّْ} {2.2|مِنْ} {2.2|خِلَالَكْ!}
+LA: {1.1|il-bolās} {2.1|btimurr} {2.2|min} {2.2|khilālak!}
+
+# combat_slip_free_bolas
+EN: {1.1|You slip free} {2.1|of} {2.2|the bolas.}
+AR: {1.1|بْتِفْلِتْ} {2.1|مِنْ} {2.2|الْبُولَاسْ.}
+LA: {1.1|btiflit} {2.1|min} {2.2|il-bolās.}
+
+# combat_heat_overwhelms
+EN: {1.1|The heat} {2.1|overwhelms you.}
+AR: {1.1|الْحَرَارِة} {2.1|بْتِغْلَبَكْ.}
+LA: {1.1|il-ḥarāre} {2.1|btighlabak.}
+
+# combat_cold_chills_senses
+EN: {1.1|The cold} {2.1|chills} {3.1|your senses.}
+AR: {1.1|الْبَرْدْ} {2.1|بْيِجَمِّدْ} {3.1|حَوَاسَّكْ.}
+LA: {1.1|il-bard} {2.1|byijammid} {3.1|ḥawāssak.}
+
+# combat_electricity_body_seize
+EN: {1.1|The electricity} {2.1|makes} {2.2|your body} {2.3|seize.}
+AR: {1.1|الْكَهْرَبَا} {2.1|بْتِخَلِّي} {2.2|جِسْمَكْ} {2.3|يِتْشَنَّجْ.}
+LA: {1.1|il-kahraba} {2.1|btikhalli} {2.2|jismak} {2.3|yitshannaj.}
+
+# combat_flames_go_out
+EN: {1.1|The flames} {2.1|go out!}
+AR: {1.1|اللَّهَبْ} {2.1|بْيِنْطَفِي!}
+LA: {1.1|il-lahab} {2.1|byinṭafi!}
+
+# combat_body_freeze_solid
+EN: {1.1|Your body} {2.1|starts} {2.2|to freeze} {2.3|solid!}
+AR: {1.1|جِسْمَكْ} {2.1|بْيِبَلِّشْ} {2.2|يِتْجَمَّدْ} {2.3|تَمَامًا!}
+LA: {1.1|jismak} {2.1|byiballish} {2.2|yitjammed} {2.3|tamāman!}
+
+# combat_atemporal_blood_no_effect
+EN: {1.1|Your} {1.2|atemporal} {1.1|blood} {2.1|churns} {3.1|to no real} {3.2|effect.}
+AR: {1.1|دَمَّكْ} {1.2|الْخَارِجْ} {1.2|عَنِ} {1.2|الزَّمَنْ} {2.1|بْيِغْلِي،} {3.0|بَسْ} {3.1|بْدُونْ} {3.2|تَأْثِيرْ.}
+LA: {1.1|dammak} {1.2|il-khārij} {1.2|ʿan} {1.2|iz-zaman} {2.1|byighli,} {3.0|bas} {3.1|bdūn} {3.2|taʾthīr.}
+
+# combat_atemporal_blood_hastes_allies
+EN: {1.1|The spilling} {1.2|of your} {1.3|atemporal} {1.2|blood} {2.1|hastes} {3.1|your allies!}
+AR: {1.1|سَيَلَانْ} {1.2|دَمَّكْ} {1.3|الْخَارِجْ} {1.3|عَنِ} {1.3|الزَّمَنْ} {2.1|بْيِسَرِّعْ} {3.1|حُلَفَاكْ!}
+LA: {1.1|sayalān} {1.2|dammak} {1.3|il-khārij} {1.3|ʿan} {1.3|iz-zaman} {2.1|byisarriʿ} {3.1|ḥulafāk!}
+
+# combat_butterfly_shower
+EN: {1.0|A} {1.1|shower} {1.2|of} {1.3|butterflies} {2.1|erupts} {3.1|from you!}
+AR: {1.1|وَابِلْ} {1.2|مِنِ} {1.3|الْفَرَاشَاتْ} {2.1|بْيِنْفَجِرْ} {3.1|مِنَّكْ!}
+LA: {1.1|wābil} {1.2|min} {1.3|il-farāshāt} {2.1|byinfajir} {3.1|minnak!}
+
+# combat_focus_on_pain
+EN: {1.1|You focus} {2.1|on} {2.2|the pain.}
+AR: {1.1|بْتِرَكِّزْ} {2.1|عَلَى} {2.2|الْوَجَعْ.}
+LA: {1.1|btirakkiz} {2.1|ʿala} {2.2|il-wajaʿ.}
+
+# combat_colourful_smoke
+EN: {1.1|You emit} {2.0|a} {2.1|cloud} {2.2|of} {2.3|colourful} {2.2|smoke!}
+AR: {1.1|بْتِطْلَعْ} {2.1|غَيْمِة} {2.2|دُخَانْ} {2.3|مُلَوَّنْ!}
+LA: {1.1|btiṭlaʿ} {2.1|ghayme} {2.2|dukhān} {2.3|mulawwan!}
+
+# combat_splash_ground
+EN: {1.1|You splash} {2.1|onto} {2.2|the ground.}
+AR: {2.1|بْتِرْتَطِمْ} {2.2|بِالْأَرْضْ} {1.1|وبْتِطَرْطِشْ.}
+LA: {2.1|btirtaṭim} {2.2|bil-ʾarḍ} {1.1|w-btiṭarṭish.}
+
+# combat_angry_insects_defend_hive
+EN: {1.2|Angry} {1.1|insects} {2.2|swarm} {2.1|out} {2.3|of} {2.4|your body} {3.1|to defend} {3.2|their hive!}
+AR: {1.1|حَشَرَاتْ} {1.2|مْعَصَّبِة} {2.1|بْتِطْلَعْ} {2.2|سِرْبْ} {2.3|مِنْ} {2.4|جِسْمَكْ} {3.1|تْدَافِعْ} {3.1|عَنْ} {3.2|خَلِيَّتْهَا!}
+LA: {1.1|ḥasharāt} {1.2|mʿaṣṣabe} {2.1|btiṭlaʿ} {2.2|sirb} {2.3|min} {2.4|jismak} {3.1|tdāfiʿ} {3.1|ʿan} {3.2|khaliyyatha!}
+
+# combat_pain_echoes_poison
+EN: {1.1|Your pain} {2.1|echoes through} {3.1|the poison} {3.2|around you!}
+AR: {1.1|وَجَعَكْ} {2.1|بْيِرِنّْ} {3.1|بِالسُّمّْ} {3.2|حَوَالَيْكْ!}
+LA: {1.1|wajaʿak} {2.1|byirinn} {3.1|bis-summ} {3.2|ḥawālēk!}
+
+# combat_spilled_blood_moves
+EN: {1.1|Your} {1.2|spilled} {1.1|blood} {2.1|starts} {2.2|moving} {3.1|with} {3.2|violent} {3.1|intent!}
+AR: {1.1|دَمَّكْ} {1.2|الْمَسْكُوبْ} {2.1|بْيِبَلِّشْ} {2.2|يِتْحَرَّكْ} {3.1|بِنِيِّة} {3.2|عَنِيفِة!}
+LA: {1.1|dammak} {1.2|il-maskūb} {2.1|byiballish} {2.2|yitḥarrak} {3.1|bi-niyye} {3.2|ʿanīfe!}
+
+# combat_shape_twists_dying
+EN: {1.1|Your shape} {2.1|twists} {2.2|and changes} {3.1|as you} {3.2|die.}
+AR: {1.1|هَيْئْتَكْ} {2.1|بْتِلْتَوِي} {2.2|وبْتِتْغَيَّرْ} {3.1|وإِنْتَ} {3.2|بْتْمُوتْ.}
+LA: {1.1|hayʾtak} {2.1|btiltawi} {2.2|w-btitghayyar} {3.1|w-inta} {3.2|btmūt.}
+
+# combat_body_gold_pile
+EN: {1.1|Your body} {2.1|crumbles} {3.1|into} {3.0|a} {3.2|pile} {3.3|of gold.}
+AR: {1.1|جِسْمَكْ} {2.1|بْيِتْفَتَّتْ} {3.1|وبْيِصِيرْ} {3.2|كُومِة} {3.3|ذَهَبْ.}
+LA: {1.1|jismak} {2.1|byitfattat} {3.1|w-byiṣīr} {3.2|kūme} {3.3|dhahab.}
+
+# combat_ouch_hurt
+EN: {1.1|Ouch!} {2.1|That} {2.3|really} {2.2|hurt!}
+AR: {1.1|آخْ!} {2.1|هَيْ} {2.2|وَجَّعِتْ} {2.3|عَنْجَدْ!}
+LA: {1.1|ākh!} {2.1|hāy} {2.2|wajjaʿat} {2.3|ʿanjad!}
+
+# combat_thought_so
+EN: {1.1|Thought} {1.2|so.}
+AR: {1.1|تْوَقَّعْتْ} {1.2|هَيْكْ.}
+LA: {1.1|twaqqaʿt} {1.2|hēk.}
+
+// player-reacts.cc
+
+# combat_limbs_stiffening
+EN: {1.1|Your limbs} {2.1|are stiffening.}
+AR: {1.1|أَطْرَافَكْ} {2.1|بْتِتْيَبَّسْ.}
+LA: {1.1|ʾaṭrāfak} {2.1|btityabbas.}
+
+# combat_less_attractive_monsters
+EN: {1.1|You feel} {2.1|less} {2.2|attractive} {3.1|to monsters.}
+AR: {1.1|بْتِحِسّْ} {2.0|حَالَكْ} {2.1|أَقَلّْ} {2.2|جَذْبًا} {3.1|لِلْوُحُوشْ.}
+LA: {1.1|btiḥiss} {2.0|ḥālak} {2.1|ʾaqall} {2.2|jadhban} {3.1|lil-wuḥūsh.}
+
+# combat_act_again
+EN: {1.1|You can} {1.2|act} {2.1|again.}
+AR: {1.1|بْتِقْدَرْ} {1.2|تِتْصَرَّفْ} {2.1|مَرَّة} {2.1|ثَانْيِة.}
+LA: {1.1|btiqdar} {1.2|titṣarraf} {2.1|marra} {2.1|thānye.}
+
+# combat_heat_melts_icy_armour
+EN: {1.1|The heat} {2.1|melts} {3.1|your} {3.2|icy} {3.1|armour.}
+AR: {1.1|الْحَرَارِة} {2.1|بْتِذَوِّبْ} {3.1|دِرْعَكْ} {3.2|الْجَلِيدِي.}
+LA: {1.1|il-ḥarāre} {2.1|btidhawwib} {3.1|dirʿak} {3.2|il-jalīdi.}
+
+# combat_monsters_everywhere_escape
+EN: {1.1|Monsters!} {1.1|Monsters} {1.2|every}{1.3|where!} {2.1|You have to} {2.2|get out} {2.3|of} {2.4|here!}
+AR: {1.1|وُحُوشْ!} {1.1|وُحُوشْ} {1.2|بْكُلّْ} {1.3|مَكَانْ!} {2.1|لَازِمْ} {2.2|تِطْلَعْ} {2.3|مِنْ} {2.4|هُونْ!}
+LA: {1.1|wuḥūsh!} {1.1|wuḥūsh} {1.2|b-kull} {1.3|makān!} {2.1|lāzim} {2.2|tiṭlaʿ} {2.3|min} {2.4|hūn!}
+
+# combat_reel_horror_foes
+EN: {1.1|You reel} {1.2|with} {1.3|horror} {2.1|at the sight of} {2.2|these foes!}
+AR: {1.1|بْتِتْرَنَّحْ} {1.2|مِنِ} {1.3|الرُّعْبْ} {2.1|لَمَّا} {2.1|بْتْشُوفْ} {2.2|هَالْأَعْدَا!}
+LA: {1.1|btitrannaḥ} {1.2|min} {1.3|ir-ruʿb} {2.1|lamma} {2.1|btshūf} {2.2|hal-ʾaʿda!}
+
+# combat_twist_horror_foe
+EN: {1.1|You feel} {2.0|a} {2.1|twist} {2.2|of} {2.3|horror} {3.1|at the sight of} {3.2|this foe.}
+AR: {1.1|بْتِحِسّْ} {2.1|بْلَوْعِة} {2.2|مِنِ} {2.3|الرُّعْبْ} {3.1|لَمَّا} {3.1|بْتْشُوفْ} {3.2|هَالْعَدُوّْ.}
+LA: {1.1|btiḥiss} {2.1|b-lawʿe} {2.2|min} {2.3|ir-ruʿb} {3.1|lamma} {3.1|btshūf} {3.2|hal-ʿaduww.}
+
+# combat_roots_sink_back
+EN: {1.1|The roots} {1.2|around you} {2.2|sink} {2.1|back} {3.1|into the ground.}
+AR: {1.1|الْجُذُورْ} {1.2|حَوَالَيْكْ} {2.1|بْتِرْجَعْ} {2.2|تِغُوصْ} {3.1|بِالْأَرْضْ.}
+LA: {1.1|il-judhūr} {1.2|ḥawālēk} {2.1|btirjaʿ} {2.2|tighūṣ} {3.1|bil-ʾarḍ.}
+
+# combat_zombie_hands_return_earth
+EN: {1.2|The zombie} {1.1|hands} {1.3|constricting you} {2.1|return} {2.2|to the earth.}
+AR: {1.1|إِيدِينْ} {1.2|الزُّومْبِي} {1.0|اللِّي} {1.3|خَانْقَتَكْ} {2.1|بْتِرْجَعْ} {2.2|لِلْأَرْضْ.}
+LA: {1.1|ʾīdīn} {1.2|iz-zombi} {1.0|illi} {1.3|khānqtak} {2.1|btirjaʿ} {2.2|lil-ʾarḍ.}
+
+# combat_orb_recharged
+EN: {1.1|Your orb} {2.1|has finished} {2.2|recharging} {3.1|its magic.}
+AR: {1.1|كُرْتَكْ} {2.1|خَلَّصِتْ} {2.2|شَحْنْ} {3.1|سِحْرْهَا.}
+LA: {1.1|kurtak} {2.1|khallaṣat} {2.2|shaḥn} {3.1|siḥrha.}
+
+# combat_recitation_interrupted
+EN: {1.1|Your recitation} {2.1|is interrupted.}
+AR: {1.1|تِلَاوْتَكْ} {2.1|انْقَطَعِتْ.}
+LA: {1.1|tilāwtak} {2.1|inqaṭaʿat.}
+
+# combat_existence_wavers_again
+EN: {1.1|You feel} {2.1|your existence} {2.2|waver} {3.1|again.}
+AR: {1.1|بْتِحِسّْ} {2.1|وُجُودَكْ} {2.2|بْيِتْزَعْزَعْ} {3.1|كَمَانْ} {3.1|مَرَّة.}
+LA: {1.1|btiḥiss} {2.1|wujūdak} {2.2|byitzaʿzaʿ} {3.1|kamān} {3.1|marra.}
+
+# combat_fortress_blast_dissipates
+EN: {1.2|Your fortress} {1.1|blast} {2.1|dissipates} {3.1|harm}{3.2|lessly.}
+AR: {1.1|انْفِجَارْ} {1.2|حِصْنَكْ} {2.1|بْيِتْلَاشَى} {3.2|بْدُونْ} {3.1|ضَرَرْ.}
+LA: {1.1|infijār} {1.2|ḥiṣnak} {2.1|byitlāsha} {3.2|bdūn} {3.1|ḍarar.}
+
+# combat_lungs_strain_air
+EN: {1.1|Your lungs} {2.1|strain} {3.1|for} {3.2|air.}
+AR: {1.1|رِئَتَيْكْ} {2.1|بْتِجْهَدْ} {3.1|عَشَانْ} {3.2|الْهَوَا.}
+LA: {1.1|riʾatēk} {2.1|btijhad} {3.1|ʿashān} {3.2|il-hawa.}
+
+# combat_cacophony_ends
+EN: {1.1|As} {1.2|the last} {1.3|of your armour} {1.4|is driven back to you,} {2.1|your cacophony} {2.2|ends.}
+AR: {1.1|لَمَّا} {1.2|آخِرْ} {1.3|دِرْعَكْ} {1.4|بْيِرْجَعْلَكْ،} {2.1|ضَجَّتَكْ} {2.2|بْتِخْلَصْ.}
+LA: {1.1|lamma} {1.2|ākhir} {1.3|dirʿak} {1.4|byirjaʿlak,} {2.1|ḍajjtak} {2.2|btikhlaṣ.}
+
+# combat_blood_rite_ready
+EN: {1.1|You} {1.0|are} {1.2|ready} {2.1|to perform} {2.0|a} {2.3|blood} {2.2|rite} {3.1|again.}
+AR: {1.1|إِنْتَ} {1.2|جَاهِزْ} {2.1|تِعْمَلْ} {2.2|طَقْسْ} {2.3|دَمّْ} {3.1|مَرَّة} {3.1|ثَانْيِة.}
+LA: {1.1|inta} {1.2|jāhiz} {2.1|tiʿmal} {2.2|ṭaqs} {2.3|damm} {3.1|marra} {3.1|thānye.}
+
+# combat_timewarped_blood_ready
+EN: {1.1|Your} {1.3|time-}{1.2|warped} {1.1|blood} {2.1|is ready} {2.2|to ripple} {3.1|again.}
+AR: {1.1|دَمَّكْ} {1.2|الْمُشَوَّهْ} {1.3|بِالزَّمَنْ} {2.1|جَاهِزْ} {2.2|يِتْمَوَّجْ} {3.1|مَرَّة} {3.1|ثَانْيِة.}
+LA: {1.1|dammak} {1.2|il-mushawwah} {1.3|biz-zaman} {2.1|jāhiz} {2.2|yitmawwaj} {3.1|marra} {3.1|thānye.}
+
+# combat_buzzing_normal
+EN: {1.1|The buzzing} {1.2|within you} {2.1|returns} {3.1|to its} {3.2|normal} {3.1|rhythm.}
+AR: {1.1|الطَّنِينْ} {1.2|جُوَّاتَكْ} {2.1|بْيِرْجَعْ} {3.1|لِإِيقَاعُه} {3.2|الطَّبِيعِي.}
+LA: {1.1|iṭ-ṭanīn} {1.2|juwwātak} {2.1|byirjaʿ} {3.1|li-ʾīqāʿu} {3.2|iṭ-ṭabīʿi.}
+
+# combat_defenses_recover
+EN: {1.1|You feel} {2.1|your defenses} {3.1|recover.}
+AR: {1.1|بْتِحِسّْ} {2.1|دِفَاعَاتَكْ} {3.1|بْتِتْعَافَى.}
+LA: {1.1|btiḥiss} {2.1|difāʿātak} {3.1|btitʿāfa.}
+
+# combat_tortured_souls_wail
+EN: {1.0|The} {1.1|wailing} {1.2|of} {1.3|tortured} {1.2|souls} {2.1|fills} {2.2|the air!}
+AR: {1.1|عَوِيلْ} {1.2|الْأَرْوَاحْ} {1.3|الْمُعَذَّبِة} {2.1|بْيِعَبِّي} {2.2|الْهَوَا!}
+LA: {1.1|ʿawīl} {1.2|il-ʾarwāḥ} {1.3|il-muʿadhdhabe} {2.1|byiʿabbi} {2.2|il-hawa!}
+
+// potion.cc
+
+# combat_feel_queasy
+EN: {1.1|You feel} {2.1|queasy.}
+AR: {1.1|بْتِحِسّْ} {2.1|بِغَثَيَانْ.}
+LA: {1.1|btiḥiss} {2.1|bi-ghathayān.}
+
+# combat_felt_strangely_inert
+EN: {1.1|That} {1.2|felt} {2.2|strangely} {2.1|inert.}
+AR: {1.1|هَدَاكْ} {1.2|حَسَّسَكْ} {2.0|إِنُّه} {2.1|خَامِلْ} {2.2|بِغَرَابِة.}
+LA: {1.1|hadāk} {1.2|ḥassasak} {2.0|innu} {2.1|khāmil} {2.2|bi-gharābe.}
+
+# combat_seemed_strangely_inert
+EN: {1.1|That} {1.2|seemed} {2.2|strangely} {2.1|inert.}
+AR: {1.1|هَدَاكْ} {1.2|بَيَّنْ} {2.1|خَامِلْ} {2.2|بِغَرَابِة.}
+LA: {1.1|hadāk} {1.2|bayyan} {2.1|khāmil} {2.2|bi-gharābe.}
+
+# combat_feel_much_better
+EN: {1.1|You feel} {2.2|much} {2.1|better.}
+AR: {1.1|بْتِحِسّْ} {2.0|حَالَكْ} {2.1|أَحْسَنْ} {2.2|بْكَثِيرْ.}
+LA: {1.1|btiḥiss} {2.0|ḥālak} {2.1|ʾaḥsan} {2.2|b-kathīr.}
+
+# combat_magically_purged
+EN: {1.1|You feel} {2.2|magically} {2.1|purged.}
+AR: {1.1|بْتِحِسّْ} {2.0|حَالَكْ} {2.1|تْطَهَّرْتْ} {2.2|سِحْرِيًّا.}
+LA: {1.1|btiḥiss} {2.0|ḥālak} {2.1|ṭṭahhart} {2.2|siḥriyyan.}
+
+# combat_less_magic_contaminated
+EN: {1.1|You feel} {2.1|slightly} {2.2|less} {2.3|contaminated} {3.1|with} {3.2|magical} {3.1|energies.}
+AR: {1.1|بْتِحِسّْ} {2.0|حَالَكْ} {2.2|أَقَلّْ} {2.3|تَلَوُّثْ} {2.1|شْوَيّْ} {3.1|بِالطَّاقَاتْ} {3.2|السِّحْرِيِّة.}
+LA: {1.1|btiḥiss} {2.0|ḥālak} {2.2|ʾaqall} {2.3|talawwuth} {2.1|shwayy} {3.1|biṭ-ṭāqāt} {3.2|is-siḥriyye.}
+
+# combat_briefly_invigorated
+EN: {1.1|You feel} {2.2|briefly} {2.1|invigorated.}
+AR: {1.1|بْتِحِسّْ} {2.0|حَالَكْ} {2.1|نْشِيطْ} {2.2|لَفَتْرِة} {2.2|قَصِيرِة.}
+LA: {1.1|btiḥiss} {2.0|ḥālak} {2.1|nshīṭ} {2.2|la-fatre} {2.2|qaṣīre.}
+
+# combat_more_experienced
+EN: {1.1|You feel} {2.1|more experienced!}
+AR: {1.1|بْتِحِسّْ} {2.0|حَالَكْ} {2.1|صِرْتْ} {2.1|أَخْبَرْ!}
+LA: {1.1|btiḥiss} {2.0|ḥālak} {2.1|ṣirt} {2.1|ʾakhbar!}
+
+# combat_memories_flood
+EN: {1.0|A} {1.1|flood} {1.2|of} {1.3|memories} {2.1|washes over you.}
+AR: {1.1|سَيْلْ} {1.2|مِنِ} {1.3|الذِّكْرَيَاتْ} {2.1|بْيِغْمْرَكْ.}
+LA: {1.1|sayl} {1.2|min} {1.3|idh-dhikrayāt} {2.1|byighmrak.}
+
+# combat_magic_washes_no_effect
+EN: {1.1|Magic} {2.1|washes over you} {3.1|without} {3.2|effect.}
+AR: {1.1|السِّحِرْ} {2.1|بْيِغْمْرَكْ} {3.1|بْدُونْ} {3.2|تَأْثِيرْ.}
+LA: {1.1|is-siḥir} {2.1|byighmrak} {3.1|bdūn} {3.2|taʾthīr.}
+
+# combat_savour_every_drop
+EN: {1.1|You savour} {2.1|every} {2.2|drop.}
+AR: {1.1|بْتِتْمَتَّعْ} {2.1|بْكُلّْ} {2.2|نُقْطِة.}
+LA: {1.1|btitmattaʿ} {2.1|b-kull} {2.2|nuqṭe.}
+
+# combat_magic_courses_body
+EN: {1.1|Magic} {2.1|courses through} {3.1|your body.}
+AR: {1.1|السِّحِرْ} {2.1|بْيِسْرِي} {3.1|بِجِسْمَكْ.}
+LA: {1.1|is-siḥir} {2.1|byisri} {3.1|bi-jismak.}
+
+# combat_slightly_irritated
+EN: {1.1|You feel} {2.2|slightly} {2.1|irritated.}
+AR: {1.1|بْتِحِسّْ} {2.0|حَالَكْ} {2.1|مْتْضَايِقْ} {2.2|شْوَيّْ.}
+LA: {1.1|btiḥiss} {2.0|ḥālak} {2.1|mṭḍāyiq} {2.2|shwayy.}
+
+# combat_too_dead_roots
+EN: {1.1|You're} {1.3|too} {1.2|dead} {2.1|to} {2.2|put down roots!}
+AR: {1.1|إِنْتَ} {1.2|مَيِّتْ} {1.3|زِيَادِة} {2.1|عَشَانْ} {2.2|تْجَذِّرْ} {2.0|حَالَكْ!}
+LA: {1.1|inta} {1.2|mayyit} {1.3|ziyāde} {2.1|ʿashān} {2.2|tjadhdhir} {2.0|ḥālak!}
+
+# combat_feel_woody
+EN: {1.1|You feel} {2.1|woody} {3.1|for a moment.}
+AR: {1.1|بْتِحِسّْ} {2.0|حَالَكْ} {2.1|خَشَبِيّْ} {3.1|لَلَحْظِة.}
+LA: {1.1|btiḥiss} {2.0|ḥālak} {2.1|khashabiyy} {3.1|la-laḥẓe.}
+
+# combat_extremely_strange
+EN: {1.1|You feel} {2.2|extremely} {2.1|strange.}
+AR: {1.1|بْتِحِسّْ} {2.0|حَالَكْ} {2.1|غَرِيبْ} {2.2|كْثِيرْ.}
+LA: {1.1|btiḥiss} {2.0|ḥālak} {2.1|gharīb} {2.2|kthīr.}
+
+# combat_feel_tipsy
+EN: {1.1|You feel} {2.1|tipsy.}
+AR: {1.1|بْتِحِسّْ} {2.0|حَالَكْ} {2.1|مِسْطُولْ.}
+LA: {1.1|btiḥiss} {2.0|ḥālak} {2.1|misṭūl.}
+
+# combat_extract_potion_magic
+EN: {1.1|You extract} {2.2|magical} {2.1|energy} {3.1|from} {3.2|the potion.}
+AR: {1.1|بْتِسْتَخْرِجْ} {2.1|طَاقِة} {2.2|سِحْرِيِّة} {3.1|مِنِ} {3.2|الْجُرْعِة.}
+LA: {1.1|btistakhrij} {2.1|ṭāqe} {2.2|siḥriyye} {3.1|min} {3.2|il-jurʿe.}
+
+// spl-cast.cc: narration only; prompts and diagnostics are intentionally absent.
+
+# combat_cannot_access_magic
+EN: {1.1|You are unable} {2.1|to access} {2.2|your magic!}
+AR: {1.1|مَا} {1.1|بْتِقْدَرْ} {2.1|تُوصَلْ} {2.2|لِسِحْرَكْ!}
+LA: {1.1|mā} {1.1|btiqdar} {2.1|tūṣal} {2.2|li-siḥrak!}
+
+# combat_something_interferes_magic
+EN: {1.1|Something} {2.1|interferes} {2.2|with} {3.1|your magic!}
+AR: {1.1|إِشِي} {2.1|بْيِشَوِّشْ} {2.2|عَلَى} {3.1|سِحْرَكْ!}
+LA: {1.1|ishi} {2.1|byishawwesh} {2.2|ʿala} {3.1|siḥrak!}
+
+# combat_too_confused_cast
+EN: {1.1|You're} {1.3|too} {1.2|confused} {2.1|to} {2.2|cast} {2.3|spells.}
+AR: {1.1|إِنْتَ} {1.2|مْلَخْبَطْ} {1.3|زِيَادِة} {2.1|عَشَانْ} {2.2|تِلْقِي} {2.3|تَعَاوِيذْ.}
+LA: {1.1|inta} {1.2|mlakhbaṭ} {1.3|ziyāde} {2.1|ʿashān} {2.2|tilqi} {2.3|taʿāwīdh.}
+
+# combat_magic_energy_mind
+EN: {1.2|Magical} {1.1|energy} {2.1|flows into} {3.1|your mind!}
+AR: {1.1|طَاقِة} {1.2|سِحْرِيِّة} {2.1|بْتِتْدَفَّقْ} {3.1|لِعَقْلَكْ!}
+LA: {1.1|ṭāqe} {1.2|siḥriyye} {2.1|btitdaffaq} {3.1|li-ʿaqlak!}
+
+# combat_do_not_know_spell
+EN: {1.1|You don't know} {2.1|that} {2.2|spell.}
+AR: {1.1|مَا} {1.1|بْتِعْرَفْ} {2.1|هَايْ} {2.2|التَّعْوِيذِة.}
+LA: {1.1|mā} {1.1|btiʿraf} {2.1|hāy} {2.2|it-taʿwīdhe.}
+
+# combat_lose_access_magic
+EN: {1.1|You lose} {1.2|access} {2.1|to your magic!}
+AR: {1.1|بْتِفْقَدْ} {1.2|الْوُصُولْ} {2.1|لِسِحْرَكْ!}
+LA: {1.1|btifqad} {1.2|il-wuṣūl} {2.1|li-siḥrak!}
+
+# combat_spell_others_only
+EN: {1.1|Sorry,} {2.1|this} {2.2|spell} {2.3|works} {3.1|on} {3.2|others} {3.3|only.}
+AR: {1.1|آسْفْ،} {2.1|هَايْ} {2.2|التَّعْوِيذِة} {2.3|بْتِشْتَغِلْ} {3.1|عَلَى} {3.2|غَيْرَكْ} {3.3|بَسْ.}
+LA: {1.1|āsif,} {2.1|hāy} {2.2|it-taʿwīdhe} {2.3|btishtaghil} {3.1|ʿala} {3.2|ghērak} {3.3|bas.}
+
+# combat_divine_spite_surge
+EN: {1.1|You feel} {2.0|a} {2.1|surge} {2.2|of} {2.3|divine} {2.2|spite.}
+AR: {1.1|بْتِحِسّْ} {2.1|بْمَوْجِة} {2.2|حِقْدْ} {2.3|إِلَهِي.}
+LA: {1.1|btiḥiss} {2.1|b-mawje} {2.2|ḥiqd} {2.3|ʾilāhi.}
+
+# combat_malevolent_energies
+EN: {1.2|Malevolent} {1.1|energies} {2.1|surge} {3.1|around you.}
+AR: {1.1|طَاقَاتْ} {1.2|خَبِيثِة} {2.1|بْتِهْجُمّْ} {3.1|حَوَالَيْكْ.}
+LA: {1.1|ṭāqāt} {1.2|khabīthe} {2.1|btihjumm} {3.1|ḥawālēk.}
+
+# combat_stop_flame_waves
+EN: {1.1|You stop} {1.2|channelling} {2.1|waves} {2.2|of flame.}
+AR: {1.1|بْتُوقَفْ} {1.2|تَوْجِيهْ} {2.1|مَوْجَاتْ} {2.2|اللَّهَبْ.}
+LA: {1.1|btūqaf} {1.2|tawjīh} {2.1|mawjāt} {2.2|il-lahab.}
+
+# combat_stop_searing_ray
+EN: {1.1|You stop} {1.2|channelling} {2.1|your} {2.2|searing} {2.1|ray.}
+AR: {1.1|بْتُوقَفْ} {1.2|تَوْجِيهْ} {2.1|شُعَاعَكْ} {2.2|الْحَارِقْ.}
+LA: {1.1|btūqaf} {1.2|tawjīh} {2.1|shuʿāʿak} {2.2|il-ḥāriq.}
+
+# combat_insufficient_charge_dissipates
+EN: {1.2|The insufficient} {1.1|charge} {2.1|dissipates} {3.1|harm}{3.2|lessly.}
+AR: {1.1|الشَّحْنِة} {1.2|الضَّعِيفِة} {2.1|بْتِتْلَاشَى} {3.2|بْدُونْ} {3.1|ضَرَرْ.}
+LA: {1.1|ish-shaḥne} {1.2|iḍ-ḍaʿīfe} {2.1|btitlāsha} {3.2|bdūn} {3.1|ḍarar.}
+
+# combat_stop_assembling_bee
+EN: {1.1|You stop} {1.2|assembling} {2.1|your} {2.2|clockwork} {2.1|bee.}
+AR: {1.1|بْتُوقَفْ} {1.2|تَرْكِيبْ} {2.1|نَحْلْتَكْ} {2.2|الْمِيكَانِيكِيِّة.}
+LA: {1.1|btūqaf} {1.2|tarkīb} {2.1|naḥltak} {2.2|il-mīkānīkiyye.}
+
+// spl-damage.cc
+
+# combat_beyond_max_range
+EN: {1.1|That} {1.0|is} {1.2|beyond} {2.1|the} {2.2|maximum} {2.3|range.}
+AR: {1.1|هَدَاكْ} {1.2|أَبْعَدْ} {2.1|مِنْ} {2.2|أَقْصَى} {2.3|مَدَى.}
+LA: {1.1|hadāk} {1.2|ʾabʿad} {2.1|min} {2.2|ʾaqṣa} {2.3|mada.}
+
+# combat_pillar_damnation
+EN: {1.1|You call forth} {2.0|a} {2.1|pillar} {2.2|of damnation!}
+AR: {1.1|بْتِسْتَدْعِي} {2.1|عَمُودْ} {2.2|لَعْنِة!}
+LA: {1.1|btistadʿi} {2.1|ʿamūd} {2.2|laʿne!}
+
+# combat_arc_chaos_appears
+EN: {1.0|A} {1.2|swirling} {1.1|arc} {1.3|of} {1.5|seething} {1.4|chaos} {2.1|appears!}
+AR: {1.1|قَوْسْ} {1.2|دَوَّارْ} {1.3|مِنْ} {1.4|فَوْضَى} {1.5|غَلْيَانِة} {2.1|بْيِظْهَرْ!}
+LA: {1.1|qaws} {1.2|dawwār} {1.3|min} {1.4|fawḍa} {1.5|ghalyāne} {2.1|byiẓhar!}
+
+# combat_momentum_dissipates
+EN: {1.1|The momentum} {2.1|dissipates} {3.1|harm}{3.2|lessly.}
+AR: {1.1|الزَّخَمْ} {2.1|بْيِتْلَاشَى} {3.2|بْدُونْ} {3.1|ضَرَرْ.}
+LA: {1.1|iz-zakham} {2.1|byitlāsha} {3.2|bdūn} {3.1|ḍarar.}
+
+# combat_nothing_to_fire_at
+EN: {1.1|You can't see} {1.2|anything} {2.1|to fire} {2.2|at!}
+AR: {1.1|مَا} {1.1|بْتْشُوفْ} {1.2|إِشِي} {2.1|تِطْلَقْ} {2.2|عَلَيْهْ!}
+LA: {1.1|mā} {1.1|btshūf} {1.2|ishi} {2.1|tiṭlaq} {2.2|ʿalēh!}
+
+# combat_bitter_cold_ceiling
+EN: {1.2|Bitter} {1.1|cold} {2.1|erupts,} {3.1|blasting} {3.2|rock} {3.3|from} {3.4|the ceiling!}
+AR: {1.1|بَرْدْ} {1.2|قَارِصْ} {2.1|بْيِنْفَجِرْ،} {3.1|وبْيِطَيِّرْ} {3.2|صَخِرْ} {3.3|مِنِ} {3.4|السَّقِفْ!}
+LA: {1.1|bard} {1.2|qāriṣ} {2.1|byinfajir,} {3.1|w-byiṭayyir} {3.2|ṣakhir} {3.3|min} {3.4|is-saqif!}
+
+# combat_cannot_deconstruct
+EN: {1.1|You can't} {1.2|deconstruct} {2.1|that!}
+AR: {1.1|مَا} {1.1|بْتِقْدَرْ} {1.2|تْفَكِّكْ} {2.1|هَدَاكْ!}
+LA: {1.1|mā} {1.1|btiqdar} {1.2|tfakkik} {2.1|hadāk!}
+
+# combat_dungeon_shakes
+EN: {1.1|The dungeon} {2.1|shakes!}
+AR: {1.1|الدَّهْلِيزْ} {2.1|بْيِرْجُفْ!}
+LA: {1.1|id-dahlīz} {2.1|byirjuf!}
+
+# combat_dungeon_rumbles
+EN: {1.1|The dungeon} {2.1|rumbles!}
+AR: {1.1|الدَّهْلِيزْ} {2.1|بْيِدَوِّي!}
+LA: {1.1|id-dahlīz} {2.1|byidawwi!}
+
+# combat_ka_crash
+EN: {1.1|Ka-crash!}
+AR: {1.1|كَا-كْرَاشْ!}
+LA: {1.1|kā-krāsh!}
+
+# combat_shattering_impact
+EN: {1.1|There is} {2.0|a} {2.2|shattering} {2.1|impact!}
+AR: {1.1|فِي} {2.1|ضَرْبِة} {2.2|مُحَطِّمِة!}
+LA: {1.1|fī} {2.1|ḍarbe} {2.2|muḥaṭṭime!}
+
+# combat_nothing_to_scorch
+EN: {1.1|You can't see} {1.2|anything} {2.1|to scorch!}
+AR: {1.1|مَا} {1.1|بْتْشُوفْ} {1.2|إِشِي} {2.1|تِحْرَقُه!}
+LA: {1.1|mā} {1.1|btshūf} {1.2|ishi} {2.1|tiḥraqu!}
+
+# combat_fire_resistance_burns
+EN: {1.1|Your} {1.2|fire} {1.1|resistance} {2.1|burns away!}
+AR: {1.1|مُقَاوَمْتَكْ} {1.2|لِلنَّارْ} {2.1|بْتِنْحَرَقْ!}
+LA: {1.1|muqāwamtak} {1.2|lin-nār} {2.1|btinḥaraq!}
+
+# combat_uncontrolled_magic_fountain
+EN: {1.1|You erupt} {2.1|in a fountain} {2.2|of} {2.4|uncontrolled} {2.3|magic!}
+AR: {1.1|بْتِنْفَجِرْ} {2.1|بِنَافُورِة} {2.2|مِنِ} {2.3|السِّحِرْ} {2.4|الْمُنْفَلِتْ!}
+LA: {1.1|btinfajir} {2.1|bi-nāfūre} {2.2|min} {2.3|is-siḥir} {2.4|il-munfalit!}
+
+# combat_blood_boiling
+EN: {1.1|You feel} {1.2|like} {2.1|your blood} {2.0|is} {2.2|boiling!}
+AR: {1.1|بْتِحِسّْ} {1.2|إِنُّه} {2.1|دَمَّكْ} {2.2|بْيِغْلِي!}
+LA: {1.1|btiḥiss} {1.2|innu} {2.1|dammak} {2.2|byighli!}
+
+# combat_poison_burns_terribly
+EN: {1.1|The poison} {1.2|in your system} {2.1|burns} {3.1|terribly!}
+AR: {1.1|السُّمّْ} {1.2|بِجِسْمَكْ} {2.1|بْيِحْرَقْ} {3.1|بِشَكِلْ} {3.1|فَظِيعْ!}
+LA: {1.1|is-summ} {1.2|bi-jismak} {2.1|byiḥraq} {3.1|bi-shakil} {3.1|faẓīʿ!}
+
+# combat_poison_burns
+EN: {1.1|The poison} {1.2|in your system} {2.1|burns!}
+AR: {1.1|السُّمّْ} {1.2|بِجِسْمَكْ} {2.1|بْيِحْرَقْ!}
+LA: {1.1|is-summ} {1.2|bi-jismak} {2.1|byiḥraq!}
+
+# combat_no_longer_poisoned
+EN: {1.1|You are no longer} {2.1|poisoned.}
+AR: {1.1|بَطَّلْتْ} {2.1|مَسْمُومْ.}
+LA: {1.1|baṭṭalt} {2.1|masmūm.}
+
+# combat_air_bursts_flame
+EN: {1.1|The air} {2.1|bursts into flame!}
+AR: {1.1|الْهَوَا} {2.1|بْيِلْتَهِبْ!}
+LA: {1.1|il-hawa} {2.1|byiltahib!}
+
+# combat_lightning_grounds_out
+EN: {1.1|The lightning} {2.1|grounds out.}
+AR: {1.1|الْبَرْقْ} {2.1|بْيِتْفَرَّغْ} {2.1|بِالْأَرْضْ.}
+LA: {1.1|il-barq} {2.1|byitfarragh} {2.1|bil-ʾarḍ.}
+
+# combat_air_crackles_electricity
+EN: {1.1|The air} {2.1|crackles} {3.1|with} {3.2|electrical} {3.1|energy.}
+AR: {1.1|الْهَوَا} {2.1|بْيِطَقْطِقْ} {3.1|بِطَاقِة} {3.2|كَهْرَبَائِيِّة.}
+LA: {1.1|il-hawa} {2.1|byiṭaqṭiq} {3.1|bi-ṭāqe} {3.2|kahrabāʾiyye.}
+
+# combat_electricity_surges_outward
+EN: {1.1|Electricity} {2.1|surges} {2.2|outward!}
+AR: {1.1|الْكَهْرَبَا} {2.1|بْتِنْدَفِعْ} {2.2|لَبَرَّا!}
+LA: {1.1|il-kahraba} {2.1|btindafiʿ} {2.2|la-barra!}
+
+# combat_water_against_foes
+EN: {1.1|You reach out} {1.2|to the water} {1.3|around you} {2.1|and turn it} {2.2|against} {2.3|your foes!}
+AR: {1.1|بْتِمِدّْ} {1.1|قُوَّتَكْ} {1.2|لِلْمَيّْ} {1.3|حَوَالَيْكْ} {2.1|وبْتِقْلِبْهَا} {2.2|عَلَى} {2.3|أَعْدَاكْ!}
+LA: {1.1|btimidd} {1.1|quwwatak} {1.2|lil-mayy} {1.3|ḥawālēk} {2.1|w-btiqlibha} {2.2|ʿala} {2.3|ʾaʿdāk!}
+
+# combat_multihued_devastation
+EN: {1.1|You exhale} {2.0|a} {2.1|blast} {2.2|of} {2.4|multi-hued} {2.3|devastation!}
+AR: {1.1|بْتِزْفِرْ} {2.1|انْفِجَارْ} {2.2|مِنِ} {2.3|الدَّمَارْ} {2.4|الْمُلَوَّنْ!}
+LA: {1.1|btizfir} {2.1|infijār} {2.2|min} {2.3|id-damār} {2.4|il-mulawwan!}
+
+# combat_begin_toxic_radiance
+EN: {1.1|You begin} {2.1|to radiate} {2.3|toxic} {2.2|energy.}
+AR: {1.1|بْتِبَلِّشْ} {2.1|تِشِعّْ} {2.2|طَاقِة} {2.3|سَامِّة.}
+LA: {1.1|btiballish} {2.1|tishiʿʿ} {2.2|ṭāqe} {2.3|sāmme.}
+
+# combat_toxic_radiance_intensifies
+EN: {1.1|Your} {1.2|toxic} {1.1|radiance} {2.1|grows in intensity.}
+AR: {1.1|إِشْعَاعَكْ} {1.2|السَّامّْ} {2.1|بْيِقْوَى.}
+LA: {1.1|ʾishʿāʿak} {1.2|is-sāmm} {2.1|byiqwa.}
+
+# combat_poison_fumes_air
+EN: {1.2|Poisonous} {1.1|fumes} {2.1|billow} {3.1|in the air!}
+AR: {1.1|أَبْخِرِة} {1.2|سَامِّة} {2.1|بْتِتْصَاعَدْ} {3.1|بِالْهَوَا!}
+LA: {1.1|ʾabkhire} {1.2|sāmme} {2.1|btitṣāʿad} {3.1|bil-hawa!}
+
+# combat_flame_wave_dissipates
+EN: {1.3|Your} {1.1|wave} {1.2|of flame} {2.1|reaches} {2.0|its} {2.2|maximum} {2.3|intensity} {3.1|and dissipates.}
+AR: {1.1|مَوْجِة} {1.2|اللَّهَبْ} {1.3|تَبَعَتَكْ} {2.1|بْتُوصَلْ} {2.2|لِأَقْصَى} {2.3|قُوَّة،} {3.1|وبْتِتْلَاشَى.}
+LA: {1.1|mawjet} {1.2|il-lahab} {1.3|tabaʿtak} {2.1|btūṣal} {2.2|li-ʾaqṣa} {2.3|quwwe,} {3.1|w-btitlāsha.}
+
+# combat_finish_searing_ray
+EN: {1.1|You finish} {1.2|channelling} {2.1|your} {2.2|searing} {2.1|ray.}
+AR: {1.1|بْتِخَلِّصْ} {1.2|تَوْجِيهْ} {2.1|شُعَاعَكْ} {2.2|الْحَارِقْ.}
+LA: {1.1|btikhalliṣ} {1.2|tawjīh} {2.1|shuʿāʿak} {2.2|il-ḥāriq.}
+
+# combat_hail_cannonade
+EN: {1.0|A} {1.1|cannonade} {1.2|of} {1.3|hail} {2.1|descends} {3.1|around you!}
+AR: {1.1|وَابِلْ} {1.2|مِنِ} {1.3|الْبَرَدْ} {2.1|بْيِنْزَلْ} {3.1|حَوَالَيْكْ!}
+LA: {1.1|wābil} {1.2|min} {1.3|il-barad} {2.1|byinzal} {3.1|ḥawālēk!}
+
+# combat_force_blast
+EN: {1.1|You erupt} {2.1|in a blast} {2.2|of} {2.3|force!}
+AR: {1.1|بْتِنْفَجِرْ} {2.1|بْمَوْجِة} {2.2|مِنِ} {2.3|الْقُوَّة!}
+LA: {1.1|btinfajir} {2.1|b-mawje} {2.2|min} {2.3|il-quwwe!}
+
+# combat_no_walls_affect
+EN: {1.1|There are} {1.2|no} {1.3|walls} {2.1|around you} {3.1|to affect.}
+AR: {1.2|مَا} {1.1|فِي} {1.3|حِيطَانْ} {2.1|حَوَالَيْكْ} {3.1|تْأَثِّرْ} {3.0|عَلَيْهَا.}
+LA: {1.2|mā} {1.1|fī} {1.3|ḥīṭān} {2.1|ḥawālēk} {3.1|tʾaththir} {3.0|ʿalēha.}
+
+# combat_walls_covered_ice
+EN: {1.1|The walls} {1.2|around you} {2.0|are} {2.1|covered} {2.2|in ice.}
+AR: {1.1|الْحِيطَانْ} {1.2|حَوَالَيْكْ} {2.1|مْغَطَّايِة} {2.2|بِالْجَلِيدْ.}
+LA: {1.1|il-ḥīṭān} {1.2|ḥawālēk} {2.1|mghaṭṭāye} {2.2|bil-jalīd.}
+
+# combat_nothing_to_vaporise
+EN: {1.1|You can't see} {1.2|anything} {2.1|to vaporise!}
+AR: {1.1|مَا} {1.1|بْتْشُوفْ} {1.2|إِشِي} {2.1|تْبَخِّرُه!}
+LA: {1.1|mā} {1.1|btshūf} {1.2|ishi} {2.1|tbakhkhiru!}
+
+# combat_accumulate_charge
+EN: {1.1|You begin} {2.1|accumulating} {2.3|electric} {2.2|charge.}
+AR: {1.1|بْتِبَلِّشْ} {2.1|تْجَمِّعْ} {2.2|شَحْنِة} {2.3|كَهْرَبَائِيِّة.}
+LA: {1.1|btiballish} {2.1|tjammaʿ} {2.2|shaḥne} {2.3|kahrabāʾiyye.}
+
+# combat_charge_no_target
+EN: {1.1|Your charge} {2.1|dissipates} {3.1|without} {3.0|a} {3.2|target.}
+AR: {1.1|شَحْنْتَكْ} {2.1|بْتِتْلَاشَى} {3.1|بْدُونْ} {3.2|هَدَفْ.}
+LA: {1.1|shaḥntak} {2.1|btitlāsha} {3.1|bdūn} {3.2|hadaf.}
+
+# combat_charge_building
+EN: {1.1|You feel} {2.1|charge} {2.2|building up...}
+AR: {1.1|بْتِحِسّْ} {2.1|بِالشَّحْنِة} {2.0|عَمَّالْهَا} {2.2|تْزِيدْ...}
+LA: {1.1|btiḥiss} {2.1|bish-shaḥne} {2.0|ʿammāl-ha} {2.2|tzīd...}
+
+# combat_no_place_bog
+EN: {1.1|There are} {1.2|no} {1.3|places} {2.1|for you to create} {2.0|a} {2.2|bog.}
+AR: {1.2|مَا} {1.1|فِي} {1.3|مَكَانْ} {2.1|تِعْمَلْ} {2.0|فِيهْ} {2.2|مُسْتَنْقَعْ.}
+LA: {1.2|mā} {1.1|fī} {1.3|makān} {2.1|tiʿmal} {2.0|fīh} {2.2|mustanqaʿ.}
+
+# combat_spew_toxic_sludge
+EN: {1.1|You spew} {2.2|toxic} {2.1|sludge!}
+AR: {1.1|بْتِقْذِفْ} {2.1|وَحْلْ} {2.2|سَامّْ!}
+LA: {1.1|btiqdhif} {2.1|waḥl} {2.2|sāmm!}
+
+# combat_magnetic_shrapnel_fizzles
+EN: {1.1|Your} {1.2|magnetic} {1.1|shrapnel} {1.3|fails to attach} {1.4|to any} {1.5|target} {2.1|and your spell} {2.2|fizzles.}
+AR: {1.1|شَظَايَاكْ} {1.2|الْمِغْنَاطِيسِيِّة} {1.3|مَا} {1.3|بْتِلْزَقْ} {1.4|بْأَيّْ} {1.5|هَدَفْ،} {2.1|وتَعْوِيذْتَكْ} {2.2|بْتِفْشَلْ.}
+LA: {1.1|shaẓāyāk} {1.2|il-mighnāṭīsiyye} {1.3|mā} {1.3|btilzaq} {1.4|b-ʾayy} {1.5|hadaf,} {2.1|w-taʿwīdhtak} {2.2|btifshal.}
+
+# combat_electricity_magnetite
+EN: {1.1|Electricity} {2.1|arcs} {2.2|towards} {3.1|the magnetite!}
+AR: {1.1|الْكَهْرَبَا} {2.1|بْتِقَوِّسْ} {2.2|نَاحْيِة} {3.1|الْمَغْنِتِيتْ!}
+LA: {1.1|il-kahraba} {2.1|btiqawwis} {2.2|nāḥyet} {3.1|il-maghnetīt!}
+
+# combat_volatile_reagents
+EN: {1.1|You conjure up} {2.0|an} {2.1|array} {2.2|of} {2.4|volatile} {2.3|reagents!}
+AR: {1.1|بْتِسْتَحْضِرْ} {2.1|مَجْمُوعِة} {2.2|مِنِ} {2.3|الْكَوَاشِفْ} {2.4|الْمُتَطَايْرِة!}
+LA: {1.1|btistaḥḍir} {2.1|majmūʿe} {2.2|min} {2.3|il-kawāshif} {2.4|il-mutaṭāyre!}
+
+# combat_too_exhausted_reagents
+EN: {1.1|Your} {1.2|magical} {1.1|reserves} {2.0|are} {2.2|too} {2.1|exhausted} {3.1|to conjure} {3.3|more} {3.2|reagents.}
+AR: {1.1|مَخْزُونَكْ} {1.2|السِّحْرِي} {2.1|مُسْتَنْزَفْ} {2.2|زِيَادِة} {3.1|لِتِسْتَحْضِرْ} {3.2|كَوَاشِفْ} {3.3|أَكْثَرْ.}
+LA: {1.1|makhzūnak} {1.2|is-siḥri} {2.1|mustanzaf} {2.2|ziyāde} {3.1|li-tistaḥḍir} {3.2|kawāshif} {3.3|ʾakthar.}
+
+# combat_reagent_flasks_rain
+EN: {1.1|Flasks} {1.2|of reagents} {2.1|rain} {3.1|from} {3.2|above!}
+AR: {1.1|قَوَارِيرْ} {1.2|الْكَوَاشِفْ} {2.1|بْتِنْمَطِرْ} {3.1|مِنْ} {3.2|فَوْقْ!}
+LA: {1.1|qawārīr} {1.2|il-kawāshif} {2.1|btinmaṭir} {3.1|min} {3.2|fawq!}
+
+# combat_reagent_rain_ends
+EN: {1.3|Your} {1.1|rain} {1.2|of reagents} {2.1|ends.}
+AR: {1.1|مَطَرْ} {1.2|الْكَوَاشِفْ} {1.3|تَبَعَكْ} {2.1|بْيِخْلَصْ.}
+LA: {1.1|maṭar} {1.2|il-kawāshif} {1.3|tabaʿak} {2.1|byikhlaṣ.}
+
+# combat_unleash_spiteful_dead
+EN: {1.1|You unleash} {2.2|the spiteful} {2.1|dead!}
+AR: {1.1|بْتِطْلَقْ} {2.1|الْمَوْتَى} {2.2|الْحَاقْدِينْ!}
+LA: {1.1|btiṭlaq} {2.1|il-mawta} {2.2|il-ḥāqdīn!}
+
+# combat_harvested_death_exhausted
+EN: {1.1|The last} {1.2|of your} {1.3|harvested} {1.2|death} {2.1|is exhausted.}
+AR: {1.1|آخِرْ} {1.2|مَوْتْ} {1.3|حَصَدْتُه} {2.1|خِلِصْ.}
+LA: {1.1|ākhir} {1.2|mawt} {1.3|ḥaṣadtu} {2.1|khiliṣ.}
+
+# combat_grave_claw_death_full
+EN: {1.1|You have harvested} {1.2|as much} {1.3|death} {2.1|for} {2.2|Grave} {2.1|Claw} {3.1|as you can} {3.2|hold} {3.3|at once.}
+AR: {1.1|حَصَدْتْ} {1.2|أَقْصَى} {1.2|كَمِّيِّة} {1.3|مَوْتْ} {2.1|لِمِخْلَبْ} {2.2|الْقَبِرْ} {3.1|بْتِقْدَرْ} {3.2|تِحْمِلْهَا} {3.3|مَرَّة} {3.3|وَحْدِة.}
+LA: {1.1|ḥaṣadt} {1.2|ʾaqṣa} {1.2|kammiyye} {1.3|mawt} {2.1|li-mikhlab} {2.2|il-qabir} {3.1|btiqdar} {3.2|tiḥmilha} {3.3|marra} {3.3|waḥde.}
+
+# combat_grave_claw_extra_cast
+EN: {1.1|You have harvested} {1.3|enough} {1.2|death} {2.1|to cast} {2.3|Grave} {2.2|Claw} {3.0|an} {3.2|additional} {3.1|time.}
+AR: {1.1|حَصَدْتْ} {1.2|مَوْتْ} {1.3|كْفَايِة} {2.1|تِلْقِي} {2.2|مِخْلَبْ} {2.3|الْقَبِرْ} {3.1|مَرَّة} {3.2|إِضَافِيِّة.}
+LA: {1.1|ḥaṣadt} {1.2|mawt} {1.3|kfāye} {2.1|tilqi} {2.2|mikhlab} {2.3|il-qabir} {3.1|marra} {3.2|ʾiḍāfiyye.}
+
+# combat_steady_resilience_blast
+EN: {1.1|You steady yourself} {1.2|in place} {2.1|and focus} {2.2|your resilience} {3.1|into} {3.0|a} {3.2|mighty} {3.1|blast.}
+AR: {1.1|بْتِثَبِّتْ} {1.1|حَالَكْ} {1.2|مَحَلَّكْ} {2.1|وبْتِرَكِّزْ} {2.2|صُمُودَكْ} {3.1|بِانْفِجَارْ} {3.2|قَوِي.}
+LA: {1.1|btithabbit} {1.1|ḥālak} {1.2|maḥallak} {2.1|w-btirakkiz} {2.2|ṣumūdak} {3.1|bi-infijār} {3.2|qawi.}
+
+// spl-summoning.cc
+
+# combat_familiar_too_far
+EN: {1.1|Your familiar} {2.0|is} {2.2|too} {2.1|far away} {3.1|to} {3.2|imbue} {3.3|with magic.}
+AR: {1.1|حَيَوَانَكْ} {1.1|الْمَأْلُوفْ} {2.1|بْعِيدْ} {2.2|زِيَادِة} {3.1|عَشَانْ} {3.2|تِشْحَنُه} {3.3|بِالسِّحِرْ.}
+LA: {1.1|ḥayawānak} {1.1|il-maʾlūf} {2.1|bʿīd} {2.2|ziyāde} {3.1|ʿashān} {3.2|tishḥanu} {3.3|bis-siḥir.}
+
+# combat_call_canine_familiar
+EN: {1.1|You call for} {2.1|your} {2.2|canine} {2.1|familiar} {3.1|and it appears} {4.1|with a howl!}
+AR: {1.1|بْتِنَادِي} {2.1|حَيَوَانَكْ} {2.1|الْمَأْلُوفْ} {2.2|الْكَلْبْ،} {3.1|وبْيِظْهَرْ} {4.1|بِعُوَاءْ!}
+LA: {1.1|btinādi} {2.1|ḥayawānak} {2.1|il-maʾlūf} {2.2|il-kalb,} {3.1|w-byiẓhar} {4.1|bi-ʿuwāʾ!}
+
+# combat_imbue_familiar
+EN: {1.1|You imbue} {2.1|your familiar} {3.1|with} {3.2|magical} {3.1|energy} {4.2|and} {4.1|its fangs} {4.2|glint} {5.1|viciously.}
+AR: {1.1|بْتِشْحَنْ} {2.1|حَيَوَانَكْ} {2.1|الْمَأْلُوفْ} {3.1|بِطَاقِة} {3.2|سِحْرِيِّة،} {4.2|وبْتِلْمَعْ} {4.1|أَنْيَابُه} {5.1|بِشَرَاسِة.}
+LA: {1.1|btishḥan} {2.1|ḥayawānak} {2.1|il-maʾlūf} {3.1|bi-ṭāqe} {3.2|siḥriyye,} {4.2|w-btilmaʿ} {4.1|ʾanyābu} {5.1|bi-sharāse.}
+
+# combat_prickly_colossus_appears
+EN: {1.0|A} {1.2|prickly} {1.1|colossus} {2.1|appears} {3.1|in a rush} {3.2|of} {3.3|desert} {3.2|wind.}
+AR: {1.1|عِمْلَاقْ} {1.2|شَوْكِي} {2.1|بْيِظْهَرْ} {3.1|بِهَبَّة} {3.2|رِيحْ} {3.3|صَحْرَاوِيِّة.}
+LA: {1.1|ʿimlāq} {1.2|shawki} {2.1|byiẓhar} {3.1|bi-habbet} {3.2|rīḥ} {3.3|ṣaḥrāwiyye.}
+
+# combat_not_wearing_armour
+EN: {1.1|You} {1.2|aren't} {1.3|wearing} {2.1|any} {2.2|armour!}
+AR: {1.1|إِنْتَ} {1.2|مَشْ} {1.3|لَابِسْ} {2.1|وَلَا} {2.2|دِرْعْ!}
+LA: {1.1|inta} {1.2|mash} {1.3|lābis} {2.1|wala} {2.2|dirʿ!}
+
+# combat_chill_wind
+EN: {1.0|A} {1.2|chill} {1.1|wind} {2.1|blows} {3.1|around you.}
+AR: {1.1|رِيحْ} {1.2|بَارْدِة} {2.1|بْتِهِبّْ} {3.1|حَوَالَيْكْ.}
+LA: {1.1|rīḥ} {1.2|bārde} {2.1|btihibb} {3.1|ḥawālēk.}
+
+# combat_draconic_realm_answers
+EN: {1.1|You call out} {2.1|to the} {2.2|draconic} {2.1|realm,} {4.1|and} {3.0|the} {3.2|dragon} {3.1|horde} {4.2|roars} {4.1|back!}
+AR: {1.1|بْتِنَادِي} {2.1|عَالَمْ} {2.2|التَّنَانِينْ،} {4.1|وبْيِرُدّْ} {3.1|جَيْشْ} {3.2|التَّنَانِينْ} {4.2|بِزَئِيرْ!}
+LA: {1.1|btinādi} {2.1|ʿālam} {2.2|it-tanānīn,} {4.1|w-byirudd} {3.1|jēsh} {3.2|it-tanānīn} {4.2|bi-zaʾīr!}
+
+# combat_dragon_insufficient_power
+EN: {1.0|A} {1.1|dragon} {1.2|tries} {2.1|to answer} {2.2|your call,} {3.1|but} {3.2|you don't have} {3.4|enough} {3.3|magical} {3.5|power!}
+AR: {1.1|تِنِّينْ} {1.2|بْيِحَاوِلْ} {2.1|يِرُدّْ} {2.1|عَلَى} {2.2|نِدَاكْ،} {3.1|بَسْ} {3.2|مَا} {3.2|عِنْدَكْ} {3.4|كْفَايِة} {3.5|قُوَّة} {3.3|سِحْرِيِّة!}
+LA: {1.1|tinnīn} {1.2|byiḥāwil} {2.1|yirudd} {2.1|ʿala} {2.2|nidāk,} {3.1|bas} {3.2|mā} {3.2|ʿindak} {3.4|kfāye} {3.5|quwwe} {3.3|siḥriyye!}
+
+# combat_dragon_arrives
+EN: {1.0|A} {1.1|dragon} {2.1|arrives} {3.1|to} {3.2|answer} {3.3|your call!}
+AR: {1.1|تِنِّينْ} {2.1|بْيُوصَلْ} {3.1|عَشَانْ} {3.2|يِرُدّْ} {3.2|عَلَى} {3.3|نِدَاكْ!}
+LA: {1.1|tinnīn} {2.1|byūṣal} {3.1|ʿashān} {3.2|yirudd} {3.2|ʿala} {3.3|nidāk!}
+
+# combat_dragon_appears
+EN: {1.1|A dragon} {2.1|appears.}
+AR: {1.1|تِنِّينْ} {2.1|بْيِظْهَرْ.}
+LA: {1.1|tinnīn} {2.1|byiẓhar.}
+
+# combat_mana_viper_appears
+EN: {1.0|A} {1.2|mana} {1.1|viper} {2.1|appears} {3.1|with a} {3.2|sibilant} {3.1|hiss.}
+AR: {1.1|أُفْعُوَانْ} {1.2|مَانَا} {2.1|بْيِظْهَرْ} {3.1|بِفَحِيحْ} {3.2|حَادّْ.}
+LA: {1.1|ʾufʿuwān} {1.2|māna} {2.1|byiẓhar} {3.1|bi-faḥīḥ} {3.2|ḥādd.}
+
+# combat_dazzled_light
+EN: {1.1|You are} {1.2|momentarily} {1.1|dazzled} {2.1|by} {2.0|a} {2.2|brilliant} {2.1|light.}
+AR: {1.1|بْيِعْمِيكْ} {1.2|لَحْظِيًّا} {2.1|ضَوْ} {2.2|سَاطِعْ.}
+LA: {1.1|byiʿmīk} {1.2|laḥẓiyyan} {2.1|ḍaw} {2.2|sāṭiʿ.}
+
+# combat_cannot_see_target_there
+EN: {1.1|You can't see} {2.0|a} {2.1|target} {3.1|there!}
+AR: {1.1|مَا} {1.1|بْتْشُوفْ} {2.1|هَدَفْ} {3.1|هُنَاكْ!}
+LA: {1.1|mā} {1.1|btshūf} {2.1|hadaf} {3.1|hunāk!}
+
+# combat_create_ball_lightning
+EN: {1.1|You create} {2.1|some} {2.2|ball} {2.1|lightning!}
+AR: {1.1|بْتِخْلَقْ} {2.1|بَرْقْ} {2.2|كُرَوِي!}
+LA: {1.1|btikhlaq} {2.1|barq} {2.2|kurawi!}
+
+# combat_electric_hum
+EN: {1.0|An} {1.2|electric} {1.1|hum} {2.1|fills} {3.1|the air.}
+AR: {1.1|هَمْهَمِة} {1.2|كَهْرَبَائِيِّة} {2.1|بْتِعَبِّي} {3.1|الْهَوَا.}
+LA: {1.1|hamhame} {1.2|kahrabāʾiyye} {2.1|btiʿabbi} {3.1|il-hawa.}
+
+# combat_bind_blast_furnace
+EN: {1.1|You bind} {2.1|the heart} {2.3|of a} {2.2|blast} {2.3|furnace} {3.1|in} {3.2|slag} {3.1|iron.}
+AR: {1.1|بْتِرْبُطْ} {2.1|قَلْبْ} {2.3|فُرْنْ} {2.2|صَهِرْ} {3.1|بِحَدِيدْ} {3.2|الْخَبَثْ.}
+LA: {1.1|btirbuṭ} {2.1|qalb} {2.3|furn} {2.2|ṣahir} {3.1|bi-ḥadīd} {3.2|il-khabath.}
+
+# combat_tiny_devil_air
+EN: {1.0|A} {1.2|tiny} {1.1|devil} {2.1|pulls} {2.2|itself} {3.1|out of} {3.2|the air.}
+AR: {1.1|شَيْطَانْ} {1.2|زْغِيرْ} {2.1|بْيِسْحَبْ} {2.2|حَالُه} {3.1|مِنِ} {3.2|الْهَوَا.}
+LA: {1.1|shayṭān} {1.2|zghīr} {2.1|byisḥab} {2.2|ḥālu} {3.1|min} {3.2|il-hawa.}
+
+# combat_butterfly_somewhere
+EN: {1.1|Somewhere,} {2.0|a} {2.1|butterfly} {3.1|flaps} {3.2|its wings.}
+AR: {1.1|بْمَكَانْ} {1.1|مَا،} {2.1|فَرَاشِة} {3.1|بْتِرَفْرِفْ} {3.2|جَنَاحَاتْهَا.}
+LA: {1.1|b-makān} {1.1|mā,} {2.1|farāshe} {3.1|btirafrif} {3.2|janāḥātha.}
+
+# combat_hear_tiny_wings
+EN: {1.1|You hear} {2.1|the flapping} {3.2|of tiny} {3.1|wings.}
+AR: {1.1|بْتِسْمَعْ} {2.1|رَفْرَفِة} {3.1|جَنَاحَاتْ} {3.2|زْغَارْ.}
+LA: {1.1|btismaʿ} {2.1|rafrafe} {3.1|janāḥāt} {3.2|zghār.}
+
+# combat_shadow_wisps
+EN: {1.1|Wisps} {1.2|of shadow} {2.1|whirl} {3.1|around you...}
+AR: {1.1|خُيُوطْ} {1.2|ظِلّْ} {2.1|بْتِلْتَفّْ} {3.1|حَوَالَيْكْ...}
+LA: {1.1|khuyūṭ} {1.2|ẓill} {2.1|btiltaff} {3.1|ḥawālēk...}
+
+# combat_shadows_no_effect
+EN: {1.1|The shadows} {2.1|disperse} {3.1|without} {3.2|effect.}
+AR: {1.1|الظِّلَالْ} {2.1|بْتِتْفَرَّقْ} {3.1|بْدُونْ} {3.2|تَأْثِيرْ.}
+LA: {1.1|iẓ-ẓilāl} {2.1|btitfarraq} {3.1|bdūn} {3.2|taʾthīr.}
+
+# combat_otherworldly_portal
+EN: {1.1|The dungeon} {1.2|shakes,} {2.0|a} {2.2|horrible} {2.1|noise} {2.3|fills} {2.4|the air,} {3.1|and a portal} {4.1|to some} {4.2|otherworldly} {4.1|place} {5.1|is opened!}
+AR: {1.1|الدَّهْلِيزْ} {1.2|بْيِرْجُفْ،} {2.1|وصَوْتْ} {2.2|بْيِخَوِّفْ} {2.3|بْيِعَبِّي} {2.4|الْهَوَا،} {3.1|وبَوَّابِة} {5.1|بْتِنْفَتَحْ} {4.1|لِمَكَانْ} {4.2|مِنْ} {4.2|عَالَمْ} {4.2|ثَانِي!}
+LA: {1.1|id-dahlīz} {1.2|byirjuf,} {2.1|w-ṣawt} {2.2|byikhawwif} {2.3|byiʿabbi} {2.4|il-hawa,} {3.1|w-bawwābe} {5.1|btinfataḥ} {4.1|li-makān} {4.2|min} {4.2|ʿālam} {4.2|thāni!}
+
+# combat_unleash_monstrosities
+EN: {1.1|You open} {2.1|a gateway} {3.1|and unleash} {4.2|terrible} {4.1|monstrosities} {5.1|upon the world.}
+AR: {1.1|بْتِفْتَحْ} {2.1|بَوَّابِة} {3.1|وبْتِطْلَقْ} {4.1|مَسَاخِيطْ} {4.2|مُرِيعِة} {5.1|عَالْعَالَمْ.}
+LA: {1.1|btiftaḥ} {2.1|bawwābe} {3.1|w-btiṭlaq} {4.1|masākhīṭ} {4.2|murīʿe} {5.1|ʿal-ʿālam.}
+
+# combat_forested_plane_collision
+EN: {1.0|A} {1.2|forested} {1.1|plane} {2.1|collides} {2.2|here} {3.1|with a} {3.2|resounding} {3.1|crunch!}
+AR: {1.1|عَالَمْ} {1.2|مُشَجَّرْ} {2.1|بْيِرْتَطِمْ} {2.2|هُونْ} {3.1|بِصَوْتْ} {3.2|سَاحِقْ!}
+LA: {1.1|ʿālam} {1.2|mushajjar} {2.1|byirtaṭim} {2.2|hūn} {3.1|bi-ṣawt} {3.2|sāḥiq!}
+
+# combat_call_shade_allies
+EN: {1.1|You call forth} {2.1|a shade} {3.1|to shield} {4.1|your allies.}
+AR: {1.1|بْتِسْتَدْعِي} {2.1|طَيْفْ} {3.1|يِحْمِي} {4.1|حُلَفَاكْ.}
+LA: {1.1|btistadʿi} {2.1|ṭayf} {3.1|yiḥmi} {4.1|ḥulafāk.}
+
+# combat_recall_battlesphere_charge
+EN: {1.1|You recall} {2.3|your} {2.2|battle}{2.1|sphere} {3.1|and imbue it} {4.1|with} {4.2|additional} {4.1|charge.}
+AR: {1.1|بْتِرَجِّعْ} {2.1|كُرِة} {2.2|الْمَعْرَكِة} {2.3|تَبَعَتَكْ} {3.1|وبْتِشْحَنْهَا} {4.1|بِشَحْنِة} {4.2|إِضَافِيِّة.}
+LA: {1.1|btirajjiʿ} {2.1|kuret} {2.2|il-maʿrake} {2.3|tabaʿtak} {3.1|w-btishḥanha} {4.1|bi-shaḥne} {4.2|ʾiḍāfiyye.}
+
+# combat_imbue_battlesphere_charge
+EN: {1.1|You imbue} {2.3|your} {2.2|battle}{2.1|sphere} {3.1|with} {3.2|additional} {3.1|charge.}
+AR: {1.1|بْتِشْحَنْ} {2.1|كُرِة} {2.2|الْمَعْرَكِة} {2.3|تَبَعَتَكْ} {3.1|بِشَحْنِة} {3.2|إِضَافِيِّة.}
+LA: {1.1|btishḥan} {2.1|kuret} {2.2|il-maʿrake} {2.3|tabaʿtak} {3.1|bi-shaḥne} {3.2|ʾiḍāfiyye.}
+
+# combat_conjure_magic_globe
+EN: {1.1|You conjure} {2.0|a} {2.1|globe} {2.2|of} {2.3|magical} {2.2|energy.}
+AR: {1.1|بْتِسْتَحْضِرْ} {2.1|كُرِة} {2.2|طَاقِة} {2.3|سِحْرِيِّة.}
+LA: {1.1|btistaḥḍir} {2.1|kure} {2.2|ṭāqe} {2.3|siḥriyye.}
+
+# combat_battlesphere_energy_spent
+EN: {1.3|Your} {1.2|battle}{1.1|sphere} {2.1|expends} {3.1|the last} {3.2|of its energy} {4.1|and dissipates.}
+AR: {1.1|كُرِة} {1.2|الْمَعْرَكِة} {1.3|تَبَعَتَكْ} {2.1|بْتِصْرِفْ} {3.1|آخِرْ} {3.2|طَاقْتْهَا} {4.1|وبْتِتْلَاشَى.}
+LA: {1.1|kuret} {1.2|il-maʿrake} {1.3|tabaʿtak} {2.1|btiṣrif} {3.1|ākhir} {3.2|ṭāqtha} {4.1|w-btitlāsha.}
+
+# combat_battlesphere_loses_cohesion
+EN: {1.3|Your} {1.2|battle}{1.1|sphere} {2.1|wavers} {3.1|and loses} {3.2|cohesion.}
+AR: {1.1|كُرِة} {1.2|الْمَعْرَكِة} {1.3|تَبَعَتَكْ} {2.1|بْتِتْرَنْحْ} {3.1|وبْتِفْقَدْ} {3.2|تَمَاسُكْهَا.}
+LA: {1.1|kuret} {1.2|il-maʿrake} {1.3|tabaʿtak} {2.1|btitranḥ} {3.1|w-btifqad} {3.2|tamāsukha.}
+
+# combat_battlesphere_bond_wanes
+EN: {1.1|You feel} {2.1|your bond} {2.2|with} {2.3|your} {2.4|battle}{2.3|sphere} {3.1|wane.}
+AR: {1.1|بْتِحِسّْ} {2.1|رَابْطَتَكْ} {2.2|مَعْ} {2.3|كُرِة} {2.4|الْمَعْرَكِة} {3.1|بْتِضْعَفْ.}
+LA: {1.1|btiḥiss} {2.1|rābṭatak} {2.2|maʿ} {2.3|kuret} {2.4|il-maʿrake} {3.1|btiḍʿaf.}
+
+# combat_too_far_away
+EN: {1.1|That's} {2.2|too} {2.1|far away.}
+AR: {1.1|هَدَاكْ} {2.1|بْعِيدْ} {2.2|زِيَادِة.}
+LA: {1.1|hadāk} {2.1|bʿīd} {2.2|ziyāde.}
+
+# combat_cannot_conjure_solid
+EN: {1.1|You can't} {1.2|conjure that} {2.1|within} {2.0|a} {2.3|solid} {2.2|object!}
+AR: {1.1|مَا} {1.1|بْتِقْدَرْ} {1.2|تِسْتَحْضِرْه} {2.1|جُوَّا} {2.2|جِسِمْ} {2.3|صُلْبْ!}
+LA: {1.1|mā} {1.1|btiqdar} {1.2|tistaḥḍiru} {2.1|juwwa} {2.2|jisim} {2.3|ṣulb!}
+
+# combat_prism_on_creature
+EN: {1.1|You can't} {1.2|place} {2.1|the prism} {3.1|on} {3.0|a} {3.2|creature.}
+AR: {1.1|مَا} {1.1|بْتِقْدَرْ} {1.2|تِحُطّْ} {2.1|الْمَوْشُورْ} {3.1|عَلَى} {3.2|مَخْلُوقْ.}
+LA: {1.1|mā} {1.1|btiqdar} {1.2|tiḥuṭṭ} {2.1|il-mawshūr} {3.1|ʿala} {3.2|makhlūq.}
+
+# combat_plague_scarabs
+EN: {1.1|You call forth} {2.0|a} {2.1|plague} {2.2|of} {2.3|scarabs!}
+AR: {1.1|بْتِسْتَدْعِي} {2.1|وَبَا} {2.2|مِنِ} {2.3|الْجَعَارِينْ!}
+LA: {1.1|btistadʿi} {2.1|waba} {2.2|min} {2.3|il-jaʿārīn!}
+
+# combat_briar_patch_grows
+EN: {1.0|A} {1.2|briar} {1.1|patch} {2.1|grows up} {3.1|from} {3.2|the ground.}
+AR: {1.1|رُقْعِة} {1.2|عَلِّيقْ} {2.1|بْتِطْلَعْ} {3.1|مِنِ} {3.2|الْأَرْضْ.}
+LA: {1.1|ruqʿet} {1.2|ʿallīq} {2.1|btiṭlaʿ} {3.1|min} {3.2|il-ʾarḍ.}
+
+# combat_unseen_blocks_briars
+EN: {1.1|Something} {1.2|you can't see} {2.1|blocks} {3.1|your briars} {4.1|from} {4.2|growing!}
+AR: {1.1|إِشِي} {1.2|مَا} {1.2|بْتْشُوفُه} {2.1|بْيِمْنَعْ} {3.1|عَلِّيقَكْ} {4.1|مِنِ} {4.2|النُّمُوّْ!}
+LA: {1.1|ishi} {1.2|mā} {1.2|btshūfu} {2.1|byimnaʿ} {3.1|ʿallīqak} {4.1|min} {4.2|in-numuww!}
+
+# combat_cannot_grow_ballistomycete
+EN: {1.1|You can't} {1.2|grow} {2.0|a} {2.1|ballistomycete} {3.1|there.}
+AR: {1.1|مَا} {1.1|بْتِقْدَرْ} {1.2|تْنَمِّي} {2.1|بَالِسْتُومَايْسِيتْ} {3.1|هُنَاكْ.}
+LA: {1.1|mā} {1.1|btiqdar} {1.2|tnammi} {2.1|bālistomāysīt} {3.1|hunāk.}
+
+# combat_space_occupied
+EN: {1.1|That} {1.2|space} {2.0|is} {2.2|already} {2.1|occupied.}
+AR: {1.1|هَدَاكْ} {1.2|الْمَكَانْ} {2.1|مَشْغُولْ} {2.2|أَصْلًا.}
+LA: {1.1|hadāk} {1.2|il-makān} {2.1|mashghūl} {2.2|ʾaṣlan.}
+
+# combat_unseen_occupies_space
+EN: {1.1|Something} {1.2|you can't see} {2.1|occupies} {3.1|that} {3.2|space!}
+AR: {1.1|إِشِي} {1.2|مَا} {1.2|بْتْشُوفُه} {2.1|مَاخِدْ} {3.1|هَدَاكْ} {3.2|الْمَكَانْ!}
+LA: {1.1|ishi} {1.2|mā} {1.2|btshūfu} {2.1|mākhid} {3.1|hadāk} {3.2|il-makān!}
+
+# combat_unseen_is_occupying_space
+EN: {1.1|Something} {1.2|you can't see} {2.1|is occupying} {3.1|that} {3.2|space!}
+AR: {1.1|إِشِي} {1.2|مَا} {1.2|بْتْشُوفُه} {2.1|مَاخِدْ} {3.1|هَدَاكْ} {3.2|الْمَكَانْ!}
+LA: {1.1|ishi} {1.2|mā} {1.2|btshūfu} {2.1|mākhid} {3.1|hadāk} {3.2|il-makān!}
+
+# combat_ballistomycete_grows
+EN: {1.0|A} {1.1|ballistomycete} {2.1|grows} {3.1|from} {3.2|the ground.}
+AR: {1.1|بَالِسْتُومَايْسِيتْ} {2.1|بْيِنْمُو} {3.1|مِنِ} {3.2|الْأَرْضْ.}
+LA: {1.1|bālistomāysīt} {2.1|byinmu} {3.1|min} {3.2|il-ʾarḍ.}
+
+# combat_cannot_grow_oklob
+EN: {1.1|You can't} {1.2|grow} {2.0|an} {2.2|oklob} {2.1|plant} {3.1|there.}
+AR: {1.1|مَا} {1.1|بْتِقْدَرْ} {1.2|تْنَمِّي} {2.1|نَبْتِة} {2.2|أُوكْلُوبْ} {3.1|هُنَاكْ.}
+LA: {1.1|mā} {1.1|btiqdar} {1.2|tnammi} {2.1|nabte} {2.2|ʾoklūb} {3.1|hunāk.}
+
+# combat_oklob_grows
+EN: {1.0|An} {1.2|oklob} {1.1|plant} {2.1|grows} {3.1|from} {3.2|the ground.}
+AR: {1.1|نَبْتِة} {1.2|أُوكْلُوبْ} {2.1|بْتِنْمُو} {3.1|مِنِ} {3.2|الْأَرْضْ.}
+LA: {1.1|nabte} {1.2|ʾoklūb} {2.1|btinmu} {3.1|min} {3.2|il-ʾarḍ.}
+
+# combat_no_space_foxfire
+EN: {1.1|There is} {1.2|not} {1.3|enough} {1.4|space} {2.1|to conjure} {2.2|fox}{2.3|fire!}
+AR: {1.2|مَا} {1.1|فِي} {1.4|مَكَانْ} {1.3|كْفَايِة} {2.1|لِتِسْتَحْضِرْ} {2.3|نَارْ} {2.2|الثَّعْلَبْ!}
+LA: {1.2|mā} {1.1|fī} {1.4|makān} {1.3|kfāye} {2.1|li-tistaḥḍir} {2.3|nār} {2.2|ith-thaʿlab!}
+
+# combat_flames_around_you
+EN: {1.1|Flames} {2.1|leap up} {3.1|around you!}
+AR: {1.1|لَهَبْ} {2.1|بْيِنْطَطّْ} {3.1|حَوَالَيْكْ!}
+LA: {1.1|lahab} {2.1|byinṭaṭṭ} {3.1|ḥawālēk!}
+
+# combat_no_space_foxfire_here
+EN: {1.1|There's} {1.2|no} {1.3|space} {2.1|to create} {2.2|fox}{2.3|fire} {3.1|here.}
+AR: {1.2|مَا} {1.1|فِي} {1.3|مَكَانْ} {2.1|تِخْلَقْ} {2.3|نَارْ} {2.2|الثَّعْلَبْ} {3.1|هُونْ.}
+LA: {1.2|mā} {1.1|fī} {1.3|makān} {2.1|tikhlaq} {2.3|nār} {2.2|ith-thaʿlab} {3.1|hūn.}
+
+# combat_unseen_already_there
+EN: {1.1|Something} {1.2|unseen} {2.0|is} {2.2|already} {2.1|there!}
+AR: {1.1|إِشِي} {1.2|مَشْ} {1.2|مَبَيِّنْ} {2.1|مَوْجُودْ} {2.1|هُنَاكْ} {2.2|أَصْلًا!}
+LA: {1.1|ishi} {1.2|mash} {1.2|mbayyin} {2.1|mawjūd} {2.1|hunāk} {2.2|ʾaṣlan!}
+
+# combat_no_room
+EN: {1.1|There's} {2.1|no} {2.2|room!}
+AR: {2.1|مَا} {1.1|فِي} {2.2|مَكَانْ!}
+LA: {2.1|mā} {1.1|fī} {2.2|makān!}
+
+# combat_mortar_prevented
+EN: {1.1|Something} {2.1|prevents} {3.1|your mortar} {4.1|from} {4.2|forming!}
+AR: {1.1|إِشِي} {2.1|بْيِمْنَعْ} {3.1|هَاوِنَكْ} {4.1|مِنِ} {4.2|التَّكَوُّنْ!}
+LA: {1.1|ishi} {2.1|byimnaʿ} {3.1|hāwnak} {4.1|min} {4.2|it-takawwon!}
+
+# combat_no_room_soul_wisp
+EN: {1.1|There's} {1.2|no} {1.3|room} {2.1|for the} {2.2|soul} {2.1|wisp} {3.1|to form!}
+AR: {1.2|مَا} {1.1|فِي} {1.3|مَكَانْ} {2.1|لِخَيْطْ} {2.2|الرُّوحْ} {3.1|يِتْكَوَّنْ!}
+LA: {1.2|mā} {1.1|fī} {1.3|makān} {2.1|li-khayṭ} {2.2|ir-rūḥ} {3.1|yitkawwan!}
+
+# combat_continue_winding_bee
+EN: {1.1|You continue} {1.2|winding} {2.1|your} {2.2|clockwork} {2.1|bee...}
+AR: {1.1|بْتِكَمِّلْ} {1.2|تِلُفّْ} {2.1|نَحْلْتَكْ} {2.2|الْمِيكَانِيكِيِّة...}
+LA: {1.1|btikammil} {1.2|tiluff} {2.1|naḥltak} {2.2|il-mīkānīkiyye...}
+
+# combat_bee_falls_no_target
+EN: {1.1|Without} {1.0|a} {1.2|target,} {2.1|your} {2.2|clockwork} {2.1|bee} {3.1|falls} {3.2|to the ground.}
+AR: {1.1|بْدُونْ} {1.2|هَدَفْ،} {2.1|نَحْلْتَكْ} {2.2|الْمِيكَانِيكِيِّة} {3.1|بْتُوقَعْ} {3.2|عَالْأَرْضْ.}
+LA: {1.1|bdūn} {1.2|hadaf,} {2.1|naḥltak} {2.2|il-mīkānīkiyye} {3.1|btūqaʿ} {3.2|ʿal-ʾarḍ.}
+
+# combat_bee_falls_apart_no_landing
+EN: {1.1|Without} {1.0|a} {1.2|target} {2.1|and with} {2.2|nowhere} {2.3|to land,} {3.1|your} {3.2|clockwork} {3.1|bee} {4.1|falls apart} {5.1|in a shower} {5.2|of} {5.3|cogs} {5.4|and coils.}
+AR: {1.1|بْدُونْ} {1.2|هَدَفْ} {2.1|وبْدُونْ} {2.2|مَكَانْ} {2.3|تِنْزَلْ} {2.0|فِيهْ،} {3.1|نَحْلْتَكْ} {3.2|الْمِيكَانِيكِيِّة} {4.1|بْتِتْفَكَّكْ} {5.1|بِزَخِّة} {5.2|مِنِ} {5.3|التُّرُوسْ} {5.4|واللَّوَالِبْ.}
+LA: {1.1|bdūn} {1.2|hadaf} {2.1|w-bdūn} {2.2|makān} {2.3|tinzal} {2.0|fīh,} {3.1|naḥltak} {3.2|il-mīkānīkiyye} {4.1|btitfakkak} {5.1|bi-zakhkhe} {5.2|min} {5.3|it-turūs} {5.4|wil-lawālib.}
+
+# combat_bee_deploy_fails
+EN: {1.1|Your bee} {2.1|fails} {2.2|to deploy!}
+AR: {1.1|نَحْلْتَكْ} {2.1|بْتِفْشَلْ} {2.2|بِالِانْطِلَاقْ!}
+LA: {1.1|naḥltak} {2.1|btifshal} {2.2|bil-inṭilāq!}
+
+# combat_existing_bee_falls_apart
+EN: {1.1|Your} {1.2|existing} {1.1|bee} {2.1|falls apart.}
+AR: {1.1|نَحْلْتَكْ} {1.2|الْمَوْجُودِة} {2.1|بْتِتْفَكَّكْ.}
+LA: {1.1|naḥltak} {1.2|il-mawjūde} {2.1|btitfakkak.}
+
+# combat_rewind_gears_break
+EN: {1.1|If} {1.2|you tried} {1.3|to rewind} {1.4|gears} {2.1|in your} {2.2|present} {2.1|state,} {3.1|you'd} {3.3|only} {3.2|break them.}
+AR: {1.1|لَوْ} {1.2|حَاوَلْتْ} {1.3|تِرَجِّعْ} {1.4|التُّرُوسْ} {2.1|بْهَيْئْتَكْ} {2.2|الْحَالِيِّة،} {3.1|رَحْ} {3.2|تِكْسَرْهَا} {3.3|بَسْ.}
+LA: {1.1|law} {1.2|ḥāwalt} {1.3|tirajjiʿ} {1.4|it-turūs} {2.1|b-hayʾtak} {2.2|il-ḥāliyye,} {3.1|raḥ} {3.2|tiksarha} {3.3|bas.}
+
+# combat_insufficient_power_recharge_bee
+EN: {1.1|You lack} {2.3|sufficient} {2.2|magical} {2.1|power} {3.1|to re}{3.2|charge} {3.3|your bee.}
+AR: {1.1|نَاقْصَكْ} {2.1|قُوَّة} {2.2|سِحْرِيِّة} {2.3|كْفَايِة} {3.1|تْرَجِّعْ} {3.2|تِشْحَنْ} {3.3|نَحْلْتَكْ.}
+LA: {1.1|nāqṣak} {2.1|quwwe} {2.2|siḥriyye} {2.3|kfāye} {3.1|trajiʿ} {3.2|tishḥan} {3.3|naḥltak.}
+
+# combat_sawblades_space_occupied
+EN: {1.1|You try} {1.2|to forge} {1.3|saw}{1.4|blades,} {2.1|but} {2.3|something} {2.2|it} {2.5|already} {2.4|there!}
+AR: {1.1|بْتِحَاوِلْ} {1.2|تِصْنَعْ} {1.4|شَفَرَاتْ} {1.3|مِنْشَارْ،} {2.1|بَسْ} {2.2|فِي} {2.3|إِشِي} {2.4|هُنَاكْ} {2.5|أَصْلًا!}
+LA: {1.1|btiḥāwil} {1.2|tiṣnaʿ} {1.4|shafarāt} {1.3|minshār,} {2.1|bas} {2.2|fī} {2.3|ishi} {2.4|hunāk} {2.5|ʾaṣlan!}
+
+# combat_forge_crystal_saw
+EN: {1.1|You forge} {2.0|a} {2.2|whirling} {2.1|saw} {3.1|of} {3.3|razor-sharp} {3.2|crystal.}
+AR: {1.1|بْتِصْنَعْ} {2.1|مِنْشَارْ} {2.2|دَوَّارْ} {3.1|مِنْ} {3.2|كْرِسْتَالْ} {3.3|حَادّْ} {3.3|كَالْمُوسْ.}
+LA: {1.1|btiṣnaʿ} {2.1|minshār} {2.2|dawwār} {3.1|min} {3.2|kristāl} {3.3|ḥādd} {3.3|kal-mūs.}
+
+# combat_forge_crystal_saws
+EN: {1.1|You forge} {2.2|whirling} {2.1|saws} {3.1|of} {3.3|razor-sharp} {3.2|crystal.}
+AR: {1.1|بْتِصْنَعْ} {2.1|مَنَاشِيرْ} {2.2|دَوَّارِة} {3.1|مِنْ} {3.2|كْرِسْتَالْ} {3.3|حَادّْ} {3.3|كَالْمُوسْ.}
+LA: {1.1|btiṣnaʿ} {2.1|manāshīr} {2.2|dawwāre} {3.1|min} {3.2|kristāl} {3.3|ḥādd} {3.3|kal-mūs.}
+
+# combat_unseen_prevents_spell
+EN: {1.1|Something} {1.2|unseen} {2.1|prevents} {3.1|your spell} {4.1|from} {4.2|working!}
+AR: {1.1|إِشِي} {1.2|مَشْ} {1.2|مَبَيِّنْ} {2.1|بْيِمْنَعْ} {3.1|تَعْوِيذْتَكْ} {4.1|مِنِ} {4.2|الشُّغِلْ!}
+LA: {1.1|ishi} {1.2|mash} {1.2|mbayyin} {2.1|byimnaʿ} {3.1|taʿwīdhtak} {4.1|min} {4.2|ish-shughul!}
+
+# combat_paragon_final_flurry
+EN: {1.1|Your paragon} {2.1|expends} {2.2|all} {2.3|of its energy} {3.1|in an} {3.2|overwhelming} {3.1|flurry} {3.3|of} {3.4|blows!}
+AR: {1.1|بَطَلَكْ} {2.1|بْيِصْرِفْ} {2.2|كُلّْ} {2.3|طَاقْتُه} {3.1|بِوَابِلْ} {3.2|سَاحِقْ} {3.3|مِنِ} {3.4|الضَّرَبَاتْ!}
+LA: {1.1|baṭalak} {2.1|byiṣrif} {2.2|kull} {2.3|ṭāqtu} {3.1|bi-wābil} {3.2|sāḥiq} {3.3|min} {3.4|iḍ-ḍarabāt!}
+
+# combat_craft_metal_champion
+EN: {1.1|You craft} {2.0|a} {2.3|gleaming} {2.2|metal} {2.1|champion} {3.1|and it leaps} {3.2|into the fray!}
+AR: {1.1|بْتِصْنَعْ} {2.1|بَطَلْ} {2.2|مَعْدَنِي} {2.3|لَامِعْ،} {3.1|وبْيِنْطَطّْ} {3.2|عَالْمَعْمَعِة!}
+LA: {1.1|btiṣnaʿ} {2.1|baṭal} {2.2|maʿdani} {2.3|lāmiʿ,} {3.1|w-byinṭaṭṭ} {3.2|ʿal-maʿmaʿa!}
+
+# combat_paragon_attacks_with_you
+EN: {1.1|Your paragon} {2.1|attacks} {3.1|with you!}
+AR: {1.1|بَطَلَكْ} {2.1|بْيِهْجُمّْ} {3.1|مَعَكْ!}
+LA: {1.1|baṭalak} {2.1|byihjumm} {3.1|maʿak!}
+
+# combat_paragon_max_power
+EN: {1.1|Your paragon} {2.1|has reached} {3.1|its} {3.2|maximum} {3.1|power!}
+AR: {1.1|بَطَلَكْ} {2.1|وِصِلْ} {3.2|لِأَقْصَى} {3.1|قُوَّتُه!}
+LA: {1.1|baṭalak} {2.1|wiṣil} {3.2|li-ʾaqṣa} {3.1|quwwatu!}
+
+# combat_paragon_masterful_ready
+EN: {1.1|Your paragon} {2.0|is} {2.1|now} {2.2|ready} {3.1|to unleash} {4.0|a} {4.2|masterful} {4.1|attack.}
+AR: {1.1|بَطَلَكْ} {2.1|هَسَّا} {2.2|جَاهِزْ} {3.1|يِطْلَقْ} {4.1|هَجْمِة} {4.2|مُتْقَنِة.}
+LA: {1.1|baṭalak} {2.1|hassa} {2.2|jāhiz} {3.1|yiṭlaq} {4.1|hajme} {4.2|mutqane.}
+
+# combat_lumbering_apparatus
+EN: {1.0|A} {1.2|lumbering} {1.1|aparatus} {2.1|takes shape} {3.1|within} {3.0|a} {3.2|cloud} {3.3|of fumes.}
+AR: {1.1|جِهَازْ} {1.2|ثَقِيلْ} {2.1|بْيِتْشَكَّلْ} {3.1|جُوَّا} {3.2|غَيْمِة} {3.3|أَبْخِرِة.}
+LA: {1.1|jihāz} {1.2|thaqīl} {2.1|byitashakkal} {3.1|juwwa} {3.2|ghayme} {3.3|ʾabkhire.}
+
+# combat_potion_freezes_before_reach
+EN: {1.1|The potion} {2.1|freezes} {2.2|solid} {3.1|before} {3.0|it can} {3.2|reach you!}
+AR: {1.1|الْجُرْعِة} {2.1|بْتِتْجَمَّدْ} {2.2|تَمَامًا} {3.1|قَبْلْ} {3.0|مَا} {3.2|تُوصَلَكْ!}
+LA: {1.1|il-jurʿe} {2.1|btitjammed} {2.2|tamāman} {3.1|qabl} {3.0|mā} {3.2|tūṣalak!}
+
+# combat_sigh_memory_taste
+EN: {1.1|You sigh} {1.2|wistfully} {2.1|at} {2.2|the memory} {3.1|of the taste.}
+AR: {1.1|بْتِتْنَهَّدْ} {1.2|بِحَسْرِة} {2.1|عَلَى} {2.2|ذِكْرَى} {3.1|الطَّعِمْ.}
+LA: {1.1|btitnahhad} {1.2|bi-ḥasre} {2.1|ʿala} {2.2|dhikra} {3.1|iṭ-ṭaʿim.}
+
+# combat_but_too_far
+EN: {1.1|But} {2.1|you're} {2.2|too} {2.3|far away!}
+AR: {1.1|بَسْ} {2.1|إِنْتَ} {2.3|بْعِيدْ} {2.2|زِيَادِة!}
+LA: {1.1|bas} {2.1|inta} {2.3|bʿīd} {2.2|ziyāde!}
+
+# combat_construct_ice_shell
+EN: {1.1|You construct} {2.0|a} {2.1|shell} {2.2|of ice} {3.1|in front of yourself.}
+AR: {1.1|بْتِبْنِي} {2.1|قِشْرِة} {2.2|جَلِيدْ} {3.1|قُدَّامَكْ.}
+LA: {1.1|btibni} {2.1|qishret} {2.2|jalīd} {3.1|quddāmak.}
+
+# combat_rock_egg_stirs
+EN: {1.0|A} {1.3|rock-}{1.2|encrusted} {1.1|egg} {2.1|appears} {2.2|nearby} {3.1|and begins} {3.2|to stir.}
+AR: {1.1|بَيْضِة} {1.2|مْغَلَّفِة} {1.3|بِالصَّخِرْ} {2.1|بْتِظْهَرْ} {2.2|قَرِيبْ،} {3.1|وبْتِبَلِّشْ} {3.2|تِتْحَرَّكْ.}
+LA: {1.1|bēḍe} {1.2|mghallafe} {1.3|biṣ-ṣakhir} {2.1|btiẓhar} {2.2|qarīb,} {3.1|w-btiballish} {3.2|titḥarrak.}
+
+# combat_forge_skittering_defender
+EN: {1.1|You forge} {2.2|a skittering} {2.1|defender} {3.1|to stand} {3.2|by your side.}
+AR: {1.1|بْتِصْنَعْ} {2.1|مُدَافِعْ} {2.2|زَاحِفْ} {3.1|يُوقَفْ} {3.2|جَنْبَكْ.}
+LA: {1.1|btiṣnaʿ} {2.1|mudāfiʿ} {2.2|zāḥif} {3.1|yūqaf} {3.2|janbak.}
+
+# combat_crackling_blade
+EN: {1.1|You condense} {2.1|your magic} {3.1|into a} {3.2|crackling} {3.1|blade!}
+AR: {1.1|بْتِكَثِّفْ} {2.1|سِحْرَكْ} {3.1|بِنَصْلْ} {3.2|بْيِطَقْطِقْ!}
+LA: {1.1|btikaththif} {2.1|siḥrak} {3.1|bi-naṣl} {3.2|byiṭaqṭiq!}
+
+// spl-transloc.cc
+
+# combat_feel_jittery
+EN: {1.1|You feel} {2.1|jittery} {3.1|for a moment.}
+AR: {1.1|بْتِحِسّْ} {2.0|حَالَكْ} {2.1|مْتْوَتِّرْ} {3.1|لَلَحْظِة.}
+LA: {1.1|btiḥiss} {2.0|ḥālak} {2.1|mtwattir} {3.1|la-laḥẓe.}
+
+# combat_jump_in_place
+EN: {1.1|You jump} {2.1|in place.}
+AR: {1.1|بْتِنُطّْ} {2.1|مَحَلَّكْ.}
+LA: {1.1|btinuṭṭ} {2.1|maḥallak.}
+
+# combat_jump_through_air
+EN: {1.1|You jump} {2.1|through} {2.2|the air!}
+AR: {1.1|بْتِنُطّْ} {2.1|عَبْرْ} {2.2|الْهَوَا!}
+LA: {1.1|btinuṭṭ} {2.1|ʿabr} {2.2|il-hawa!}
+
+# combat_blink_map_border
+EN: {1.1|Please} {1.2|don't} {1.3|blink} {2.1|into the} {2.2|map} {2.1|border.}
+AR: {1.1|لَوْ} {1.1|سَمَحْتْ} {1.2|مَا} {1.3|تِنْتَقِلْ} {2.1|عَحَافِّة} {2.2|الْخَرِيطِة.}
+LA: {1.1|law} {1.1|samaḥt} {1.2|mā} {1.3|tintaqil} {2.1|ʿa-ḥāffet} {2.2|il-kharīṭe.}
+
+# combat_blink_into_monsters
+EN: {1.1|Please} {1.2|don't} {1.3|try} {1.4|to blink} {2.1|into} {2.2|monsters.}
+AR: {1.1|لَوْ} {1.1|سَمَحْتْ} {1.2|مَا} {1.3|تْحَاوِلْ} {1.4|تِنْتَقِلْ} {2.1|جُوَّا} {2.2|وُحُوشْ.}
+LA: {1.1|law} {1.1|samaḥt} {1.2|mā} {1.3|tḥāwil} {1.4|tintaqil} {2.1|juwwa} {2.2|wuḥūsh.}
+
+# combat_out_of_range
+EN: {1.1|That's} {2.1|out} {2.2|of range!}
+AR: {1.1|هَدَاكْ} {2.1|بَرَّا} {2.2|الْمَدَى!}
+LA: {1.1|hadāk} {2.1|barra} {2.2|il-mada!}
+
+# combat_hop_no_room
+EN: {1.1|You tried} {1.2|to hop,} {2.1|but} {2.2|there} {2.3|was} {2.4|no} {2.5|room} {2.6|to land!}
+AR: {1.1|حَاوَلْتْ} {1.2|تِنُطّْ،} {2.1|بَسْ} {2.4|مَا} {2.3|كَانْ} {2.2|فِي} {2.5|مَكَانْ} {2.6|تِنْزَلْ!}
+LA: {1.1|ḥāwalt} {1.2|tinuṭṭ,} {2.1|bas} {2.4|mā} {2.3|kān} {2.2|fī} {2.5|makān} {2.6|tinzal!}
+
+# combat_boing
+EN: {1.1|Boing!}
+AR: {1.1|بُويْنْغْ!}
+LA: {1.1|boyng!}
+
+# combat_hurled_out_way
+EN: {1.1|You are hurled} {2.1|out} {2.2|of} {2.3|the way!}
+AR: {1.1|بْتِنْقَذَفْ} {2.1|بْعِيدْ} {2.2|عَنِ} {2.3|الطَّرِيقْ!}
+LA: {1.1|btinqadhaf} {2.1|bʿīd} {2.2|ʿan} {2.3|iṭ-ṭarīq!}
+
+# combat_charge_eerie_silence
+EN: {1.1|You charge} {1.2|forward} {2.1|in} {2.2|eerie} {2.1|silence!}
+AR: {1.1|بْتِنْدَفِعْ} {1.2|لَقُدَّامْ} {2.1|بِصَمْتْ} {2.2|مُرْعِبْ!}
+LA: {1.1|btindafiʿ} {1.2|la-quddām} {2.1|bi-ṣamt} {2.2|murʿib!}
+
+# combat_charge_electric_crackle
+EN: {1.1|You charge} {1.2|forward} {2.1|with an} {2.2|electric} {2.1|crackle!}
+AR: {1.1|بْتِنْدَفِعْ} {1.2|لَقُدَّامْ} {2.1|بِطَقْطَقِة} {2.2|كَهْرَبَائِيِّة!}
+LA: {1.1|btindafiʿ} {1.2|la-quddām} {2.1|bi-ṭaqṭaqe} {2.2|kahrabāʾiyye!}
+
+# combat_orb_interferes_translocation
+EN: {1.1|You feel} {2.1|the Orb} {3.1|interfering} {3.2|with} {4.1|your translocation!}
+AR: {1.1|بْتِحِسّْ} {2.1|بِالْكُرِة} {3.1|بْتِشَوِّشْ} {3.2|عَلَى} {4.1|انْتِقَالَكْ!}
+LA: {1.1|btiḥiss} {2.1|bil-kure} {3.1|btishawwesh} {3.2|ʿala} {4.1|intiqālak!}
+
+# combat_oops_occupied
+EN: {1.1|Oops!} {2.1|There} {2.2|was} {2.3|something} {3.1|there} {3.2|already!}
+AR: {1.1|أُوبْسْ!} {2.2|كَانْ} {2.1|فِي} {2.3|إِشِي} {3.1|هُنَاكْ} {3.2|أَصْلًا!}
+LA: {1.1|ʾūbs!} {2.2|kān} {2.1|fī} {2.3|ishi} {3.1|hunāk} {3.2|ʾaṣlan!}
+
+# combat_feel_strangely_stable
+EN: {1.1|You feel} {2.2|strangely} {2.1|stable.}
+AR: {1.1|بْتِحِسّْ} {2.0|حَالَكْ} {2.1|ثَابِتْ} {2.2|بِغَرَابِة.}
+LA: {1.1|btiḥiss} {2.0|ḥālak} {2.1|thābit} {2.2|bi-gharābe.}
+
+# combat_space_destabilises
+EN: {1.1|You feel} {2.1|space} {3.1|start} {3.2|to destabilise} {4.1|around you!}
+AR: {1.1|بْتِحِسّْ} {2.1|الْفَضَا} {3.1|بْيِبَلِّشْ} {3.2|يِضْطَرِبْ} {4.1|حَوَالَيْكْ!}
+LA: {1.1|btiḥiss} {2.1|il-faḍa} {3.1|byiballish} {3.2|yiḍṭarib} {4.1|ḥawālēk!}
+
+# combat_malevolence_instability
+EN: {1.1|You feel} {2.0|a} {2.2|distressing} {2.1|malevolence} {3.1|running through} {4.2|your} {4.1|in}{4.2|stability!}
+AR: {1.1|بْتِحِسّْ} {2.1|بِخُبْثْ} {2.2|مُزْعِجْ} {3.1|بْيِسْرِي} {4.1|بِعَدَمْ} {4.2|اسْتِقْرَارَكْ!}
+LA: {1.1|btiḥiss} {2.1|bi-khubth} {2.2|muzʿij} {3.1|byisri} {4.1|bi-ʿadam} {4.2|istiqrārak!}
+
+# combat_feel_strangely_unstable
+EN: {1.1|You feel} {2.2|strangely} {2.1|unstable.}
+AR: {1.1|بْتِحِسّْ} {2.0|حَالَكْ} {2.1|مَشْ} {2.1|ثَابِتْ} {2.2|بِغَرَابِة.}
+LA: {1.1|btiḥiss} {2.0|ḥālak} {2.1|mash} {2.1|thābit} {2.2|bi-gharābe.}
+
+# combat_abyss_delays_translocation
+EN: {1.1|You feel} {2.1|the power} {2.2|of the Abyss} {3.1|delaying} {4.1|your translocation!}
+AR: {1.1|بْتِحِسّْ} {2.1|بِقُوَّة} {2.2|الْهَاوِيِة} {3.1|بْتِأَخِّرْ} {4.1|انْتِقَالَكْ!}
+LA: {1.1|btiḥiss} {2.1|bi-quwwet} {2.2|il-hāwye} {3.1|btiʾakhkhir} {4.1|intiqālak!}
+
+# combat_orb_delays_translocation
+EN: {1.1|You feel} {2.1|the Orb} {3.1|delaying} {4.1|your translocation!}
+AR: {1.1|بْتِحِسّْ} {2.1|بِالْكُرِة} {3.1|بْتِأَخِّرْ} {4.1|انْتِقَالَكْ!}
+LA: {1.1|btiḥiss} {2.1|bil-kure} {3.1|btiʾakhkhir} {4.1|intiqālak!}
+
+# combat_surroundings_flicker
+EN: {1.2|Your} {1.1|surroundings} {2.1|flicker} {3.1|for a moment.}
+AR: {1.1|الْمَكَانْ} {1.2|حَوَالَيْكْ} {2.1|بْيِوَمِضْ} {3.1|لَلَحْظِة.}
+LA: {1.1|il-makān} {1.2|ḥawālēk} {2.1|byiwmiḍ} {3.1|la-laḥẓe.}
+
+# combat_surroundings_slightly_different
+EN: {1.2|Your} {1.1|surroundings} {2.1|seem} {3.2|slightly} {3.1|different.}
+AR: {1.1|الْمَكَانْ} {1.2|حَوَالَيْكْ} {2.1|بْيِبَيِّنْ} {3.1|مُخْتَلِفْ} {3.2|شْوَيّْ.}
+LA: {1.1|il-makān} {1.2|ḥawālēk} {2.1|byibayyin} {3.1|mukhtalif} {3.2|shwayy.}
+
+# combat_surroundings_suddenly_different
+EN: {1.2|Your} {1.1|surroundings} {2.1|suddenly} {2.2|seem} {3.1|different.}
+AR: {1.1|الْمَكَانْ} {1.2|حَوَالَيْكْ} {2.1|فَجْأَة} {2.2|بْيِبَيِّنْ} {3.1|مُخْتَلِفْ.}
+LA: {1.1|il-makān} {1.2|ḥawālēk} {2.1|fajʾa} {2.2|byibayyin} {3.1|mukhtalif.}
+
+# combat_cannot_go_there
+EN: {1.1|Even} {1.2|you} {2.1|can't} {2.2|go} {2.3|there} {3.1|right now.} {4.1|Sorry!}
+AR: {1.1|حَتَّى} {1.2|إِنْتَ} {2.1|مَا} {2.1|بْتِقْدَرْ} {2.2|تْرُوحْ} {2.3|هُنَاكْ} {3.1|هَسَّا.} {4.1|آسْفْ!}
+LA: {1.1|ḥatta} {1.2|inta} {2.1|mā} {2.1|btiqdar} {2.2|trūḥ} {2.3|hunāk} {3.1|hassa.} {4.1|āsif!}
+
+# combat_nothing_to_attack
+EN: {1.1|You can't see} {1.2|anything} {2.1|to attack.}
+AR: {1.1|مَا} {1.1|بْتْشُوفْ} {1.2|إِشِي} {2.1|تِهْجُمّْ} {2.0|عَلَيْهْ.}
+LA: {1.1|mā} {1.1|btshūf} {1.2|ishi} {2.1|tihjumm} {2.0|ʿalēh.}
+
+# combat_nothing_safe_attack
+EN: {1.1|You can't see} {1.2|anything} {2.1|you can} {2.3|safely} {2.2|attack.}
+AR: {1.1|مَا} {1.1|بْتْشُوفْ} {1.2|إِشِي} {2.1|بْتِقْدَرْ} {2.2|تِهْجُمّْ} {2.0|عَلَيْهْ} {2.3|بِأَمَانْ.}
+LA: {1.1|mā} {1.1|btshūf} {1.2|ishi} {2.1|btiqdar} {2.2|tihjumm} {2.0|ʿalēh} {2.3|bi-ʾamān.}
+
+# combat_space_impossible_shape
+EN: {1.1|Space} {2.2|momentarily} {2.1|warps} {3.1|into an} {3.2|impossible} {3.1|shape!}
+AR: {1.1|الْفَضَا} {2.1|بْيِتْشَوَّهْ} {2.2|لَحْظِيًّا} {3.1|لِشَكِلْ} {3.2|مُسْتَحِيلْ!}
+LA: {1.1|il-faḍa} {2.1|byitshawwah} {2.2|laḥẓiyyan} {3.1|li-shakil} {3.2|mustaḥīl!}
+
+# combat_nothing_to_apport
+EN: {1.1|You don't see} {1.2|anything} {2.1|to apport} {3.1|there.}
+AR: {1.1|مَا} {1.1|بْتْشُوفْ} {1.2|إِشِي} {2.1|تِجْذْبُه} {2.1|سِحْرِيًّا} {3.1|هُنَاكْ.}
+LA: {1.1|mā} {1.1|btshūf} {1.2|ishi} {2.1|tijdhbu} {2.1|siḥriyyan} {3.1|hunāk.}
+
+# combat_cannot_apport
+EN: {1.1|You cannot} {1.2|apport} {2.1|that!}
+AR: {1.1|مَا} {1.1|بْتِقْدَرْ} {1.2|تِجْذِبْ} {2.1|هَدَاكْ!}
+LA: {1.1|mā} {1.1|btiqdar} {1.2|tijhdib} {2.1|hadāk!}
+
+# combat_terrain_in_way
+EN: {1.1|Not} {1.2|with} {2.1|that} {2.2|terrain} {3.1|in the way!}
+AR: {1.1|مَشْ} {1.2|مَعْ} {2.1|هَايْ} {2.2|الْأَرْضِيِّة} {3.1|بِالطَّرِيقْ!}
+LA: {1.1|mash} {1.2|maʿ} {2.1|hāy} {2.2|il-ʾarḍiyye} {3.1|biṭ-ṭarīq!}
+
+# combat_gauntlet_seal
+EN: {1.0|A} {1.2|magic} {1.1|seal} {2.1|in the Gauntlet} {3.1|prevents you} {4.1|from} {4.2|opening} {4.0|a} {4.3|passage!}
+AR: {1.1|خَتِمْ} {1.2|سِحْرِي} {2.1|بِالْغَانْتْلِتْ} {3.1|بْيِمْنَعَكْ} {4.1|مِنْ} {4.2|فَتِحْ} {4.3|مَمَرّْ!}
+LA: {1.1|khatim} {1.2|siḥri} {2.1|bil-Gāntlet} {3.1|byimnaʿak} {4.1|min} {4.2|fatiḥ} {4.3|mamarr!}
+
+# combat_cannot_create_passage
+EN: {1.1|You can't} {1.2|create} {2.0|a} {2.1|passage} {3.1|there!}
+AR: {1.1|مَا} {1.1|بْتِقْدَرْ} {1.2|تِخْلَقْ} {2.1|مَمَرّْ} {3.1|هُنَاكْ!}
+LA: {1.1|mā} {1.1|btiqdar} {1.2|tikhlaq} {2.1|mamarr} {3.1|hunāk!}
+
+# combat_golubria_space_required
+EN: {1.1|Creating} {1.0|a} {1.2|passage} {1.3|of Golubria} {2.1|requires} {3.3|sufficient} {3.2|empty} {3.1|space.}
+AR: {1.1|خَلِقْ} {1.2|مَمَرّْ} {1.3|غُولُوبْرِيَا} {2.1|بْيِحْتَاجْ} {3.1|مَكَانْ} {3.2|فَاضِي} {3.3|كْفَايِة.}
+LA: {1.1|khaliq} {1.2|mamarr} {1.3|Golubria} {2.1|byiḥtāj} {3.1|makān} {3.2|fāḍi} {3.3|kfāye.}
+
+# combat_air_shimmers
+EN: {1.1|The air} {2.1|shimmers} {2.2|briefly} {3.1|around you.}
+AR: {1.1|الْهَوَا} {2.1|بْيِلْمَعْ} {2.2|شْوَيّْ} {3.1|حَوَالَيْكْ.}
+LA: {1.1|il-hawa} {2.1|byilmaʿ} {2.2|shwayy} {3.1|ḥawālēk.}
+
+# combat_rattle_tambourine
+EN: {1.1|You rattle} {2.1|the tambourine.}
+AR: {1.1|بْتِرُجّْ} {2.1|الطَّارْ.}
+LA: {1.1|btirujj} {2.1|iṭ-ṭār.}
+
+# combat_speak_chaos_word
+EN: {1.1|You speak} {2.0|a} {2.1|word} {2.2|of chaos!}
+AR: {1.1|بْتِحْكِي} {2.1|كِلْمِة} {2.2|فَوْضَى!}
+LA: {1.1|btiḥki} {2.1|kilmet} {2.2|fawḍa!}
+
+# combat_nothing_there_target
+EN: {1.1|You see} {1.2|nothing} {2.1|there} {3.1|to target!}
+AR: {1.2|مَا} {1.1|بْتْشُوفْ} {1.2|إِشِي} {2.1|هُنَاكْ} {3.1|تِسْتَهْدِفُه!}
+LA: {1.2|mā} {1.1|btshūf} {1.2|ishi} {2.1|hunāk} {3.1|tistahdifu!}
+
+# combat_space_contracts_blocked
+EN: {1.1|Space} {1.2|begins} {1.3|to contract} {2.1|around you,} {3.1|but} {3.2|something} {3.3|blocks} {3.4|your path.}
+AR: {1.1|الْفَضَا} {1.2|بْيِبَلِّشْ} {1.3|يِنْكَمِشْ} {2.1|حَوَالَيْكْ،} {3.1|بَسْ} {3.2|إِشِي} {3.3|بْيِسُدّْ} {3.4|طَرِيقَكْ.}
+LA: {1.1|il-faḍa} {1.2|byiballish} {1.3|yinkamish} {2.1|ḥawālēk,} {3.1|bas} {3.2|ishi} {3.3|byisudd} {3.4|ṭarīqak.}
+
+// transform.cc
+
+# combat_roots_penetrate_ground
+EN: {1.1|Your roots} {2.1|penetrate} {3.1|the ground.}
+AR: {1.1|جُذُورَكْ} {2.1|بْتِخْتَرِقْ} {3.1|الْأَرْضْ.}
+LA: {1.1|judhūrak} {2.1|btikhtariq} {3.1|il-ʾarḍ.}
+
+# combat_gozag_gift_new_mouth
+EN: {1.2|Gozag's} {1.3|golden} {1.1|gift} {2.1|will} {2.2|leave} {3.1|your} {3.2|new} {3.1|mouth} {4.1|with nothing} {4.2|to eat.}
+AR: {1.1|هَدِيِّة} {1.2|غُوزَاغْ} {1.3|الذَّهَبِيِّة} {2.1|رَحْ} {2.2|تِتْرُكْ} {3.1|ثُمَّكْ} {3.2|الْجْدِيدْ} {4.1|بْدُونْ} {4.1|إِشِي} {4.2|تَاكْلُه.}
+LA: {1.1|hadiyyet} {1.2|Gozag} {1.3|idh-dhahabiyye} {2.1|raḥ} {2.2|titruk} {3.1|thummak} {3.2|il-jdīd} {4.1|bdūn} {4.1|ishi} {4.2|tāklu.}
+
+# combat_mandibles_meld_away
+EN: {1.1|Your mandibles} {2.1|meld} {2.2|away.}
+AR: {1.1|فُكُوكَكْ} {2.1|بْتِنْدَمِجْ} {2.2|وبْتِخْتِفِي.}
+LA: {1.1|fukūkak} {2.1|btindamij} {2.2|w-btikhtifi.}
+
+# combat_tiny_sun_winks_out
+EN: {1.2|Your tiny} {1.1|sun} {2.1|winks out.}
+AR: {1.1|شَمْسَكْ} {1.2|الزْغِيرِة} {2.1|بْتِنْطَفِي.}
+LA: {1.1|shamsak} {1.2|iz-zghīre} {2.1|btinṭafi.}
+
+# combat_legs_become_tail
+EN: {1.1|Your legs} {2.1|become} {3.0|a} {3.1|tail} {4.1|as} {4.2|you dive} {4.3|into the water.}
+AR: {1.1|إِجْرَيْكْ} {2.1|بْيِصِيرُوا} {3.1|دَيْلْ} {4.1|لَمَّا} {4.2|بْتِغْطُسْ} {4.3|بِالْمَيّْ.}
+LA: {1.1|ʾijrēk} {2.1|byiṣīru} {3.1|dēl} {4.1|lamma} {4.2|btighṭus} {4.3|bil-mayy.}
+
+# combat_do_not_expect_undetected
+EN: {1.1|...but} {1.2|don't expect} {2.1|to remain} {2.2|un}{2.3|detected.}
+AR: {1.1|...بَسْ} {1.2|مَا} {1.2|تِتْوَقَّعْ} {2.1|تِضَلّْ} {2.2|مَشْ} {2.3|مَكْشُوفْ.}
+LA: {1.1|...bas} {1.2|mā} {1.2|titwaqqaʿ} {2.1|tiḍall} {2.2|mash} {2.3|makshūf.}
+
+// Safely enumerated dynamic/constructed families from assigned files.
+
+# combat_hurled_towards_monster
+EN: {1.1|You are hurled} {2.1|through} {2.2|space} {3.1|towards} {3.0|a} {3.2|monster!}
+AR: {1.1|بْتِنْقَذَفْ} {2.1|عَبْرْ} {2.2|الْفَضَا} {3.1|نَاحْيِة} {3.2|وَحْشْ!}
+LA: {1.1|btinqadhaf} {2.1|ʿabr} {2.2|il-faḍa} {3.1|nāḥyet} {3.2|waḥsh!}
+
+# combat_hurled_towards_monsters
+EN: {1.1|You are hurled} {2.1|through} {2.2|space} {3.1|towards} {3.2|some} {3.3|monsters!}
+AR: {1.1|بْتِنْقَذَفْ} {2.1|عَبْرْ} {2.2|الْفَضَا} {3.1|نَاحْيِة} {3.2|كَمّْ} {3.3|وَحْشْ!}
+LA: {1.1|btinqadhaf} {2.1|ʿabr} {2.2|il-faḍa} {3.1|nāḥyet} {3.2|kamm} {3.3|waḥsh!}
+
+# combat_yoink_item
+EN: {1.1|Yoink!} {2.1|You pull} {3.1|the item} {4.1|towards yourself.}
+AR: {1.1|يُويْنْكْ!} {2.1|بْتِسْحَبْ} {3.1|الْغَرَضْ} {4.1|نَاحْيِتَكْ.}
+LA: {1.1|yoynk!} {2.1|btisḥab} {3.1|il-gharaḍ} {4.1|nāḥytak.}
+
+# combat_yoink_items
+EN: {1.1|Yoink!} {2.1|You pull} {3.1|the items} {4.1|towards yourself.}
+AR: {1.1|يُويْنْكْ!} {2.1|بْتِسْحَبْ} {3.1|الْأَغْرَاضْ} {4.1|نَاحْيِتَكْ.}
+LA: {1.1|yoynk!} {2.1|btisḥab} {3.1|il-ʾaghrāḍ} {4.1|nāḥytak.}
+
+# combat_yoink_item_partway
+EN: {1.1|Yoink!} {2.1|You pull} {3.1|the item} {4.1|partway} {4.2|towards yourself.}
+AR: {1.1|يُويْنْكْ!} {2.1|بْتِسْحَبْ} {3.1|الْغَرَضْ} {4.1|جُزْئِيًّا} {4.2|نَاحْيِتَكْ.}
+LA: {1.1|yoynk!} {2.1|btisḥab} {3.1|il-gharaḍ} {4.1|juzʾiyyan} {4.2|nāḥytak.}
+
+# combat_yoink_items_partway
+EN: {1.1|Yoink!} {2.1|You pull} {3.1|the items} {4.1|partway} {4.2|towards yourself.}
+AR: {1.1|يُويْنْكْ!} {2.1|بْتِسْحَبْ} {3.1|الْأَغْرَاضْ} {4.1|جُزْئِيًّا} {4.2|نَاحْيِتَكْ.}
+LA: {1.1|yoynk!} {2.1|btisḥab} {3.1|il-ʾaghrāḍ} {4.1|juzʾiyyan} {4.2|nāḥytak.}
+
+# combat_gravity_north
+EN: {1.1|Gravity} {2.1|reorients} {3.1|to the north!}
+AR: {1.1|الْجَاذْبِيِّة} {2.1|بْتِغَيِّرْ} {2.1|اتِّجَاهْهَا} {3.1|لَلشَّمَالْ!}
+LA: {1.1|il-jādhbiyye} {2.1|btighayyir} {2.1|ittijāhha} {3.1|lash-shamāl!}
+
+# combat_gravity_south
+EN: {1.1|Gravity} {2.1|reorients} {3.1|to the south!}
+AR: {1.1|الْجَاذْبِيِّة} {2.1|بْتِغَيِّرْ} {2.1|اتِّجَاهْهَا} {3.1|لَلْجَنُوبْ!}
+LA: {1.1|il-jādhbiyye} {2.1|btighayyir} {2.1|ittijāhha} {3.1|lal-janūb!}
+
+# combat_gravity_east
+EN: {1.1|Gravity} {2.1|reorients} {3.1|to the east!}
+AR: {1.1|الْجَاذْبِيِّة} {2.1|بْتِغَيِّرْ} {2.1|اتِّجَاهْهَا} {3.1|لَلشَّرْقْ!}
+LA: {1.1|il-jādhbiyye} {2.1|btighayyir} {2.1|ittijāhha} {3.1|lash-sharq!}
+
+# combat_gravity_west
+EN: {1.1|Gravity} {2.1|reorients} {3.1|to the west!}
+AR: {1.1|الْجَاذْبِيِّة} {2.1|بْتِغَيِّرْ} {2.1|اتِّجَاهْهَا} {3.1|لَلْغَرْبْ!}
+LA: {1.1|il-jādhbiyye} {2.1|btighayyir} {2.1|ittijāhha} {3.1|lal-gharb!}
+
+# combat_gravity_northeast
+EN: {1.1|Gravity} {2.1|reorients} {3.1|to the north}{3.2|east!}
+AR: {1.1|الْجَاذْبِيِّة} {2.1|بْتِغَيِّرْ} {2.1|اتِّجَاهْهَا} {3.1|لَلشَّمَالْ} {3.2|الشَّرْقِي!}
+LA: {1.1|il-jādhbiyye} {2.1|btighayyir} {2.1|ittijāhha} {3.1|lash-shamāl} {3.2|ish-sharqi!}
+
+# combat_gravity_northwest
+EN: {1.1|Gravity} {2.1|reorients} {3.1|to the north}{3.2|west!}
+AR: {1.1|الْجَاذْبِيِّة} {2.1|بْتِغَيِّرْ} {2.1|اتِّجَاهْهَا} {3.1|لَلشَّمَالْ} {3.2|الْغَرْبِي!}
+LA: {1.1|il-jādhbiyye} {2.1|btighayyir} {2.1|ittijāhha} {3.1|lash-shamāl} {3.2|il-gharbi!}
+
+# combat_gravity_southeast
+EN: {1.1|Gravity} {2.1|reorients} {3.1|to the south}{3.2|east!}
+AR: {1.1|الْجَاذْبِيِّة} {2.1|بْتِغَيِّرْ} {2.1|اتِّجَاهْهَا} {3.1|لَلْجَنُوبْ} {3.2|الشَّرْقِي!}
+LA: {1.1|il-jādhbiyye} {2.1|btighayyir} {2.1|ittijāhha} {3.1|lal-janūb} {3.2|ish-sharqi!}
+
+# combat_gravity_southwest
+EN: {1.1|Gravity} {2.1|reorients} {3.1|to the south}{3.2|west!}
+AR: {1.1|الْجَاذْبِيِّة} {2.1|بْتِغَيِّرْ} {2.1|اتِّجَاهْهَا} {3.1|لَلْجَنُوبْ} {3.2|الْغَرْبِي!}
+LA: {1.1|il-jādhbiyye} {2.1|btighayyir} {2.1|ittijāhha} {3.1|lal-janūb} {3.2|il-gharbi!}
+
+# combat_shadow_figures_form
+EN: {1.2|Insubstantial} {1.1|figures} {2.1|form} {3.1|in the air.}
+AR: {1.1|أَشْكَالْ} {1.2|مَشْ} {1.2|مَادِّيِّة} {2.1|بْتِتْكَوَّنْ} {3.1|بِالْهَوَا.}
+LA: {1.1|ʾashkāl} {1.2|mash} {1.2|māddiyye} {2.1|btitkawwan} {3.1|bil-hawa.}
+
+# combat_hostile_presences
+EN: {1.1|You sense} {2.2|hostile} {2.1|presences.}
+AR: {1.1|بْتِحِسّْ} {2.1|بِوُجُودْ} {2.2|مُعَادِي.}
+LA: {1.1|btiḥiss} {2.1|bi-wujūd} {2.2|muʿādi.}
+
+# combat_shadow_figure_forms
+EN: {1.0|An} {1.2|insubstantial} {1.1|figure} {2.1|forms} {3.1|in the air.}
+AR: {1.1|شَكِلْ} {1.2|مَشْ} {1.2|مَادِّي} {2.1|بْيِتْكَوَّنْ} {3.1|بِالْهَوَا.}
+LA: {1.1|shakil} {1.2|mash} {1.2|māddi} {2.1|byitkawwan} {3.1|bil-hawa.}
+
+# combat_tiny_sun_coalesces
+EN: {1.2|A tiny} {1.1|sun} {2.1|coalesces} {3.1|beside you.}
+AR: {1.1|شَمْسْ} {1.2|زْغِيرِة} {2.1|بْتِتْكَوَّنْ} {3.1|جَنْبَكْ.}
+LA: {1.1|shams} {1.2|zghīre} {2.1|btitkawwan} {3.1|janbak.}
+
+# combat_reconstitute_solar_ember
+EN: {1.1|You re}{1.2|constitute} {2.2|your solar} {2.1|ember.}
+AR: {1.1|بْتِعِيدْ} {1.2|تَكْوِينْ} {2.1|جَمْرْتَكْ} {2.2|الشَّمْسِيِّة.}
+LA: {1.1|btiʿīd} {1.2|takwīn} {2.1|jamrtak} {2.2|ish-shamsiyye.}
+
+# combat_extract_even_more_magic_potion
+EN: {1.1|You extract} {2.4|even} {2.3|more} {2.2|magical} {2.1|energy} {3.1|from} {3.2|the potion.}
+AR: {1.1|بْتِسْتَخْرِجْ} {2.1|طَاقِة} {2.2|سِحْرِيِّة} {2.3|أَكْثَرْ} {2.4|كَمانْ} {3.1|مِنِ} {3.2|الْجُرْعِة.}
+LA: {1.1|btistakhrij} {2.1|ṭāqe} {2.2|siḥriyye} {2.3|ʾakthar} {2.4|kamān} {3.1|min} {3.2|il-jurʿe.}
+
+# combat_somehow_remain_same_place
+EN: {1.1|...but} {1.2|somehow} {2.1|remain} {3.1|in the same} {3.2|place.}
+AR: {1.1|...بَسْ} {1.2|بِطَرِيقِة} {1.2|مَا} {2.1|بْتِضَلّْ} {3.1|بِنَفْسْ} {3.2|الْمَكَانْ.}
+LA: {1.1|...bas} {1.2|bi-ṭarīqe} {1.2|mā} {2.1|btiḍall} {3.1|bi-nafs} {3.2|il-makān.}
+
+# combat_somehow_remains_same_place
+EN: {1.1|...but} {1.2|somehow} {2.1|remains} {3.1|in the same} {3.2|place.}
+AR: {1.1|...بَسْ} {1.2|بِطَرِيقِة} {1.2|مَا} {2.1|بْيِضَلّْ} {3.1|بِنَفْسْ} {3.2|الْمَكَانْ.}
+LA: {1.1|...bas} {1.2|bi-ṭarīqe} {1.2|mā} {2.1|byiḍall} {3.1|bi-nafs} {3.2|il-makān.}
+
+# combat_gravity_waves_inward
+EN: {1.1|Waves} {1.2|of gravity} {2.1|draw} {2.2|inward.}
+AR: {1.1|مَوْجَاتْ} {1.2|الْجَاذْبِيِّة} {2.1|بْتِنْسَحَبْ} {2.2|لَجُوَّا.}
+LA: {1.1|mawjāt} {1.2|il-jādhbiyye} {2.1|btinsaḥab} {2.2|la-juwwa.}

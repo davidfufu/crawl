@@ -1,0 +1,201 @@
+# nothing_happens
+EN: {1.1|Nothing} {1.2|appears} {2.1|to happen.}
+AR: {1.1|مَا} {1.2|بْيِبَيِّنْ} {2.1|إِنُّهُ} {2.1|صَارْ} {2.1|إِشِي.}
+LA: {1.1|mā} {1.2|byibayyin} {2.1|innu} {2.1|ṣār} {2.1|ishi.}
+
+# unaffected
+EN: {1.1|You} {2.1|are unaffected.}
+AR: {1.1|إِنْتَ} {2.1|مَا} {2.1|تْأَثَّرْتْ.}
+LA: {1.1|inta} {2.1|mā} {2.1|tʾaththart.}
+
+# resist
+EN: {1.1|You} {2.1|resist.}
+AR: {1.1|إِنْتَ} {2.1|بْتْقَاوِمْ.}
+LA: {1.1|inta} {2.1|btqāwim.}
+
+# partially_resist
+EN: {1.1|You} {2.1|partially} {2.2|resist.}
+AR: {1.1|إِنْتَ} {2.2|بْتْقَاوِمْ} {2.1|شْوَيّ.}
+LA: {1.1|inta} {2.2|btqāwim} {2.1|shwayy.}
+
+# too_berserk
+EN: {1.1|You are} {2.1|too} {2.2|berserk!}
+AR: {1.1|إِنْتَ} {2.2|هَايِجْ} {2.1|كْثِيرْ!}
+LA: {1.1|inta} {2.2|hāyij} {2.1|kthīr!}
+
+# too_confused
+EN: {1.1|You are} {2.1|too} {2.2|confused!}
+AR: {1.1|إِنْتَ} {2.2|مْلَخْبَطْ} {2.1|كْثِيرْ!}
+LA: {1.1|inta} {2.2|mlakhbaṭ} {2.1|kthīr!}
+
+# wrong_form
+EN: {1.1|You} {1.2|can't} {1.3|do} {1.4|that} {2.1|in your} {2.2|present} {2.1|form.}
+AR: {1.1|مَا} {1.2|بْتِقْدَرْ} {1.3|تِعْمَلْ} {1.4|هَيْكْ} {2.1|بِهَيْئْتَكْ} {2.2|هَسَّا.}
+LA: {1.1|mā} {1.2|btiqdar} {1.3|tiʿmal} {1.4|hēk} {2.1|bi-hayʾtak} {2.2|hassa.}
+
+# carrying_nothing
+EN: {1.1|You aren't carrying} {2.1|anything.}
+AR: {1.1|مَا} {1.1|مَعَكْ} {2.1|إِشِي.}
+LA: {1.1|mā} {1.1|maʿak} {2.1|ishi.}
+
+# cannot_yet
+EN: {1.1|You} {1.2|can't} {1.3|do} {1.4|that} {2.1|yet.}
+AR: {1.1|مَا} {1.2|بْتِقْدَرْ} {1.3|تِعْمَلْ} {1.4|هَيْكْ} {2.1|لِسَّا.}
+LA: {1.1|mā} {1.2|btiqdar} {1.3|tiʿmal} {1.4|hēk} {2.1|lissa.}
+
+# why_do_that
+EN: {1.1|Why} {2.1|would you want} {2.2|to do} {2.3|that?}
+AR: {1.1|لَيْشْ} {2.1|بَدَّكْ} {2.2|تِعْمَلْ} {2.3|هَيْكْ؟}
+LA: {1.1|lēsh} {2.1|baddak} {2.2|tiʿmal} {2.3|hēk?}
+
+# nothing_there
+EN: {1.1|There's nothing} {2.1|there!}
+AR: {1.1|مَا} {1.1|فِي} {1.1|إِشِي} {2.1|هُنَاكْ!}
+LA: {1.1|mā} {1.1|fī} {1.1|ishi} {2.1|hunāk!}
+
+# nothing_close
+EN: {1.1|There's nothing} {2.1|close} {2.2|enough!}
+AR: {1.1|مَا} {1.1|فِي} {1.1|إِشِي} {2.1|قَرِيبْ} {2.2|كْفَايَة!}
+LA: {1.1|mā} {1.1|fī} {1.1|ishi} {2.1|qarīb} {2.2|kifāye!}
+
+# spell_fizzles
+EN: {1.1|The spell} {2.1|fizzles.}
+AR: {1.1|التَّعْوِيذَة} {2.1|مَا} {2.1|زَبَطَتْ.}
+LA: {1.1|it-taʿwīdhe} {2.1|mā} {2.1|zabaṭat.}
+
+# huh
+EN: {1.1|Huh?}
+AR: {1.1|شُو؟}
+LA: {1.1|shū?}
+
+# blink
+EN: {1.1|You blink.}
+AR: {1.1|بْتِنْقِلْ} {1.1|بِلَحْظَة.}
+LA: {1.1|btinqil} {1.1|bi-laḥẓa.}
+
+# no_spells
+EN: {1.1|You} {1.2|don't} {1.3|know} {2.1|any} {2.2|spells.}
+AR: {1.1|إِنْتَ} {1.2|مَا} {1.3|بْتِعْرَفْ} {2.1|وَلَا} {2.2|تَعْوِيذَة.}
+LA: {1.1|inta} {1.2|mā} {1.3|btiʿraf} {2.1|wala} {2.2|taʿwīdhe.}
+
+# magic_capacity_increase
+EN: {1.1|You feel} {2.1|your} {2.2|magic} {2.1|capacity} {3.1|increase.}
+AR: {1.1|بْتِحِسّْ} {2.1|قُدْرَتَكْ} {2.2|السِّحْرِيَّة} {3.1|بْتِزِيدْ.}
+LA: {1.1|btiḥiss} {2.1|qudratak} {2.2|is-siḥriyye} {3.1|btizīd.}
+
+# magic_capacity_decrease
+EN: {1.1|You feel} {2.1|your} {2.2|magic} {2.1|capacity} {3.1|decrease.}
+AR: {1.1|بْتِحِسّْ} {2.1|قُدْرَتَكْ} {2.2|السِّحْرِيَّة} {3.1|بْتِقِلّْ.}
+LA: {1.1|btiḥiss} {2.1|qudratak} {2.2|is-siḥriyye} {3.1|btiqill.}
+
+# detect_nothing
+EN: {1.0|You} {1.1|detect} {2.1|nothing.}
+AR: {2.1|مَا} {1.1|بْتِكْتِشِفْ} {2.1|إِشِي.}
+LA: {2.1|mā} {1.1|btiktishif} {2.1|ishi.}
+
+# cannot_move
+EN: {1.0|You} {1.1|cannot} {2.1|move.}
+AR: {1.1|مَا} {1.1|بْتِقْدَرْ} {2.1|تِتْحَرَّكْ.}
+LA: {1.1|mā} {1.1|btiqdar} {2.1|titḥarrak.}
+
+# death
+EN: {1.1|You die...}
+AR: {1.1|بْتْمُوتْ...}
+LA: {1.1|btmūt...}
+
+# health_full
+EN: {1.1|Your health} {2.0|is} {2.2|already} {2.1|full.}
+AR: {1.1|صِحَّتَكْ} {2.1|مْعَبَّايَة} {2.2|مِنْ} {2.2|قَبْلْ.}
+LA: {1.1|ṣiḥḥatak} {2.1|mʿabbāye} {2.2|min} {2.2|qabl.}
+
+# magic_full
+EN: {1.2|Your} {1.1|reserves} {1.0|of} {1.2|magic} {2.0|are} {2.2|already} {2.1|full.}
+AR: {1.1|مَخْزُونْ} {1.2|سِحْرَكْ} {2.1|مْعَبَّى} {2.2|مِنْ} {2.2|قَبْلْ.}
+LA: {1.1|makhzūn} {1.2|siḥrak} {2.1|mʿabba} {2.2|min} {2.2|qabl.}
+
+# feel_better
+EN: {1.1|You feel} {2.1|better.}
+AR: {1.1|بْتِحِسّْ} {2.1|حَالَكْ} {2.1|أَحْسَنْ.}
+LA: {1.1|btiḥiss} {2.1|ḥālak} {2.1|aḥsan.}
+
+# power_returning
+EN: {1.1|You feel} {2.1|your power} {3.1|returning.}
+AR: {1.1|بْتِحِسّْ} {2.1|قُوَّتَكْ} {3.1|بْتْرْجَعْ.}
+LA: {1.1|btiḥiss} {2.1|quwwatak} {3.1|btrjaʿ.}
+
+# something_in_way
+EN: {1.1|There's} {1.2|something} {2.1|in the way.}
+AR: {1.1|فِي} {1.2|إِشِي} {2.1|بِالطَّرِيقْ.}
+LA: {1.1|fī} {1.2|ishi} {2.1|biṭ-ṭarīq.}
+
+# cannot_see_place
+EN: {1.1|You} {1.2|can't} {1.3|see} {2.1|that} {2.2|place.}
+AR: {1.1|مَا} {1.2|بْتِقْدَرْ} {1.3|تْشُوفْ} {2.1|هَدَاكْ} {2.2|الْمَكَانْ.}
+LA: {1.1|mā} {1.2|btiqdar} {1.3|tshūf} {2.1|hadāk} {2.2|il-makān.}
+
+# no_space
+EN: {1.1|There is no} {2.1|available} {2.2|space!}
+AR: {1.1|مَا} {1.1|فِي} {2.1|مَحَلّْ} {2.2|فَاضِي!}
+LA: {1.1|mā} {1.1|fī} {2.1|maḥall} {2.2|fāḍi!}
+
+# found_stone_stairs_down
+EN: {1.1|Found} {2.0|a} {2.2|stone} {2.1|staircase} {3.1|leading} {3.2|down.}
+AR: {1.1|لَقَيْتْ} {2.1|دَرَجْ} {2.2|حَجَرِيّ} {3.1|نَازِلْ} {3.2|لَتَحْتْ.}
+LA: {1.1|laqēt} {2.1|daraj} {2.2|ḥajari} {3.1|nāzil} {3.2|la-taḥt.}
+
+# found_stone_stairs_up
+EN: {1.1|Found} {2.0|a} {2.2|stone} {2.1|staircase} {3.1|leading} {3.2|up.}
+AR: {1.1|لَقَيْتْ} {2.1|دَرَجْ} {2.2|حَجَرِيّ} {3.1|طَالِعْ} {3.2|لَفُوقْ.}
+LA: {1.1|laqēt} {2.1|daraj} {2.2|ḥajari} {3.1|ṭāliʿ} {3.2|la-fōq.}
+
+# found_stairs_out
+EN: {1.1|Found} {1.0|a} {1.2|staircase} {2.1|leading} {2.2|out} {2.0|of the} {2.3|dungeon.}
+AR: {1.1|لَقَيْتْ} {1.2|دَرَجْ} {2.1|بْطَلِّعَكْ} {2.2|بَرَّا} {2.3|الدَّهْلِيزْ.}
+LA: {1.1|laqēt} {1.2|daraj} {2.1|bṭalliʿak} {2.2|barra} {2.3|id-dahlīz.}
+
+# found_escape_hatch_floor
+EN: {1.1|Found} {2.0|an} {2.2|escape} {2.1|hatch} {3.1|in the floor.}
+AR: {1.1|لَقَيْتْ} {2.1|فَتْحَة} {2.2|هُرُوبْ} {3.1|بِالْأَرْضِيَّة.}
+LA: {1.1|laqēt} {2.1|fatḥat} {2.2|hurūb} {3.1|bil-arḍiyye.}
+
+# found_escape_hatch_ceiling
+EN: {1.1|Found} {2.0|an} {2.2|escape} {2.1|hatch} {3.1|in the ceiling.}
+AR: {1.1|لَقَيْتْ} {2.1|فَتْحَة} {2.2|هُرُوبْ} {3.1|بِالسَّقْفْ.}
+LA: {1.1|laqēt} {2.1|fatḥat} {2.2|hurūb} {3.1|bis-saqf.}
+
+# found_gold
+PATTERN: ^Found ([0-9]+) gold pieces\.$
+KEY: Found
+EN: {1.1|Found} {2.1|{1}} {3.2|gold} {3.1|pieces.}
+AR: {1.1|لَقَيْتْ} {2.1|{1}} {3.1|قِطْعَة} {3.2|ذَهَبْ.}
+LA: {1.1|laqēt} {2.1|{1}} {3.1|qiṭʿat} {3.2|dhahab.}
+
+# start_resting
+EN: {1.1|You start} {2.1|resting.}
+AR: {1.1|بْتِبَلِّشْ} {2.1|تِرْتَاحْ.}
+LA: {1.1|btiballish} {2.1|tirtāḥ.}
+
+# start_waiting
+EN: {1.1|You start} {2.1|waiting.}
+AR: {1.1|بْتِبَلِّشْ} {2.1|تِسْتَنَّى.}
+LA: {1.1|btiballish} {2.1|tistanna.}
+
+# done_waiting
+EN: {1.1|Done} {2.1|waiting.}
+AR: {1.1|خَلَصْتْ} {2.1|تِسْتَنَّى.}
+LA: {1.1|khalaṣt} {2.1|tistanna.}
+
+# done_exploring
+EN: {1.1|Done} {2.1|exploring.}
+AR: {1.1|خَلَصْتْ} {2.1|اِسْتِكْشَافْ.}
+LA: {1.1|khalaṣt} {2.1|istikshāf.}
+
+# enter_abyss
+EN: {1.1|You enter} {2.1|the Abyss!}
+AR: {1.1|بْتْفُوتْ} {2.1|عَالْهَاوِيَة!}
+LA: {1.1|btfūt} {2.1|ʿal-hāwiye!}
+
+# orb_pickup
+EN: {1.1|You pick up} {2.0|the} {2.1|Orb} {2.0|of} {2.2|Zot!}
+AR: {1.1|بْتِلْتِقِطْ} {2.1|كُرَة} {2.2|زُوتْ!}
+LA: {1.1|btiltiqiṭ} {2.1|kurat} {2.2|Zōt!}
