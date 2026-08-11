@@ -1399,8 +1399,8 @@ LA: {1.1|@The_monster@} {2.1|byinfukh} {3.1|ʿamūd} {3.2|ghubār} {3.2|byiḥaj
 # monspell_slug_dart
 TEMPLATE: @The_monster@ launches a dart @at@ @target@.
 EN: {1.1|@The_monster@} {2.1|launches} {3.1|a dart} {4.1|@at@} {4.2|@target@.}
-AR: {1.1|@The_monster@} {2.1|بْيِطْلِقْ} {3.1|سَهْمْ صْغِيرْ} {4.1|@at@} {4.2|@target@.}
-LA: {1.1|@The_monster@} {2.1|byiṭliq} {3.1|sahm ṣghīr} {4.1|@at@} {4.2|@target@.}
+AR: {1.1|@The_monster@} {2.1|بْيِطْلِقْ} {3.1|سَهْمْ} {3.1|صْغِيرْ} {4.1|@at@} {4.2|@target@.}
+LA: {1.1|@The_monster@} {2.1|byiṭliq} {3.1|sahm} {3.1|ṣghīr} {4.1|@at@} {4.2|@target@.}
 
 # monspell_spits_lava
 TEMPLATE: @The_monster@ spits lava @at@ @target@.
@@ -1566,8 +1566,8 @@ LA: {1.1|@The_monster@} {2.1|byinādi} {3.1|il-ghābe.}
 # monspell_water_torrent
 TEMPLATE: A torrent of water rises up through @the_monster@!
 EN: {1.1|A torrent} {1.2|of water} {2.1|rises up} {3.1|through} {3.2|@the_monster@!}
-AR: {1.1|سَيْلْ} {1.2|مَيّْ} {2.1|بْيِطْلَعْ} {3.1|مِنْ خِلَالْ} {3.2|@the_monster@!}
-LA: {1.1|sēl} {1.2|mayy} {2.1|byiṭlaʿ} {3.1|min khilāl} {3.2|@the_monster@!}
+AR: {1.1|سَيْلْ} {1.2|مَيّْ} {2.1|بْيِطْلَعْ} {3.1|مِنْ} {3.1|خِلَالْ} {3.2|@the_monster@!}
+LA: {1.1|sēl} {1.2|mayy} {2.1|byiṭlaʿ} {3.1|min} {3.1|khilāl} {3.2|@the_monster@!}
 
 # monspell_water_spirits
 TEMPLATE: Water spirits pour forth from @the_monster@!

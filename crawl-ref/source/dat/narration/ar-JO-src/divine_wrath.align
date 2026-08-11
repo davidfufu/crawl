@@ -1,0 +1,277 @@
+// Divine retribution and god-wrath narration from god-wrath.cc, god-passive.cc,
+// and religion.cc. Each retribution function fixes its speaker, so every entry
+// here is an exact runtime message with the god's name inline, matching the
+// style of divine_monsters.align. Dynamic avatar-cast variants and messages
+// that embed runtime monster or item names stay excluded.
+
+// The Shining One
+
+# dwrath_tso_sends_host
+EN: {1.1|The Shining One} {2.1|sends} {3.1|the divine} {3.2|host} {4.1|to punish you} {4.2|for your} {4.3|evil ways!}
+AR: {1.1|الْمُنَوِّرْ} {2.1|بْيِبْعَتْ} {3.2|جَيْشُهْ} {3.1|الْإِلَهِي} {4.1|يِعَاقِبَكْ} {4.2|عَلَى} {4.3|شَرُّورَكْ!}
+LA: {1.1|il-mnawwir} {2.1|byibʿat} {3.2|jayshu} {3.1|il-ilāhi} {4.1|yiʿāqibak} {4.2|ʿala} {4.3|sharūrak!}
+
+# dwrath_tso_host_fails
+EN: {1.1|The Shining One's} {2.1|divine} {2.2|host} {3.1|fails} {4.1|to appear.}
+AR: {2.2|جَيْشْ} {1.1|الْمُنَوِّرْ} {2.1|الْإِلَهِي} {3.1|مَا} {4.1|بْيِظْهَرْ.}
+LA: {2.2|jaysh} {1.1|il-mnawwir} {2.1|il-ilāhi} {3.1|mā} {4.1|byiẓhar.}
+
+# dwrath_tso_repent
+EN: {1.1|The Shining One} {2.1|booms out:} {3.1|Take} {4.1|the path} {5.1|of righteousness!} {6.1|REPENT!}
+AR: {1.1|الْمُنَوِّرْ} {2.1|بْيِدَوِّي:} {3.1|سِرْ} {4.0|فِي} {4.1|طَرِيقْ} {5.1|الْبِرّْ!} {6.1|تُبْ!}
+LA: {1.1|il-mnawwir} {2.1|byidawwi:} {3.1|sir} {4.0|fī} {4.1|ṭarīq} {5.1|il-birr!} {6.1|tub!}
+
+# dwrath_tso_cleansing_flame
+EN: {1.1|The Shining One} {2.1|blasts you} {3.1|with cleansing flame!}
+AR: {1.1|الْمُنَوِّرْ} {2.1|بْيِضْرِبَكْ} {3.1|بِلَهِيبْ} {3.1|مُطَهِّرْ!}
+LA: {1.1|il-mnawwir} {2.1|byiḍribak} {3.1|bilahīb} {3.1|muṭahhir!}
+
+// Zin
+
+# dwrath_zin_draws_chaos
+EN: {1.1|Zin} {2.1|draws} {3.1|some} {3.2|chaos} {4.1|from} {4.2|your body!}
+AR: {1.1|زِنْ} {2.1|بْيِشِيلْ} {3.2|فَوْضَى} {3.1|شُوَيْ} {4.1|مِنْ} {4.2|جِسْمَكْ!}
+LA: {1.1|Zin} {2.1|byishīl} {3.2|fawḍa} {3.1|shway} {4.1|min} {4.2|jismak!}
+
+# dwrath_zin_rids_chaos
+EN: {1.1|Zin} {2.1|rids} {3.1|your body} {4.1|of} {4.2|chaos!}
+AR: {1.1|زِنْ} {2.1|بْيَطَهِّرْ} {3.1|جِسْمَكْ} {4.1|مِنْ} {4.2|الْفَوْضَى!}
+LA: {1.1|Zin} {2.1|byaṭahhir} {3.1|jismak} {4.1|min} {4.2|il-fawḍa!}
+
+# dwrath_zin_recites_axioms
+EN: {1.1|Zin} {2.1|recites} {3.1|the Axioms} {3.2|of Law} {4.1|to you!}
+AR: {1.1|زِنْ} {2.1|بْيِتْلُو} {3.1|قَوَانِينْ} {3.2|النَّامُوسْ} {4.1|عَلَيْكْ!}
+LA: {1.1|Zin} {2.1|byitlu} {3.1|qawānīn} {3.2|in-nāmūs} {4.1|ʿalēk!}
+
+# dwrath_zin_turn_to_light
+EN: {1.1|Zin} {2.1|booms out:} {3.1|Turn} {4.1|to the light!} {5.1|REPENT!}
+AR: {1.1|زِنْ} {2.1|بْيِدَوِّي:} {3.1|رُوحْ} {4.1|لِلنُّورْ!} {5.1|تُبْ!}
+LA: {1.1|Zin} {2.1|byidawwi:} {3.1|rūḥ} {4.1|lin-nūr!} {5.1|tub!}
+
+// Cheibriados
+
+# dwrath_chei_strikes_hour
+EN: {1.1|Cheibriados} {2.1|strikes} {3.1|the hour,} {4.1|and} {4.2|time} {5.1|shudders.}
+AR: {1.1|شِيبْرِيَادُوسْ} {2.1|بْيِدُقّْ} {3.1|السَّاعَةْ،} {4.1|وَ} {4.2|الْوَقْتْ} {5.1|بْيِرْتَجِفْ.}
+LA: {1.1|Shībriyādūs} {2.1|byiduqq} {3.1|is-sāʿa,} {4.1|wa} {4.2|il-waqt} {5.1|byirtajif.}
+
+// Makhleb
+
+# dwrath_makhleb_no_time
+EN: {1.1|Makhleb} {2.1|has} {3.1|no time} {4.1|to deal} {4.2|with you} {5.1|just now.}
+AR: {1.1|مَخْلِبْ} {2.1|مَا} {2.1|عِنْدُهْ} {3.1|وَقْتْ} {4.1|يْتَعَامَلْ} {4.2|مَعَكْ} {5.1|هَسَّا.}
+LA: {1.1|Makhlab} {2.1|mā} {2.1|ʿindu} {3.1|waqt} {4.1|ytaʿāmal} {4.2|maʿak} {5.1|hassa.}
+
+# dwrath_makhleb_sends_minions
+EN: {1.1|Makhleb} {2.1|sends} {3.1|minions} {4.1|to punish you.}
+AR: {1.1|مَخْلِبْ} {2.1|بْيِبْعَتْ} {3.1|أَتْبَاعُهْ} {4.1|يِعَاقْبُوكْ.}
+LA: {1.1|Makhlab} {2.1|byibʿat} {3.1|ʾatbāʿu} {4.1|yiʿāqbūk.}
+
+# dwrath_makhleb_sends_minion
+EN: {1.1|Makhleb} {2.1|sends} {3.1|a minion} {4.1|to punish you.}
+AR: {1.1|مَخْلِبْ} {2.1|بْيِبْعَتْ} {3.1|تَابِعْ} {4.1|يِعَاقِبَكْ.}
+LA: {1.1|Makhlab} {2.1|byibʿat} {3.1|tābiʿ} {4.1|yiʿāqibak.}
+
+# dwrath_makhleb_minions_fail
+EN: {1.1|Makhleb's} {2.1|minions} {3.1|fail} {4.1|to arrive.}
+AR: {2.1|أَتْبَاعْ} {1.1|مَخْلِبْ} {3.1|مَا} {4.1|بْيِوْصَلُوا.}
+LA: {2.1|ʾatbāʿ} {1.1|Makhlab} {3.1|mā} {4.1|byiwṣalu.}
+
+// Yredelemnul
+
+# dwrath_yred_sends_servants
+EN: {1.1|Yredelemnul} {2.1|sends} {3.1|servants} {4.1|to punish you.}
+AR: {1.1|يِرِدِلِمْنُولْ} {2.1|بْيِبْعَتْ} {3.1|خُدَّامُهْ} {4.1|يِعَاقْبُوكْ.}
+LA: {1.1|Yiridilimnūl} {2.1|byibʿat} {3.1|khuddāmu} {4.1|yiʿāqbūk.}
+
+# dwrath_yred_sends_servant
+EN: {1.1|Yredelemnul} {2.1|sends} {3.1|a servant} {4.1|to punish you.}
+AR: {1.1|يِرِدِلِمْنُولْ} {2.1|بْيِبْعَتْ} {3.1|خَادِمْ} {4.1|يِعَاقِبَكْ.}
+LA: {1.1|Yiridilimnūl} {2.1|byibʿat} {3.1|khādim} {4.1|yiʿāqibak.}
+
+# dwrath_yred_servants_fail
+EN: {1.1|Yredelemnul's} {2.1|servants} {3.1|fail} {4.1|to arrive.}
+AR: {2.1|خُدَّامْ} {1.1|يِرِدِلِمْنُولْ} {3.1|مَا} {4.1|بْيِوْصَلُوا.}
+LA: {2.1|khuddām} {1.1|Yiridilimnūl} {3.1|mā} {4.1|byiwṣalu.}
+
+# dwrath_yred_binds_chains
+EN: {1.1|Yredelemnul} {2.1|binds you} {3.1|in chains!}
+AR: {1.1|يِرِدِلِمْنُولْ} {2.1|بْيِكْبِّلَكْ} {3.1|بِالْقُيُودْ!}
+LA: {1.1|Yiridilimnūl} {2.1|byikabbilak} {3.1|bil-quyūd!}
+
+// Trog
+
+# dwrath_trog_tears_strength
+EN: {1.1|Trog} {2.1|tears away} {3.1|your strength} {4.1|and} {4.2|self-control!}
+AR: {1.1|تْرُوغْ} {2.1|بْيَنْزَعْ} {3.1|قُوَّتَكْ} {4.1|وَ} {4.2|سَيْطَرَتَكْ} {4.2|عَلَى} {4.2|نَفْسَكْ!}
+LA: {1.1|Trūgh} {2.1|byinzaʿ} {3.1|quwwatak} {4.1|wa} {4.2|sayṭaratak} {4.2|ʿala} {4.2|nafsak!}
+
+# dwrath_trog_sends_monsters
+EN: {1.1|Trog} {2.1|sends} {3.1|monsters} {4.1|to punish you.}
+AR: {1.1|تْرُوغْ} {2.1|بْيِبْعَتْ} {3.1|وُحُوشْ} {4.1|يِعَاقْبُوكْ.}
+LA: {1.1|Trūgh} {2.1|byibʿat} {3.1|wuḥūsh} {4.1|yiʿāqbūk.}
+
+# dwrath_trog_sends_monster
+EN: {1.1|Trog} {2.1|sends} {3.1|a monster} {4.1|to punish you.}
+AR: {1.1|تْرُوغْ} {2.1|بْيِبْعَتْ} {3.1|وَحْشْ} {4.1|يِعَاقِبَكْ.}
+LA: {1.1|Trūgh} {2.1|byibʿat} {3.1|waḥsh} {4.1|yiʿāqibak.}
+
+# dwrath_trog_no_time
+EN: {1.1|Trog} {2.1|has} {3.1|no time} {4.1|to punish you} {5.1|...} {6.1|now.}
+AR: {1.1|تْرُوغْ} {2.1|مَا} {2.1|عِنْدُهْ} {3.1|وَقْتْ} {4.1|يِعَاقِبَكْ} {5.1|...} {6.1|هَسَّا.}
+LA: {1.1|Trūgh} {2.1|mā} {2.1|ʿindu} {3.1|waqt} {4.1|yiʿāqibak} {5.1|...} {6.1|hassa.}
+
+// Beogh
+
+# dwrath_beogh_throws_implements
+EN: {1.1|Beogh} {2.1|throws} {3.1|implements} {4.1|of} {4.2|electrocution} {5.1|at you.}
+AR: {1.1|بِيُوغْ} {2.1|بْيِرْمِي} {3.1|أَدَوَاتْ} {4.1|صَدْمَةْ} {4.2|كَهْرَبَائِيِّةْ} {5.1|عَلَيْكْ.}
+LA: {1.1|Biyōgh} {2.1|byirmi} {3.1|ʾadawāt} {4.1|ṣadme} {4.2|kahrabāʾiyye} {5.1|ʿalēk.}
+
+# dwrath_beogh_throws_implement
+EN: {1.1|Beogh} {2.1|throws} {3.1|an implement} {4.1|of} {4.2|electrocution} {5.1|at you.}
+AR: {1.1|بِيُوغْ} {2.1|بْيِرْمِي} {3.1|أَدَاةْ} {4.1|صَدْمَةْ} {4.2|كَهْرَبَائِيِّةْ} {5.1|عَلَيْكْ.}
+LA: {1.1|Biyōgh} {2.1|byirmi} {3.1|ʾadāh} {4.1|ṣadme} {4.2|kahrabāʾiyye} {5.1|ʿalēk.}
+
+# dwrath_beogh_army_orcs
+EN: {1.1|Beogh} {2.1|sends forth} {3.1|an army} {4.1|of} {4.2|orcs.}
+AR: {1.1|بِيُوغْ} {2.1|بْيِبْعَتْ} {3.1|جَيْشْ} {4.1|مِنْ} {4.2|الْعُرْجَانْ.}
+LA: {1.1|Biyōgh} {2.1|byibʿat} {3.1|jaysh} {4.1|min} {4.2|il-ʿurjān.}
+
+# dwrath_beogh_gathering
+EN: {1.1|Beogh} {2.1|is still} {3.1|gathering} {4.1|forces} {5.1|against you.}
+AR: {1.1|بِيُوغْ} {2.1|لِسَّا} {3.1|بْيَجْمَعْ} {4.1|قُوَّاتْ} {5.1|عَلَيْكْ.}
+LA: {1.1|Biyōgh} {2.1|lissa} {3.1|byajmaʿ} {4.1|quwwāt} {5.1|ʿalēk.}
+
+// Okawaru
+
+# dwrath_okawaru_sends_forces
+EN: {1.1|Okawaru} {2.1|sends} {3.1|forces} {4.1|against you!}
+AR: {1.1|أُوكَاوَارُو} {2.1|بْيِبْعَتْ} {3.1|قُوَّاتْ} {4.1|عَلَيْكْ!}
+LA: {1.1|ʾŪkāwārū} {2.1|byibʿat} {3.1|quwwāt} {4.1|ʿalēk!}
+
+# dwrath_okawaru_forces_busy
+EN: {1.1|Okawaru's} {2.1|forces} {3.1|are busy} {4.1|with} {5.1|other wars.}
+AR: {2.1|قُوَّاتْ} {1.1|أُوكَاوَارُو} {3.1|مَشْغُولَةْ} {4.1|بِحُرُوبْ} {5.1|تَانْيِةْ.}
+LA: {2.1|quwwāt} {1.1|ʾŪkāwārū} {3.1|mashghūle} {4.1|biḥurūb} {5.1|tānye.}
+
+// Sif Muna
+
+# dwrath_sif_muna_wrath_finds
+EN: {1.1|Sif Muna's} {2.1|wrath} {3.1|finds you.}
+AR: {2.1|غَضَبْ} {1.1|سِيفْ} {1.1|مُونَا} {3.1|بْيِلْحَقَكْ.}
+LA: {2.1|ghaḍab} {1.1|Sīf} {1.1|Mūnā} {3.1|byilḥaʾak.}
+
+// Lugonu
+
+# dwrath_lugonu_wrath_scatters
+EN: {1.1|Lugonu's} {2.1|wrath} {3.1|scatters you!}
+AR: {2.1|غَضَبْ} {1.1|لُوغُونُو} {3.1|بْيُشَتِّتَكْ!}
+LA: {2.1|ghaḍab} {1.1|Lūghūnū} {3.1|byushattitak!}
+
+# dwrath_lugonu_draws_home
+EN: {1.1|Lugonu} {2.1|draws you} {3.1|home!}
+AR: {1.1|لُوغُونُو} {2.1|بْيَسْحَبَكْ} {3.1|لِلْبَيْتْ!}
+LA: {1.1|Lūghūnū} {2.1|byisḥabak} {3.1|lil-bēt!}
+
+# dwrath_lugonu_no_welcome
+EN: {1.1|Lugonu} {2.1|does not} {3.1|welcome} {4.1|meddling.}
+AR: {1.1|لُوغُونُو} {2.1|مَا} {3.1|بْيَقْبَلْ} {4.1|التَّدَخُّلْ.}
+LA: {1.1|Lūghūnū} {2.1|mā} {3.1|byiʾbal} {4.1|it-tadakhkhul.}
+
+// Vehumet
+
+# dwrath_vehumet_no_time
+EN: {1.1|Vehumet} {2.1|has} {3.1|no time} {4.1|to deal} {4.2|with you} {5.1|just now.}
+AR: {1.1|فِيهُومِتْ} {2.1|مَا} {2.1|عِنْدُهْ} {3.1|وَقْتْ} {4.1|يْتَعَامَلْ} {4.2|مَعَكْ} {5.1|هَسَّا.}
+LA: {1.1|Fīhūmit} {2.1|mā} {2.1|ʿindu} {3.1|waqt} {4.1|ytaʿāmal} {4.2|maʿak} {5.1|hassa.}
+
+// Nemelex Xobeh
+
+# dwrath_nemelex_deck_punishment
+EN: {1.1|Nemelex Xobeh} {2.1|makes you} {2.2|draw} {3.1|from} {3.2|the deck} {3.3|of Punishment.}
+AR: {1.1|نِيمِلِكْسْ} {1.1|زُوبِهْ} {2.1|بْيِخَلِّيكْ} {2.2|تِسْحَبْ} {3.1|مِنْ} {3.2|كَاتَةْ} {3.3|الْعِقَابْ.}
+LA: {1.1|Nīmiliks} {1.1|Zūbeh} {2.1|byikhallīk} {2.2|tisḥab} {3.1|min} {3.2|kāte} {3.3|il-ʿiqāb.}
+
+// Dithmenos
+
+# dwrath_dithmenos_weaves_shadows
+EN: {1.1|Dithmenos} {2.1|weaves} {3.1|the shadows} {4.1|around you} {5.1|into} {5.2|monsters.}
+AR: {1.1|دِثْمِينُوسْ} {2.1|بْيِنْسِجْ} {3.1|الظْلَالْ} {4.1|حَوَالَيْكْ} {5.1|لِتَصِيرْ} {5.2|وُحُوشْ.}
+LA: {1.1|Dithmīnūs} {2.1|byinsij} {3.1|iẓ-ẓlāl} {4.1|ḥawālēk} {5.1|li-taṣīr} {5.2|wuḥūsh.}
+
+# dwrath_dithmenos_incite_fail
+EN: {1.1|Dithmenos} {2.1|fails} {3.1|to incite} {4.1|the shadows} {5.1|against you.}
+AR: {1.1|دِثْمِينُوسْ} {2.1|مَا} {2.1|بْيِنْجَحْ} {3.1|يِهَيِّجْ} {4.1|الظْلَالْ} {5.1|عَلَيْكْ.}
+LA: {1.1|Dithmīnūs} {2.1|mā} {2.1|byinjaḥ} {3.1|yihayyij} {4.1|iẓ-ẓlāl} {5.1|ʿalēk.}
+
+# dwrath_dithmenos_turns_shadow
+EN: {1.1|Dithmenos} {2.1|turns} {3.1|your shadow} {4.1|against you.}
+AR: {1.1|دِثْمِينُوسْ} {2.1|بْيِقْلِبْ} {3.1|ظِلَّكْ} {4.1|عَلَيْكْ.}
+LA: {1.1|Dithmīnūs} {2.1|byiqlib} {3.1|ẓillak} {4.1|ʿalēk.}
+
+# dwrath_dithmenos_turn_fail
+EN: {1.1|Dithmenos} {2.1|fails} {3.1|to turn} {4.1|your shadows} {5.1|against you.}
+AR: {1.1|دِثْمِينُوسْ} {2.1|مَا} {2.1|بْيِنْجَحْ} {3.1|يِقْلِبْ} {4.1|ظْلَالَكْ} {5.1|عَلَيْكْ.}
+LA: {1.1|Dithmīnūs} {2.1|mā} {2.1|byinjaḥ} {3.1|yiqlib} {4.1|ẓlālak} {5.1|ʿalēk.}
+
+# dwrath_dithmenos_tears_darkness
+EN: {1.1|Dithmenos} {2.1|tears} {3.1|the darkness} {4.1|away from you.}
+AR: {1.1|دِثْمِينُوسْ} {2.1|بْيِنْزَعْ} {3.1|الْعَتْمَةْ} {4.1|مِنْ} {4.1|حَوَالَيْكْ.}
+LA: {1.1|Dithmīnūs} {2.1|byinzaʿ} {3.1|il-ʿatme} {4.1|min} {4.1|ḥawālēk.}
+
+// Qazlal
+
+# dwrath_qazlal_incites_elements
+EN: {1.1|Qazlal} {2.1|incites} {3.1|the elements} {4.1|against you!}
+AR: {1.1|قَزْلَالْ} {2.1|بْيِهَيِّجْ} {3.1|الْعَنَاصِرْ} {4.1|عَلَيْكْ!}
+LA: {1.1|Qazlāl} {2.1|byihayyij} {3.1|il-ʿanāṣir} {4.1|ʿalēk!}
+
+# dwrath_qazlal_incite_fail
+EN: {1.1|Qazlal} {2.1|fails} {3.1|to incite} {4.1|the elements} {5.1|against you.}
+AR: {1.1|قَزْلَالْ} {2.1|مَا} {2.1|بْيِنْجَحْ} {3.1|يِهَيِّجْ} {4.1|الْعَنَاصِرْ} {5.1|عَلَيْكْ.}
+LA: {1.1|Qazlāl} {2.1|mā} {2.1|byinjaḥ} {3.1|yihayyij} {4.1|il-ʿanāṣir} {5.1|ʿalēk.}
+
+# dwrath_qazlal_strips_protection
+EN: {1.1|Qazlal} {2.1|strips away} {3.1|your elemental} {3.2|protection.}
+AR: {1.1|قَزْلَالْ} {2.1|بْيِنْزَعْ} {3.2|حِمَايَتَكْ} {3.1|الْعُنْصُرِيِّةْ.}
+LA: {1.1|Qazlāl} {2.1|byinzaʿ} {3.2|ḥimāyatak} {3.1|il-ʿunṣuriyye.}
+
+# dwrath_qazlal_thunder
+EN: {1.1|Qazlal} {2.1|causes} {3.1|a mighty} {3.2|clap} {4.1|of thunder!}
+AR: {1.1|قَزْلَالْ} {2.1|بْيِسَبِّبْ} {3.1|عَظِيمَةْ} {3.2|قَصْعَةْ} {4.1|رَعْدْ!}
+LA: {1.1|Qazlāl} {2.1|byisabbib} {3.1|ʿaẓīme} {3.2|qaṣʿe} {4.1|raʿd!}
+
+// Wu Jian
+
+# dwrath_wu_jian_weapons_fail
+EN: {1.1|The Council's} {2.1|divine} {2.2|weapons} {3.1|fail} {4.1|to arrive.}
+AR: {2.2|أَسْلِحَةْ} {1.1|الْمَجْلِسْ} {2.1|الْإِلَهِيِّةْ} {3.1|مَا} {4.1|بْتِوْصَلْ.}
+LA: {2.2|ʾasliḥe} {1.1|il-majlis} {2.1|il-ilāhiyye} {3.1|mā} {4.1|btiwṣal.}
+
+# dwrath_ignis_wrath_fail
+EN: {1.1|Ignis's} {2.1|divine} {2.2|wrath} {3.1|fails} {4.1|to arrive.}
+AR: {2.2|غَضَبْ} {1.1|إِغْنِيسْ} {2.1|الْإِلَهِي} {3.1|مَا} {4.1|بْيِوْصَلْ.}
+LA: {2.2|ghaḍab} {1.1|ʾIghnīs} {2.1|il-ilāhi} {3.1|mā} {4.1|byiwṣal.}
+
+// Uskayaw
+
+# dwrath_uskayaw_audience_solo
+EN: {1.1|Uskayaw} {2.1|prepares} {3.1|the audience} {4.1|for your solo!}
+AR: {1.1|أُوسْكَايَوْ} {2.1|بْيِجَهِّزْ} {3.1|الْجُمْهُورْ} {4.1|لِعَزْفَكْ} {4.1|الْمُنْفَرِدْ!}
+LA: {1.1|ʾŪskāyāw} {2.1|byijahhiz} {3.1|il-jumhūr} {4.1|li-ʿazfak} {4.1|il-munfarid!}
+
+# dwrath_uskayaw_bond_audience
+EN: {1.1|Uskayaw} {2.1|links} {3.1|your audience} {4.1|in an emotional bond!}
+AR: {1.1|أُوسْكَايَوْ} {2.1|بْيِرْبِطْ} {3.1|جُمْهُورَكْ} {4.1|بِرَابِطْ} {4.1|عَاطِفِي!}
+LA: {1.1|ʾŪskāyāw} {2.1|byirbiṭ} {3.1|jumhūrak} {4.1|birābiṭ} {4.1|ʿāṭifi!}
+
+# dwrath_uskayaw_solo
+EN: {1.1|Uskayaw} {2.1|booms out:} {3.1|Time} {4.1|for} {4.2|someone else} {5.1|to take a solo!}
+AR: {1.1|أُوسْكَايَوْ} {2.1|بْيِدَوِّي:} {3.1|صَارْ} {3.1|الدَّوْرْ} {4.1|عَلَى} {4.2|غَيْرَكْ} {5.1|يِنْفَرَدْ!}
+LA: {1.1|ʾŪskāyāw} {2.1|byidawwi:} {3.1|ṣār} {3.1|id-dawr} {4.1|ʿala} {4.2|ghayrak} {5.1|yinfarad!}
+
+# dwrath_uskayaw_dance
+EN: {1.1|Uskayaw} {2.1|booms out:} {3.1|Revellers,} {4.1|it's} {4.2|time} {5.1|to dance!}
+AR: {1.1|أُوسْكَايَوْ} {2.1|بْيِدَوِّي:} {3.0|يَا} {3.1|الْمُحْتَفِلِينْ،} {4.1|صَارْ} {4.2|الْوَقْتْ} {5.1|لِلرَّقْصْ!}
+LA: {1.1|ʾŪskāyāw} {2.1|byidawwi:} {3.0|yā} {3.1|il-muḥtafilīn,} {4.1|ṣār} {4.2|il-waqt} {5.1|lir-raqṣ!}

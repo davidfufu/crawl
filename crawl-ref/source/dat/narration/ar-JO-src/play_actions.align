@@ -1,0 +1,163 @@
+// Gameplay narration from delay.cc, delay.h, items.cc, spl-cast.cc,
+// spl-goditem.cc, item-use.cc, and other player-facing C++ source files.
+// God-prefixed messages in these families go through bounded alternation
+// patterns or are covered in divine_monsters.align / divine_speech.align.
+
+// delay.cc & delay.h — memorisation, transforming, resting, healing
+
+# play_stop_imbue_servitor
+EN: {1.1|You stop} {2.1|imbuing} {3.1|your servitor.}
+AR: {1.1|بْتُوقِّفْ} {2.1|تْحَشِينْ} {3.1|خَادِمَكْ.}
+LA: {1.1|btuwaqqif} {2.1|tḥashīn} {3.1|khādimak.}
+
+# play_finish_imbue_servitor
+EN: {1.1|You finish} {2.1|imbuing} {3.1|your servitor.}
+AR: {1.1|بْتِخَلِّصْ} {2.1|تْحَشِينْ} {3.1|خَادِمَكْ.}
+LA: {1.1|btikhalliṣ} {2.1|tḥashīn} {3.1|khādimak.}
+
+# play_continue_imbue_servitor
+EN: {1.1|You continue} {2.1|imbuing} {3.1|your servitor.}
+AR: {1.1|بْتِكَمِّلْ} {2.1|تْحَشِينْ} {3.1|خَادِمَكْ.}
+LA: {1.1|btikammil} {2.1|tḥashīn} {3.1|khādimak.}
+
+# play_continue_imprinting
+EN: {1.1|You continue} {2.1|imprinting.}
+AR: {1.1|بْتِكَمِّلْ} {2.1|الطِّبَاعَةْ.}
+LA: {1.1|btikammil} {2.1|iṭ-ṭibāʿa.}
+
+# play_hp_restored
+EN: {1.1|HP} {2.1|restored.}
+AR: {1.1|نِقَاطْ} {1.1|الصِّحَّةْ} {2.1|اِسْتَرْجَعَتْ.}
+LA: {1.1|niqāṭ} {1.1|iṣ-ṣiḥḥa} {2.1|istarjaʿat.}
+
+# play_mp_restored
+EN: {1.1|Magic} {2.1|restored.}
+AR: {1.1|نِقَاطْ} {1.1|السِّحِرْ} {2.1|اِسْتَرْجَعَتْ.}
+LA: {1.1|niqāṭ} {1.1|is-siḥir} {2.1|istarjaʿat.}
+
+# play_ancestor_hp_restored
+EN: {1.1|Ancestor} {2.1|HP} {3.1|restored.}
+AR: {1.1|نِقَاطْ} {2.1|صِحَّةْ} {2.1|جَدَّكْ} {3.1|اِسْتَرْجَعَتْ.}
+LA: {1.1|niqāṭ} {2.1|ṣiḥḥet} {2.1|jaddak} {3.1|istarjaʿat.}
+
+// items.cc — item pickup, runes, Orb
+
+# play_cant_pick_up
+EN: {1.1|You can't} {2.1|pick that up.}
+AR: {1.1|مَا} {1.1|بْتِقْدَرْ} {2.1|تِشِيلْ} {2.1|هَادْ.}
+LA: {1.1|mā} {1.1|btiqdar} {2.1|tishīl} {2.1|hād.}
+
+# play_too_many_items
+EN: {1.1|Too many} {2.1|items} {3.1|on this level,} {4.1|not dropping} {5.1|the item.}
+AR: {1.1|أَغْرَاضْ} {2.1|كْثِيرَةْ} {3.1|بِهَالطَّابِقْ،} {4.1|مَا} {4.1|بْنَرْمِي} {5.1|الْغَرَضْ.}
+LA: {1.1|ʾaghrāḍ} {2.1|kthīre} {3.1|bi-hal-ṭābiq,} {4.1|mā} {4.1|bnarmi} {5.1|il-gharaḍ.}
+
+// spl-cast.cc — spell casting
+
+# play_no_susceptible_monsters
+EN: {1.1|You can't see} {2.1|any susceptible} {2.2|monsters} {3.1|within range!}
+AR: {1.1|مَا} {1.1|بْتْشُوفْ} {2.1|أَي} {2.2|وَحْشْ} {2.2|مُتَأَثِّرْ} {3.1|بِالْمَدَى!}
+LA: {1.1|mā} {1.1|btshūf} {2.1|ʾay} {2.2|waḥsh} {2.2|mutaʾaththir} {3.1|bil-mada!}
+
+// spl-goditem.cc — god-item effects
+
+# play_limber
+EN: {1.1|You feel} {2.1|limber!}
+AR: {1.1|بْتِحِسّْ} {2.1|بِمُرُونَةْ!}
+LA: {1.1|btiḥiss} {2.1|bi-murūne!}
+
+# play_no_longer_on_fire
+EN: {1.1|You are no longer} {2.1|on fire.}
+AR: {1.1|مَا} {1.1|بَقِيتْ} {2.1|مَحْرُوقْ.}
+LA: {1.1|mā} {1.1|baqīt} {2.1|maḥrūq.}
+
+# play_magic_unravelling
+EN: {1.1|Your magical} {2.1|effects} {3.1|are unravelling.}
+AR: {1.1|تَأْثِيرَاتَكْ} {2.1|السِّحْرِيِّةْ} {3.1|عَمْ} {3.1|بْتِنْفَكّْ.}
+LA: {1.1|taʾthīrātak} {2.1|is-siḥriyye} {3.1|ʿam} {3.1|btinfakk.}
+
+# play_unholy_light
+EN: {1.1|Something} {2.1|is bathed} {3.1|in an unholy light!}
+AR: {1.1|إِشِي} {2.1|مُنْغَمِسْ} {3.1|بِضَوْ} {3.1|مُدَنِّسْ!}
+LA: {1.1|ishi} {2.1|munghamis} {3.1|bi-ḍaw} {3.1|mudannis!}
+
+# play_necklace_shatters
+EN: {1.1|Your necklace} {2.1|shatters,} {3.1|unleashing} {4.1|a wave} {4.2|of protective} {4.3|dreams!}
+AR: {1.1|قِلَادْتَكْ} {2.1|بْتِنْكَسِرْ،} {3.1|وَ} {3.1|بْتُطْلِقْ} {4.1|مَوْجِة} {4.2|أَحْلَامْ} {4.3|وَاقْيِة!}
+LA: {1.1|qilādtak} {2.1|btinkasir,} {3.1|wa} {3.1|btuṭliq} {4.1|mawje} {4.2|ʾaḥlām} {4.3|wāqiye!}
+
+// item-use.cc — scrolls, potions, inscription
+
+# play_nothing_to_inscribe
+EN: {1.1|You don't have} {2.1|anything} {3.1|to inscribe.}
+AR: {1.1|مَا} {1.1|مَعَكْ} {2.1|أَي} {2.1|إِشِي} {3.1|تِنْقُشُهْ.}
+LA: {1.1|mā} {1.1|maʿak} {2.1|ʾay} {2.1|ishi} {3.1|tinqushu.}
+
+// spl-summoning.cc — summoning god speech
+
+# play_forbids_foul_weapon
+EN: {1.1|Zin} {2.1|forbids you} {3.1|from animating} {4.1|such a foul} {5.1|weapon!}
+AR: {1.1|زِنْ} {2.1|بْيَمْنَعَكْ} {3.1|تِحَرِّكْ} {4.1|سِلَاحْ} {5.1|نَجِسْ!}
+LA: {1.1|Zin} {2.1|byamnaʿak} {3.1|tiḥarrik} {4.1|silāḥ} {5.1|najis!}
+
+# play_no_space_wretched
+EN: {1.1|Yredelemnul} {2.1|has} {3.1|no space} {4.1|to call forth} {5.1|the wretched!}
+AR: {1.1|يِرِدِلِمْنُولْ} {2.1|مَا} {2.1|فِي} {3.1|مَكَانْ} {4.1|يِسْتَدْعِي} {5.1|الْبَائِسِينْ!}
+LA: {1.1|Yiridilimnūl} {2.1|mā} {2.1|fī} {3.1|makān} {4.1|yistadʿi} {5.1|il-bāʾisīn!}
+
+# play_calls_wretches
+EN: {1.1|Yredelemnul} {2.1|calls} {3.1|piteous} {3.2|wretches} {4.1|from the earth!}
+AR: {1.1|يِرِدِلِمْنُولْ} {2.1|بْيِسْتَدْعِي} {3.1|بَائِسِينْ} {3.2|مِسَاكِينْ} {4.1|مِنَ} {4.1|الْأَرْضْ!}
+LA: {1.1|Yiridilimnūl} {2.1|byistadʿi} {3.1|bāʾisīn} {3.2|misākīn} {4.1|mina} {4.1|il-ʾarḍ!}
+
+// quiver.cc — quiver messages
+
+# play_nothing_quivered
+EN: {1.1|Nothing} {2.1|quivered!}
+AR: {1.1|مَا} {1.1|فِي} {2.1|إِشِي} {2.1|بِالْجَعْبَةْ!}
+LA: {1.1|mā} {1.1|fī} {2.1|ishi} {2.1|bil-jaʿbe!}
+
+# play_nothing_to_quiver
+EN: {1.1|You have} {2.1|nothing} {3.1|to quiver.}
+AR: {1.1|مَا} {1.1|مَعَكْ} {2.1|إِشِي} {3.1|تِحُطُّهْ} {3.1|بِالْجَعْبَةْ.}
+LA: {1.1|mā} {1.1|maʿak} {2.1|ishi} {3.1|tiḥuṭṭu} {3.1|bil-jaʿbe.}
+
+// decks.cc — Nemelex deck messages
+
+# play_out_of_cards
+EN: {1.1|You are} {2.1|out of cards!}
+AR: {1.1|خَلَصُوا} {2.1|وَرَقَكْ!}
+LA: {1.1|khalaṣu} {2.1|waraqak!}
+
+# play_one_card_left
+EN: {1.1|There's only} {2.1|one card left!}
+AR: {1.1|ضَلّْ} {2.1|وَرَقَةْ} {2.1|وَحْدَةْ!}
+LA: {1.1|ḍall} {2.1|waraʾe} {2.1|waḥde!}
+
+// spl-book.cc — spell library
+
+# play_impossible_spell
+EN: {1.1|This spell} {2.1|is impossible} {3.1|to cast!}
+AR: {1.1|هَاتَّعْوِيذَةْ} {2.1|مُسْتَحِيلَةْ} {3.1|تِتْعَمَلْ!}
+LA: {1.1|hat-taʿwīdha} {2.1|mustaḥīle} {3.1|titʿamal!}
+
+// mon-clone.cc — soul wrench
+
+# play_soul_wrench
+EN: {1.1|There is} {2.1|a horrible, sudden} {3.1|wrenching} {4.1|feeling} {5.1|in} {6.1|your soul!}
+AR: {1.1|فِي} {4.1|إِحْسَاسْ} {2.1|مُرِيبْ} {2.1|وَمُفَاجِئْ} {3.1|بِالْعَصْرْ} {5.1|بِـ} {6.1|الرُّوحْ!}
+LA: {1.1|fī} {4.1|ʾiḥsās} {2.1|murīb} {2.1|wa-mufājiʾ} {3.1|bil-ʿaṣr} {5.1|bi-} {6.1|ir-rūḥ!}
+
+// mon-abil.cc — Zot gathering
+
+# play_zot_gathering
+EN: {1.1|You feel} {2.1|the power} {2.2|of Zot} {3.1|begin to gather} {4.1|its forces!}
+AR: {1.1|بْتِحِسّْ} {2.1|قُوِّةْ} {2.2|زُوتْ} {3.1|بْتِبْدَا} {3.1|تِجْمَعْ} {4.1|قُوَّاتْهَا!}
+LA: {1.1|btiḥiss} {2.1|quwwet} {2.2|Zūt} {3.1|btibda} {3.1|tijmaʿ} {4.1|quwwāthā!}
+
+// ranged-attack.cc
+
+# play_untethered_space
+EN: {1.1|You become} {2.1|untethered} {3.1|in space!}
+AR: {1.1|بْتِصِيرْ} {2.1|مَفْكُوكْ} {3.1|بِالْفَضَا!}
+LA: {1.1|btiṣīr} {2.1|mafkūk} {3.1|bil-faḍa!}

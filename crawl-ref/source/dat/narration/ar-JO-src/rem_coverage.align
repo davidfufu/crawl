@@ -1,0 +1,262 @@
+// Remaining narration from god-intervention and player-action source files.
+// God-prefixed messages use exact entries with the specific god inline, since
+// each intervention ability belongs to one god and the code context fixes it.
+
+// ── The Shining One ──
+
+# interven_tso_bless_weapon
+EN: {1.1|The Shining One} {2.1|will bless} {3.1|one of your weapons.}
+AR: {1.1|الْمُنَوِّرْ} {2.1|رَحْ} {2.1|يُبَارِكْ} {3.1|وَحْدَة} {3.1|مِنْ} {3.1|أَسْلِحْتَكْ.}
+LA: {1.1|il-mnawwir} {2.1|raḥ} {2.1|yubārik} {3.1|waḥde} {3.1|min} {3.1|ʾasliḥtak.}
+
+# interven_tso_protects
+EN: {1.1|The Shining One} {2.1|protects you} {3.1|from} {3.2|harm!}
+AR: {1.1|الْمُنَوِّرْ} {2.1|بْيِحْمِيكْ} {3.1|مِنَ} {3.2|الضَّرَرْ!}
+LA: {1.1|il-mnawwir} {2.1|byiḥmīk} {3.1|mina} {3.2|iḍ-ḍarar!}
+
+# interven_tso_shields_torment
+EN: {1.1|The Shining One} {2.1|shields you} {3.1|from} {3.2|torment!}
+AR: {1.1|الْمُنَوِّرْ} {2.1|بْيِحْمِيكْ} {3.1|مِنَ} {3.2|الْعَذَابْ!}
+LA: {1.1|il-mnawwir} {2.1|byiḥmīk} {3.1|mina} {3.2|il-ʿadhāb!}
+
+# interven_tso_partial_shield
+EN: {1.1|The Shining One} {2.1|partially} {3.1|shields you} {4.1|from} {4.2|torment!}
+AR: {1.1|الْمُنَوِّرْ} {2.1|جُزْئِيًّا} {3.1|بْيِحْمِيكْ} {4.1|مِنَ} {4.2|الْعَذَابْ!}
+LA: {1.1|il-mnawwir} {2.1|juzʾiyyan} {3.1|byiḥmīk} {4.1|mina} {4.2|il-ʿadhāb!}
+
+// ── Kikubaaqudgha ──
+
+# interven_kiku_bloody
+EN: {1.1|Kikubaaqudgha} {2.1|will bloody} {3.1|one of your weapons} {4.1|with pain.}
+AR: {1.1|كِيكُوبَاكُودْغَا} {2.1|رَحْ} {2.1|يِغَمِّسْ} {3.1|وَحْدَة} {3.1|مِنْ} {3.1|أَسْلِحْتَكْ} {4.1|بِالْوَجَعْ.}
+LA: {1.1|Kīkūbākūdghā} {2.1|raḥ} {2.1|yigham mis} {3.1|waḥde} {3.1|min} {3.1|ʾasliḥtak} {4.1|bil-wajaʿ.}
+
+# interven_kiku_disloyal_death
+EN: {1.1|Kikubaaqudgha} {2.1|does not allow} {3.1|the disloyal} {4.1|to dabble} {5.1|in death!}
+AR: {1.1|كِيكُوبَاكُودْغَا} {2.1|مَا} {2.1|بْيِسْمَحْ} {3.1|لِلْخَايِنِينْ} {4.1|يْعَبُثُوا} {5.1|بِالْمَوْتْ!}
+LA: {1.1|Kīkūbākūdghā} {2.1|mā} {2.1|byismaḥ} {3.1|lil-khāʾinīn} {4.1|yʿabuthū} {5.1|bil-mawt!}
+
+# interven_kiku_protect_miscast
+EN: {1.1|Kikubaaqudgha} {2.1|protects you} {3.1|from} {4.1|your miscast} {5.1|necromantic} {6.1|spell!}
+AR: {1.1|كِيكُوبَاكُودْغَا} {2.1|بْيِحْمِيكْ} {3.1|مِنْ} {4.1|تَعْوِيذْتَكْ} {5.1|الْمَوْتِيِّةْ} {6.1|الْفَاشْلَةْ!}
+LA: {1.1|Kīkūbākūdghā} {2.1|byiḥmīk} {3.1|min} {4.1|taʿwīdhtak} {5.1|il-mawtiyye} {6.1|il-fāshle!}
+
+// ── Lugonu ──
+
+# interven_lugonu_brand
+EN: {1.1|Lugonu} {2.1|will brand} {3.1|one of your weapons} {4.1|with the corruption} {5.1|of the Abyss.}
+AR: {1.1|لُوغُونُو} {2.1|رَحْ} {2.1|يِوْسِمْ} {3.1|وَحْدَة} {3.1|مِنْ} {3.1|أَسْلِحْتَكْ} {4.1|بِفَسَادْ} {5.1|الْهَاوِيَةْ.}
+LA: {1.1|Lūghūnū} {2.1|raḥ} {2.1|yiwsim} {3.1|waḥde} {3.1|min} {3.1|ʾasliḥtak} {4.1|bi-fasād} {5.1|il-hāwiye.}
+
+# interven_lugonu_corruption_hand
+EN: {1.1|Lugonu's} {2.1|Hand of Corruption} {3.1|reaches out!}
+AR: {1.1|يَدّْ} {2.1|فَسَادْ} {1.1|لُوغُونُو} {3.1|بْتِمْتَدّْ!}
+LA: {1.1|yadd} {2.1|fasād} {1.1|Lūghūnū} {3.1|btimtadd!}
+
+// ── Cheibriados ──
+
+# interven_chei_protect_hurry
+EN: {1.1|Cheibriados} {2.1|protects you} {3.1|from} {3.2|inadvertent} {3.3|hurry.}
+AR: {1.1|شِيبْرِيَادُوسْ} {2.1|بْيِحْمِيكْ} {3.1|مِنَ} {3.2|الْعَجَلَةْ} {3.3|الْخَطَأْ.}
+LA: {1.1|Shībriyādūs} {2.1|byiḥmīk} {3.1|mina} {3.2|il-ʿajale} {3.3|il-khaṭaʾ.}
+
+# interven_chei_tells_hurry
+EN: {1.1|Cheibriados} {2.1|tells them} {3.1|not to} {3.2|hurry.}
+AR: {1.1|شِيبْرِيَادُوسْ} {2.1|بْيِحْكِيلْهُمْ} {3.1|لَا} {3.2|يِسْتَعْجِلُوا.}
+LA: {1.1|Shībriyādūs} {2.1|byiḥkīlhum} {3.1|lā} {3.2|yistaʿjilū.}
+
+# interven_chei_forces_slow
+EN: {1.1|Cheibriados} {2.1|forces you} {3.1|to slow down.}
+AR: {1.1|شِيبْرِيَادُوسْ} {2.1|بْيِجْبِرَكْ} {3.1|تِبَطِّئْ.}
+LA: {1.1|Shībriyādūs} {2.1|byijbirak} {3.1|tibaṭṭiʾ.}
+
+# interven_chei_less_interested
+EN: {1.1|Cheibriados} {2.1|seems} {3.1|less interested} {4.1|in you.}
+AR: {1.1|شِيبْرِيَادُوسْ} {2.1|شَكْلُهْ} {3.1|قَلّْ} {3.1|اِهْتِمَامُهْ} {4.1|فِيكْ.}
+LA: {1.1|Shībriyādūs} {2.1|shaklu} {3.1|qall} {3.1|ihtimāmu} {4.1|fīk.}
+
+# interven_chei_prevent_banish
+EN: {1.1|Cheibriados} {2.1|prevents} {3.1|your banishment} {4.1|from} {5.1|the Arena!}
+AR: {1.1|شِيبْرِيَادُوسْ} {2.1|بْيَمْنَعْ} {3.1|نَفْيَكْ} {4.1|مِنَ} {5.1|الْحَلَبَةْ!}
+LA: {1.1|Shībriyādūs} {2.1|byamnaʿ} {3.1|nafyak} {4.1|mina} {5.1|il-ḥalabe!}
+
+// ── Zin ──
+
+# interven_zin_avert_curse
+EN: {1.1|Zin} {2.1|averts} {3.1|the curse.}
+AR: {1.1|زِنْ} {2.1|بْيِمْنَعْ} {3.1|اللَّعْنَةْ.}
+LA: {1.1|Zin} {2.1|byimnaʿ} {3.1|il-laʿne.}
+
+# interven_zin_partial_avert
+EN: {1.1|Zin} {2.1|partially} {3.1|averts} {4.1|the curse.}
+AR: {1.1|زِنْ} {2.1|جُزْئِيًّا} {3.1|بْيِمْنَعْ} {4.1|اللَّعْنَةْ.}
+LA: {1.1|Zin} {2.1|juzʾiyyan} {3.1|byimnaʿ} {4.1|il-laʿne.}
+
+# interven_zin_prevent_attack
+EN: {1.1|Zin} {2.1|prevents} {3.1|your attack.}
+AR: {1.1|زِنْ} {2.1|بْيَمْنَعْ} {3.1|هُجُومَكْ.}
+LA: {1.1|Zin} {2.1|byamnaʿ} {3.1|hujūmak.}
+
+# interven_zin_protect_transform
+EN: {1.1|Zin} {2.1|protects your body} {3.1|from} {3.2|unnatural} {3.3|transformation!}
+AR: {1.1|زِنْ} {2.1|بْيِحْمِي} {2.1|جِسْمَكْ} {3.1|مِنَ} {3.2|التَّحَوُّلْ} {3.3|غَيْرْ} {3.3|الطَّبِيعِيّْ!}
+LA: {1.1|Zin} {2.1|byiḥmi} {2.1|jismak} {3.1|mina} {3.2|it-taḥawwul} {3.3|ghayr} {3.3|it-ṭabīʿiyy!}
+
+# interven_zin_protect_mutation
+EN: {1.1|Zin} {2.1|protects your body} {3.1|from} {3.2|mutation!}
+AR: {1.1|زِنْ} {2.1|بْيِحْمِي} {2.1|جِسْمَكْ} {3.1|مِنَ} {3.2|التَّطْفِيرْ!}
+LA: {1.1|Zin} {2.1|byiḥmi} {2.1|jismak} {3.1|mina} {3.2|it-taṭfīr!}
+
+# interven_zin_refuse_abyss
+EN: {1.1|Zin} {2.1|refuses to let} {3.1|the Abyss} {4.1|claim you} {5.1|during a challenge!}
+AR: {1.1|زِنْ} {2.1|بْيِرْفُضْ} {2.1|يِخَلِّي} {3.1|الْهَاوِيَةْ} {4.1|تِسْتَوْلِي} {4.1|عَلَيْكْ} {5.1|بِتَحَدِّي!}
+LA: {1.1|Zin} {2.1|byirfuḍ} {2.1|yikhalli} {3.1|il-hāwiye} {4.1|tistawli} {4.1|ʿalēk} {5.1|bi-taḥaddi!}
+
+// ── Vehumet ──
+
+# interven_vehumet_disloyal
+EN: {1.1|Vehumet} {2.1|does not allow} {3.1|the disloyal} {4.1|to dabble} {5.1|in destruction!}
+AR: {1.1|فِيهُومِتْ} {2.1|مَا} {2.1|بْيِسْمَحْ} {3.1|لِلْخَايِنِينْ} {4.1|يْعَبُثُوا} {5.1|بِالدَّمَارْ!}
+LA: {1.1|Fīhūmit} {2.1|mā} {2.1|byismaḥ} {3.1|lil-khāʾinīn} {4.1|yʿabuthū} {5.1|bid-damār!}
+
+// ── Beogh ──
+
+# interven_beogh_trial
+EN: {1.1|Beogh} {2.1|booms:} {3.1|This is} {4.1|a trial} {5.1|of mortal prowess.} {6.1|Fight} {7.1|with your own strength!}
+AR: {1.1|بِيُوغْ} {2.1|بْيِدَوِّي:} {3.1|هَادَا} {4.1|اِخْتِبَارْ} {5.1|لِلْقُدْرَةْ} {5.1|الْبَشَرِيِّةْ.} {6.1|قَاتِلْ} {7.1|بِقُوَّتَكْ!}
+LA: {1.1|Biyōgh} {2.1|byidawwi:} {3.1|hādā} {4.1|ikhtibār} {5.1|lil-qudre} {5.1|il-bashariyye.} {6.1|qātil} {7.1|bi-quwwatak!}
+
+// ── Jiyva ──
+
+# interven_jiyva_protect_slime
+EN: {1.1|Jiyva} {2.1|protects your slime} {3.1|from} {3.2|harm.}
+AR: {1.1|جِيفَا} {2.1|بْتِحْمِي} {2.1|وُحُولَكْ} {3.1|مِنَ} {3.2|الضَّرَرْ.}
+LA: {1.1|Jīva} {2.1|btiḥmi} {2.1|wuḥūlak} {3.1|mina} {3.2|iḍ-ḍarar.}
+
+# interven_jiyva_gurgles
+EN: {1.1|Jiyva} {2.1|gurgles} {3.1|merrily.}
+AR: {1.1|جِيفَا} {2.1|بْتِقَرْقِرْ} {3.1|بِمَرَحْ.}
+LA: {1.1|Jīva} {2.1|btiqarqir} {3.1|bi-maraḥ.}
+
+# interven_jiyva_divide
+EN: {1.1|Jiyva} {2.1|says:} {3.1|Divide} {4.1|and} {4.2|consume!}
+AR: {1.1|جِيفَا} {2.1|بْتِحْكِي:} {3.1|اِقْسِمْ} {4.1|وَ} {4.2|اِلْتَهِمْ!}
+LA: {1.1|Jīva} {2.1|btiḥki:} {3.1|iqsim} {4.1|wa} {4.2|iltahim!}
+
+// ── Ashenzari ──
+
+# interven_ash_reveal_shaft
+EN: {1.1|Ashenzari} {2.1|reveals} {3.1|a hidden shaft} {4.1|just before} {5.1|you would have} {6.1|fallen in.}
+AR: {1.1|آشِنْزَارِي} {2.1|بْيِكْشِفْ} {3.1|فُتْحَةْ} {3.1|مَخْفِيِّةْ} {4.1|قَبِلْ} {4.1|مَا} {5.1|كُنْتْ} {5.1|رَحْ} {5.1|تِطِيحْ} {6.1|فِيهَا.}
+LA: {1.1|ʾĀshinzāri} {2.1|byikshif} {3.1|futḥe} {3.1|makhfiyye} {4.1|qabil} {4.1|mā} {5.1|kunt} {5.1|raḥ} {5.1|tiṭīḥ} {6.1|fīhā.}
+
+# interven_ash_reveal_alarm
+EN: {1.1|Ashenzari} {2.1|reveals} {3.1|an alarm trap} {4.1|just before} {5.1|you would have tripped it.}
+AR: {1.1|آشِنْزَارِي} {2.1|بْيِكْشِفْ} {3.1|فَخّْ} {3.1|إِنْذَارْ} {4.1|قَبِلْ} {4.1|مَا} {5.1|كُنْتْ} {5.1|رَحْ} {5.1|تِدُوسُهْ.}
+LA: {1.1|ʾĀshinzāri} {2.1|byikshif} {3.1|fakhkh} {3.1|ʾindhār} {4.1|qabil} {4.1|mā} {5.1|kunt} {5.1|raḥ} {5.1|tidūsu.}
+
+# interven_ash_warn
+EN: {1.1|Ashenzari} {2.1|warns you} {3.1|in time} {4.1|for you} {5.1|to avoid it.}
+AR: {1.1|آشِنْزَارِي} {2.1|بْيِنْذِرَكْ} {3.1|بِالْوَقْتْ} {4.1|عَشَانْ} {5.1|تِجَنِّبُهْ.}
+LA: {1.1|ʾĀshinzāri} {2.1|byindhirak} {3.1|bil-waqt} {4.1|ʿashān} {5.1|tijannibu.}
+
+// ── Xom ──
+
+# interven_xom_weapons
+EN: {1.1|Xom} {2.1|offers you} {3.1|a choice} {4.1|of weapons!}
+AR: {1.1|زُومْ} {2.1|بْيِعْرِضْ} {2.1|عَلَيْكْ} {3.1|اِخْتِيَارْ} {4.1|أَسْلِحَةْ!}
+LA: {1.1|Zūm} {2.1|byiʿriḍ} {2.1|ʿalēk} {3.1|ikhtiyār} {4.1|ʾasliḥe!}
+
+# interven_xom_armour
+EN: {1.1|Xom} {2.1|offers you} {3.1|a choice} {4.1|of armour!}
+AR: {1.1|زُومْ} {2.1|بْيِعْرِضْ} {2.1|عَلَيْكْ} {3.1|اِخْتِيَارْ} {4.1|دُرُوعْ!}
+LA: {1.1|Zūm} {2.1|byiʿriḍ} {2.1|ʿalēk} {3.1|ikhtiyār} {4.1|durūʿ!}
+
+// ── Nemelex Xobeh ──
+
+# interven_nemelex_petition
+EN: {1.1|Nemelex Xobeh} {2.1|petitions} {3.1|for your drink} {4.1|to fail.}
+AR: {1.1|نِيمِلِكْسْ} {1.1|زُوبِهْ} {2.1|بْيِتْوَسَّلْ} {3.1|إِنَّ} {3.1|شَرَابَكْ} {4.1|يَفْشَلْ.}
+LA: {1.1|Nīmiliks} {1.1|Zūbeh} {2.1|byitwassal} {3.1|ʾinna} {3.1|sharābak} {4.1|yafshal.}
+
+// ── Player-facing exact narration ──
+
+# play_sudden_abyss
+EN: {1.1|You are suddenly pulled into} {2.1|a different} {3.1|region} {4.1|of the Abyss!}
+AR: {1.1|فَجْأَةً} {1.1|اِنْسَحَبْتْ} {2.1|تَانْيِة} {3.1|لِمِنْطَقَةْ} {4.1|مِنَ} {4.1|الْهَاوِيَةْ!}
+LA: {1.1|fajʾatan} {1.1|insaḥabt} {2.1|tānye} {3.1|li-minṭaqe} {4.1|mina} {4.1|il-hāwiye!}
+
+# play_no_room_gizmo
+EN: {1.1|You don't have} {2.1|room} {3.1|to hold} {4.1|a gizmo!} {5.1|Drop something first.}
+AR: {1.1|مَا} {1.1|عِنْدَكْ} {2.1|مَكَانْ} {3.1|تِحْمِلْ} {4.1|غَرَضْ!} {5.1|اِرْمِي} {5.1|إِشِي} {5.1|أَوَّلْ.}
+LA: {1.1|mā} {1.1|ʿindak} {2.1|makān} {3.1|tiḥmil} {4.1|gharaḍ!} {5.1|irmi} {5.1|ishi} {5.1|ʾawwal.}
+
+# play_feel_devious
+EN: {1.1|You feel} {2.1|devious.}
+AR: {1.1|بْتِحِسّْ} {2.1|بِمَكْرْ.}
+LA: {1.1|btiḥiss} {2.1|bi-makr.}
+
+# play_winds_quicken
+EN: {1.1|The winds} {2.1|around you} {3.1|quicken.}
+AR: {1.1|الرِّيَاحْ} {2.1|حَوَالَيْكْ} {3.1|بْتِسْرِعْ.}
+LA: {1.1|ir-riyāḥ} {2.1|ḥawālēk} {3.1|btisriʿ.}
+
+# play_continue_memorising
+EN: {1.1|You continue} {2.1|memorising.}
+AR: {1.1|بْتِكَمِّلْ} {2.1|الْحِفْظْ.}
+LA: {1.1|btikammil} {2.1|il-ḥifẓ.}
+
+# play_continue_meditating
+EN: {1.1|You continue} {2.1|meditating on} {3.1|the rock.}
+AR: {1.1|بْتِكَمِّلْ} {2.1|التَّأَمُّلْ} {3.1|بِالصَّخْرَةْ.}
+LA: {1.1|btikammil} {2.1|it-taʾammul} {3.1|biṣ-ṣakhre.}
+
+# play_continue_digging
+EN: {1.1|You continue} {2.1|digging} {3.1|a shaft.}
+AR: {1.1|بْتِكَمِّلْ} {2.1|الْحَفْرْ} {3.1|لِمَنْخَرْ.}
+LA: {1.1|btikammil} {2.1|il-ḥafr} {3.1|li-mankhar.}
+
+# play_no_such_object
+EN: {1.1|You don't have} {2.1|any} {2.2|such object.}
+AR: {1.1|مَا} {1.1|عِنْدَكْ} {2.1|هَيكْ} {2.2|غَرَضْ.}
+LA: {1.1|mā} {1.1|ʿindak} {2.1|hēk} {2.2|gharaḍ.}
+
+# play_wrong_kind_item
+EN: {1.1|That's the wrong kind of item!}
+AR: {1.1|هَادَا} {1.1|الْغَرَضْ} {1.1|غَلَطْ!}
+LA: {1.1|hādā} {1.1|il-gharaḍ} {1.1|ghalaṭ!}
+
+# play_stop_travelling
+EN: {1.1|It's been too long!} {2.1|Stop} {3.1|travelling.}
+AR: {1.1|صَارَلَكْ} {1.1|زَمَانْ!} {2.1|بَطِّلْ} {3.1|سَفَرْ.}
+LA: {1.1|ṣārlak} {1.1|zamān!} {2.1|baṭṭil} {3.1|safar.}
+
+# play_no_library
+EN: {1.1|You need no} {2.1|library} {3.1|to learn spells.}
+AR: {1.1|مَا} {1.1|بْتِحْتَاجْ} {2.1|مَكْتَبَةْ} {3.1|عَشَانْ} {3.1|تِتْعَلَّمْ} {3.1|تَعَاوِيذْ.}
+LA: {1.1|mā} {1.1|btiḥtāj} {2.1|maktabe} {3.1|ʿashān} {3.1|titʿallam} {3.1|taʿāwīdh.}
+
+# play_library_no_spells
+EN: {1.1|Your library} {2.1|has} {3.1|no spells.}
+AR: {1.1|مَكْتَبْتَكْ} {2.1|مَا} {2.1|فِيهَا} {3.1|تَعَاوِيذْ.}
+LA: {1.1|maktabtak} {2.1|mā} {2.1|fīhā} {3.1|taʿāwīdh.}
+
+# play_rewind_bee_target
+EN: {1.1|You need} {2.1|a visible target} {3.1|to rewind} {4.1|your bee!}
+AR: {1.1|بْتِحْتَاجْ} {2.1|هَدَفْ} {2.1|مَرْئِي} {3.1|تِرْجِعْ} {4.1|نَحْلْتَكْ!}
+LA: {1.1|btiḥtāj} {2.1|hadaf} {2.1|marʾi} {3.1|tirjiʿ} {4.1|naḥltak!}
+
+# play_announce_presence
+EN: {1.1|You announce} {2.1|your regal} {3.1|presence} {4.1|to all} {5.1|who would look} {6.1|upon you.}
+AR: {1.1|بْتُعْلِنْ} {2.1|وُجُودَكْ} {3.1|الْمَلَكِيّْ} {4.1|لِكُلّْ} {5.1|اللِّي} {5.1|بْيِتْطَلَّعْ} {6.1|عَلَيْكْ.}
+LA: {1.1|btuʿlin} {2.1|wujūdak} {3.1|il-malakiyy} {4.1|li-kull} {5.1|illi} {5.1|byiṭṭallaʿ} {6.1|ʿalēk.}
+
+# play_nothing_fire
+EN: {1.1|You have} {2.1|nothing} {3.1|you can fire} {4.1|or use} {5.1|right now.}
+AR: {1.1|مَا} {1.1|مَعَكْ} {2.1|إِشِي} {3.1|تِضْرِبُهْ} {4.1|أَو} {4.1|تِسْتَعْمِلُهْ} {5.1|هَسَّا.}
+LA: {1.1|mā} {1.1|maʿak} {2.1|ishi} {3.1|tiḍribu} {4.1|ʾaw} {4.1|tistaʿmilu} {5.1|hassa.}
+
+# play_clearing_quiver
+EN: {1.1|Clearing} {2.1|quiver.}
+AR: {1.1|بِنَظِّفْ} {2.1|الْجَعْبَةْ.}
+LA: {1.1|binaẓẓif} {2.1|il-jaʿbe.}

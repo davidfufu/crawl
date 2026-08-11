@@ -1,0 +1,293 @@
+// Divine speech, conduct, ability, gift, and companion narration from
+// religion.cc, god-abil.cc, god-conduct.cc, god-passive.cc, god-prayer.cc,
+// and god-companions.cc.
+//
+// Messages emitted through simple_god_message() prefix the speaker's runtime
+// god name, so every entry that can be spoken by more than one god uses a
+// bounded alternation pattern matching the closed set of runtime god_speaker()
+// names. The captured name resolves through divine.terms.
+// Fixed-god and player-facing messages are exact entries with the god's name
+// inline, matching the divine_wrath.align style.
+//
+// Excluded: prompts ("Purchase which effect?", "Fund which merchant?"),
+// diagnostics ("Cancelling ... due to HUP"), and wizard text.
+
+// religion.cc — gift and effect speech
+
+# dspeech_cards
+PATTERN: ^(Ashenzari|Beogh|Cheibriados|Dithmenos|Elyvilon|Fedhas|Gozag|Hepliaklqana|Ignis|Jiyva|Kikubaaqudgha|Lugonu|Makhleb|Nemelex Xobeh|Okawaru|Pakellas|Qazlal|Ru|Sif Muna|The Council|The Shining One|Trog|Uskayaw|Vehumet|Xom|Yredelemnul|Zin) deals you some cards!$
+KEY:
+EN: {1.1|{1}} {2.1|deals you} {2.2|some cards!}
+AR: {1.1|{1}} {2.1|بْيِوَزِّعْ} {2.1|عَلَيْكْ} {2.2|وَرَقْ!}
+LA: {1.1|{1}} {2.1|byiwazziʿ} {2.1|ʿalēk} {2.2|waraq!}
+
+# dspeech_alters_body
+PATTERN: ^(Ashenzari|Beogh|Cheibriados|Dithmenos|Elyvilon|Fedhas|Gozag|Hepliaklqana|Ignis|Jiyva|Kikubaaqudgha|Lugonu|Makhleb|Nemelex Xobeh|Okawaru|Pakellas|Qazlal|Ru|Sif Muna|The Council|The Shining One|Trog|Uskayaw|Vehumet|Xom|Yredelemnul|Zin) alters your body\.$
+KEY:
+EN: {1.1|{1}} {2.1|alters} {3.1|your body.}
+AR: {1.1|{1}} {2.1|بْيِغَيِّرْ} {3.1|جِسْمَكْ.}
+LA: {1.1|{1}} {2.1|byighayyir} {3.1|jismak.}
+
+# dspeech_grant_throwing
+PATTERN: ^(Ashenzari|Beogh|Cheibriados|Dithmenos|Elyvilon|Fedhas|Gozag|Hepliaklqana|Ignis|Jiyva|Kikubaaqudgha|Lugonu|Makhleb|Nemelex Xobeh|Okawaru|Pakellas|Qazlal|Ru|Sif Muna|The Council|The Shining One|Trog|Uskayaw|Vehumet|Xom|Yredelemnul|Zin) grants you throwing weapons!$
+KEY:
+EN: {1.1|{1}} {2.1|grants you} {3.1|throwing weapons!}
+AR: {1.1|{1}} {2.1|بْيَعْطِيكْ} {3.1|أَسْلِحَةْ} {3.1|رَمْيْ!}
+LA: {1.1|{1}} {2.1|byiʿṭīk} {3.1|ʾasliḥe} {3.1|ramy!}
+
+# dspeech_grant_weapon
+PATTERN: ^(Ashenzari|Beogh|Cheibriados|Dithmenos|Elyvilon|Fedhas|Gozag|Hepliaklqana|Ignis|Jiyva|Kikubaaqudgha|Lugonu|Makhleb|Nemelex Xobeh|Okawaru|Pakellas|Qazlal|Ru|Sif Muna|The Council|The Shining One|Trog|Uskayaw|Vehumet|Xom|Yredelemnul|Zin) grants you a weapon!$
+KEY:
+EN: {1.1|{1}} {2.1|grants you} {3.1|a weapon!}
+AR: {1.1|{1}} {2.1|بْيَعْطِيكْ} {3.1|سِلَاحْ!}
+LA: {1.1|{1}} {2.1|byiʿṭīk} {3.1|silāḥ!}
+
+# dspeech_grant_bugs
+PATTERN: ^(Ashenzari|Beogh|Cheibriados|Dithmenos|Elyvilon|Fedhas|Gozag|Hepliaklqana|Ignis|Jiyva|Kikubaaqudgha|Lugonu|Makhleb|Nemelex Xobeh|Okawaru|Pakellas|Qazlal|Ru|Sif Muna|The Council|The Shining One|Trog|Uskayaw|Vehumet|Xom|Yredelemnul|Zin) grants you bugs!$
+KEY:
+EN: {1.1|{1}} {2.1|grants you} {3.1|bugs!}
+AR: {1.1|{1}} {2.1|بْيَعْطِيكْ} {3.1|حَشَرَاتْ!}
+LA: {1.1|{1}} {2.1|byiʿṭīk} {3.1|ḥasharāt!}
+
+# dspeech_grant_gift
+PATTERN: ^(Ashenzari|Beogh|Cheibriados|Dithmenos|Elyvilon|Fedhas|Gozag|Hepliaklqana|Ignis|Jiyva|Kikubaaqudgha|Lugonu|Makhleb|Nemelex Xobeh|Okawaru|Pakellas|Qazlal|Ru|Sif Muna|The Council|The Shining One|Trog|Uskayaw|Vehumet|Xom|Yredelemnul|Zin) grants you a gift!$
+KEY:
+EN: {1.1|{1}} {2.1|grants you} {3.1|a gift!}
+AR: {1.1|{1}} {2.1|بْيَعْطِيكْ} {3.1|هَدِيَّةْ!}
+LA: {1.1|{1}} {2.1|byiʿṭīk} {3.1|hadiyye!}
+
+# dspeech_no_new_spells
+PATTERN: ^(Ashenzari|Beogh|Cheibriados|Dithmenos|Elyvilon|Fedhas|Gozag|Hepliaklqana|Ignis|Jiyva|Kikubaaqudgha|Lugonu|Makhleb|Nemelex Xobeh|Okawaru|Pakellas|Qazlal|Ru|Sif Muna|The Council|The Shining One|Trog|Uskayaw|Vehumet|Xom|Yredelemnul|Zin) has no new spells for you at this time\.$
+KEY:
+EN: {1.1|{1}} {2.1|has} {3.1|no new spells} {4.1|for you} {5.1|at this time.}
+AR: {1.1|{1}} {2.1|مَا} {2.1|عِنْدُهْ} {3.1|تَعَاوِيذْ} {3.1|جْدِيدَةْ} {4.1|إِلَكْ} {5.1|هَلَّقْ.}
+LA: {1.1|{1}} {2.1|mā} {2.1|ʿindu} {3.1|taʿāwīdh} {3.1|jdīde} {4.1|ʾilak} {5.1|hallaʾ.}
+
+# dspeech_accel_regen
+PATTERN: ^(Ashenzari|Beogh|Cheibriados|Dithmenos|Elyvilon|Fedhas|Gozag|Hepliaklqana|Ignis|Jiyva|Kikubaaqudgha|Lugonu|Makhleb|Nemelex Xobeh|Okawaru|Pakellas|Qazlal|Ru|Sif Muna|The Council|The Shining One|Trog|Uskayaw|Vehumet|Xom|Yredelemnul|Zin) begins accelerating your health and magic regeneration\.$
+KEY:
+EN: {1.1|{1}} {2.1|begins accelerating} {3.1|your health} {4.1|and} {4.2|magic} {4.3|regeneration.}
+AR: {1.1|{1}} {2.1|بْيِبْدَا} {2.1|يِسْرَعْ} {3.1|شِفَاكْ} {4.1|وَ} {4.2|سِحِرْ} {4.3|بْيِتْجَدَّدْ.}
+LA: {1.1|{1}} {2.1|byibda} {2.1|yisraʿ} {3.1|shifāk} {4.1|wa} {4.2|siḥir} {4.3|byitjaddad.}
+
+# dspeech_unseal_slime
+PATTERN: ^(Ashenzari|Beogh|Cheibriados|Dithmenos|Elyvilon|Fedhas|Gozag|Hepliaklqana|Ignis|Jiyva|Kikubaaqudgha|Lugonu|Makhleb|Nemelex Xobeh|Okawaru|Pakellas|Qazlal|Ru|Sif Muna|The Council|The Shining One|Trog|Uskayaw|Vehumet|Xom|Yredelemnul|Zin) will now unseal the treasures of the Slime Pits\.$
+KEY:
+EN: {1.1|{1}} {2.1|will now} {3.1|unseal} {4.1|the treasures} {5.1|of the Slime Pits.}
+AR: {1.1|{1}} {2.1|هَسَّا} {2.1|رَحْ} {3.1|يِفْتَحْ} {4.1|كُنُوزْ} {5.1|حُفَرْ} {5.1|الْوُحُولْ.}
+LA: {1.1|{1}} {2.1|hassa} {2.1|raḥ} {3.1|yiftaḥ} {4.1|kunūz} {5.1|ḥufar} {5.1|il-wuḥūl.}
+
+# dspeech_slime_revoked
+EN: {1.1|Jiyva's} {2.1|gift} {3.1|of slime} {4.1|is revoked.}
+AR: {2.1|هَدِيَّةْ} {1.1|جِيفَا} {3.1|الْوُحُولْ} {4.1|بْتِتْلَغَّى.}
+LA: {2.1|hadiyye} {1.1|Jīva} {3.1|il-wuḥūl} {4.1|btitlaggha.}
+
+# dspeech_vengeful_fury
+EN: {1.1|Ignis} {2.1|blazes} {3.1|with a vengeful fury!}
+AR: {1.1|إِغْنِيسْ} {2.1|بْيِلْتَهِبْ} {3.1|بِغَضَبْ} {3.1|مُنْتَقِمْ!}
+LA: {1.1|ʾIghnīs} {2.1|byiltahib} {3.1|bi-ghaḍab} {3.1|muntaqim!}
+
+# dspeech_traitor_kin
+EN: {1.1|Beogh's} {2.1|voice} {3.1|booms out:} {4.1|Traitor} {5.1|to your kin!}
+AR: {2.1|صَوْتْ} {1.1|بِيُوغْ} {3.1|بْيِدَوِّي:} {4.0|يَا} {4.1|خَائِنْ} {5.1|لِأَهْلَكْ!}
+LA: {2.1|ṣawt} {1.1|Biyōgh} {3.1|byidawwi:} {4.0|yā} {4.1|khāʾin} {5.1|li-ʾahlak!}
+
+# dspeech_ancestor_life
+EN: {1.1|You may} {2.1|now} {3.1|remember} {4.1|your ancestor's} {5.1|life.}
+AR: {1.1|صَارْ} {1.1|يِمْكِنْ} {2.1|هَسَّا} {3.1|تَذْكُرْ} {4.1|جَدَّكْ} {5.1|حَيَاتُهْ.}
+LA: {1.1|ṣār} {1.1|yimkin} {2.1|hassa} {3.1|tadhkur} {4.1|jaddak} {5.1|ḥayātu.}
+
+# dspeech_stores_close
+EN: {1.1|Your funded stores} {2.1|close,} {3.1|unable} {4.1|to pay} {5.1|their debts} {6.1|without} {6.2|your funds.}
+AR: {1.1|مَحَلَّاتَكْ} {1.1|الْمُمَوَّلَةْ} {2.1|بْتِقْفِلْ،} {3.1|مَا} {3.1|بْتِقْدَرْ} {4.1|تِدْفَعْ} {5.1|دُيُونْهَا} {6.1|بْدُونْ} {6.2|مَصَارِيكْ.}
+LA: {1.1|maḥallātak} {1.1|il-mumawwale} {2.1|btiqfil,} {3.1|mā} {3.1|btiqdar} {4.1|tidfaʿ} {5.1|duyūnha} {6.1|bdūn} {6.2|maṣārīk.}
+
+# dspeech_continues_slow
+EN: {1.1|Cheibriados} {2.1|continues} {3.1|to slow} {4.1|your movements.}
+AR: {1.1|شِيبْرِيَادُوسْ} {2.1|بْيِظَلّْ} {3.1|يِبَطِّئْ} {4.1|حَرَكَاتَكْ.}
+LA: {1.1|Shībriyādūs} {2.1|byiẓall} {3.1|yibaṭṭiʾ} {4.1|ḥarakātak.}
+
+# dspeech_burns_fire_resist
+EN: {1.1|Ignis} {2.1|burns away} {3.1|your resistance} {4.1|to fire.}
+AR: {1.1|إِغْنِيسْ} {2.1|بْيِحْرِقْ} {3.1|مَنَاعَتَكْ} {4.1|ضِدّْ} {4.1|النَّارْ.}
+LA: {1.1|ʾIghnīs} {2.1|byiḥriq} {3.1|manāʿatak} {4.1|ḍidd} {4.1|in-nār.}
+
+# dspeech_waives_fee
+EN: {1.1|Gozag} {2.1|waives} {3.1|the service fee.}
+AR: {1.1|غُوزَاغْ} {2.1|بْيِسَامِحْ} {3.1|بِرْسُومْ} {3.1|الْخِدْمَةْ.}
+LA: {1.1|Ghūzāgh} {2.1|byisāmiḥ} {3.1|bi-rusūm} {3.1|il-khidme.}
+
+# dspeech_supports_attrs
+EN: {1.1|Cheibriados} {2.1|begins} {3.1|to support} {4.1|your attributes} {5.1|as} {5.2|your movement} {6.1|slows.}
+AR: {1.1|شِيبْرِيَادُوسْ} {2.1|بْيِبْدَا} {3.1|يِدْعَمْ} {4.1|قُوَاكْ} {5.1|لَمَّا} {5.2|حَرَكَتَكْ} {6.1|بْتِبْطَأْ.}
+LA: {1.1|Shībriyādūs} {2.1|byibda} {3.1|yidʿam} {4.1|quwwāk} {5.1|lammā} {5.2|ḥarakatak} {6.1|btibṭaʾ.}
+
+# dspeech_refuses_forgive
+EN: {1.1|Cheibriados} {2.1|refuses} {3.1|to forgive you} {4.1|so easily!}
+AR: {1.1|شِيبْرِيَادُوسْ} {2.1|بْيِرْفُضْ} {3.1|يْسَامِحَكْ} {4.1|بِهَالْبَسَاطَةْ!}
+LA: {1.1|Shībriyādūs} {2.1|byirfuḍ} {3.1|yisāmiḥak} {4.1|bi-hal-basāṭe!}
+
+# dspeech_no_faith
+EN: {1.1|...but} {2.1|the rich} {3.1|have} {4.1|no need} {5.1|for faith.}
+AR: {1.1|...لَكِنْ} {2.1|الْأَغْنِيَا} {3.1|مَا} {3.1|عِنْدُهُمْ} {4.1|حَاجَةْ} {5.1|لِلْإِيمَانْ.}
+LA: {1.1|...lākin} {2.1|il-ʾaghniyā} {3.1|mā} {3.1|ʿinduhum} {4.1|ḥāje} {5.1|lil-ʾīmān.}
+
+# dspeech_xom_watching
+EN: {1.1|...but} {2.1|you know} {3.1|Xom} {4.1|will still} {5.1|be watching.}
+AR: {1.1|...لَكِنْ} {2.1|بْتِعْرِفْ} {3.1|زُومْ} {4.1|رَحْ} {4.1|يِضَلّْ} {5.1|نَاظِرْ.}
+LA: {1.1|...lākin} {2.1|btiʿrif} {3.1|Zūm} {4.1|raḥ} {4.1|yiẓall} {5.1|nāẓir.}
+
+# dspeech_distant
+EN: {1.1|...but} {2.1|the divine} {3.1|are already} {4.1|as distant} {5.1|as possible.}
+AR: {1.1|...لَكِنْ} {2.1|الْآلِهَةْ} {3.1|صَارُوا} {3.1|مِن} {3.1|هَسَّا} {4.1|أَبْعَدْ} {5.1|مَا} {5.1|بْيِمْكِنْ.}
+LA: {1.1|...lākin} {2.1|il-ʾālihe} {3.1|ṣāru} {3.1|min} {3.1|hassa} {4.1|ʾabʿad} {5.1|mā} {5.1|byimkin.}
+
+// god-abil.cc — ability speech
+
+# dspeech_use_gift_wisely
+EN: {1.1|The Shining One} {2.1|booms:} {3.1|Use} {4.1|this gift} {5.1|wisely!}
+AR: {1.1|الْمُنَوِّرْ} {2.1|بْيِدَوِّي:} {3.1|اِسْتَعْمِلْ} {4.1|هَالْهَدِيَّةْ} {5.1|بِحِكْمَةْ!}
+LA: {1.1|il-mnawwir} {2.1|byidawwi:} {3.1|istaʿmil} {4.1|hal-hadiyye} {5.1|bi-ḥikme!}
+
+# dspeech_generosity_lacking
+EN: {1.1|Gozag} {2.1|finds} {3.1|your generosity} {4.1|lacking.}
+AR: {1.1|غُوزَاغْ} {2.1|بْيِشُوفْ} {3.1|كَرَمَكْ} {4.1|نَاقِصْ.}
+LA: {1.1|Ghūzāgh} {2.1|byishūf} {3.1|karamak} {4.1|nāqiṣ.}
+
+# dspeech_divine_stamina
+EN: {1.1|Zin} {2.1|grants you} {3.1|divine} {3.2|stamina.}
+AR: {1.1|زِنْ} {2.1|بْيَعْطِيكْ} {3.1|جَلَدْ} {3.2|إِلَهِي.}
+LA: {1.1|Zin} {2.1|byiʿṭīk} {3.1|jalad} {3.2|ʾilāhi.}
+
+# dspeech_skin_stops
+EN: {1.1|Your skin} {2.1|stops} {3.1|crawling.}
+AR: {1.1|جِلْدَكْ} {2.1|بْيُوقِّفْ} {3.1|يِدِبّْ.}
+LA: {1.1|jildak} {2.1|byuwaqqif} {3.1|yidibb.}
+
+# dspeech_no_more_spells
+EN: {1.1|Sif Muna} {2.1|has} {3.1|no more spells} {4.1|that you can} {5.1|make use of!}
+AR: {1.1|سِيفْ} {1.1|مُونَا} {2.1|مَا} {2.1|عِنْدُهَا} {3.1|كَمَانْ} {3.1|تَعَاوِيذْ} {4.1|تِسْتَفِيدْ} {5.1|مِنْهَا!}
+LA: {1.1|Sīf} {1.1|Mūnā} {2.1|mā} {2.1|ʿinduhā} {3.1|kamān} {3.1|taʿāwīdh} {4.1|tastafīd} {5.1|minhā!}
+
+# dspeech_forbidden_knowledge
+EN: {1.1|Sif Muna} {2.1|grants you} {3.1|forbidden} {3.2|knowledge!}
+AR: {1.1|سِيفْ} {1.1|مُونَا} {2.1|بْيَعْطِيكْ} {3.1|مَعْرِفَةْ} {3.2|مَمْنُوعَةْ!}
+LA: {1.1|Sīf} {1.1|Mūnā} {2.1|byiʿṭīk} {3.1|maʿrife} {3.2|mamnūʿe!}
+
+# dspeech_withdraws_vision
+EN: {1.1|Ashenzari} {2.1|withdraws} {3.1|the vision} {4.1|and} {4.2|curse.}
+AR: {1.1|آشِنْزَارِي} {2.1|بْيَرْجَعْ} {3.1|الرُّؤْيَةْ} {4.1|وَ} {4.2|اللَّعْنَةْ.}
+LA: {1.1|ʾĀshinzāri} {2.1|byirjaʿ} {3.1|ir-ruʾye} {4.1|wa} {4.2|il-laʿne.}
+
+# dspeech_ready_sacrifice
+EN: {1.1|Ru} {2.1|believes} {3.1|you are ready} {4.1|to make} {5.1|a new sacrifice.}
+AR: {1.1|رُو} {2.1|بْيَحْسِبْ} {3.1|إِنَّكْ} {3.1|جَاهِزْ} {4.1|تَقْدِّمْ} {5.1|قُرْبَانْ} {5.1|جْدِيدْ.}
+LA: {1.1|Rū} {2.1|byiḥsib} {3.1|innak} {3.1|jāziz} {4.1|tiqaddim} {5.1|qurbān} {5.1|jdīd.}
+
+# dspeech_awakening_complete
+EN: {1.1|Ru} {2.1|indicates} {3.1|that} {3.2|your awakening} {4.1|is complete.}
+AR: {1.1|رُو} {2.1|بْيِبَيِّنْ} {3.1|إِنُّهْ} {3.2|صَحْوَتِكْ} {4.1|خَلَصَتْ.}
+LA: {1.1|Rū} {2.1|byibayyin} {3.1|innu} {3.2|ṣaḥwtik} {4.1|khalaṣat.}
+
+# dspeech_evaluate_readiness
+EN: {1.1|Ru} {2.1|will take} {3.1|longer} {4.1|to evaluate} {5.1|your readiness.}
+AR: {1.1|رُو} {2.1|رَحْ} {2.1|يِسْتَغْرِقْ} {3.1|وَقْتْ} {3.1|أَكْتَرْ} {4.1|يِقَيِّمْ} {5.1|جَاهِزِيَّتَكْ.}
+LA: {1.1|Rū} {2.1|raḥ} {2.1|yistaghriq} {3.1|waqt} {3.1|ʾaktar} {4.1|yiqayyim} {5.1|jāhiziyyatak.}
+
+# dspeech_flay_bleed
+EN: {1.1|Makhleb} {2.1|says:} {3.1|Flay} {4.1|and} {4.2|bleed} {5.1|and} {5.2|purify yourself,} {6.1|if} {6.2|you wish} {7.1|to be found} {7.2|worthy} {8.1|of} {8.2|leaving} {8.3|this} {8.4|place!}
+AR: {1.1|مَخْلِبْ} {2.1|بْيِحْكِي:} {3.1|اِسْلَخْ} {4.1|وَ} {4.2|انْزِفْ} {5.1|وَ} {5.2|تَطَهَّرْ} {6.1|إِذَا} {6.2|بْتِتْمَنَّى} {7.1|تِتْلَقَّى} {7.2|مُسْتَحِقّْ} {8.1|إِنَّكْ} {8.2|تَطْلَعْ} {8.3|مِنْ} {8.4|هُونْ!}
+LA: {1.1|Makhlab} {2.1|byiḥki:} {3.1|islakh} {4.1|wa} {4.2|inzif} {5.1|wa} {5.2|taṭahhar} {6.1|ʾidhā} {6.2|btitmanna} {7.1|titlaqqa} {7.2|mustaḥiqq} {8.1|innak} {8.2|taṭlaʿ} {8.3|min} {8.4|hūn!}
+
+# dspeech_slaughter_victims
+EN: {1.1|(Slaughtering} {2.1|mortal victims} {3.1|(and} {3.2|sometimes} {3.3|even} {3.4|demons)} {4.1|will} {4.2|eventually} {5.1|satisfy} {5.2|Makhleb} {6.1|and} {6.2|create} {7.1|an exit.)}
+AR: {1.1|(ذَبْحْ} {2.1|ضَحَايَا} {2.1|بَشَرِيِّةْ} {3.1|(وَ} {3.2|أَحْيَانًا} {3.3|حَتَّى} {3.4|شَيَاطِينْ)} {4.1|رَحْ} {4.2|فِي} {4.2|النِّهَايَةْ} {5.1|يِرْضِي} {5.2|مَخْلِبْ} {6.1|وَ} {6.2|يِخَلِّقْ} {7.1|مَخْرَجْ.)}
+LA: {1.1|(dhabḥ} {2.1|ḍaḥāyā} {2.1|bashariyye} {3.1|(wa} {3.2|ʾaḥyānan} {3.3|ḥattā} {3.4|shayāṭīn)} {4.1|raḥ} {4.2|fī} {4.2|in-nihāye} {5.1|yirḍi} {5.2|Makhlab} {6.1|wa} {6.2|yikhalliq} {7.1|makhraj.)}
+
+# dspeech_acknowledges_contrition
+EN: {1.1|Makhleb} {2.1|acknowledges} {3.1|your contrition} {4.1|and} {4.2|permits you} {5.1|to depart} {6.1|the Crucible.}
+AR: {1.1|مَخْلِبْ} {2.1|بْيَقْبَلْ} {3.1|نَدَمَكْ} {4.1|وَ} {4.2|بْيَسْمَحْ} {4.2|لَكْ} {5.1|تِطْلَعْ} {6.1|مِنْ} {6.1|الْمِحْنَةْ.}
+LA: {1.1|Makhlab} {2.1|byiʾbal} {3.1|nadamak} {4.1|wa} {4.2|byismaḥ} {4.2|lak} {5.1|tiṭlaʿ} {6.1|min} {6.1|il-miḥne.}
+
+// god-conduct.cc — kill and conduct responses
+
+# dspeech_not_enthusiastic_glow
+EN: {1.1|Zin} {2.1|is not} {3.1|enthusiastic} {4.1|about the mutagenic glow} {5.1|surrounding you.}
+AR: {1.1|زِنْ} {2.1|مَا} {3.1|مُتَحَمِّسْ} {4.1|بِتَّوَهّجْ} {4.1|الْمُطَفِّرْ} {5.1|حَوَالَيْكْ.}
+LA: {1.1|Zin} {2.1|mā} {3.1|mutaha mmis} {4.1|bit-tawahhuj} {4.1|il-muṭaffir} {5.1|ḥawālēk.}
+
+# dspeech_extra_glow
+EN: {1.1|Zin} {2.1|does not} {3.1|appreciate} {4.1|the extra} {5.1|mutagenic} {5.2|glow} {5.3|surrounding you!}
+AR: {1.1|زِنْ} {2.1|مَا} {3.1|بْيِحِبّْ} {4.1|الزِّيَادَةْ} {5.1|بِالتَّوَهّجْ} {5.2|الْمُطَفِّرْ} {5.3|حَوَالَيْكْ!}
+LA: {1.1|Zin} {2.1|mā} {3.1|byiḥibb} {4.1|iz-ziyāde} {5.1|bit-tawahhuj} {5.2|il-muṭaffir} {5.3|ḥawālēk!}
+
+# dspeech_accepts_kill
+EN: {1.1|Cheibriados} {2.1|accepts} {3.1|your kill.}
+AR: {1.1|شِيبْرِيَادُوسْ} {2.1|بْيِقْبَلْ} {3.1|قَتْلَتَكْ.}
+LA: {1.1|Shībriyādūs} {2.1|byiʾbal} {3.1|qatlatak.}
+
+# dspeech_thorough_change_pace
+EN: {1.1|Cheibriados} {2.1|thoroughly} {3.1|appreciates} {4.1|the change} {5.1|of pace.}
+AR: {1.1|شِيبْرِيَادُوسْ} {3.1|بْيِقَدِّرْ} {2.1|كْتِيرْ} {4.1|تَغْيِيرْ} {5.1|الْإِيقَاعْ.}
+LA: {1.1|Shībriyādūs} {3.1|byiqaddir} {2.1|ktīr} {4.1|taghyīr} {5.1|il-ʾīqāʿ.}
+
+# dspeech_change_pace
+EN: {1.1|Cheibriados} {2.1|appreciates} {3.1|the change} {4.1|of pace.}
+AR: {1.1|شِيبْرِيَادُوسْ} {2.1|بْيِقَدِّرْ} {3.1|تَغْيِيرْ} {4.1|الْإِيقَاعْ.}
+LA: {1.1|Shībriyādūs} {2.1|byiqaddir} {3.1|taghyīr} {4.1|il-ʾīqāʿ.}
+
+// god-passive.cc — passive narration
+
+# dspeech_heavenly_storm_settles
+EN: {1.1|The heavenly} {1.2|storm} {2.1|settles.}
+AR: {1.1|الْعَاصْفَةْ} {1.2|السَّمَاوِيِّةْ} {2.1|بْتِهْدَا.}
+LA: {1.1|il-ʿāṣfe} {1.2|is-samāwiyye} {2.1|btihda.}
+
+# dspeech_whirlwind_blades
+EN: {1.1|A whirlwind} {2.1|of blades} {3.1|manifests} {4.1|around you!}
+AR: {1.1|زَوْبَعَةْ} {2.1|مِنَ} {2.1|النُّصُولْ} {3.1|بْتِظْهَرْ} {4.1|حَوَالَيْكْ!}
+LA: {1.1|zawbaʿe} {2.1|mina} {2.1|in-nuṣūl} {3.1|btiẓhar} {4.1|ḥawālēk!}
+
+// god-companions.cc — companion narration
+
+# dspeech_no_companions
+EN: {1.1|You have} {2.1|no companions.}
+AR: {1.1|مَا} {1.1|مَعَكْ} {2.1|وَلَا} {2.1|رَفِيقْ.}
+LA: {1.1|mā} {1.1|maʿak} {2.1|walā} {2.1|rafīq.}
+
+# dspeech_beogh_sends_followers
+EN: {1.1|Beogh} {2.1|sends} {3.1|your followers} {4.1|elsewhere.}
+AR: {1.1|بِيُوغْ} {2.1|بْيِبْعَتْ} {3.1|أَتْبَاعَكْ} {4.1|لِمَكَانْ} {4.1|تَانِي.}
+LA: {1.1|Biyōgh} {2.1|byibʿat} {3.1|ʾatbāʿak} {4.1|li-makān} {4.1|tāni.}
+
+# dspeech_beogh_disappointed
+EN: {1.1|Beogh} {2.1|is disappointed} {3.1|with} {4.1|your cowardice.}
+AR: {1.1|بِيُوغْ} {2.1|مُنْخَبِلْ} {3.1|مِنْ} {4.1|جُبْنَكْ.}
+LA: {1.1|Biyōgh} {2.1|munkhabil} {3.1|min} {4.1|jubnak.}
+
+# dspeech_reflect_actions
+EN: {1.1|"Reflect upon} {2.1|your actions,} {3.1|mortal!"}
+AR: {1.1|«رَاجِعْ} {2.1|أَفْعَالَكْ،} {3.0|يَا} {3.1|فَانِي!»}
+LA: {1.1|«rājiʿ} {2.1|ʾafʿālak,} {3.0|yā} {3.1|fāni!»}
+
+# dspeech_companions_avenged
+EN: {1.1|You feel} {2.1|as though} {3.1|your fallen} {3.2|companions} {4.1|have been avenged.}
+AR: {1.1|بْتِحِسّْ} {2.1|كَإِنُّهْ} {3.1|رِفَاقَكْ} {3.2|الْوَقْعِينْ} {4.1|اِنْتَقَمْ} {4.1|لَهُمْ.}
+LA: {1.1|btiḥiss} {2.1|ka-innu} {3.1|rifāqak} {3.2|il-waqʿīn} {4.1|intaʾam} {4.1|lahum.}
+
+# dspeech_apostles_return
+EN: {1.1|Your apostles} {2.1|return} {3.1|to your side.}
+AR: {1.1|حَوَارِيُّوكْ} {2.1|بْيَرْجِعُوا} {3.1|لِجَنْبَكْ.}
+LA: {1.1|ḥawāriyyūk} {2.1|byirjaʿu} {3.1|li-janbak.}
+
+// god-prayer.cc — prayer narration
+
+# dspeech_no_god
+EN: {1.1|A being} {2.1|of your status} {3.1|worships} {4.1|no god.}
+AR: {1.1|كَائِنْ} {2.1|بِمَقَامَكْ} {3.1|بْيِعْبُدْ} {4.1|أَي} {4.1|إِلَهْ.}
+LA: {1.1|kāʾin} {2.1|bi-maqāmak} {3.1|byiʿbud} {4.1|ʾay} {4.1|ʾilah.}
+
+# dspeech_late_donation
+EN: {1.1|Zin} {2.1|ignores} {3.1|your late donation.}
+AR: {1.1|زِنْ} {2.1|بْيِتْجَاهَلْ} {3.1|تَبَرُّعَكْ} {3.1|الْمُتَأَخِّرْ.}
+LA: {1.1|Zin} {2.1|byitjāhal} {3.1|tabarruʿak} {3.1|il-mutaʾakhkhir.}

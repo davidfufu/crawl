@@ -15,8 +15,13 @@ EN: {1.1|@give_up@,} {2.1|thou} {2.2|tasty} {2.3|@meal@!}
 AR: {1.1|@give_up@،} {2.1|يَا} {2.3|@meal@} {2.2|الزَّاكِي!}
 LA: {1.1|@give_up@,} {2.1|yā} {2.3|@meal@} {2.2|iz-zāki!}
 
+// dbinsult_demon_flee_while_possible
+// The database pools for @run_away@ and @whilst_thou_can@ are finite and fully
+// mapped in database_insult.terms, so they are enumerated here as bounded
+// alternations. A bare @token@ pair would compile to the catch-all ^(.+?) (.+?)!$
+// and swallow unrelated two-segment exclamations, leaking English captures.
 # dbinsult_demon_flee_while_possible
-TEMPLATE: @run_away@ @whilst_thou_can@!
-EN: {1.1|@run_away@} {2.1|@whilst_thou_can@!}
-AR: {1.1|@run_away@} {2.1|@whilst_thou_can@!}
-LA: {1.1|@run_away@} {2.1|@whilst_thou_can@!}
+TEMPLATE: [Away with thee|Back with thee|Begone|Bolt|Crawl home|Decamp|Escape|Flee|Fly|Get thee gone|Get thee hence|Give up|Go and return not|Leave|Out, out|Quit|Remove thy stench|Return whence thou came|Run away|Scamper away|Scamper hence|Scamper home|Scuttle off|Slither away|Slither hence|Slither home|Take thy face hence|Turn tail] [whilst thou can|whilst thou may|whilst thou are able|if wit thou hast|whilst thy luck holds|before doom catcheth thee|lest death find thee|whilst thou art whole|whilst life thou hast]!
+EN: {1.1|[Away with thee|Back with thee|Begone|Bolt|Crawl home|Decamp|Escape|Flee|Fly|Get thee gone|Get thee hence|Give up|Go and return not|Leave|Out, out|Quit|Remove thy stench|Return whence thou came|Run away|Scamper away|Scamper hence|Scamper home|Scuttle off|Slither away|Slither hence|Slither home|Take thy face hence|Turn tail]} {2.1|[whilst thou can|whilst thou may|whilst thou are able|if wit thou hast|whilst thy luck holds|before doom catcheth thee|lest death find thee|whilst thou art whole|whilst life thou hast]!}
+AR: {1.1|[Away with thee|Back with thee|Begone|Bolt|Crawl home|Decamp|Escape|Flee|Fly|Get thee gone|Get thee hence|Give up|Go and return not|Leave|Out, out|Quit|Remove thy stench|Return whence thou came|Run away|Scamper away|Scamper hence|Scamper home|Scuttle off|Slither away|Slither hence|Slither home|Take thy face hence|Turn tail]} {2.1|[whilst thou can|whilst thou may|whilst thou are able|if wit thou hast|whilst thy luck holds|before doom catcheth thee|lest death find thee|whilst thou art whole|whilst life thou hast]!}
+LA: {1.1|[Away with thee|Back with thee|Begone|Bolt|Crawl home|Decamp|Escape|Flee|Fly|Get thee gone|Get thee hence|Give up|Go and return not|Leave|Out, out|Quit|Remove thy stench|Return whence thou came|Run away|Scamper away|Scamper hence|Scamper home|Scuttle off|Slither away|Slither hence|Slither home|Take thy face hence|Turn tail]} {2.1|[whilst thou can|whilst thou may|whilst thou are able|if wit thou hast|whilst thy luck holds|before doom catcheth thee|lest death find thee|whilst thou art whole|whilst life thou hast]!}

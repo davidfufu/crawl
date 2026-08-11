@@ -1,0 +1,28 @@
+// Xom mood and vapor-purification messages from xom.cc.
+// The player must worship Xom for any of these to fire, so every
+// simple_god_message entry is a deterministic exact string with "Xom" inline.
+
+# xom_getting_bored
+EN: {1.1|Xom} {2.1|is getting Bored.}
+AR: {1.1|زُومْ} {2.1|صَارْ} {2.1|يِمِلّْ.}
+LA: {1.1|Zūm} {2.1|ṣār} {2.1|yimill.}
+
+# xom_very_bored
+EN: {1.1|Xom} {2.1|is getting VERY BORED.}
+AR: {1.1|زُومْ} {2.1|صَارْ} {2.1|يِمِلّْ} {2.1|كْتِيرْ.}
+LA: {1.1|Zūm} {2.1|ṣār} {2.1|yimill} {2.1|ktīr.}
+
+# xom_interested
+EN: {1.1|Xom} {2.1|is interested.}
+AR: {1.1|زُومْ} {2.1|صَارْ} {2.1|مُهْتَمّْ.}
+LA: {1.1|Zūm} {2.1|ṣār} {2.1|muhtamm.}
+
+# xom_intrigued
+EN: {1.1|Xom} {2.1|is intrigued.}
+AR: {1.1|زُومْ} {2.1|صَارْ} {2.1|مُنْدَهِشْ.}
+LA: {1.1|Zūm} {2.1|ṣār} {2.1|mundahish.}
+
+# xom_purifies_vapours
+EN: {1.1|Xom} {2.1|purifies} {3.1|the foul vapours!}
+AR: {1.1|زُومْ} {2.1|بْيُطَهِّرْ} {3.1|الْأَبْخِرَةْ} {3.1|الْكَرِيهَةْ!}
+LA: {1.1|Zūm} {2.1|byuṭahhir} {3.1|il-ʾabkhira} {3.1|il-karīhe!}
