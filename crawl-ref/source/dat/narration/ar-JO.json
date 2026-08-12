@@ -5,6 +5,41 @@
   "alignment": "two-level semantic group and word correspondence IDs",
   "terms": [
     {
+      "english": "rat",
+      "arabic": "الْفَارْ",
+      "romanization": "il-fār"
+    },
+    {
+      "english": "bat",
+      "arabic": "الْوُطْوَاطْ",
+      "romanization": "il-wuṭwāṭ"
+    },
+    {
+      "english": "ball python",
+      "arabic": "الْبِيثُونْ الْكُورَة",
+      "romanization": "il-bīthūn il-kūra"
+    },
+    {
+      "english": "dart slug",
+      "arabic": "بَزَّاقَة",
+      "romanization": "bazzāqa"
+    },
+    {
+      "english": "frilled lizard",
+      "arabic": "سِحْلِيَّة مُهَدَّبَة",
+      "romanization": "siḥliyye muhaddabe"
+    },
+    {
+      "english": "goblin",
+      "arabic": "غُول",
+      "romanization": "gūl"
+    },
+    {
+      "english": "hobgoblin",
+      "arabic": "هُوبغُوبلِنْ",
+      "romanization": "hōbghūblin"
+    },
+    {
       "english": "offers",
       "arabic": "بْيِقَدِّمْ",
       "romanization": "byiqaddim"
@@ -1138,9 +1173,3487 @@
       "english": "Something",
       "arabic": "إِشِي",
       "romanization": "ishi"
+    },
+    {
+      "english": "club",
+      "arabic": "نَادِي",
+      "romanization": "nādī"
+    },
+    {
+      "english": "dagger",
+      "arabic": "خَنْجَر",
+      "romanization": "khanjar"
+    },
+    {
+      "english": "flail",
+      "arabic": "سَوْط",
+      "romanization": "sawṭ"
+    },
+    {
+      "english": "rapier",
+      "arabic": "سَيْف رَفِيع",
+      "romanization": "sayf rafīʿ"
+    },
+    {
+      "english": "sword",
+      "arabic": "سَيْف",
+      "romanization": "sayf"
+    },
+    {
+      "english": "axe",
+      "arabic": "فَأْس",
+      "romanization": "faʾs"
+    },
+    {
+      "english": "spear",
+      "arabic": "رُمْح",
+      "romanization": "rumḥ"
+    },
+    {
+      "english": "mace",
+      "arabic": "دَبُّوس",
+      "romanization": "dabbūs"
+    },
+    {
+      "english": "whip",
+      "arabic": "سَوْط",
+      "romanization": "sawṭ"
+    },
+    {
+      "english": "quarterstaff",
+      "arabic": "عَصَا",
+      "romanization": "ʿaṣā"
+    },
+    {
+      "english": "bow",
+      "arabic": "قَوْس",
+      "romanization": "qaws"
+    },
+    {
+      "english": "crossbow",
+      "arabic": "نُشَّاب",
+      "romanization": "nushshāb"
+    },
+    {
+      "english": "trident",
+      "arabic": "رُمْح ثُلَاثِيّ",
+      "romanization": "rumḥ thulāthī"
+    },
+    {
+      "english": "robe",
+      "arabic": "جُبَّة",
+      "romanization": "jubba"
+    },
+    {
+      "english": "hat",
+      "arabic": "قُبَّعَة",
+      "romanization": "qubbaʿa"
+    },
+    {
+      "english": "helmet",
+      "arabic": "خُوذَة",
+      "romanization": "khūdha"
+    },
+    {
+      "english": "gloves",
+      "arabic": "قُفَّازَات",
+      "romanization": "quffāzāt"
+    },
+    {
+      "english": "cloak",
+      "arabic": "عَبَاءَة",
+      "romanization": "ʿabāʾa"
+    },
+    {
+      "english": "boots",
+      "arabic": "جَزْمَة",
+      "romanization": "jazma"
+    },
+    {
+      "english": "shield",
+      "arabic": "تُرْس",
+      "romanization": "turs"
+    },
+    {
+      "english": "buckler",
+      "arabic": "تُرَيْس",
+      "romanization": "turays"
+    },
+    {
+      "english": "ring",
+      "arabic": "خَاتَم",
+      "romanization": "khātam"
+    },
+    {
+      "english": "amulet",
+      "arabic": "تَعْوِيذَة",
+      "romanization": "taʿwīdha"
+    },
+    {
+      "english": "talisman",
+      "arabic": "طِلَسْم",
+      "romanization": "ṭilasm"
+    },
+    {
+      "english": "evasion",
+      "arabic": "تَفَادِي",
+      "romanization": "tafādī"
+    },
+    {
+      "english": "protection",
+      "arabic": "وِقَايَة",
+      "romanization": "wiqāya"
+    },
+    {
+      "english": "wizardry",
+      "arabic": "سِحْر",
+      "romanization": "siḥr"
+    },
+    {
+      "english": "cold",
+      "arabic": "بَرْد",
+      "romanization": "bard"
+    },
+    {
+      "english": "poison",
+      "arabic": "سُم",
+      "romanization": "simm"
     }
   ],
   "entries": [
+    {
+      "id": "basic_encounter",
+      "english_pattern": "^You encounter (?:a|an) (.+)\\.$",
+      "key": "You",
+      "columns": {
+        "english": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "You encounter a",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "{1}.",
+            "sp": " "
+          }
+        ],
+        "arabic": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "بْتِلَاقِي",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "{1}.",
+            "sp": " "
+          }
+        ],
+        "romanization": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "btilāqī",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "{1}.",
+            "sp": " "
+          }
+        ]
+      }
+    },
+    {
+      "id": "basic_kill",
+      "english_pattern": "^You kill the (.+)!$",
+      "key": "You",
+      "columns": {
+        "english": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "You kill the",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "{1}!",
+            "sp": " "
+          }
+        ],
+        "arabic": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "قَتَلْتْ",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "{1}!",
+            "sp": " "
+          }
+        ],
+        "romanization": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "qatalt",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "{1}!",
+            "sp": " "
+          }
+        ]
+      }
+    },
+    {
+      "id": "basic_pursues",
+      "english_pattern": "^The (.+) attacks as it pursues you!$",
+      "key": "The",
+      "columns": {
+        "english": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "The {1}",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "attacks",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "as it pursues you!",
+            "sp": " "
+          }
+        ],
+        "arabic": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "{1}",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "بِيْهَاجِمْ",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "وْبِيْلْحَقَكْ!",
+            "sp": " "
+          }
+        ],
+        "romanization": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "{1}",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "btihājim",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "w-bīlḥaqak!",
+            "sp": " "
+          }
+        ]
+      }
+    },
+    {
+      "id": "basic_bites",
+      "english_pattern": "^The (.+) bites you\\.$",
+      "key": "The",
+      "columns": {
+        "english": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "The {1}",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "bites you.",
+            "sp": " "
+          }
+        ],
+        "arabic": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "{1}",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "يْعَضِّكْ.",
+            "sp": " "
+          }
+        ],
+        "romanization": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "{1}",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "yiʿaḍḍik.",
+            "sp": " "
+          }
+        ]
+      }
+    },
+    {
+      "id": "basic_bites_no_damage",
+      "english_pattern": "^The (.+) bites you but does no damage\\.$",
+      "key": "The",
+      "columns": {
+        "english": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "The {1}",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "bites you",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "but",
+            "sp": " "
+          },
+          {
+            "g": 4,
+            "w": 1,
+            "t": "does no",
+            "sp": " "
+          },
+          {
+            "g": 5,
+            "w": 1,
+            "t": "damage.",
+            "sp": " "
+          }
+        ],
+        "arabic": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "{1}",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "يْعَضِّكْ",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "بَس",
+            "sp": " "
+          },
+          {
+            "g": 4,
+            "w": 1,
+            "t": "مَا",
+            "sp": " "
+          },
+          {
+            "g": 5,
+            "w": 1,
+            "t": "بِيْضُرّ.",
+            "sp": " "
+          }
+        ],
+        "romanization": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "{1}",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "yiʿaḍḍik",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "bas",
+            "sp": " "
+          },
+          {
+            "g": 4,
+            "w": 1,
+            "t": "mā",
+            "sp": " "
+          },
+          {
+            "g": 5,
+            "w": 1,
+            "t": "biyḍurr.",
+            "sp": " "
+          }
+        ]
+      }
+    },
+    {
+      "id": "basic_barely_misses",
+      "english_pattern": "^The (.+) barely misses you\\.$",
+      "key": "The",
+      "columns": {
+        "english": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "The {1}",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 2,
+            "t": "barely",
+            "sp": " "
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "misses you.",
+            "sp": " "
+          }
+        ],
+        "arabic": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "{1}",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "يْغْلِطَكْ",
+            "sp": " "
+          },
+          {
+            "g": 2,
+            "w": 2,
+            "t": "بِالشَّعْرَة.",
+            "sp": " "
+          }
+        ],
+        "romanization": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "{1}",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "yighliṭak",
+            "sp": " "
+          },
+          {
+            "g": 2,
+            "w": 2,
+            "t": "bish-shaʿra.",
+            "sp": " "
+          }
+        ]
+      }
+    },
+    {
+      "id": "basic_closely_misses",
+      "english_pattern": "^The (.+) closely misses you\\.$",
+      "key": "The",
+      "columns": {
+        "english": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "The {1}",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 2,
+            "t": "closely",
+            "sp": " "
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "misses you.",
+            "sp": " "
+          }
+        ],
+        "arabic": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "{1}",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "يْغْلِطَكْ",
+            "sp": " "
+          },
+          {
+            "g": 2,
+            "w": 2,
+            "t": "قَرِيبْ.",
+            "sp": " "
+          }
+        ],
+        "romanization": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "{1}",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "yighliṭak",
+            "sp": " "
+          },
+          {
+            "g": 2,
+            "w": 2,
+            "t": "qarīb.",
+            "sp": " "
+          }
+        ]
+      }
+    },
+    {
+      "id": "basic_completely_misses",
+      "english_pattern": "^The (.+) completely misses you\\.$",
+      "key": "The",
+      "columns": {
+        "english": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "The {1}",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 2,
+            "t": "completely",
+            "sp": " "
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "misses you.",
+            "sp": " "
+          }
+        ],
+        "arabic": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "{1}",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "يْغْلِطَكْ",
+            "sp": " "
+          },
+          {
+            "g": 2,
+            "w": 2,
+            "t": "تْمَامًا.",
+            "sp": " "
+          }
+        ],
+        "romanization": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "{1}",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "yighliṭak",
+            "sp": " "
+          },
+          {
+            "g": 2,
+            "w": 2,
+            "t": "tamāman.",
+            "sp": " "
+          }
+        ]
+      }
+    },
+    {
+      "id": "basic_player_miss",
+      "english_pattern": "^You closely miss the (.+)\\.$",
+      "key": "You",
+      "columns": {
+        "english": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "You closely miss the",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "{1}.",
+            "sp": " "
+          }
+        ],
+        "arabic": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "غْلِطْتْ",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "{1}.",
+            "sp": " "
+          }
+        ],
+        "romanization": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "ghliṭt",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "{1}.",
+            "sp": " "
+          }
+        ]
+      }
+    },
+    {
+      "id": "basic_player_hit",
+      "english_pattern": "^You hit the (.+)\\.$",
+      "key": "You",
+      "columns": {
+        "english": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "You hit the",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "{1}.",
+            "sp": " "
+          }
+        ],
+        "arabic": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "ضَرَبْتْ",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "{1}.",
+            "sp": " "
+          }
+        ],
+        "romanization": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "ḍarabt",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "{1}.",
+            "sp": " "
+          }
+        ]
+      }
+    },
+    {
+      "id": "basic_player_hit_no_damage",
+      "english_pattern": "^You hit the (.+) but do no damage\\.$",
+      "key": "You",
+      "columns": {
+        "english": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "You hit the",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "{1}",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "but",
+            "sp": " "
+          },
+          {
+            "g": 4,
+            "w": 1,
+            "t": "do no",
+            "sp": " "
+          },
+          {
+            "g": 5,
+            "w": 1,
+            "t": "damage.",
+            "sp": " "
+          }
+        ],
+        "arabic": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "ضَرَبْتْ",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "{1}",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "بَس",
+            "sp": " "
+          },
+          {
+            "g": 4,
+            "w": 1,
+            "t": "مَا",
+            "sp": " "
+          },
+          {
+            "g": 5,
+            "w": 1,
+            "t": "بِيْضُرّ.",
+            "sp": " "
+          }
+        ],
+        "romanization": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "ḍarabt",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "{1}",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "bas",
+            "sp": " "
+          },
+          {
+            "g": 4,
+            "w": 1,
+            "t": "mā",
+            "sp": " "
+          },
+          {
+            "g": 5,
+            "w": 1,
+            "t": "biyḍurr.",
+            "sp": " "
+          }
+        ]
+      }
+    },
+    {
+      "id": "basic_block",
+      "english_pattern": "^You block the (.+)'s attack\\.$",
+      "key": "You",
+      "columns": {
+        "english": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "You block the",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "{1}'s",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "attack.",
+            "sp": " "
+          }
+        ],
+        "arabic": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "صَدِّيتْ",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "ضْرْبِة",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "{1}.",
+            "sp": " "
+          }
+        ],
+        "romanization": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "ṣaddēt",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "ḍarbit",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "{1}.",
+            "sp": " "
+          }
+        ]
+      }
+    },
+    {
+      "id": "basic_found",
+      "english_pattern": "^Found (.+)\\.$",
+      "key": "Found",
+      "columns": {
+        "english": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "Found",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "{1}.",
+            "sp": " "
+          }
+        ],
+        "arabic": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "لَقَيْتْ",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "{1}.",
+            "sp": " "
+          }
+        ],
+        "romanization": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "laqēt",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "{1}.",
+            "sp": " "
+          }
+        ]
+      }
+    },
+    {
+      "id": "basic_stairs_up",
+      "english": "There is a staircase leading out of the dungeon here.",
+      "columns": {
+        "english": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "There is",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "a staircase",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "leading",
+            "sp": " "
+          },
+          {
+            "g": 4,
+            "w": 1,
+            "t": "out",
+            "sp": " "
+          },
+          {
+            "g": 5,
+            "w": 1,
+            "t": "of the dungeon",
+            "sp": " "
+          },
+          {
+            "g": 6,
+            "w": 1,
+            "t": "here.",
+            "sp": " "
+          }
+        ],
+        "arabic": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "فِيهْ",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "دَرَج",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "طَالِعْ",
+            "sp": " "
+          },
+          {
+            "g": 4,
+            "w": 1,
+            "t": "بَرَّا",
+            "sp": " "
+          },
+          {
+            "g": 5,
+            "w": 1,
+            "t": "الزِّنْزَانَة",
+            "sp": " "
+          },
+          {
+            "g": 6,
+            "w": 1,
+            "t": "هَونْ.",
+            "sp": " "
+          }
+        ],
+        "romanization": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "fīh",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "daraj",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "ṭāliʿ",
+            "sp": " "
+          },
+          {
+            "g": 4,
+            "w": 1,
+            "t": "barra",
+            "sp": " "
+          },
+          {
+            "g": 5,
+            "w": 1,
+            "t": "iz-zinzāne",
+            "sp": " "
+          },
+          {
+            "g": 6,
+            "w": 1,
+            "t": "hōn.",
+            "sp": " "
+          }
+        ]
+      }
+    },
+    {
+      "id": "basic_shaft",
+      "english": "There is a shaft here.",
+      "columns": {
+        "english": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "There is",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "a shaft",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "here.",
+            "sp": " "
+          }
+        ],
+        "arabic": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "فِيهْ",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "فَتْحَة",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "هَونْ.",
+            "sp": " "
+          }
+        ],
+        "romanization": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "fīh",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "fatḥa",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "hōn.",
+            "sp": " "
+          }
+        ]
+      }
+    },
+    {
+      "id": "basic_stairs_down",
+      "english": "There is a stone staircase leading down here.",
+      "columns": {
+        "english": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "There is",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "a stone",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "staircase",
+            "sp": " "
+          },
+          {
+            "g": 4,
+            "w": 1,
+            "t": "leading down",
+            "sp": " "
+          },
+          {
+            "g": 5,
+            "w": 1,
+            "t": "here.",
+            "sp": " "
+          }
+        ],
+        "arabic": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "فِيهْ",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "حَجَرِي",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "دَرَج",
+            "sp": " "
+          },
+          {
+            "g": 4,
+            "w": 1,
+            "t": "نَازِلْ",
+            "sp": " "
+          },
+          {
+            "g": 5,
+            "w": 1,
+            "t": "هَونْ.",
+            "sp": " "
+          }
+        ],
+        "romanization": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "fīh",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "ḥajari",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "daraj",
+            "sp": " "
+          },
+          {
+            "g": 4,
+            "w": 1,
+            "t": "nāzil",
+            "sp": " "
+          },
+          {
+            "g": 5,
+            "w": 1,
+            "t": "hōn.",
+            "sp": " "
+          }
+        ]
+      }
+    },
+    {
+      "id": "basic_see_here",
+      "english_pattern": "^You see here (.+)\\.$",
+      "key": "You",
+      "columns": {
+        "english": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "You see here",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "{1}.",
+            "sp": " "
+          }
+        ],
+        "arabic": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "بْتِشُوفْ",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "{1}.",
+            "sp": " "
+          }
+        ],
+        "romanization": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "btishūf",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "{1}.",
+            "sp": " "
+          }
+        ]
+      }
+    },
+    {
+      "id": "basic_welcome_back",
+      "english_pattern": "^Welcome back, (.+)\\.$",
+      "key": "Welcome",
+      "columns": {
+        "english": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "Welcome back,",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "{1}.",
+            "sp": " "
+          }
+        ],
+        "arabic": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "مْرَحْبَا",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "{1}.",
+            "sp": " "
+          }
+        ],
+        "romanization": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "marḥaba",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "{1}.",
+            "sp": " "
+          }
+        ]
+      }
+    },
+    {
+      "id": "basic_gold",
+      "english_pattern": "^You now have ([0-9]+) gold pieces\\.$",
+      "key": "You",
+      "columns": {
+        "english": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "You now have",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "{1}",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "gold",
+            "sp": " "
+          },
+          {
+            "g": 4,
+            "w": 1,
+            "t": "pieces.",
+            "sp": " "
+          }
+        ],
+        "arabic": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "مَعَكْ",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "{1}",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "ذَهَبْ",
+            "sp": " "
+          },
+          {
+            "g": 4,
+            "w": 1,
+            "t": ".",
+            "sp": " "
+          }
+        ],
+        "romanization": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "maʿak",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "{1}",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "dhahab",
+            "sp": " "
+          },
+          {
+            "g": 4,
+            "w": 1,
+            "t": ".",
+            "sp": " "
+          }
+        ]
+      }
+    },
+    {
+      "id": "basic_gold_gained",
+      "english_pattern": "^You now have ([0-9]+) gold pieces \\(gained ([0-9]+)\\)\\.$",
+      "key": "You",
+      "columns": {
+        "english": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "You now have",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "{1}",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "gold",
+            "sp": " "
+          },
+          {
+            "g": 4,
+            "w": 1,
+            "t": "pieces (gained",
+            "sp": " "
+          },
+          {
+            "g": 5,
+            "w": 1,
+            "t": "{2}).",
+            "sp": " "
+          }
+        ],
+        "arabic": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "مَعَكْ",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "{1}",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "ذَهَبْ",
+            "sp": " "
+          },
+          {
+            "g": 4,
+            "w": 1,
+            "t": "(زِدْتْ",
+            "sp": " "
+          },
+          {
+            "g": 5,
+            "w": 1,
+            "t": "{2}).",
+            "sp": " "
+          }
+        ],
+        "romanization": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "maʿak",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "{1}",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "dhahab",
+            "sp": " "
+          },
+          {
+            "g": 4,
+            "w": 1,
+            "t": "(zidt",
+            "sp": " "
+          },
+          {
+            "g": 5,
+            "w": 1,
+            "t": "{2}).",
+            "sp": " "
+          }
+        ]
+      }
+    },
+    {
+      "id": "basic_level_up",
+      "english_pattern": "^You have reached level ([0-9]+)!$",
+      "key": "You",
+      "columns": {
+        "english": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "You have reached",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "level",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "{1}!",
+            "sp": " "
+          }
+        ],
+        "arabic": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "وِصِلْتْ",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "لِمُسْتَوَى",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "{1}!",
+            "sp": " "
+          }
+        ],
+        "romanization": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "wiṣilt",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "li-mustawā",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "{1}!",
+            "sp": " "
+          }
+        ]
+      }
+    },
+    {
+      "id": "basic_welcome",
+      "english_pattern": "^Welcome, (.+)\\.$",
+      "key": "Welcome",
+      "columns": {
+        "english": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "Welcome,",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "{1}.",
+            "sp": " "
+          }
+        ],
+        "arabic": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "مَرْحَبَا",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "{1}.",
+            "sp": " "
+          }
+        ],
+        "romanization": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "marḥabā",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "{1}.",
+            "sp": " "
+          }
+        ]
+      }
+    },
+    {
+      "id": "basic_hits_you",
+      "english_pattern": "^The (.+) hits you\\.$",
+      "key": "The",
+      "columns": {
+        "english": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "The {1}",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "hits you.",
+            "sp": " "
+          }
+        ],
+        "arabic": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "{1}",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "بِيضْرُبَكْ.",
+            "sp": " "
+          }
+        ],
+        "romanization": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "{1}",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "biyḍrubak.",
+            "sp": " "
+          }
+        ]
+      }
+    },
+    {
+      "id": "basic_hits_no_damage",
+      "english_pattern": "^The (.+) hits you but does no damage\\.$",
+      "key": "The",
+      "columns": {
+        "english": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "The {1}",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "hits you",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "but",
+            "sp": " "
+          },
+          {
+            "g": 4,
+            "w": 1,
+            "t": "does no",
+            "sp": " "
+          },
+          {
+            "g": 5,
+            "w": 1,
+            "t": "damage.",
+            "sp": " "
+          }
+        ],
+        "arabic": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "{1}",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "بِيضْرُبَكْ",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "بَس",
+            "sp": " "
+          },
+          {
+            "g": 4,
+            "w": 1,
+            "t": "مَا",
+            "sp": " "
+          },
+          {
+            "g": 5,
+            "w": 1,
+            "t": "بِيْضُرّ.",
+            "sp": " "
+          }
+        ],
+        "romanization": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "{1}",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "biyḍrubak",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "bas",
+            "sp": " "
+          },
+          {
+            "g": 4,
+            "w": 1,
+            "t": "mā",
+            "sp": " "
+          },
+          {
+            "g": 5,
+            "w": 1,
+            "t": "biyḍurr.",
+            "sp": " "
+          }
+        ]
+      }
+    },
+    {
+      "id": "basic_hits_with_weapon",
+      "english_pattern": "^The (.+) hits you with a (?:\\+[0-9]+ )?(.+?)\\.$",
+      "key": "The",
+      "columns": {
+        "english": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "The {1}",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "hits you",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "with a",
+            "sp": " "
+          },
+          {
+            "g": 4,
+            "w": 1,
+            "t": "{2}.",
+            "sp": " "
+          }
+        ],
+        "arabic": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "{1}",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "بِيضْرُبَكْ",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "بِ",
+            "sp": " "
+          },
+          {
+            "g": 4,
+            "w": 1,
+            "t": "{2}.",
+            "sp": " "
+          }
+        ],
+        "romanization": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "{1}",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "biyḍrubak",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "bi",
+            "sp": " "
+          },
+          {
+            "g": 4,
+            "w": 1,
+            "t": "{2}.",
+            "sp": " "
+          }
+        ]
+      }
+    },
+    {
+      "id": "basic_misses_you",
+      "english_pattern": "^The (.+) misses you\\.$",
+      "key": "The",
+      "columns": {
+        "english": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "The {1}",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "misses you.",
+            "sp": " "
+          }
+        ],
+        "arabic": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "{1}",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "بِيغْلِطَكْ.",
+            "sp": " "
+          }
+        ],
+        "romanization": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "{1}",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "biyghliṭak.",
+            "sp": " "
+          }
+        ]
+      }
+    },
+    {
+      "id": "basic_you_miss",
+      "english_pattern": "^You miss the (.+)\\.$",
+      "key": "You",
+      "columns": {
+        "english": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "You miss the",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "{1}.",
+            "sp": " "
+          }
+        ],
+        "arabic": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "غْلِطْتْ",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "{1}.",
+            "sp": " "
+          }
+        ],
+        "romanization": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "ghliṭt",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "{1}.",
+            "sp": " "
+          }
+        ]
+      }
+    },
+    {
+      "id": "basic_you_barely_miss",
+      "english_pattern": "^You barely miss the (.+)\\.$",
+      "key": "You",
+      "columns": {
+        "english": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "You barely miss the",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "{1}",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "barely.",
+            "sp": " "
+          }
+        ],
+        "arabic": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "غْلِطْتْ",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "{1}",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "شْوَيّ.",
+            "sp": " "
+          }
+        ],
+        "romanization": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "ghliṭt",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "{1}",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "shwayy.",
+            "sp": " "
+          }
+        ]
+      }
+    },
+    {
+      "id": "basic_you_completely_miss",
+      "english_pattern": "^You completely miss the (.+)\\.$",
+      "key": "You",
+      "columns": {
+        "english": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "You completely miss the",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "{1}",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "completely.",
+            "sp": " "
+          }
+        ],
+        "arabic": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "غْلِطْتْ",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "{1}",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "تْمَامًا.",
+            "sp": " "
+          }
+        ],
+        "romanization": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "ghliṭt",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "{1}",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "tamāman.",
+            "sp": " "
+          }
+        ]
+      }
+    },
+    {
+      "id": "basic_magic_dart_monster",
+      "english_pattern": "^The magic dart hits the (.+)\\.$",
+      "key": "The",
+      "columns": {
+        "english": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "The magic dart",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "hits the",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "{1}.",
+            "sp": " "
+          }
+        ],
+        "arabic": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "سَحْر",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "ضَرَبْ",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "{1}.",
+            "sp": " "
+          }
+        ],
+        "romanization": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "siḥr",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "ḍarab",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "{1}.",
+            "sp": " "
+          }
+        ]
+      }
+    },
+    {
+      "id": "basic_slug_dart_hits",
+      "english": "The slug dart hits you.",
+      "columns": {
+        "english": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "The slug dart",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "hits you.",
+            "sp": " "
+          }
+        ],
+        "arabic": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "بَزَّاقَة",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "ضَرَبَكْ.",
+            "sp": " "
+          }
+        ],
+        "romanization": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "bazzāqa",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "ḍarabak.",
+            "sp": " "
+          }
+        ]
+      }
+    },
+    {
+      "id": "basic_slug_dart_hits_no_damage",
+      "english": "The slug dart hits you but does no damage.",
+      "columns": {
+        "english": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "The slug dart",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "hits you",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "but",
+            "sp": " "
+          },
+          {
+            "g": 4,
+            "w": 1,
+            "t": "does no",
+            "sp": " "
+          },
+          {
+            "g": 5,
+            "w": 1,
+            "t": "damage.",
+            "sp": " "
+          }
+        ],
+        "arabic": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "بَزَّاقَة",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "ضَرَبَكْ",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "بَس",
+            "sp": " "
+          },
+          {
+            "g": 4,
+            "w": 1,
+            "t": "مَا",
+            "sp": " "
+          },
+          {
+            "g": 5,
+            "w": 1,
+            "t": "بِيْضُرّ.",
+            "sp": " "
+          }
+        ],
+        "romanization": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "bazzāqa",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "ḍarabak",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "bas",
+            "sp": " "
+          },
+          {
+            "g": 4,
+            "w": 1,
+            "t": "mā",
+            "sp": " "
+          },
+          {
+            "g": 5,
+            "w": 1,
+            "t": "biyḍurr.",
+            "sp": " "
+          }
+        ]
+      }
+    },
+    {
+      "id": "basic_wound_almost_dead",
+      "english_pattern": "^The (.+) is almost dead\\.$",
+      "key": "The",
+      "columns": {
+        "english": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "The {1}",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "is almost",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "dead.",
+            "sp": " "
+          }
+        ],
+        "arabic": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "{1}",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "قَرَّبْ",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "يِمُوتْ.",
+            "sp": " "
+          }
+        ],
+        "romanization": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "{1}",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "qarrab",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "yimūt.",
+            "sp": " "
+          }
+        ]
+      }
+    },
+    {
+      "id": "basic_wound_moderate",
+      "english_pattern": "^The (.+) is moderately wounded\\.$",
+      "key": "The",
+      "columns": {
+        "english": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "The {1}",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "is moderately wounded.",
+            "sp": " "
+          }
+        ],
+        "arabic": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "{1}",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "مَجْرُوحْ.",
+            "sp": " "
+          }
+        ],
+        "romanization": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "{1}",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "majrūḥ.",
+            "sp": " "
+          }
+        ]
+      }
+    },
+    {
+      "id": "basic_wound_severe",
+      "english_pattern": "^The (.+) is severely wounded\\.$",
+      "key": "The",
+      "columns": {
+        "english": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "The {1}",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "is severely",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "wounded.",
+            "sp": " "
+          }
+        ],
+        "arabic": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "{1}",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "مَجْرُوحْ",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "كْثِيرْ.",
+            "sp": " "
+          }
+        ],
+        "romanization": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "{1}",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "majrūḥ",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "kthīr.",
+            "sp": " "
+          }
+        ]
+      }
+    },
+    {
+      "id": "basic_wound_heavy",
+      "english_pattern": "^The (.+) is heavily wounded\\.$",
+      "key": "The",
+      "columns": {
+        "english": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "The {1}",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "is heavily",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "wounded.",
+            "sp": " "
+          }
+        ],
+        "arabic": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "{1}",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "مَجْرُوحْ",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "بْشِدِّة.",
+            "sp": " "
+          }
+        ],
+        "romanization": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "{1}",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "majrūḥ",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "b-shidde.",
+            "sp": " "
+          }
+        ]
+      }
+    },
+    {
+      "id": "basic_monster_comes_view",
+      "english_pattern": "^A (.+) comes into view\\.$",
+      "key": "A",
+      "columns": {
+        "english": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "A {1}",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "comes into view.",
+            "sp": " "
+          }
+        ],
+        "arabic": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "{1}",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "بَانْ.",
+            "sp": " "
+          }
+        ],
+        "romanization": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "{1}",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "bān.",
+            "sp": " "
+          }
+        ]
+      }
+    },
+    {
+      "id": "basic_monster_disappears",
+      "english_pattern": "^The (.+) disappears!$",
+      "key": "The",
+      "columns": {
+        "english": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "The {1}",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "disappears!",
+            "sp": " "
+          }
+        ],
+        "arabic": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "{1}",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "اِخْتَفَى!",
+            "sp": " "
+          }
+        ],
+        "romanization": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "{1}",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "ikhtafa!",
+            "sp": " "
+          }
+        ]
+      }
+    },
+    {
+      "id": "basic_monster_shouts",
+      "english_pattern": "^The (.+) shouts!$",
+      "key": "The",
+      "columns": {
+        "english": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "The {1}",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "shouts!",
+            "sp": " "
+          }
+        ],
+        "arabic": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "{1}",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "صَرَخْ!",
+            "sp": " "
+          }
+        ],
+        "romanization": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "{1}",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "ṣarakh!",
+            "sp": " "
+          }
+        ]
+      }
+    },
+    {
+      "id": "basic_monster_hisses",
+      "english_pattern": "^The (.+) hisses angrily\\.$",
+      "key": "The",
+      "columns": {
+        "english": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "The {1}",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "hisses angrily.",
+            "sp": " "
+          }
+        ],
+        "arabic": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "{1}",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "فَحَسْ.",
+            "sp": " "
+          }
+        ],
+        "romanization": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "{1}",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "faḥas.",
+            "sp": " "
+          }
+        ]
+      }
+    },
+    {
+      "id": "basic_add_spell",
+      "english_pattern": "^You add the spell (.+) to your library\\.$",
+      "key": "You",
+      "columns": {
+        "english": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "You add the spell",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "{1}",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "to your library.",
+            "sp": " "
+          }
+        ],
+        "arabic": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "ضِفْتْ",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "{1}",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "لِمَكْتَبْتَكْ.",
+            "sp": " "
+          }
+        ],
+        "romanization": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "ḍift",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "{1}",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "li-maktabtak.",
+            "sp": " "
+          }
+        ]
+      }
+    },
+    {
+      "id": "basic_add_spells",
+      "english_pattern": "^You add the spells (.+) to your library\\.$",
+      "key": "You",
+      "columns": {
+        "english": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "You add the spells",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "{1}",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "to your library.",
+            "sp": " "
+          }
+        ],
+        "arabic": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "ضِفْتْ",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "{1}",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "لِمَكْتَبْتَكْ.",
+            "sp": " "
+          }
+        ],
+        "romanization": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "ḍift",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "{1}",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "li-maktabtak.",
+            "sp": " "
+          }
+        ]
+      }
+    },
+    {
+      "id": "basic_pickup_book",
+      "english_pattern": "^You pick up a book of (.+) and begin reading\\.\\.\\.$",
+      "key": "You",
+      "columns": {
+        "english": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "You pick up a book of",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "{1}",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "and begin reading...",
+            "sp": " "
+          }
+        ],
+        "arabic": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "شِلْتْ",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "{1}",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "بْتِقْرَا...",
+            "sp": " "
+          }
+        ],
+        "romanization": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "shilt",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "{1}",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "btiqra...",
+            "sp": " "
+          }
+        ]
+      }
+    },
+    {
+      "id": "basic_pickup_parchment",
+      "english_pattern": "^You pick up a parchment of (.+) and begin reading\\.\\.\\.$",
+      "key": "You",
+      "columns": {
+        "english": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "You pick up a parchment of",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "{1}",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "and begin reading...",
+            "sp": " "
+          }
+        ],
+        "arabic": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "شِلْتْ",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "{1}",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "بْتِقْرَا...",
+            "sp": " "
+          }
+        ],
+        "romanization": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "shilt",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "{1}",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "btiqra...",
+            "sp": " "
+          }
+        ]
+      }
+    },
+    {
+      "id": "basic_unwield",
+      "english_pattern": "^You unwield your (?:\\+[0-9]+ )?(.+?)\\.$",
+      "key": "You",
+      "columns": {
+        "english": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "You unwield your",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "{1}.",
+            "sp": " "
+          }
+        ],
+        "arabic": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "شِلْتْ",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "{1}.",
+            "sp": " "
+          }
+        ],
+        "romanization": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "shilt",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": "{1}.",
+            "sp": " "
+          }
+        ]
+      }
+    },
+    {
+      "id": "flat_equip_armour_nothing",
+      "english": "Armour : (nothing)",
+      "columns": {
+        "english": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "Armour",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": ":",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "(nothing)",
+            "sp": " "
+          }
+        ],
+        "arabic": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "دِرْع",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": ":",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "مَفِيش",
+            "sp": " "
+          }
+        ],
+        "romanization": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "dirʿ",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": ":",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "mafīsh",
+            "sp": " "
+          }
+        ]
+      },
+      "flat": true
+    },
+    {
+      "id": "flat_equip_cloak_nothing",
+      "english": "Cloak : (nothing)",
+      "columns": {
+        "english": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "Cloak",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": ":",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "(nothing)",
+            "sp": " "
+          }
+        ],
+        "arabic": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "عَبَايَة",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": ":",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "مَفِيش",
+            "sp": " "
+          }
+        ],
+        "romanization": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "ʿabāya",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": ":",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "mafīsh",
+            "sp": " "
+          }
+        ]
+      },
+      "flat": true
+    },
+    {
+      "id": "flat_equip_gloves_nothing",
+      "english": "Gloves : (nothing)",
+      "columns": {
+        "english": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "Gloves",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": ":",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "(nothing)",
+            "sp": " "
+          }
+        ],
+        "arabic": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "قُفَّازَات",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": ":",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "مَفِيش",
+            "sp": " "
+          }
+        ],
+        "romanization": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "quffāzāt",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": ":",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "mafīsh",
+            "sp": " "
+          }
+        ]
+      },
+      "flat": true
+    },
+    {
+      "id": "flat_equip_barding_nothing",
+      "english": "Barding : (nothing)",
+      "columns": {
+        "english": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "Barding",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": ":",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "(nothing)",
+            "sp": " "
+          }
+        ],
+        "arabic": [
+          {
+            "g": 0,
+            "w": 0,
+            "t": "دِرْع",
+            "sp": ""
+          },
+          {
+            "g": 1,
+            "w": 1,
+            "t": "فَرَس",
+            "sp": " "
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": ":",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "مَفِيش",
+            "sp": " "
+          }
+        ],
+        "romanization": [
+          {
+            "g": 0,
+            "w": 0,
+            "t": "dirʿ",
+            "sp": ""
+          },
+          {
+            "g": 1,
+            "w": 1,
+            "t": "faras",
+            "sp": " "
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": ":",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "mafīsh",
+            "sp": " "
+          }
+        ]
+      },
+      "flat": true
+    },
+    {
+      "id": "flat_equip_offhand_nothing",
+      "english": "Offhand : (nothing)",
+      "columns": {
+        "english": [
+          {
+            "g": 1,
+            "w": 1,
+            "t": "Offhand",
+            "sp": ""
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": ":",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "(nothing)",
+            "sp": " "
+          }
+        ],
+        "arabic": [
+          {
+            "g": 0,
+            "w": 0,
+            "t": "يَد",
+            "sp": ""
+          },
+          {
+            "g": 1,
+            "w": 1,
+            "t": "تَانْيَة",
+            "sp": " "
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": ":",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "مَفِيش",
+            "sp": " "
+          }
+        ],
+        "romanization": [
+          {
+            "g": 0,
+            "w": 0,
+            "t": "yad",
+            "sp": ""
+          },
+          {
+            "g": 1,
+            "w": 1,
+            "t": "tānya",
+            "sp": " "
+          },
+          {
+            "g": 2,
+            "w": 1,
+            "t": ":",
+            "sp": " "
+          },
+          {
+            "g": 3,
+            "w": 1,
+            "t": "mafīsh",
+            "sp": " "
+          }
+        ]
+      },
+      "flat": true
+    },
     {
       "id": "combat_hear_grinding",
       "english": "You hear a grinding noise.",

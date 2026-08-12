@@ -752,8 +752,6 @@ static vector<ability_def> &_get_ability_list()
         { ABIL_IGNIS_RISING_FLAME, "Rising Flame",
             0, 0, 0, -1, {fail_basis::invo}, abflag::none },
 
-        { ABIL_RENOUNCE_RELIGION, "Renounce Religion",
-            0, 0, 0, -1, {fail_basis::invo}, abflag::none },
         { ABIL_CONVERT_TO_BEOGH, "Convert to Beogh",
             0, 0, 0, -1, {fail_basis::invo}, abflag::conf_ok },
 #ifdef WIZARD
@@ -764,6 +762,8 @@ static vector<ability_def> &_get_ability_list()
         { ABIL_WIZ_CLEAR_TERRAIN, "Clear terrain to floor",
             0, 0, 0, LOS_MAX_RANGE, {}, abflag::instant },
 #endif
+        { ABIL_RENOUNCE_RELIGION, "Renounce Religion",
+            0, 0, 0, -1, {fail_basis::invo}, abflag::none },
 
     };
     return Ability_List;

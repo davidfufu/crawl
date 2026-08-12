@@ -16,3 +16,7 @@
 bool render_arabic_narration(const std::string &message,
                              msg_channel_type channel,
                              std::string &output);
+
+// Log every eligible message to a per-session audit file, cleared on app start.
+void log_arabic_narration(const std::string &message,
+                          msg_channel_type channel);

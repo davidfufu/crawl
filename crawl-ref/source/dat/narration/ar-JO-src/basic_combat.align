@@ -1,0 +1,160 @@
+// Basic early-game melee combat loop and generic pickup/examine narration.
+// Uses PATTERN entries with monster-name captures — one entry covers every
+// creature: the captured English word is looked up as a term (basic_combat.terms).
+// Unknown monster names degrade to English in the Arabic line until a term is added.
+
+// ---------------------------------------------------------------------------
+// ENCOUNTER & KILL
+// ---------------------------------------------------------------------------
+
+# basic_encounter
+PATTERN: ^You encounter (?:a|an) (.+)\.$
+KEY: You
+EN: {1.1|You encounter a} {2.1|{1}.}
+AR: {1.1|بْتِلَاقِي} {2.1|{1}.}
+LA: {1.1|btilāqī} {2.1|{1}.}
+
+# basic_kill
+PATTERN: ^You kill the (.+)!$
+KEY: You
+EN: {1.1|You kill the} {2.1|{1}!}
+AR: {1.1|قَتَلْتْ} {2.1|{1}!}
+LA: {1.1|qatalt} {2.1|{1}!}
+
+// ---------------------------------------------------------------------------
+// PURSUIT
+// ---------------------------------------------------------------------------
+
+# basic_pursues
+PATTERN: ^The (.+) attacks as it pursues you!$
+KEY: The
+EN: {1.1|The {1}} {2.1|attacks} {3.1|as it pursues you!}
+AR: {1.1|{1}} {2.1|بِيْهَاجِمْ} {3.1|وْبِيْلْحَقَكْ!}
+LA: {1.1|{1}} {2.1|btihājim} {3.1|w-bīlḥaqak!}
+
+// ---------------------------------------------------------------------------
+// BITES
+// ---------------------------------------------------------------------------
+
+# basic_bites
+PATTERN: ^The (.+) bites you\.$
+KEY: The
+EN: {1.1|The {1}} {2.1|bites you.}
+AR: {1.1|{1}} {2.1|يْعَضِّكْ.}
+LA: {1.1|{1}} {2.1|yiʿaḍḍik.}
+
+# basic_bites_no_damage
+PATTERN: ^The (.+) bites you but does no damage\.$
+KEY: The
+EN: {1.1|The {1}} {2.1|bites you} {3.1|but} {4.1|does no} {5.1|damage.}
+AR: {1.1|{1}} {2.1|يْعَضِّكْ} {3.1|بَس} {4.1|مَا} {5.1|بِيْضُرّ.}
+LA: {1.1|{1}} {2.1|yiʿaḍḍik} {3.1|bas} {4.1|mā} {5.1|biyḍurr.}
+
+// ---------------------------------------------------------------------------
+// MISS VARIANTS
+// ---------------------------------------------------------------------------
+
+# basic_barely_misses
+PATTERN: ^The (.+) barely misses you\.$
+KEY: The
+EN: {1.1|The {1}} {2.2|barely} {2.1|misses you.}
+AR: {1.1|{1}} {2.1|يْغْلِطَكْ} {2.2|بِالشَّعْرَة.}
+LA: {1.1|{1}} {2.1|yighliṭak} {2.2|bish-shaʿra.}
+
+# basic_closely_misses
+PATTERN: ^The (.+) closely misses you\.$
+KEY: The
+EN: {1.1|The {1}} {2.2|closely} {2.1|misses you.}
+AR: {1.1|{1}} {2.1|يْغْلِطَكْ} {2.2|قَرِيبْ.}
+LA: {1.1|{1}} {2.1|yighliṭak} {2.2|qarīb.}
+
+# basic_completely_misses
+PATTERN: ^The (.+) completely misses you\.$
+KEY: The
+EN: {1.1|The {1}} {2.2|completely} {2.1|misses you.}
+AR: {1.1|{1}} {2.1|يْغْلِطَكْ} {2.2|تْمَامًا.}
+LA: {1.1|{1}} {2.1|yighliṭak} {2.2|tamāman.}
+
+// ---------------------------------------------------------------------------
+// PLAYER MISSES / HITS / BLOCKS
+// ---------------------------------------------------------------------------
+
+# basic_player_miss
+PATTERN: ^You closely miss the (.+)\.$
+KEY: You
+EN: {1.1|You closely miss the} {2.1|{1}.}
+AR: {1.1|غْلِطْتْ} {2.1|{1}.}
+LA: {1.1|ghliṭt} {2.1|{1}.}
+
+# basic_player_hit
+PATTERN: ^You hit the (.+)\.$
+KEY: You
+EN: {1.1|You hit the} {2.1|{1}.}
+AR: {1.1|ضَرَبْتْ} {2.1|{1}.}
+LA: {1.1|ḍarabt} {2.1|{1}.}
+
+# basic_player_hit_no_damage
+PATTERN: ^You hit the (.+) but do no damage\.$
+KEY: You
+EN: {1.1|You hit the} {2.1|{1}} {3.1|but} {4.1|do no} {5.1|damage.}
+AR: {1.1|ضَرَبْتْ} {2.1|{1}} {3.1|بَس} {4.1|مَا} {5.1|بِيْضُرّ.}
+LA: {1.1|ḍarabt} {2.1|{1}} {3.1|bas} {4.1|mā} {5.1|biyḍurr.}
+
+# basic_block
+PATTERN: ^You block the (.+)'s attack\.$
+KEY: You
+EN: {1.1|You block the} {2.1|{1}'s} {3.1|attack.}
+AR: {1.1|صَدِّيتْ} {2.1|ضْرْبِة} {3.1|{1}.}
+LA: {1.1|ṣaddēt} {2.1|ḍarbit} {3.1|{1}.}
+
+// ---------------------------------------------------------------------------
+// PICKUPS (broad fallback for any "Found X." not covered by specific exact entries)
+// ---------------------------------------------------------------------------
+
+# basic_found
+PATTERN: ^Found (.+)\.$
+KEY: Found
+EN: {1.1|Found} {2.1|{1}.}
+AR: {1.1|لَقَيْتْ} {2.1|{1}.}
+LA: {1.1|laqēt} {2.1|{1}.}
+
+// ---------------------------------------------------------------------------
+// EXAMINE / FLOOR (newly eligible channels)
+// ---------------------------------------------------------------------------
+
+# basic_stairs_up
+EN: {1.1|There is} {2.1|a staircase} {3.1|leading} {4.1|out} {5.1|of the dungeon} {6.1|here.}
+AR: {1.1|فِيهْ} {2.1|دَرَج} {3.1|طَالِعْ} {4.1|بَرَّا} {5.1|الزِّنْزَانَة} {6.1|هَونْ.}
+LA: {1.1|fīh} {2.1|daraj} {3.1|ṭāliʿ} {4.1|barra} {5.1|iz-zinzāne} {6.1|hōn.}
+
+# basic_shaft
+EN: {1.1|There is} {2.1|a shaft} {3.1|here.}
+AR: {1.1|فِيهْ} {2.1|فَتْحَة} {3.1|هَونْ.}
+LA: {1.1|fīh} {2.1|fatḥa} {3.1|hōn.}
+
+# basic_stairs_down
+EN: {1.1|There is} {2.1|a stone} {3.1|staircase} {4.1|leading down} {5.1|here.}
+AR: {1.1|فِيهْ} {2.1|حَجَرِي} {3.1|دَرَج} {4.1|نَازِلْ} {5.1|هَونْ.}
+LA: {1.1|fīh} {2.1|ḥajari} {3.1|daraj} {4.1|nāzil} {5.1|hōn.}
+
+// ---------------------------------------------------------------------------
+// FLOOR — "You see here X." (newly eligible)
+// ---------------------------------------------------------------------------
+
+# basic_see_here
+PATTERN: ^You see here (.+)\.$
+KEY: You
+EN: {1.1|You see here} {2.1|{1}.}
+AR: {1.1|بْتِشُوفْ} {2.1|{1}.}
+LA: {1.1|btishūf} {2.1|{1}.}
+
+// ---------------------------------------------------------------------------
+// WELCOME
+// ---------------------------------------------------------------------------
+
+# basic_welcome_back
+PATTERN: ^Welcome back, (.+)\.$
+KEY: Welcome
+EN: {1.1|Welcome back,} {2.1|{1}.}
+AR: {1.1|مْرَحْبَا} {2.1|{1}.}
+LA: {1.1|marḥaba} {2.1|{1}.}

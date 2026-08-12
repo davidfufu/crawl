@@ -111,7 +111,7 @@ def _parse_files(root):
                 continue
             field, separator, value = line.partition(":")
             if not separator or field not in {
-                "PATTERN", "TEMPLATE", "KEY", "EN", "AR", "LA"
+                "PATTERN", "TEMPLATE", "KEY", "EN", "AR", "LA", "FLAT"
             }:
                 errors.append(f"{location}: unknown or malformed field")
                 continue
@@ -119,6 +119,11 @@ def _parse_files(root):
                 errors.append(f"{location}: duplicate {field} field")
                 continue
             value = value[1:] if value.startswith(" ") else value
+            if field == "FLAT":
+                if value != "y":
+                    errors.append(f"{location}: FLAT must be 'y'")
+                current["FLAT"] = "y"
+                continue
             try:
                 current[field] = (parse_alignment(value, location)
                                   if field in {"EN", "AR", "LA"} else value)
@@ -351,6 +356,8 @@ def _runtime(entries, terms):
             "arabic": entry["AR"],
             "romanization": entry["LA"],
         }
+        if "FLAT" in entry:
+            compiled["flat"] = True
         output_entries.append(compiled)
     return {
         "locale": "ar-JO",

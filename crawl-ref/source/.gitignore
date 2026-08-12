@@ -5,3 +5,6 @@ coverage-html-report/
 default.profraw
 coverage.profdata
 coverage.info
+
+# Per-session narration audit log (written next to the crawl files)
+narration-session-ar-JO.txt

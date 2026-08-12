@@ -1,0 +1,257 @@
+// Combat extensions (hits/misses/wounds), gold/progress, spellbook learning,
+// monster events, and equipment.  FLAT entries render single-line.
+
+// ---------------------------------------------------------------------------
+// GOLD & PROGRESS
+// ---------------------------------------------------------------------------
+
+# basic_gold
+PATTERN: ^You now have ([0-9]+) gold pieces\.$
+KEY: You
+EN: {1.1|You now have} {2.1|{1}} {3.1|gold} {4.1|pieces.}
+AR: {1.1|مَعَكْ} {2.1|{1}} {3.1|ذَهَبْ} {4.1|.}
+LA: {1.1|maʿak} {2.1|{1}} {3.1|dhahab} {4.1|.}
+
+# basic_gold_gained
+PATTERN: ^You now have ([0-9]+) gold pieces \(gained ([0-9]+)\)\.$
+KEY: You
+EN: {1.1|You now have} {2.1|{1}} {3.1|gold} {4.1|pieces (gained} {5.1|{2}).}
+AR: {1.1|مَعَكْ} {2.1|{1}} {3.1|ذَهَبْ} {4.1|(زِدْتْ} {5.1|{2}).}
+LA: {1.1|maʿak} {2.1|{1}} {3.1|dhahab} {4.1|(zidt} {5.1|{2}).}
+
+# basic_level_up
+PATTERN: ^You have reached level ([0-9]+)!$
+KEY: You
+EN: {1.1|You have reached} {2.1|level} {3.1|{1}!}
+AR: {1.1|وِصِلْتْ} {2.1|لِمُسْتَوَى} {3.1|{1}!}
+LA: {1.1|wiṣilt} {2.1|li-mustawā} {3.1|{1}!}
+
+# basic_welcome
+PATTERN: ^Welcome, (.+)\.$
+KEY: Welcome
+EN: {1.1|Welcome,} {2.1|{1}.}
+AR: {1.1|مَرْحَبَا} {2.1|{1}.}
+LA: {1.1|marḥabā} {2.1|{1}.}
+
+// ---------------------------------------------------------------------------
+// COMBAT — MONSTER HITS / MISSES
+// ---------------------------------------------------------------------------
+
+# basic_hits_you
+PATTERN: ^The (.+) hits you\.$
+KEY: The
+EN: {1.1|The {1}} {2.1|hits you.}
+AR: {1.1|{1}} {2.1|بِيضْرُبَكْ.}
+LA: {1.1|{1}} {2.1|biyḍrubak.}
+
+# basic_hits_no_damage
+PATTERN: ^The (.+) hits you but does no damage\.$
+KEY: The
+EN: {1.1|The {1}} {2.1|hits you} {3.1|but} {4.1|does no} {5.1|damage.}
+AR: {1.1|{1}} {2.1|بِيضْرُبَكْ} {3.1|بَس} {4.1|مَا} {5.1|بِيْضُرّ.}
+LA: {1.1|{1}} {2.1|biyḍrubak} {3.1|bas} {4.1|mā} {5.1|biyḍurr.}
+
+# basic_hits_with_weapon
+PATTERN: ^The (.+) hits you with a (?:\+[0-9]+ )?(.+?)\.$
+KEY: The
+EN: {1.1|The {1}} {2.1|hits you} {3.1|with a} {4.1|{2}.}
+AR: {1.1|{1}} {2.1|بِيضْرُبَكْ} {3.1|بِ} {4.1|{2}.}
+LA: {1.1|{1}} {2.1|biyḍrubak} {3.1|bi} {4.1|{2}.}
+
+# basic_misses_you
+PATTERN: ^The (.+) misses you\.$
+KEY: The
+EN: {1.1|The {1}} {2.1|misses you.}
+AR: {1.1|{1}} {2.1|بِيغْلِطَكْ.}
+LA: {1.1|{1}} {2.1|biyghliṭak.}
+
+// ---------------------------------------------------------------------------
+// COMBAT — YOU MISS
+// ---------------------------------------------------------------------------
+
+# basic_you_miss
+PATTERN: ^You miss the (.+)\.$
+KEY: You
+EN: {1.1|You miss the} {2.1|{1}.}
+AR: {1.1|غْلِطْتْ} {2.1|{1}.}
+LA: {1.1|ghliṭt} {2.1|{1}.}
+
+# basic_you_barely_miss
+PATTERN: ^You barely miss the (.+)\.$
+KEY: You
+EN: {1.1|You barely miss the} {2.1|{1}} {3.1|barely.}
+AR: {1.1|غْلِطْتْ} {2.1|{1}} {3.1|شْوَيّ.}
+LA: {1.1|ghliṭt} {2.1|{1}} {3.1|shwayy.}
+
+# basic_you_completely_miss
+PATTERN: ^You completely miss the (.+)\.$
+KEY: You
+EN: {1.1|You completely miss the} {2.1|{1}} {3.1|completely.}
+AR: {1.1|غْلِطْتْ} {2.1|{1}} {3.1|تْمَامًا.}
+LA: {1.1|ghliṭt} {2.1|{1}} {3.1|tamāman.}
+
+// ---------------------------------------------------------------------------
+// COMBAT — MAGIC DART / SLUG DART
+// ---------------------------------------------------------------------------
+
+# basic_magic_dart_monster
+PATTERN: ^The magic dart hits the (.+)\.$
+KEY: The
+EN: {1.1|The magic dart} {2.1|hits the} {3.1|{1}.}
+AR: {1.1|سَحْر} {2.1|ضَرَبْ} {3.1|{1}.}
+LA: {1.1|siḥr} {2.1|ḍarab} {3.1|{1}.}
+
+# basic_slug_dart_hits
+EN: {1.1|The slug dart} {2.1|hits you.}
+AR: {1.1|بَزَّاقَة} {2.1|ضَرَبَكْ.}
+LA: {1.1|bazzāqa} {2.1|ḍarabak.}
+
+# basic_slug_dart_hits_no_damage
+EN: {1.1|The slug dart} {2.1|hits you} {3.1|but} {4.1|does no} {5.1|damage.}
+AR: {1.1|بَزَّاقَة} {2.1|ضَرَبَكْ} {3.1|بَس} {4.1|مَا} {5.1|بِيْضُرّ.}
+LA: {1.1|bazzāqa} {2.1|ḍarabak} {3.1|bas} {4.1|mā} {5.1|biyḍurr.}
+
+// ---------------------------------------------------------------------------
+// WOUND STATES  (compact single-adjective Arabic)
+// ---------------------------------------------------------------------------
+
+# basic_wound_almost_dead
+PATTERN: ^The (.+) is almost dead\.$
+KEY: The
+EN: {1.1|The {1}} {2.1|is almost} {3.1|dead.}
+AR: {1.1|{1}} {2.1|قَرَّبْ} {3.1|يِمُوتْ.}
+LA: {1.1|{1}} {2.1|qarrab} {3.1|yimūt.}
+
+# basic_wound_moderate
+PATTERN: ^The (.+) is moderately wounded\.$
+KEY: The
+EN: {1.1|The {1}} {2.1|is moderately wounded.}
+AR: {1.1|{1}} {2.1|مَجْرُوحْ.}
+LA: {1.1|{1}} {2.1|majrūḥ.}
+
+# basic_wound_severe
+PATTERN: ^The (.+) is severely wounded\.$
+KEY: The
+EN: {1.1|The {1}} {2.1|is severely} {3.1|wounded.}
+AR: {1.1|{1}} {2.1|مَجْرُوحْ} {3.1|كْثِيرْ.}
+LA: {1.1|{1}} {2.1|majrūḥ} {3.1|kthīr.}
+
+# basic_wound_heavy
+PATTERN: ^The (.+) is heavily wounded\.$
+KEY: The
+EN: {1.1|The {1}} {2.1|is heavily} {3.1|wounded.}
+AR: {1.1|{1}} {2.1|مَجْرُوحْ} {3.1|بْشِدِّة.}
+LA: {1.1|{1}} {2.1|majrūḥ} {3.1|b-shidde.}
+
+// ---------------------------------------------------------------------------
+// MONSTER EVENTS — SOUND, VISION, DISAPPEAR  (compact single-word Arabic)
+// ---------------------------------------------------------------------------
+
+# basic_monster_comes_view
+PATTERN: ^A (.+) comes into view\.$
+KEY: A
+EN: {1.1|A {1}} {2.1|comes into view.}
+AR: {1.1|{1}} {2.1|بَانْ.}
+LA: {1.1|{1}} {2.1|bān.}
+
+# basic_monster_disappears
+PATTERN: ^The (.+) disappears!$
+KEY: The
+EN: {1.1|The {1}} {2.1|disappears!}
+AR: {1.1|{1}} {2.1|اِخْتَفَى!}
+LA: {1.1|{1}} {2.1|ikhtafa!}
+
+# basic_monster_shouts
+PATTERN: ^The (.+) shouts!$
+KEY: The
+EN: {1.1|The {1}} {2.1|shouts!}
+AR: {1.1|{1}} {2.1|صَرَخْ!}
+LA: {1.1|{1}} {2.1|ṣarakh!}
+
+# basic_monster_hisses
+PATTERN: ^The (.+) hisses angrily\.$
+KEY: The
+EN: {1.1|The {1}} {2.1|hisses angrily.}
+AR: {1.1|{1}} {2.1|فَحَسْ.}
+LA: {1.1|{1}} {2.1|faḥas.}
+
+// ---------------------------------------------------------------------------
+// SPELLBOOK / LEARNING  (spell/book names stay English)
+// ---------------------------------------------------------------------------
+
+# basic_add_spell
+PATTERN: ^You add the spell (.+) to your library\.$
+KEY: You
+EN: {1.1|You add the spell} {2.1|{1}} {3.1|to your library.}
+AR: {1.1|ضِفْتْ} {2.1|{1}} {3.1|لِمَكْتَبْتَكْ.}
+LA: {1.1|ḍift} {2.1|{1}} {3.1|li-maktabtak.}
+
+# basic_add_spells
+PATTERN: ^You add the spells (.+) to your library\.$
+KEY: You
+EN: {1.1|You add the spells} {2.1|{1}} {3.1|to your library.}
+AR: {1.1|ضِفْتْ} {2.1|{1}} {3.1|لِمَكْتَبْتَكْ.}
+LA: {1.1|ḍift} {2.1|{1}} {3.1|li-maktabtak.}
+
+# basic_pickup_book
+PATTERN: ^You pick up a book of (.+) and begin reading\.\.\.$
+KEY: You
+EN: {1.1|You pick up a book of} {2.1|{1}} {3.1|and begin reading...}
+AR: {1.1|شِلْتْ} {2.1|{1}} {3.1|بْتِقْرَا...}
+LA: {1.1|shilt} {2.1|{1}} {3.1|btiqra...}
+
+# basic_pickup_parchment
+PATTERN: ^You pick up a parchment of (.+) and begin reading\.\.\.$
+KEY: You
+EN: {1.1|You pick up a parchment of} {2.1|{1}} {3.1|and begin reading...}
+AR: {1.1|شِلْتْ} {2.1|{1}} {3.1|بْتِقْرَا...}
+LA: {1.1|shilt} {2.1|{1}} {3.1|btiqra...}
+
+// ---------------------------------------------------------------------------
+// EQUIPMENT ACTIONS
+// ---------------------------------------------------------------------------
+
+# basic_unwield
+PATTERN: ^You unwield your (?:\+[0-9]+ )?(.+?)\.$
+KEY: You
+EN: {1.1|You unwield your} {2.1|{1}.}
+AR: {1.1|شِلْتْ} {2.1|{1}.}
+LA: {1.1|shilt} {2.1|{1}.}
+
+// ---------------------------------------------------------------------------
+// EQUIPMENT SCREEN SLOTS  (flat — single-line)
+// ---------------------------------------------------------------------------
+
+# flat_equip_armour_nothing
+FLAT: y
+EN: {1.1|Armour} {2.1|:} {3.1|(nothing)}
+AR: {1.1|دِرْع} {2.1|:} {3.1|مَفِيش}
+LA: {1.1|dirʿ} {2.1|:} {3.1|mafīsh}
+
+# flat_equip_cloak_nothing
+FLAT: y
+EN: {1.1|Cloak} {2.1|:} {3.1|(nothing)}
+AR: {1.1|عَبَايَة} {2.1|:} {3.1|مَفِيش}
+LA: {1.1|ʿabāya} {2.1|:} {3.1|mafīsh}
+
+# flat_equip_gloves_nothing
+FLAT: y
+EN: {1.1|Gloves} {2.1|:} {3.1|(nothing)}
+AR: {1.1|قُفَّازَات} {2.1|:} {3.1|مَفِيش}
+LA: {1.1|quffāzāt} {2.1|:} {3.1|mafīsh}
+
+# flat_equip_barding_nothing
+FLAT: y
+EN: {1.1|Barding} {2.1|:} {3.1|(nothing)}
+AR: {0.0|دِرْع} {1.1|فَرَس} {2.1|:} {3.1|مَفِيش}
+LA: {0.0|dirʿ} {1.1|faras} {2.1|:} {3.1|mafīsh}
+
+# flat_equip_offhand_nothing
+FLAT: y
+EN: {1.1|Offhand} {2.1|:} {3.1|(nothing)}
+AR: {0.0|يَد} {1.1|تَانْيَة} {2.1|:} {3.1|مَفِيش}
+LA: {0.0|yad} {1.1|tānya} {2.1|:} {3.1|mafīsh}
+
+// ---------------------------------------------------------------------------
+// INVENTORY ITEMS  (flat — single-line)
+// ---------------------------------------------------------------------------

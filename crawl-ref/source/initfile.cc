@@ -355,6 +355,7 @@ const vector<GameOption*> game_options::build_options_list()
         new BoolGameOption(SIMPLE_NAME(arabic_narration_log_missing), true),
         new StringGameOption(SIMPLE_NAME(arabic_narration_file),
                              "narration/ar-JO.json", true),
+        new BoolGameOption(SIMPLE_NAME(arabic_narration_session_log), true),
 
 #ifdef DGAMELAUNCH
         // for DGL builds, determined from server config / command line only

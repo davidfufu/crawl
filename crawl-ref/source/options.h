@@ -847,6 +847,7 @@ public:
     bool arabic_narration;                // Three-line Arabic message mode.
     bool arabic_narration_log_missing;    // Log untranslated narration lines.
     string arabic_narration_file;         // Editable aligned narration catalog.
+    bool arabic_narration_session_log;    // Per-session narration audit log.
     bool has_fake_lang(flang_t flang)
     {
         return any_of(begin(fake_langs), end(fake_langs),

@@ -1586,9 +1586,11 @@ static void _mpr(string text, msg_channel_type channel, int param, bool nojoin,
         fs.filter_lang();
     text = fs.to_colour_string();
 
+    log_arabic_narration(text, channel);
+
     string narrated_text;
     const bool narrated = render_arabic_narration(text, channel,
-                                                   narrated_text);
+                                                    narrated_text);
     if (narrated)
         text = narrated_text;
 

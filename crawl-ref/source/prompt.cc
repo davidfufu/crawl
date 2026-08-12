@@ -163,21 +163,21 @@ int yesno(const char *str, bool allow_lowercase, int default_answer, bool clear_
         // if arrow selection is disabled, enter/space activates the default
         // XX what about space with arrow selection? by default this scrolls
         enter_defaults = use_popup && !pop.is_set(MF_ARROWS_SELECT);
+    }
 
-        if (enter_defaults || !use_popup)
-        {
-            // XX a less hacky way, perhaps one that doesn't refer to specific
-            // keycodes. (CMD_MENU_DEFAULT?)
-            pop.f_keyfilter = [default_answer](int keyin)
-                {
-                    // XX space for the default doesn't work in a webtiles
-                    // popup
-                    if (keyin == ' ' || keyin == '\r' || keyin == '\n')
-                        keyin = default_answer;
-                    return keyin;
-                };
-        }
-
+    // Enter/Return confirms as Yes on prompts that require an explicit
+    // uppercase Y (allow_lowercase=false); safe prompts keep the
+    // default-on-Enter behaviour. Space follows the default when one exists.
+    if (enter_defaults || !use_popup)
+    {
+        pop.f_keyfilter = [default_answer, allow_lowercase](int keyin)
+            {
+                if (keyin == '\r' || keyin == '\n')
+                    return allow_lowercase ? default_answer : 'Y';
+                if (keyin == ' ' && default_answer)
+                    return default_answer;
+                return keyin;
+            };
     }
 
     if (use_popup)

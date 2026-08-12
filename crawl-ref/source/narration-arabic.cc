@@ -39,6 +39,7 @@ struct narration_entry
     vector<narration_segment> arabic;
     vector<narration_segment> romanization;
     regex pattern;
+    bool flat = false;
 };
 
 struct narration_term
@@ -77,17 +78,15 @@ static unordered_map<string, narration_term> terms;
 static unordered_set<string> logged_missing;
 static bool load_attempted = false;
 static string loaded_catalog;
+static bool session_file_truncated = false;
 
 static bool _eligible_channel(msg_channel_type channel)
 {
     switch (channel)
     {
-    // These are interface, inventory, inspection, or developer messages rather
-    // than the progressing gameplay narration requested by this mode.
+    // These are interface, inspection, or developer messages rather than the
+    // progressing gameplay narration requested by this mode.
     case MSGCH_PROMPT:
-    case MSGCH_EQUIPMENT:
-    case MSGCH_FLOOR_ITEMS:
-    case MSGCH_EXAMINE:
     case MSGCH_EXAMINE_FILTER:
     case MSGCH_DIAGNOSTICS:
     case MSGCH_ERROR:
@@ -233,6 +232,9 @@ static bool _load_catalog()
 
         narration_entry entry;
         entry.id = id->string_;
+        JsonNode *flat_node = _member(entry_node, "flat", JSON_BOOL);
+        if (flat_node && flat_node->bool_)
+            entry.flat = true;
         if (!_load_column(columns, "english", entry.english)
             || !_load_column(columns, "arabic", entry.arabic)
             || !_load_column(columns, "romanization", entry.romanization))
@@ -466,12 +468,6 @@ static string _styled(const string &text, int group, int word)
         : "lightgrey";
     result = "<" + foreground + ">" + result
              + "</" + foreground + ">";
-    if (group)
-    {
-        const string background = "darkgrey";
-        result = "<bg:" + background + ">" + result
-                 + "</bg:" + background + ">";
-    }
     return result;
 }
 
@@ -572,7 +568,9 @@ static string _render_entry(const narration_entry &entry,
             _expand(segment.text, captures, narration_layer::english),
             segment.group, segment.word);
     }
-    return arabic + "\n" + romanization + "\n" + english;
+    if (entry.flat)
+        return arabic + " " + romanization + " " + english + "\n";
+    return arabic + "\n" + romanization + "\n" + english + "\n\n";
 }
 
 static const narration_entry *_find_pattern(const string &english,
@@ -602,14 +600,6 @@ static const narration_entry *_find_pattern(const string &english,
     return nullptr;
 }
 
-static string _render_missing(const string &english)
-{
-    const string arabic = _arabic_visual("مَا فِي تَرْجَمَة لِهَالسَّطْر لِسَّا.");
-    return _styled(arabic, 0, 1) + "\n"
-           + _styled("mā fī tarjame la-hal-saṭr lissa.", 0, 1) + "\n"
-           + _styled(english, 0, 1);
-}
-
 static void _log_missing(const string &english, msg_channel_type channel)
 {
     if (!Options.arabic_narration_log_missing
@@ -626,6 +616,22 @@ static void _log_missing(const string &english, msg_channel_type channel)
     if (out)
         out << channel_to_str(channel) << '\t' << english << '\n';
 }
+
+static bool _find_narration(const string &english,
+                            const narration_entry *&entry,
+                            vector<string> &captures)
+{
+    if (!_load_catalog())
+        return false;
+    const auto found = entries.find(english);
+    if (found != entries.end())
+    {
+        entry = &found->second;
+        return true;
+    }
+    entry = _find_pattern(english, captures);
+    return entry != nullptr;
+}
 }
 
 bool render_arabic_narration(const string &message,
@@ -633,29 +639,56 @@ bool render_arabic_narration(const string &message,
                              string &output)
 {
     if (!Options.arabic_narration || !crawl_state.game_started
+        || crawl_state.game_is_tutorial()
         || !_eligible_channel(channel))
         return false;
 
     const string english = _normalise_english(message);
-    // A missing or invalid catalog must leave normal gameplay output alone.
-    // The three-line missing-entry marker is useful only after a real catalog
-    // has loaded and proves that this individual message lacks coverage.
-    if (!_load_catalog())
-        return false;
-    const auto found = entries.find(english);
-    if (found != entries.end())
-        output = _render_entry(found->second);
+    vector<string> captures;
+    const narration_entry *entry = nullptr;
+    if (_find_narration(english, entry, captures))
+        output = _render_entry(*entry, captures);
     else
     {
-        vector<string> captures;
-        const narration_entry *pattern = _find_pattern(english, captures);
-        if (pattern)
-            output = _render_entry(*pattern, captures);
-        else
-        {
-            _log_missing(english, channel);
-            output = _render_missing(english);
-        }
+        _log_missing(english, channel);
+        return false;
     }
     return true;
+}
+
+void log_arabic_narration(const string &message, msg_channel_type channel)
+{
+    if (!Options.arabic_narration_session_log || !crawl_state.game_started
+        || crawl_state.game_is_tutorial())
+        return;
+    switch (channel)
+    {
+    case MSGCH_PROMPT:
+    case MSGCH_ERROR:
+    case MSGCH_DIAGNOSTICS:
+    case MSGCH_DGL_MESSAGE:
+        return;
+    default:
+        break;
+    }
+    const string english = _normalise_english(message);
+    if (english.empty())
+        return;
+    vector<string> captures;
+    const narration_entry *entry = nullptr;
+    const bool covered = _find_narration(english, entry, captures);
+    const string path = catpath(SysEnv.crawl_base,
+                                "narration-session-ar-JO.txt");
+    ios_base::openmode mode = ios::out | ios::app | ios::binary;
+    if (!session_file_truncated)
+    {
+        mode = ios::out | ios::trunc | ios::binary;
+        session_file_truncated = true;
+    }
+    ofstream out(path.c_str(), mode);
+    if (out)
+        out << channel_to_str(channel) << '\t'
+            << (covered ? "covered" : "uncovered") << '\t'
+            << (covered && entry ? entry->id : "") << '\t'
+            << english << '\n';
 }
